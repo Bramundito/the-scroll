@@ -1,10 +1,21 @@
 {
-  "date": "2026-11-29",
-  "updated_at": "2026-11-29T10:32:54+07:00",
+  "date": "2026-11-30",
+  "updated_at": "2026-11-30T10:59:38+07:00",
   "demo": false,
   "feed_based": true,
   "intro": "Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.",
   "seen_urls": [
+    "https://www.designboom.com/art/overlapping-nylon-ropes-colorful-curved-contours-mirage-public-installation-shanghai-mars-studio-xjtlu-design-school-08-31-2025",
+    "https://www.designboom.com/art/adn-forum-turns-madrid-pink-with-art-design-and-a-temporary-dry-port",
+    "https://www.antaranews.com/berita/5887311/rupiah-pada-senin-pagi-melemah-jadi-rp18360-per-dolar-as",
+    "https://www.thisiscolossal.com/2026/03/hu-yuehua-weaving-nature-design-shanghai",
+    "https://www.designboom.com/architecture/cattelan-in-a-locomotive-factory-how-former-factories-have-been-transformed-by-culture",
+    "https://www.itsnicethat.com/articles/casey-roarty-graphic-design-discover-231126",
+    "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+    "https://www.thisiscolossal.com/2026/03/judith-schaechter-stained-glass-immersive-sculpture",
+    "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_campaign=rss&at_medium=RSS",
+    "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
+    "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
     "https://www.thisiscolossal.com/2025/04/liz-west-happy",
     "https://www.eventmarketer.com/article/watch-sundance-acura-16th-year",
     "https://www.antaranews.com/berita/5885923/bmkg-gempa-yang-guncang-talaud-tak-berpotensi-tsunami",
@@ -191,811 +202,461 @@
   ],
   "stories": [
     {
-      "id": "source-eeb22bef9088f489",
-      "category": "ARCHIVE FEATURE · ART & CULTURE",
-      "story_type": "archive_feature",
-      "title": "Get ‘H.A.P.P.Y’ with Liz West’s Immersive Installation Made of More Than 700 Colorful Discs",
-      "lede": "West’s expansive new installation invites viewers to revel in color and brightness.",
-      "source_name": "Colossal",
-      "source_url": "https://www.thisiscolossal.com/2025/04/liz-west-happy/",
-      "published_at": "25 Apr 2025 · 00:00 WIB",
-      "published_iso": "2025-04-24T17:00:00+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 25 Apr 2025",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.thisiscolossal.com/2025/04/liz-west-happy/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2025/04/west-3.jpeg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2025/04/liz-west-happy/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2025/04/west-6-1536x1105.jpeg",
-          "caption": "two people stand inside of a white gallery space, alongside a floor installation of numerous shiny, colorful circles",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2025/04/liz-west-happy/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2025/04/west-4-1536x1024.jpeg",
-          "caption": "a floor installation of numerous shiny, colorful circles reflecting onto a wall",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2025/04/liz-west-happy/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-0e1108656e6168ef",
+      "id": "source-4afbb030445c056c",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "Watch: How Acura is Activating at Sundance Film Festival’s Final Year in Park City",
-      "lede": "Inside Acura’s 16th annual experiential program at the 2026 Sundance Film Festival",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/watch-sundance-acura-16th-year/",
-      "published_at": "22 Jan 2026 · 05:25 WIB",
-      "published_iso": "2026-01-21T22:25:59+00:00",
+      "title": "overlapping nylon ropes shape colorful curved contours for mirage installation in shanghai",
+      "lede": "mirage interactive installation translates fireworks into staggered geometric forms.",
+      "source_name": "Designboom",
+      "source_url": "https://www.designboom.com/art/overlapping-nylon-ropes-colorful-curved-contours-mirage-public-installation-shanghai-mars-studio-xjtlu-design-school-08-31-2025/",
+      "published_at": "01 Sep 2025 · 03:45 WIB",
+      "published_iso": "2025-08-31T20:45:55+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 22 Jan 2026",
+          "title": "Originally published 01 Sep 2025",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/watch-sundance-acura-16th-year/"
+              "url": "https://www.designboom.com/art/overlapping-nylon-ropes-colorful-curved-contours-mirage-public-installation-shanghai-mars-studio-xjtlu-design-school-08-31-2025/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/01/asff-house-of-energy-tent.jpg",
+          "url": "https://www.designboom.com/twitterimages/uploads/2025/08/mirage-installation-mars-studio-xjtlu-design-school-shanghai-xintiandi-designboom-1200.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/watch-sundance-acura-16th-year/",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/overlapping-nylon-ropes-colorful-curved-contours-mirage-public-installation-shanghai-mars-studio-xjtlu-design-school-08-31-2025/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/11/elf-2026-minnesota-state-fair-eventmarketer-1.jpg",
+          "url": "https://www.designboom.com/wp-content/uploads/2025/08/mirage-installation-mars-studio-xjtlu-design-school-shanghai-xintiandi-designboom-1200.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/watch-sundance-acura-16th-year/",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/overlapping-nylon-ropes-colorful-curved-contours-mirage-public-installation-shanghai-mars-studio-xjtlu-design-school-08-31-2025/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/10/nycc-2026-event-marketer-whatnot-arcade-copy.jpeg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/watch-sundance-acura-16th-year/",
+          "url": "https://www.designboom.com/wp-content/dbsub/457220/2025-08-05/shanghai-xintiandi-design-festival-mirage-5-6891af38c7028.jpg",
+          "caption": "all images by Guangyao Cao unless stated otherwise",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/overlapping-nylon-ropes-colorful-curved-contours-mirage-public-installation-shanghai-mars-studio-xjtlu-design-school-08-31-2025/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-e054741d7fe0d515",
+      "id": "source-671e901a79083edf",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "ADN FÓRUM turns madrid pink with art, design and a temporary ‘dry port’",
+      "lede": "ADN FÓRUM brings installation art, architecture and design to plaza de colón from september 24 to 27.",
+      "source_name": "Designboom",
+      "source_url": "https://www.designboom.com/art/adn-forum-turns-madrid-pink-with-art-design-and-a-temporary-dry-port/",
+      "published_at": "31 Aug 2026 · 15:45 WIB",
+      "published_iso": "2026-08-31T08:45:49+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 31 Aug 2026",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.designboom.com/art/adn-forum-turns-madrid-pink-with-art-design-and-a-temporary-dry-port/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.designboom.com/twitterimages/uploads/2026/08/adn-forum-turns-madrid-pink-with-art-design-and-a-temporary-dry-port-designboom-19.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/adn-forum-turns-madrid-pink-with-art-design-and-a-temporary-dry-port/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/08/adn-forum-turns-madrid-pink-with-art-design-and-a-temporary-dry-port-designboom-19.jpg",
+          "caption": "pink shipping containers transform Plaza de Colón into a temporary design landscape",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/adn-forum-turns-madrid-pink-with-art-design-and-a-temporary-dry-port/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/08/adn-forum-turns-madrid-pink-with-art-design-and-a-temporary-dry-port-designboom-3.jpg",
+          "caption": "art and design installations spread across Plaza de Colón",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/adn-forum-turns-madrid-pink-with-art-design-and-a-temporary-dry-port/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-cd3685ddf4090c33",
       "category": "HOT NEWS · INDONESIA",
       "story_type": "hot_news",
-      "title": "BMKG: Gempa yang guncang Talaud tak berpotensi Tsunami",
-      "lede": "Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) mendeteksi gempa bumi tektonik dengan magnitudo 5,4 pada Minggu ...",
+      "title": "Rupiah pada Senin pagi melemah jadi Rp18.360 per dolar AS",
+      "lede": "Nilai tukar rupiah terhadap dolar AS pada pembukaan perdagangan Senin bergerak melemah 30 poin atau 0,16 persen menjadi ...",
       "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5885923/bmkg-gempa-yang-guncang-talaud-tak-berpotensi-tsunami",
-      "published_at": "29 Nov 2026 · 10:14 WIB",
-      "published_iso": "2026-11-29T03:14:33+00:00",
+      "source_url": "https://www.antaranews.com/berita/5887311/rupiah-pada-senin-pagi-melemah-jadi-rp18360-per-dolar-as",
+      "published_at": "30 Nov 2026 · 09:10 WIB",
+      "published_iso": "2026-11-30T02:10:47+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://cdn.antaranews.com/cache/1200x800/2026/09/14/1001489196.jpg",
+          "url": "https://img.antaranews.com/cache/1200x800/2026/11/26/tekanan-terhadap-nilai-tukar-rupiah-2915383.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5885923/bmkg-gempa-yang-guncang-talaud-tak-berpotensi-tsunami",
+          "credit_url": "https://www.antaranews.com/berita/5887311/rupiah-pada-senin-pagi-melemah-jadi-rp18360-per-dolar-as",
           "kind": "feed"
         },
         {
-          "url": "https://cdn.antaranews.com/cache/270x180/2026/11/28/Gempa-Luwu.jpg.webp",
+          "url": "https://img.antaranews.com/cache/270x180/2026/11/26/tekanan-terhadap-nilai-tukar-rupiah-2915383.jpg.webp",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5885923/bmkg-gempa-yang-guncang-talaud-tak-berpotensi-tsunami",
+          "credit_url": "https://www.antaranews.com/berita/5887311/rupiah-pada-senin-pagi-melemah-jadi-rp18360-per-dolar-as",
           "kind": "feed"
         },
         {
-          "url": "https://cdn.antaranews.com/cache/270x180/2026/11/28/Gempa-Luwu.jpg",
-          "caption": "Gempa berkedalaman 4km magnitudo 4,3 guncang Luwu Utara",
+          "url": "https://img.antaranews.com/cache/270x180/2026/11/27/1000232333.jpg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5885923/bmkg-gempa-yang-guncang-talaud-tak-berpotensi-tsunami",
+          "credit_url": "https://www.antaranews.com/berita/5887311/rupiah-pada-senin-pagi-melemah-jadi-rp18360-per-dolar-as",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-d9d904a1bc297847",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "Sundance 2024: How Nine Brands Brought Experiential Marketing to the Mountains",
-      "lede": "Filmmakers, actors, storytellers and, yes, marketers gathered in Park City, UT, for the 40th annual Sundance Film Festival, Jan. 18-28, where brand activity has become nearly as ubiquitous as the event’s premieres and panels. The 2024 festival included some fresh strategies and brand shake-ups, with Adobe and UTA carving out dedicated brand spaces on Main Street […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/sundance-2024-experiential-marketing/",
-      "published_at": "31 Jan 2024 · 22:35 WIB",
-      "published_iso": "2024-01-31T15:35:07+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 31 Jan 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/sundance-2024-experiential-marketing/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/01/sundance-2024-theater-exterior-courtesy-sundance-institute.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/sundance-2024-experiential-marketing/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/01/2024-adobe-on-main-sundance-credit-stephen-speckman-copy.jpeg",
-          "caption": "Adobe on Main served as the brand’s first dedicated space on Park City’s main drag.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/sundance-2024-experiential-marketing/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/01/audible-sundance2024-civic-dome.jpg",
-          "caption": "A heated yurt and listening gondolas were located on the outdoor patio of the lodge.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/sundance-2024-experiential-marketing/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-87dd6510f3d62cce",
-      "category": "FEATURE · CULTURE & DISCOVERY",
-      "story_type": "feature",
-      "title": "Why the world is watching Australian TV",
-      "lede": "Why are my American in-laws watching Fisk? Today Sian Cain explains how the rest of the world discovered Australian TV, and what it means for what we’ll watch next Walk with Anh Do: ‘ When your mum believes in you, you’ve got no option but to make sure you succeed ’ The moment I knew: Hearing her giggling with my grandma on a three way call, I realised I had to put a ring on it Leading questions: I’m not interested in having casual sex. As a…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/lifeandstyle/2026/nov/27/why-the-world-is-watching-australian-tv",
-      "published_at": "29 Nov 2026 · 05:45 WIB",
-      "published_iso": "2026-11-28T22:45:37+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/5a6b2536ce053fb22d695ff543b981d89322b0cd/248_0_2480_1984/master/2480.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ae04a0b7ebe10d1bf8ad37928448d861",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/lifeandstyle/2026/nov/27/why-the-world-is-watching-australian-tv",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/5a6b2536ce053fb22d695ff543b981d89322b0cd/248_0_2480_1984/master/2480.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=d241a71c32681db6de536aa4604de809",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/lifeandstyle/2026/nov/27/why-the-world-is-watching-australian-tv",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/5a6b2536ce053fb22d695ff543b981d89322b0cd/248_0_2480_1984/master/2480.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Colin from Accounts, a very Australian show starring Patrick Brammall and Harriet Dyer, has been a huge success internationally. Photograph: John Platt Colin from Accounts, a very Australian show starring Patrick Brammall and Harriet Dyer, has been a huge success internationally.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/lifeandstyle/2026/nov/27/why-the-world-is-watching-australian-tv",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-18f38e596550eb26",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "teamLab’s permanent museum opens in kyoto, october 2025, showcasing 50+ artworks",
-      "lede": "the project represents the collective’s largest exhibition in japan and signals a new phase in their approach to immersive, multi-sensory environments.",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/art/teamlab-permanent-museum-kyoto-october-2025-50-artworks-biovortex-09-30-2025/",
-      "published_at": "30 Sep 2025 · 08:45 WIB",
-      "published_iso": "2025-09-30T01:45:32+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 30 Sep 2025",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.designboom.com/art/teamlab-permanent-museum-kyoto-october-2025-50-artworks-biovortex-09-30-2025/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.designboom.com/twitterimages/uploads/2025/09/teamlab-permanent-museum-kyoto-october-2025-50-digital-artworks-biovortex-designboom-1200.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/teamlab-permanent-museum-kyoto-october-2025-50-artworks-biovortex-09-30-2025/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2025/09/teamlab-permanent-museum-kyoto-october-2025-50-digital-artworks-biovortex-designboom-1200.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/teamlab-permanent-museum-kyoto-october-2025-50-artworks-biovortex-09-30-2025/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2025/09/teamlab-permanent-museum-kyoto-october-2025-50-digital-artworks-biovortex-designboom-01.jpg",
-          "caption": "teamLab, Massless Amorphous Sculpture, 2020-, Installation, Sound: Hideaki Takahashi | all images © teamLab, courtesy Pace Gallery",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/teamlab-permanent-museum-kyoto-october-2025-50-artworks-biovortex-09-30-2025/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-0c6aec9ad9e0fba8",
+      "id": "source-bcaf369bea07417c",
       "category": "ARCHIVE FEATURE · ART & CULTURE",
       "story_type": "archive_feature",
-      "title": "Dozens of Suspended ‘Halos’ Glimmer in a Florentine Factory",
-      "lede": "SpY’s latest installation suspends metallic discs inside of an industrial space as part of Bright Festival.",
+      "title": "A Lush Textile Installation Springs to Life in Shanghai",
+      "lede": "Hu Yuehua’s “Weaving Nature” is a large-scale composition of indigo and ochre botanicals.",
       "source_name": "Colossal",
-      "source_url": "https://www.thisiscolossal.com/2026/04/spy-halos-installation-public-art-bright-festival/",
-      "published_at": "01 May 2026 · 00:30 WIB",
-      "published_iso": "2026-04-30T17:30:53+00:00",
+      "source_url": "https://www.thisiscolossal.com/2026/03/hu-yuehua-weaving-nature-design-shanghai/",
+      "published_at": "25 Mar 2026 · 20:05 WIB",
+      "published_iso": "2026-03-25T13:05:43+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 01 May 2026",
+          "title": "Originally published 25 Mar 2026",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.thisiscolossal.com/2026/04/spy-halos-installation-public-art-bright-festival/"
+              "url": "https://www.thisiscolossal.com/2026/03/hu-yuehua-weaving-nature-design-shanghai/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/04/spy-halos-2.jpg",
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/03/weaving-2.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/04/spy-halos-installation-public-art-bright-festival/",
+          "credit_url": "https://www.thisiscolossal.com/2026/03/hu-yuehua-weaving-nature-design-shanghai/",
           "kind": "feed"
         },
         {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/04/spy-halos-4-1536x1024.jpg",
-          "caption": "A large interior installation of metallic discs hanging from the ceiling in an industrial space",
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/03/hu-1.jpeg",
+          "caption": "the artist standing near a blue and orange botanical installation",
           "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/04/spy-halos-installation-public-art-bright-festival/",
+          "credit_url": "https://www.thisiscolossal.com/2026/03/hu-yuehua-weaving-nature-design-shanghai/",
           "kind": "feed"
         },
         {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/04/spy-halos-1-1365x2048.jpg",
-          "caption": "A large interior installation of metallic discs hanging from the ceiling in an industrial space",
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/03/hu-2-1365x2048.jpg",
+          "caption": "the detail of a blue and orange botanical installation",
           "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/04/spy-halos-installation-public-art-bright-festival/",
+          "credit_url": "https://www.thisiscolossal.com/2026/03/hu-yuehua-weaving-nature-design-shanghai/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-c4e568649aa95a23",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Watch: Flight aborts landing at LAX due to earthquake",
-      "lede": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "29 Nov 2026 · 07:15 WIB",
-      "published_iso": "2026-11-29T00:15:37+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6b80/live/6ecbe860-eb89-11f1-a059-171d3f7979fd.jpg",
-          "caption": "A white and red plane marked 'Delta' is seen in front of a hazy mountainscape.",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b80/live/6ecbe860-eb89-11f1-a059-171d3f7979fd.jpg",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "BBC News",
-          "credit_url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-4fef21d444159994",
+      "id": "source-210546882819b75b",
       "category": "FEATURE · CREATIVE",
       "story_type": "feature",
-      "title": "nari ward talks ‘relationship to history’ and sculpture in public art abu dhabi biennial",
-      "lede": "referencing the region's classic dhow, ward’s new public artwork responds to the maritime history of abu dhabi’s historic port. The post nari ward talks ‘relationship to history’ and sculpture in public art abu dhabi biennial appeared first on designboom | architecture & design magazine .",
+      "title": "cattelan in a locomotive factory: how former factories have been transformed by culture",
+      "lede": "artists and architects reshape vast industrial interiors into exhibition spaces, giving former factories and infrastructure a new public life. The post cattelan in a locomotive factory: how former factories have been transformed by culture appeared first on designboom | architecture & design magazine .",
       "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/art/nari-ward-talks-relationship-to-history-and-sculpture-in-public-art-abu-dhabi-biennial/",
-      "published_at": "28 Nov 2026 · 22:15 WIB",
-      "published_iso": "2026-11-28T15:15:57+00:00",
+      "source_url": "https://www.designboom.com/architecture/cattelan-in-a-locomotive-factory-how-former-factories-have-been-transformed-by-culture/",
+      "published_at": "29 Nov 2026 · 22:15 WIB",
+      "published_iso": "2026-11-29T15:15:16+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/11/nari-ward-abudhabi-designboom-700-1-500x400-22b08q85r470.jpg",
+          "url": "https://www.designboom.com/wp-content/uploads/2026/11/factories-turned-museums-designboom-700-500x400-22b08q85r847.jpg",
           "caption": "Publisher-supplied feed image; see the source for its original context.",
           "credit": "Designboom",
-          "credit_url": "https://www.designboom.com/art/nari-ward-talks-relationship-to-history-and-sculpture-in-public-art-abu-dhabi-biennial/",
+          "credit_url": "https://www.designboom.com/architecture/cattelan-in-a-locomotive-factory-how-former-factories-have-been-transformed-by-culture/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/11/nari-ward-abudhabi-designboom-02.jpg",
-          "caption": "portrait of Nari Ward with Ground Break Duty in Abu Dhabi | all images by Lance Gerber, courtesy of Public Art Abu Dhabi, Department of Culture and Tourism – Abu Dhabi unless stated otherwise",
+          "url": "https://www.designboom.com/wp-content/uploads/2026/11/factories-turned-museums-designboom-11.jpg",
+          "caption": "immersive experience at Bassins des Lumières, Matisse, a symphony of colors | image © Culturespaces / Geoffroy Groult",
           "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/nari-ward-talks-relationship-to-history-and-sculpture-in-public-art-abu-dhabi-biennial/",
+          "credit_url": "https://www.designboom.com/architecture/cattelan-in-a-locomotive-factory-how-former-factories-have-been-transformed-by-culture/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/11/nari-ward-abudhabi-designboom-04.jpg",
-          "caption": "measuring 30 × 30 meters atop an 18-square-meter copper platform, the purple barge, tipped at an angle, recalls the ‘dhow’",
+          "url": "https://www.designboom.com/wp-content/uploads/2026/11/factories-turned-museums-designboom-13.jpg",
+          "caption": "Power Station of Art on the bank of Huangpu River | image © PSA",
           "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/nari-ward-talks-relationship-to-history-and-sculpture-in-public-art-abu-dhabi-biennial/",
+          "credit_url": "https://www.designboom.com/architecture/cattelan-in-a-locomotive-factory-how-former-factories-have-been-transformed-by-culture/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-67a6900dc54e6db1",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "how LAS art foundation transforms quantum computing and clubs into art",
-      "lede": "from halle am berghain to venice, the organization takes immersive exhibitions beyond traditional museums, using unconventional spaces to reach new audiences.",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/art/how-las-art-foundation-transforms-quantum-computing-and-clubs-into-art/",
-      "published_at": "30 Sep 2026 · 03:35 WIB",
-      "published_iso": "2026-09-29T20:35:24+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 30 Sep 2026",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.designboom.com/art/how-las-art-foundation-transforms-quantum-computing-and-clubs-into-art/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.designboom.com/twitterimages/uploads/2026/09/light-art-space-designboom-04.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/how-las-art-foundation-transforms-quantum-computing-and-clubs-into-art/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/09/light-art-space-designboom-04.jpg",
-          "caption": "Ian Cheng: Life After BOB 9 september – 6 november 2022 at Halle am Berghain, Berlin © 2022 Ian Cheng, presented by LAS Art Foundation | image © Andrea Rossetti",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/how-las-art-foundation-transforms-quantum-computing-and-clubs-into-art/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/09/light-art-space-designboom-03.jpg",
-          "caption": "Holly Herndon, PROTO (restaged), Kraftwerk Berlin, 06.12.2019 | image © Camille Blake",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/how-las-art-foundation-transforms-quantum-computing-and-clubs-into-art/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-8bb33227095df2f9",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "Coca-Cola x Marvel’s Hyper Collectable Limited Edition Packaging",
-      "lede": "In 2024, the forpeople design studio assembled to tackle a heroic new brief: defining a creative direction and design system for Coca-Cola’s Global Summer campaign in collaboration with Marvel.",
-      "source_name": "The Dieline",
-      "source_url": "https://thedieline.com/coca-cola-x-marvels-hyper-collectable-limited-edition-packaging/",
-      "published_at": "29 Jan 2025 · 21:16 WIB",
-      "published_iso": "2025-01-29T14:16:11+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 29 Jan 2025",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://thedieline.com/coca-cola-x-marvels-hyper-collectable-limited-edition-packaging/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2025/04/05_SECONDARY-PACKS.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Dieline (publisher source; original credit at source)",
-          "credit_url": "https://thedieline.com/coca-cola-x-marvels-hyper-collectable-limited-edition-packaging/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2025/04/05_SECONDARY-PACKS.jpg?w=1920&quality=70&ssl=1",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Dieline (publisher source; original credit at source)",
-          "credit_url": "https://thedieline.com/coca-cola-x-marvels-hyper-collectable-limited-edition-packaging/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2025/04/01_INTRO.jpg?w=1920&quality=70&ssl=1",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Dieline (publisher source; original credit at source)",
-          "credit_url": "https://thedieline.com/coca-cola-x-marvels-hyper-collectable-limited-edition-packaging/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-b5d54d8e22d828ef",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
-      "lede": "Fire department goes into earthquake mode and deploys teams from 106 stations to examine buildings for damage A magnitude 5 earthquake hit the area of Manhattan Beach, California , on Saturday morning, according to the United States Geological Survey (USGS), triggering more than 40 aftershocks. The Los Angeles fire department went into earthquake mode, deploying personnel from 106 neighborhood fire stations to examine infrastructure for damages.…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
-      "published_at": "29 Nov 2026 · 07:12 WIB",
-      "published_iso": "2026-11-29T00:12:00+00:00",
+      "id": "source-7cbeb7fefc96236b",
+      "category": "FEATURE · CREATIVE",
+      "story_type": "feature",
+      "title": "Casey Roarty is drawn to minimal design, but his graphics for Chicken Shop Date don’t skimp on personality",
+      "lede": "From chicken shops to cafes, album covers to business cards, this graphic designer maintains a tasteful style that puts clients front and centre.",
+      "source_name": "It's Nice That",
+      "source_url": "https://www.itsnicethat.com/articles/casey-roarty-graphic-design-discover-231126",
+      "published_at": "23 Nov 2026 · 16:00 WIB",
+      "published_iso": "2026-11-23T09:00:00+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/82dac316681460a479b8e7522214b9943af5da96/338_0_3975_3180/master/3975.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=26722055d62cdbecd8a6e86e27f576bd",
+          "url": "https://m.itsnicethat.com/original_images/casey-roarty-graphic-design-itsnicethat-5.jpg?class=w1440",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+          "credit": "It's Nice That (publisher source; original credit at source)",
+          "credit_url": "https://www.itsnicethat.com/articles/casey-roarty-graphic-design-discover-231126",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/82dac316681460a479b8e7522214b9943af5da96/338_0_3975_3180/master/3975.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=67b2261b2c8cd1ef4ee796673cca98c9",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+          "url": "https://m.itsnicethat.com/original_images/casey-roarty-graphic-design-itsnicethat-5.jpg?class=w1080",
+          "caption": "A close-up of a person with light skin tone and blue eyes, biting a french fry. Yellow text across the image reads “Chicken Shop Date: The Final Series”. Smaller text below announces the release of the final series and an unreleased episode, in cinemas 24 November.",
+          "credit": "It's Nice That (publisher source; original credit at source)",
+          "credit_url": "https://www.itsnicethat.com/articles/casey-roarty-graphic-design-discover-231126",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/82dac316681460a479b8e7522214b9943af5da96/338_0_3975_3180/master/3975.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Part of the walkway in terminal seven at Los Angeles international airport is blocked off after windows shattered due to an earthquake, on Saturday. Photograph: Caylo Seals/Getty Images Part of the walkway in terminal seven at Los Angeles international airport is blocked off afte",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+          "url": "https://m.itsnicethat.com/original_images/casey-roarty-graphic-design-itsnicethat-3.jpg?class=w1440",
+          "caption": "Above Casey Roarty Studio: Chicken Shop Date – The Final Series Branding (Copyright © Casey Roarty Studio, 2026)",
+          "credit": "It's Nice That (publisher source; original credit at source)",
+          "credit_url": "https://www.itsnicethat.com/articles/casey-roarty-graphic-design-discover-231126",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-37112939a9b4df83",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "CES 2026: How Dolby Leans into Complexity at the Global Trade Show",
-      "lede": "Feel every decibel, see every detail. Dolby Laboratories invited attendees to step into what’s next in entertainment at the Dolby Experience, which took place Jan. 5-9 at Dolby Live at Park MGM during CES 2026. From vibrant picture quality to immersive streaming, the experience showcased a wide range of content and devices powered by Dolby […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/ces-2026-how-dolby-leans-into-complexity-at-the-global-show/",
-      "published_at": "14 Jan 2026 · 04:11 WIB",
-      "published_iso": "2026-01-13T21:11:23+00:00",
+      "id": "source-6657c348a1ef9c9f",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Spanish general election 2026: live results",
+      "lede": "Voters in Spain went to the polls on Sunday for a snap general election called by the Socialist prime minister, Pedro Sánchez. Latest reaction and analysis Elections were held on Sunday for both houses of parliament: the senate and the congress of deputies. Congress, the lower house, is the more powerful of the two. After an election, a prime minister and government are chosen by means of an investiture debate in the 350-seat congress. If a…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+      "published_at": "30 Nov 2026 · 05:19 WIB",
+      "published_iso": "2026-11-29T22:19:43+00:00",
       "feed_preview": true,
       "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 14 Jan 2026",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/ces-2026-how-dolby-leans-into-complexity-at-the-global-show/"
-            }
-          ]
-        }
-      ],
+      "cards": [],
       "images": [
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/01/ces-2026-editorial-dolby1-copy.jpg",
+          "url": "https://i.guim.co.uk/img/media/7758e7119b60e238dddc8ffffcb7c444a0365a32/625_0_3750_3000/master/3750.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ab119b9b7770520c38b853e1a2bf7a2f",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/ces-2026-how-dolby-leans-into-complexity-at-the-global-show/",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/01/ces-2026-dolby3-copy.jpg",
-          "caption": "ces 2026_dolby3 editorial",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/ces-2026-how-dolby-leans-into-complexity-at-the-global-show/",
+          "url": "https://i.guim.co.uk/img/media/7758e7119b60e238dddc8ffffcb7c444a0365a32/625_0_3750_3000/master/3750.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=d25b347f1fc691434230b155328bfd30",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/01/ces-2026-editorial-dolby2-copy.jpg",
+          "url": "https://i.guim.co.uk/img/media/7758e7119b60e238dddc8ffffcb7c444a0365a32/625_0_3750_3000/master/3750.jpg?width=1200&height=1200&quality=85&auto=format&fit=crop&s=f59c9fe066d7a7ac756e19eda67f1286",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/ces-2026-how-dolby-leans-into-complexity-at-the-global-show/",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-01035a98d227409d",
+      "id": "source-f7a0819087453b02",
       "category": "ARCHIVE FEATURE · ART & CULTURE",
       "story_type": "archive_feature",
-      "title": "An Interactive Archive Celebrates the Wide-Ranging Projects Inviting ‘Unruly Play’",
-      "lede": "“Play is how we give permission.” —Vitor Freire",
+      "title": "Get ‘Super/Natural’ Inside Judith Schaechter’s Stained Glass Sculpture",
+      "lede": "The artist’s solo exhibition, ‘Super/Natural,’ continues through May 23 at Claire Oliver Gallery.",
       "source_name": "Colossal",
-      "source_url": "https://www.thisiscolossal.com/2026/04/unruly-play-digital-archive/",
-      "published_at": "24 Apr 2026 · 23:50 WIB",
-      "published_iso": "2026-04-24T16:50:14+00:00",
+      "source_url": "https://www.thisiscolossal.com/2026/03/judith-schaechter-stained-glass-immersive-sculpture/",
+      "published_at": "25 Mar 2026 · 03:23 WIB",
+      "published_iso": "2026-03-24T20:23:50+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 24 Apr 2026",
+          "title": "Originally published 25 Mar 2026",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.thisiscolossal.com/2026/04/unruly-play-digital-archive/"
+              "url": "https://www.thisiscolossal.com/2026/03/judith-schaechter-stained-glass-immersive-sculpture/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/04/unruly.jpg",
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/03/schaechter-4.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/04/unruly-play-digital-archive/",
+          "credit_url": "https://www.thisiscolossal.com/2026/03/judith-schaechter-stained-glass-immersive-sculpture/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/03/schaechter-8-1536x886.jpg",
+          "caption": "A view from inside a domed, stained glass sculpture by Judith Schaechter, looking up at images of flowers, birds, and other images",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2026/03/judith-schaechter-stained-glass-immersive-sculpture/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/03/schaechter-6-1536x2048.jpg",
+          "caption": "A view from inside a domed, stained glass sculpture by Judith Schaechter, looking out at panes with images of flowers, birds, and other images",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2026/03/judith-schaechter-stained-glass-immersive-sculpture/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-413d7070772dcf34",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "Dutch 45 Premium Rum Is Where Art Deco Meets Caribbean Craft",
-      "lede": "Dutch 45 Premium Rum packaging by Think Bold Studio leans into opulence. The fluted glass looks like Art Deco decanters, while the typography is ornamental, borrowing from late nineteenth century label engraving.",
-      "source_name": "The Dieline",
-      "source_url": "https://thedieline.com/dutch-45-premium-rum-is-where-art-deco-meets-caribbean-craft/",
-      "published_at": "28 Jan 2026 · 20:54 WIB",
-      "published_iso": "2026-01-28T13:54:17+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 28 Jan 2026",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://thedieline.com/dutch-45-premium-rum-is-where-art-deco-meets-caribbean-craft/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/01/688341c87ea2f128345e42a9_Dutch45-Venezuelan-Rum-premium-package-thinkboldstudio-001.jpeg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Dieline (publisher source; original credit at source)",
-          "credit_url": "https://thedieline.com/dutch-45-premium-rum-is-where-art-deco-meets-caribbean-craft/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/01/688341c87ea2f128345e42a9_Dutch45-Venezuelan-Rum-premium-package-thinkboldstudio-001.jpeg?w=1920&quality=70&ssl=1",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Dieline (publisher source; original credit at source)",
-          "credit_url": "https://thedieline.com/dutch-45-premium-rum-is-where-art-deco-meets-caribbean-craft/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://thedieline.com/wp-content/uploads/2026/01/688341c87ea2f128345e42a9_Dutch45-Venezuelan-Rum-premium-package-thinkboldstudio-001.jpeg",
-          "caption": "Featured image from the original publisher; see original article for context and credits.",
-          "credit": "The Dieline (publisher source; see original credit)",
-          "credit_url": "https://thedieline.com/dutch-45-premium-rum-is-where-art-deco-meets-caribbean-craft/688341c87ea2f128345e42a9_dutch45-venezuelan-rum-premium-package-thinkboldstudio-001/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-1562be590edca473",
+      "id": "source-78e7416c5f175557",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-      "lede": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+      "lede": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "29 Nov 2026 · 06:14 WIB",
-      "published_iso": "2026-11-28T23:14:55+00:00",
+      "source_url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+      "published_at": "29 Nov 2026 · 09:00 WIB",
+      "published_iso": "2026-11-29T02:00:28+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg",
-          "caption": "People sit in wooden pews during a church service or vigil illuminated by battery-powered candles. In the front row, three attendees sit close together, with one person covering their face with a cloth while others nearby wipe their eyes or bow their heads.",
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d3c6/live/64c3e6a0-ebee-11f1-a13d-afbe46c7013a.jpg",
+          "caption": "Shattered windows are seen in a terminal at Los Angeles International Airport",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg.webp",
-          "caption": "Image caption, Families of the thousands killed in Duterte's anti-drug campaign hope his ICC trial will bring accountability",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg",
-          "caption": "Image caption, Families of the thousands killed in Duterte's anti-drug campaign hope his ICC trial will bring accountability",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3c6/live/64c3e6a0-ebee-11f1-a13d-afbe46c7013a.jpg",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "BBC News",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-30f7fb76f41fcd48",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "Holy Foods Risotto Channels Pure Comfort Food",
-      "lede": "Through saturated jewel tones and exaggerated script typography channeling 1970s Cooper Black aesthetics, MELT Design transforms Holy Foods’ risotto line. Each variety has its own color palette: emerald green for funghi, cobalt blue for al mare, and golden yellow for queijo.",
-      "source_name": "The Dieline",
-      "source_url": "https://thedieline.com/holy-foods-risotto-channels-pure-comfort-food/",
-      "published_at": "28 Jan 2026 · 20:47 WIB",
-      "published_iso": "2026-01-28T13:47:25+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 28 Jan 2026",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://thedieline.com/holy-foods-risotto-channels-pure-comfort-food/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/01/4_HolyRisotos_TheDielineBlog-fa82bf68d6dbdbf4bf8fcf4bf7b97b43-1.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Dieline (publisher source; original credit at source)",
-          "credit_url": "https://thedieline.com/holy-foods-risotto-channels-pure-comfort-food/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/01/4_HolyRisotos_TheDielineBlog-fa82bf68d6dbdbf4bf8fcf4bf7b97b43-1.jpg?w=1920&quality=70&ssl=1",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Dieline (publisher source; original credit at source)",
-          "credit_url": "https://thedieline.com/holy-foods-risotto-channels-pure-comfort-food/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://thedieline.com/wp-content/uploads/2026/01/4_HolyRisotos_TheDielineBlog-fa82bf68d6dbdbf4bf8fcf4bf7b97b43-1.jpg",
-          "caption": "Featured image from the original publisher; see original article for context and credits.",
-          "credit": "The Dieline (publisher source; see original credit)",
-          "credit_url": "https://thedieline.com/holy-foods-risotto-channels-pure-comfort-food/4_holyrisotos_thedielineblog-fa82bf68d6dbdbf4bf8fcf4bf7b97b43/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-3da97a0727a3bad3",
+      "id": "source-15fd676c882f8650",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Victorian election 2026: Coalition wins majority government as Labor suffers historic defeat",
-      "lede": "Jess Wilson to become state’s first popularly elected female premier as Ben Carroll loses seat in 2026 state election, and Greens and One Nation surge Live votes tracker, map and seat counts Victorian election 2026 live results: Liberals celebrate historic victory ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government See all of our Victorian state election coverage Get our daily political email , free app or…",
+      "title": "Jess Wilson sworn in as Victoria’s 51st premier after historic election victory",
+      "lede": "Liberal leader becomes state’s first popularly elected female premier, with the Nationals’ Danny O’Brien sworn in as deputy Victorian election results: live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast Jess Wilson has been officially sworn in as Victoria’s 51st premier at a ceremony at Government House. The swearing-in ceremony, conducted by the governor, Margaret Gardner, on Monday morning,…",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
-      "published_at": "28 Nov 2026 · 20:06 WIB",
-      "published_iso": "2026-11-28T13:06:42+00:00",
+      "source_url": "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
+      "published_at": "30 Nov 2026 · 09:06 WIB",
+      "published_iso": "2026-11-30T02:06:10+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/70dd71dda5062cecb8d206d21febef2cfb8c172f/275_0_3756_3005/master/3756.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c5852c17eab71e51eb4bc5ac289fc53e",
+          "url": "https://i.guim.co.uk/img/media/285d94394335eec95720bda03fb4019c904bb1a2/587_0_4521_3616/master/4521.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=72796800fbf37bd578e23eeff19253f0",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
+          "credit_url": "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/70dd71dda5062cecb8d206d21febef2cfb8c172f/275_0_3756_3005/master/3756.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=b1583c26d1f38e41d6a35487a00e3b8f",
+          "url": "https://i.guim.co.uk/img/media/285d94394335eec95720bda03fb4019c904bb1a2/587_0_4521_3616/master/4521.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=ccd1bc082a71948f843bd2311b29a611",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
+          "credit_url": "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/ae418033fe0a9c4203c5dd688aeae9752cdbe610/0_450_8640_4860/8640.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Jess Wilson addresses party faithful after historic Victoria election win – video",
+          "url": "https://i.guim.co.uk/img/media/285d94394335eec95720bda03fb4019c904bb1a2/587_0_4521_3616/master/4521.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Jess Wilson is sworn in as Victorian premier at Government House in Melbourne. The 36-year old has officially become the state’s youngest premier since federation. Photograph: Josie Hayden/AAP Jess Wilson is sworn in as Victorian premier at Government House in Melbourne. The 36-y",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
+          "credit_url": "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-5cabad6a8b842b7f",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
+      "lede": "Likud leader Netanyahu, who is fighting for political survival, had offered to rotate top job with main rival Gadi Eisenkot, the former general who hopes to become Israel’s next prime minister, appears to have distanced himself from forming a unity government with Benjamin Netanyahu following talks between the two rivals. Eisenkot met Netanyahu, who is fighting for his political survival, to discuss a potential Israeli unity government with a…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+      "published_at": "29 Nov 2026 · 21:58 WIB",
+      "published_iso": "2026-11-29T14:58:55+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/0758487f125f891f78ade1d9041547c8d515d47f/316_0_3750_3000/master/3750.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=28ecf233c528c926874bf4763071d21e",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/0758487f125f891f78ade1d9041547c8d515d47f/316_0_3750_3000/master/3750.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=51b4d9e7d13265a422e38b5ad9e52272",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/6fa7ad5b010e4a02729fc253d667499427d3f416/496_0_3750_3000/master/3750.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Benjamin Netanyahu said he would ‘set everything aside … and agree that Gadi Eisenkot [left] will serve first as prime minister’. Photograph: Amir Levy/Getty Images Benjamin Netanyahu said he would ‘set everything aside … and agree that Gadi Eisenkot [left] will serve first as pr",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
           "kind": "feed"
         }
       ]
