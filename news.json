@@ -1,10 +1,26 @@
 {
-  "date": "2026-11-30",
-  "updated_at": "2026-11-30T10:59:38+07:00",
+  "date": "2026-12-01",
+  "updated_at": "2026-12-01T18:34:04+07:00",
   "demo": false,
   "feed_based": true,
   "intro": "Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.",
   "seen_urls": [
+    "https://www.eventmarketer.com/article/wie-2023-qa-ieg",
+    "https://www.eventmarketer.com/article/event-ops-planning-guide-beyond-the-tent",
+    "https://www.antaranews.com/berita/5891163/libur-nataru-dki-gratiskan-tempat-wisata-dan-tarif-transportasi-rp1",
+    "https://www.eventmarketer.com/article/author-qa-future-of-storytelling",
+    "https://www.itsnicethat.com/features/majid-abbasi-the-history-of-iranian-graphic-design-publication-spotlight-301126",
+    "https://www.creativeboom.com/news/new-handsome-frank-website",
+    "https://www.theguardian.com/australia-news/2026/dec/01/reserve-bank-chief-warns-against-random-spending-cuts-to-fight-uncomfortably-high-inflation",
+    "https://www.gamesindustry.biz/french-indie-runes-studio-announces-2m-funding-round-to-co-invest-in-games-and-benefit-from-their-success",
+    "https://www.theguardian.com/music/2026/nov/30/history-mustang-sally-wilson-pickett-commitments-mack-rice-music-soul",
+    "https://www.designboom.com/design/pantone-aqua-splash-2027-color-year",
+    "https://www.theguardian.com/australia-news/2026/dec/01/greens-set-to-be-victorian-opposition-after-securing-more-seats-than-labor",
+    "https://www.dezeen.com/2026/11/30/the-long-reach-groupwork-webb-yates",
+    "https://www.creativeboom.com/news/why-the-natural-history-museums-new-wayfinding-is-signage-for-the-ages",
+    "https://www.creativeboom.com/news/how-among-equals-brought-contraception-into-the-21st-century-with-a-campaign-made-by-women",
+    "https://www.antaranews.com/berita/5890891/rupiah-menguat-seiring-rilis-neraca-perdagangan-oktober-alami-surplus",
+    "https://www.antaranews.com/berita/5890579/airlangga-minta-kemenaker-evaluasi-kenaikan-ump-bali-dan-jabar",
     "https://www.designboom.com/art/overlapping-nylon-ropes-colorful-curved-contours-mirage-public-installation-shanghai-mars-studio-xjtlu-design-school-08-31-2025",
     "https://www.designboom.com/art/adn-forum-turns-madrid-pink-with-art-design-and-a-temporary-dry-port",
     "https://www.antaranews.com/berita/5887311/rupiah-pada-senin-pagi-melemah-jadi-rp18360-per-dolar-as",
@@ -202,461 +218,610 @@
   ],
   "stories": [
     {
-      "id": "source-4afbb030445c056c",
+      "id": "source-10a6c223e9d00749",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "overlapping nylon ropes shape colorful curved contours for mirage installation in shanghai",
-      "lede": "mirage interactive installation translates fireworks into staggered geometric forms.",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/art/overlapping-nylon-ropes-colorful-curved-contours-mirage-public-installation-shanghai-mars-studio-xjtlu-design-school-08-31-2025/",
-      "published_at": "01 Sep 2025 · 03:45 WIB",
-      "published_iso": "2025-08-31T20:45:55+00:00",
+      "title": "Women in Events 2023: Q&A with Interactive Entertainment Group",
+      "lede": "What do you do and what do you offer? I proudly stand at the forefront of experiential marketing with Interactive Entertainment Group. From seamlessly integrating next-gen holograms into brand activations to bringing sports enthusiasts closer to the action with our immersive simulators, we provide cutting-edge interactive experiences to our clients on a national scale. Every […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/wie-2023-qa-ieg/",
+      "published_at": "20 Dec 2023 · 21:38 WIB",
+      "published_iso": "2023-12-20T14:38:55+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 01 Sep 2025",
+          "title": "Originally published 20 Dec 2023",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.designboom.com/art/overlapping-nylon-ropes-colorful-curved-contours-mirage-public-installation-shanghai-mars-studio-xjtlu-design-school-08-31-2025/"
+              "url": "https://www.eventmarketer.com/article/wie-2023-qa-ieg/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.designboom.com/twitterimages/uploads/2025/08/mirage-installation-mars-studio-xjtlu-design-school-shanghai-xintiandi-designboom-1200.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2023/12/istock-women-in-events-business-woman-target.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/overlapping-nylon-ropes-colorful-curved-contours-mirage-public-installation-shanghai-mars-studio-xjtlu-design-school-08-31-2025/",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/wie-2023-qa-ieg/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2025/08/mirage-installation-mars-studio-xjtlu-design-school-shanghai-xintiandi-designboom-1200.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/11/stock-georgepjohnson-tennis-2026.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/overlapping-nylon-ropes-colorful-curved-contours-mirage-public-installation-shanghai-mars-studio-xjtlu-design-school-08-31-2025/",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/wie-2023-qa-ieg/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/dbsub/457220/2025-08-05/shanghai-xintiandi-design-festival-mirage-5-6891af38c7028.jpg",
-          "caption": "all images by Guangyao Cao unless stated otherwise",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/overlapping-nylon-ropes-colorful-curved-contours-mirage-public-installation-shanghai-mars-studio-xjtlu-design-school-08-31-2025/",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/11/02-recommended-indeed-futureworks-2025-stage-and-audience-1536x1025.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/wie-2023-qa-ieg/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-671e901a79083edf",
+      "id": "source-9dacd81d8c51e9b6",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "ADN FÓRUM turns madrid pink with art, design and a temporary ‘dry port’",
-      "lede": "ADN FÓRUM brings installation art, architecture and design to plaza de colón from september 24 to 27.",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/art/adn-forum-turns-madrid-pink-with-art-design-and-a-temporary-dry-port/",
-      "published_at": "31 Aug 2026 · 15:45 WIB",
-      "published_iso": "2026-08-31T08:45:49+00:00",
+      "title": "Event Ops Planning Guide: Beyond the Tent",
+      "lede": "Speed. Cost. Performance. Evaluating Temporary Hard Structures vs. Fabric for Your Outdoor Events. Outdoor event design is undergoing a profound evolution as audiences expect intentional and elevated environments that deliver immersive and unique brand experiences on a new level. Download the just-released Event Ops: Beyond the Tent guide and dig into: Trends. The growing demand […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/event-ops-planning-guide-beyond-the-tent/",
+      "published_at": "20 Dec 2025 · 02:48 WIB",
+      "published_iso": "2025-12-19T19:48:22+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 31 Aug 2026",
+          "title": "Originally published 20 Dec 2025",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.designboom.com/art/adn-forum-turns-madrid-pink-with-art-design-and-a-temporary-dry-port/"
+              "url": "https://www.eventmarketer.com/article/event-ops-planning-guide-beyond-the-tent/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.designboom.com/twitterimages/uploads/2026/08/adn-forum-turns-madrid-pink-with-art-design-and-a-temporary-dry-port-designboom-19.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/12/event-ops-beyond-the-tent-guide14-1-812x1024.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/adn-forum-turns-madrid-pink-with-art-design-and-a-temporary-dry-port/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/08/adn-forum-turns-madrid-pink-with-art-design-and-a-temporary-dry-port-designboom-19.jpg",
-          "caption": "pink shipping containers transform Plaza de Colón into a temporary design landscape",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/adn-forum-turns-madrid-pink-with-art-design-and-a-temporary-dry-port/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/08/adn-forum-turns-madrid-pink-with-art-design-and-a-temporary-dry-port-designboom-3.jpg",
-          "caption": "art and design installations spread across Plaza de Colón",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/adn-forum-turns-madrid-pink-with-art-design-and-a-temporary-dry-port/",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/event-ops-planning-guide-beyond-the-tent/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-cd3685ddf4090c33",
+      "id": "source-9db475b5c0abcbd3",
       "category": "HOT NEWS · INDONESIA",
       "story_type": "hot_news",
-      "title": "Rupiah pada Senin pagi melemah jadi Rp18.360 per dolar AS",
-      "lede": "Nilai tukar rupiah terhadap dolar AS pada pembukaan perdagangan Senin bergerak melemah 30 poin atau 0,16 persen menjadi ...",
+      "title": "Libur Nataru, DKI gratiskan tempat wisata dan tarif transportasi Rp1",
+      "lede": "Pemerintah Provinsi (Pemprov) DKI Jakarta akan menggratiskan sejumlah tempat wisata, museum, fasilitas olahraga dan ...",
       "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5887311/rupiah-pada-senin-pagi-melemah-jadi-rp18360-per-dolar-as",
-      "published_at": "30 Nov 2026 · 09:10 WIB",
-      "published_iso": "2026-11-30T02:10:47+00:00",
+      "source_url": "https://www.antaranews.com/berita/5891163/libur-nataru-dki-gratiskan-tempat-wisata-dan-tarif-transportasi-rp1",
+      "published_at": "01 Dec 2026 · 18:02 WIB",
+      "published_iso": "2026-12-01T11:02:53+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://img.antaranews.com/cache/1200x800/2026/11/26/tekanan-terhadap-nilai-tukar-rupiah-2915383.jpg",
+          "url": "https://cdn.antaranews.com/cache/1200x800/2026/01/01/Perayaan-pergantian-Tahun-Baru-2026-di-Kemayoran-Jakarta-010126-Bay-1A.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5887311/rupiah-pada-senin-pagi-melemah-jadi-rp18360-per-dolar-as",
+          "credit_url": "https://www.antaranews.com/berita/5891163/libur-nataru-dki-gratiskan-tempat-wisata-dan-tarif-transportasi-rp1",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/11/26/tekanan-terhadap-nilai-tukar-rupiah-2915383.jpg.webp",
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/11/27/D16275CC-377E-4CD6-AAFE-34CAE81C1CE5.jpeg.webp",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5887311/rupiah-pada-senin-pagi-melemah-jadi-rp18360-per-dolar-as",
+          "credit_url": "https://www.antaranews.com/berita/5891163/libur-nataru-dki-gratiskan-tempat-wisata-dan-tarif-transportasi-rp1",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/11/27/1000232333.jpg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/11/27/D16275CC-377E-4CD6-AAFE-34CAE81C1CE5.jpeg",
+          "caption": "Pelni Jakarta perkuat kesiapan layanan angkutan Natal-Tahun Baru",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5887311/rupiah-pada-senin-pagi-melemah-jadi-rp18360-per-dolar-as",
+          "credit_url": "https://www.antaranews.com/berita/5891163/libur-nataru-dki-gratiskan-tempat-wisata-dan-tarif-transportasi-rp1",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-bcaf369bea07417c",
-      "category": "ARCHIVE FEATURE · ART & CULTURE",
+      "id": "source-af35f9c03adc4463",
+      "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "A Lush Textile Installation Springs to Life in Shanghai",
-      "lede": "Hu Yuehua’s “Weaving Nature” is a large-scale composition of indigo and ochre botanicals.",
-      "source_name": "Colossal",
-      "source_url": "https://www.thisiscolossal.com/2026/03/hu-yuehua-weaving-nature-design-shanghai/",
-      "published_at": "25 Mar 2026 · 20:05 WIB",
-      "published_iso": "2026-03-25T13:05:43+00:00",
+      "title": "Author Q&A: Dissecting Charles Melcher’s ‘The Future of Storytelling’",
+      "lede": "The explosion of immersive entertainment experiences just might be the hottest industry topic of 2025—look no further than our fall cover story. And in November, right on cue, author and brand marketing veteran Charles Melcher published “The Future of Storytelling: How Immersive Experiences Are Transforming Our World” (Artisan Books). Over the span of 320 pages, […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/author-qa-future-of-storytelling/",
+      "published_at": "20 Dec 2025 · 00:00 WIB",
+      "published_iso": "2025-12-19T17:00:33+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 25 Mar 2026",
+          "title": "Originally published 20 Dec 2025",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.thisiscolossal.com/2026/03/hu-yuehua-weaving-nature-design-shanghai/"
+              "url": "https://www.eventmarketer.com/article/author-qa-future-of-storytelling/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/03/weaving-2.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/12/future-of-storytelling-book-space-background-1024x704.png",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/03/hu-yuehua-weaving-nature-design-shanghai/",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/author-qa-future-of-storytelling/",
           "kind": "feed"
         },
         {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/03/hu-1.jpeg",
-          "caption": "the artist standing near a blue and orange botanical installation",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/03/hu-yuehua-weaving-nature-design-shanghai/",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/12/future-of-storytelling-book-poster-scaled.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/author-qa-future-of-storytelling/",
           "kind": "feed"
         },
         {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/03/hu-2-1365x2048.jpg",
-          "caption": "the detail of a blue and orange botanical installation",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/03/hu-yuehua-weaving-nature-design-shanghai/",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/11/iaapa-expo-2026-zamperla-wingz-eventmarketer-creditjca.jpg",
+          "caption": "Zamperla's WingZ at IAAPA Expo",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/author-qa-future-of-storytelling/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-210546882819b75b",
+      "id": "source-319a969e89a6c205",
       "category": "FEATURE · CREATIVE",
       "story_type": "feature",
-      "title": "cattelan in a locomotive factory: how former factories have been transformed by culture",
-      "lede": "artists and architects reshape vast industrial interiors into exhibition spaces, giving former factories and infrastructure a new public life. The post cattelan in a locomotive factory: how former factories have been transformed by culture appeared first on designboom | architecture & design magazine .",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/architecture/cattelan-in-a-locomotive-factory-how-former-factories-have-been-transformed-by-culture/",
-      "published_at": "29 Nov 2026 · 22:15 WIB",
-      "published_iso": "2026-11-29T15:15:16+00:00",
+      "title": "150 years of Iranian graphic design history documented and questioned in one book",
+      "lede": "Editor and designer Majid Abbasi explores everything from influential magazines and cinema, to the evolution of everyday Iranian design and the impact of the 1979 Islamic Revolution, picking out key designers and works that helped build the nation’s vast visual language.",
+      "source_name": "It's Nice That",
+      "source_url": "https://www.itsnicethat.com/features/majid-abbasi-the-history-of-iranian-graphic-design-publication-spotlight-301126",
+      "published_at": "30 Nov 2026 · 16:00 WIB",
+      "published_iso": "2026-11-30T09:00:00+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/11/factories-turned-museums-designboom-700-500x400-22b08q85r847.jpg",
+          "url": "https://m.itsnicethat.com/original_images/HERO_Hgh3jgb.png?class=w1440",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "It's Nice That (publisher source; original credit at source)",
+          "credit_url": "https://www.itsnicethat.com/features/majid-abbasi-the-history-of-iranian-graphic-design-publication-spotlight-301126",
+          "kind": "feed"
+        },
+        {
+          "url": "https://m.itsnicethat.com/original_images/Book_IHofGD_Cover_E_FINAL.jpg?class=w1440",
+          "caption": "Above Left Majid Abbasi: The History of Iranian Graphic Design Right Majid Abbasi: The History of Iranian Graphic Design",
+          "credit": "It's Nice That (publisher source; original credit at source)",
+          "credit_url": "https://www.itsnicethat.com/features/majid-abbasi-the-history-of-iranian-graphic-design-publication-spotlight-301126",
+          "kind": "feed"
+        },
+        {
+          "url": "https://m.itsnicethat.com/original_images/Book_IHofGD_Cover_F_FINAL.jpg?class=w1440",
+          "caption": "Above Majid Abbasi: The History of Iranian Graphic Design",
+          "credit": "It's Nice That (publisher source; original credit at source)",
+          "credit_url": "https://www.itsnicethat.com/features/majid-abbasi-the-history-of-iranian-graphic-design-publication-spotlight-301126",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-3de7308f9a492659",
+      "category": "FEATURE · CREATIVE",
+      "story_type": "feature",
+      "title": "Handsome Frank’s new website puts faces to the work – and pines for the fun of Flash",
+      "lede": "The illustration agency has spent the best part of a year rebuilding its website with Mister Studio and developer William Bocchinelli, putting artists, their process and their craft ahead of the polis...",
+      "source_name": "Creative Boom",
+      "source_url": "https://www.creativeboom.com/news/new-handsome-frank-website/",
+      "published_at": "30 Nov 2026 · 14:00 WIB",
+      "published_iso": "2026-11-30T07:00:00+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://media.creativeboom.com/90cd042b-a10c-4524-bc87-d39cd008494d/conversions/21922b3872f93677f9c3c9a25c990a8aed55abf1-medium.webp",
+          "caption": "Industrial office space with black structural columns, pendant lights, and large windows, featuring a person working at a desk in the background",
+          "credit": "Creative Boom (publisher source; original credit at source)",
+          "credit_url": "https://www.creativeboom.com/news/new-handsome-frank-website/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://media.creativeboom.com/977684f7-edfc-4553-afeb-57f0fb3f2f5f/conversions/56776a5c5fed431b4c73519c391b84e1f4f30324-medium.webp",
+          "caption": "Illustration displayed in a black-framed window showing a woman's face with green eyes and red lips against a bright yellow background, with a potted plant on the windowsill",
+          "credit": "Creative Boom (publisher source; original credit at source)",
+          "credit_url": "https://www.creativeboom.com/news/new-handsome-frank-website/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://media.creativeboom.com/6a606a32-159a-421d-a2ac-3f52b5217314/conversions/aa9d398915989e05d182bed972939cc7b368c3ef-medium.webp",
+          "caption": "White shelving unit filled with coloured books, travel guides, decorative objects and bottles, with an orange suitcase positioned to the right",
+          "credit": "Creative Boom (publisher source; original credit at source)",
+          "credit_url": "https://www.creativeboom.com/news/new-handsome-frank-website/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-c686b774f27e6a75",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Reserve Bank chief warns against ‘random’ spending cuts to fight ‘uncomfortably’ high inflation",
+      "lede": "Michele Bullock says prices have stayed higher for longer than expected and that unemployment ‘is going to have to rise’ The Reserve Bank governor has said government spending cuts and project delays could help fight “uncomfortably high” inflation, while warning against “random” cuts. Michele Bullock on Tuesday night said prices had stayed higher for longer than expected but she remained focused on how to tackle the problem and did not expect…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/australia-news/2026/dec/01/reserve-bank-chief-warns-against-random-spending-cuts-to-fight-uncomfortably-high-inflation",
+      "published_at": "01 Dec 2026 · 17:43 WIB",
+      "published_iso": "2026-12-01T10:43:07+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/6075f0033ddac66bbd23b8e66c98f0c5331e7084/486_0_4858_3887/master/4858.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3472553dfd3e8c226306f2494aa7e1c7",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/australia-news/2026/dec/01/reserve-bank-chief-warns-against-random-spending-cuts-to-fight-uncomfortably-high-inflation",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/6075f0033ddac66bbd23b8e66c98f0c5331e7084/486_0_4858_3887/master/4858.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=8265e5f01cca0133c91f51f2190736ea",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/australia-news/2026/dec/01/reserve-bank-chief-warns-against-random-spending-cuts-to-fight-uncomfortably-high-inflation",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/6075f0033ddac66bbd23b8e66c98f0c5331e7084/486_0_4858_3887/master/4858.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Michele Bullock, governor of the Reserve Bank, said demand in the economy has to come down. Photograph: Jaimi Joy/Reuters Michele Bullock, governor of the Reserve Bank, said demand in the economy has to come down. Photograph: Jaimi Joy/Reuters",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/australia-news/2026/dec/01/reserve-bank-chief-warns-against-random-spending-cuts-to-fight-uncomfortably-high-inflation",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-499d994f2357b9ee",
+      "category": "FEATURE · GAMING & TECH",
+      "story_type": "feature",
+      "title": "French indie Runes Studio announces €2m funding round to co-invest in games and \"benefit from their success\"",
+      "lede": "French indie developer Runes Studio has received a €2m investment to support it taking an ownership stake of its pipeline of upcoming projects, with a view to shipping one game per year until 2031. The projects include a strategy title under licence from Endless Space developer Amplitude Studios and an original survival crafting game being produced in partnership with Twin Sails Interactive (now part of Plug In Digital ) along with the…",
+      "source_name": "GamesIndustry.biz",
+      "source_url": "https://www.gamesindustry.biz/french-indie-runes-studio-announces-2m-funding-round-to-co-invest-in-games-and-benefit-from-their-success",
+      "published_at": "01 Dec 2026 · 17:00 WIB",
+      "published_iso": "2026-12-01T10:00:50+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://assetsio.gnwcdn.com/wardens-of-avalon.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "GamesIndustry.biz (publisher source; original credit at source)",
+          "credit_url": "https://www.gamesindustry.biz/french-indie-runes-studio-announces-2m-funding-round-to-co-invest-in-games-and-benefit-from-their-success",
+          "kind": "feed"
+        },
+        {
+          "url": "https://assetsio.gnwcdn.com/wardens-of-avalon.png?width=690&quality=85&format=jpg&auto=webp",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "GamesIndustry.biz",
+          "credit_url": "https://www.gamesindustry.biz/french-indie-runes-studio-announces-2m-funding-round-to-co-invest-in-games-and-benefit-from-their-success",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-dfa0a324e651055f",
+      "category": "FEATURE · MUSIC & POP CULTURE",
+      "story_type": "feature",
+      "title": "From colonial counting song to the soundtrack to the first American woman in space: the strange, tangled history of Mustang Sally",
+      "lede": "As Wilson Pickett’s classic hit turns 60, musicians, folklorists and fans explain how a popular children’s rhyme came to be a soul staple performed by everyone from Lead Belly to Patti Smith October 1966, and in the warmth of a deep south autumn, Wilson Pickett stands in the control room at Fame, a small cinder block recording studio in Muscle Shoals, Alabama. Beside him are the studio’s session players, among them guitarist Jimmy Johnson,…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/music/2026/nov/30/history-mustang-sally-wilson-pickett-commitments-mack-rice-music-soul",
+      "published_at": "30 Nov 2026 · 15:00 WIB",
+      "published_iso": "2026-11-30T08:00:32+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/0da80386db5a74185796fedc225f8e5e4fae8c9d/783_0_3623_2899/master/3623.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2a8214144d9b3e9369ad0a04dc38a7ca",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/music/2026/nov/30/history-mustang-sally-wilson-pickett-commitments-mack-rice-music-soul",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/0da80386db5a74185796fedc225f8e5e4fae8c9d/783_0_3623_2899/master/3623.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=fd6899f190611e830ab2ae55e966a698",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/music/2026/nov/30/history-mustang-sally-wilson-pickett-commitments-mack-rice-music-soul",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/0da80386db5a74185796fedc225f8e5e4fae8c9d/722_0_3623_2899/master/3623.jpg?width=1300&dpr=2&s=none&crop=none",
+          "caption": "Charlie Gillett/Redferns; Harry Goodwin/Paul Popper/Popperfoto; Getty images; Ethan Miller; Mirrorpix; Suzan Carson/Michael Ochs Archive; Morton Broffman; Bettmann Archive; Barrett-Jackson; Paul cox/Alamy; Interim Archives. Illustration: Klawe Rzeczy/The Guardian Charlie Gillett/",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/music/2026/nov/30/history-mustang-sally-wilson-pickett-commitments-mack-rice-music-soul",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-e5c8177257a16e8b",
+      "category": "FEATURE · CREATIVE",
+      "story_type": "feature",
+      "title": "pantone reveals aqua splash as its 2027 color of the year",
+      "lede": "the blue-green shade will take over miami’s rubell museum for a public exhibition, while collaborations with brands across fashion, interiors, and lifestyle translate the color into everyday objects. The post pantone reveals aqua splash as its 2027 color of the year appeared first on designboom | architecture & design magazine .",
+      "source_name": "Designboom",
+      "source_url": "https://www.designboom.com/design/pantone-aqua-splash-2027-color-year/",
+      "published_at": "01 Dec 2026 · 18:00 WIB",
+      "published_iso": "2026-12-01T11:00:31+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/pantone-aqua-splash-2027-color-year-designboom-700-500x400-22b08q85r700.jpg",
           "caption": "Publisher-supplied feed image; see the source for its original context.",
           "credit": "Designboom",
-          "credit_url": "https://www.designboom.com/architecture/cattelan-in-a-locomotive-factory-how-former-factories-have-been-transformed-by-culture/",
+          "credit_url": "https://www.designboom.com/design/pantone-aqua-splash-2027-color-year/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/11/factories-turned-museums-designboom-11.jpg",
-          "caption": "immersive experience at Bassins des Lumières, Matisse, a symphony of colors | image © Culturespaces / Geoffroy Groult",
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/pantone-aqua-splash-2027-color-year-designboom-10.jpg",
+          "caption": "all images courtesy of Pantone",
           "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/cattelan-in-a-locomotive-factory-how-former-factories-have-been-transformed-by-culture/",
+          "credit_url": "https://www.designboom.com/design/pantone-aqua-splash-2027-color-year/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/11/factories-turned-museums-designboom-13.jpg",
-          "caption": "Power Station of Art on the bank of Huangpu River | image © PSA",
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/pantone-aqua-splash-2027-color-year-designboom-08.jpg",
+          "caption": "Aqua Splash takes its visual reference from the shifting tones and movement of water",
           "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/cattelan-in-a-locomotive-factory-how-former-factories-have-been-transformed-by-culture/",
+          "credit_url": "https://www.designboom.com/design/pantone-aqua-splash-2027-color-year/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-7cbeb7fefc96236b",
+      "id": "source-8688ba5e91bc3147",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Greens set to be Victorian opposition after securing more seats than Labor in 2026 state election",
+      "lede": "Multiple Labor sources concede they will not win more seats than the minor party after losing government in Victoria state election Victorian election results: live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast The Victorian Greens are set to become the state’s new opposition after securing the historically Labor-held seat of Williamstown on Tuesday. The Greens are projected to have won nine…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-set-to-be-victorian-opposition-after-securing-more-seats-than-labor",
+      "published_at": "01 Dec 2026 · 16:07 WIB",
+      "published_iso": "2026-12-01T09:07:02+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/020ce7b4e3ca9f49f799a2e45cb4b44ff31f5854/604_0_4828_3863/master/4828.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7aee62e692e5b216c2a54e81a53e67f9",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-set-to-be-victorian-opposition-after-securing-more-seats-than-labor",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/020ce7b4e3ca9f49f799a2e45cb4b44ff31f5854/604_0_4828_3863/master/4828.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=f242a12c2adaa786b2d02daa43aba7cc",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-set-to-be-victorian-opposition-after-securing-more-seats-than-labor",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/020ce7b4e3ca9f49f799a2e45cb4b44ff31f5854/604_0_4828_3863/master/4828.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Victorian Greens leader Ellen Sandell is expected to be the state’s opposition leader after the results of the 2026 Victoria state election. Photograph: Con Chronis/AAP Victorian Greens leader Ellen Sandell is expected to be the state’s opposition leader after the results of the ",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-set-to-be-victorian-opposition-after-securing-more-seats-than-labor",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-6db6aef5c5badd4c",
       "category": "FEATURE · CREATIVE",
       "story_type": "feature",
-      "title": "Casey Roarty is drawn to minimal design, but his graphics for Chicken Shop Date don’t skimp on personality",
-      "lede": "From chicken shops to cafes, album covers to business cards, this graphic designer maintains a tasteful style that puts clients front and centre.",
-      "source_name": "It's Nice That",
-      "source_url": "https://www.itsnicethat.com/articles/casey-roarty-graphic-design-discover-231126",
-      "published_at": "23 Nov 2026 · 16:00 WIB",
-      "published_iso": "2026-11-23T09:00:00+00:00",
+      "title": "\"Crazy cantilever\" shows strength of stone in The Long Reach installation",
+      "lede": "A boulder roughly the weight of a pickup truck counterbalances a precariously protruding beam in this prototype for a structural stone frame, created by engineering firm Webb Yates and architecture firm Groupwork for the University of Toronto. The post \"Crazy cantilever\" shows strength of stone in The Long Reach installation appeared first on Dezeen .",
+      "source_name": "Dezeen",
+      "source_url": "https://www.dezeen.com/2026/11/30/the-long-reach-groupwork-webb-yates/",
+      "published_at": "30 Nov 2026 · 15:00 WIB",
+      "published_iso": "2026-11-30T08:00:00+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://m.itsnicethat.com/original_images/casey-roarty-graphic-design-itsnicethat-5.jpg?class=w1440",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "It's Nice That (publisher source; original credit at source)",
-          "credit_url": "https://www.itsnicethat.com/articles/casey-roarty-graphic-design-discover-231126",
-          "kind": "feed"
-        },
-        {
-          "url": "https://m.itsnicethat.com/original_images/casey-roarty-graphic-design-itsnicethat-5.jpg?class=w1080",
-          "caption": "A close-up of a person with light skin tone and blue eyes, biting a french fry. Yellow text across the image reads “Chicken Shop Date: The Final Series”. Smaller text below announces the release of the final series and an unreleased episode, in cinemas 24 November.",
-          "credit": "It's Nice That (publisher source; original credit at source)",
-          "credit_url": "https://www.itsnicethat.com/articles/casey-roarty-graphic-design-discover-231126",
-          "kind": "feed"
-        },
-        {
-          "url": "https://m.itsnicethat.com/original_images/casey-roarty-graphic-design-itsnicethat-3.jpg?class=w1440",
-          "caption": "Above Casey Roarty Studio: Chicken Shop Date – The Final Series Branding (Copyright © Casey Roarty Studio, 2026)",
-          "credit": "It's Nice That (publisher source; original credit at source)",
-          "credit_url": "https://www.itsnicethat.com/articles/casey-roarty-graphic-design-discover-231126",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-6657c348a1ef9c9f",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Spanish general election 2026: live results",
-      "lede": "Voters in Spain went to the polls on Sunday for a snap general election called by the Socialist prime minister, Pedro Sánchez. Latest reaction and analysis Elections were held on Sunday for both houses of parliament: the senate and the congress of deputies. Congress, the lower house, is the more powerful of the two. After an election, a prime minister and government are chosen by means of an investiture debate in the 350-seat congress. If a…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
-      "published_at": "30 Nov 2026 · 05:19 WIB",
-      "published_iso": "2026-11-29T22:19:43+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/7758e7119b60e238dddc8ffffcb7c444a0365a32/625_0_3750_3000/master/3750.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ab119b9b7770520c38b853e1a2bf7a2f",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/7758e7119b60e238dddc8ffffcb7c444a0365a32/625_0_3750_3000/master/3750.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=d25b347f1fc691434230b155328bfd30",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/7758e7119b60e238dddc8ffffcb7c444a0365a32/625_0_3750_3000/master/3750.jpg?width=1200&height=1200&quality=85&auto=format&fit=crop&s=f59c9fe066d7a7ac756e19eda67f1286",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-f7a0819087453b02",
-      "category": "ARCHIVE FEATURE · ART & CULTURE",
-      "story_type": "archive_feature",
-      "title": "Get ‘Super/Natural’ Inside Judith Schaechter’s Stained Glass Sculpture",
-      "lede": "The artist’s solo exhibition, ‘Super/Natural,’ continues through May 23 at Claire Oliver Gallery.",
-      "source_name": "Colossal",
-      "source_url": "https://www.thisiscolossal.com/2026/03/judith-schaechter-stained-glass-immersive-sculpture/",
-      "published_at": "25 Mar 2026 · 03:23 WIB",
-      "published_iso": "2026-03-24T20:23:50+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 25 Mar 2026",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.thisiscolossal.com/2026/03/judith-schaechter-stained-glass-immersive-sculpture/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/03/schaechter-4.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/03/judith-schaechter-stained-glass-immersive-sculpture/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/03/schaechter-8-1536x886.jpg",
-          "caption": "A view from inside a domed, stained glass sculpture by Judith Schaechter, looking up at images of flowers, birds, and other images",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/03/judith-schaechter-stained-glass-immersive-sculpture/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/03/schaechter-6-1536x2048.jpg",
-          "caption": "A view from inside a domed, stained glass sculpture by Judith Schaechter, looking out at panes with images of flowers, birds, and other images",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/03/judith-schaechter-stained-glass-immersive-sculpture/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-78e7416c5f175557",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
-      "lede": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
-      "published_at": "29 Nov 2026 · 09:00 WIB",
-      "published_iso": "2026-11-29T02:00:28+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d3c6/live/64c3e6a0-ebee-11f1-a13d-afbe46c7013a.jpg",
-          "caption": "Shattered windows are seen in a terminal at Los Angeles International Airport",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3c6/live/64c3e6a0-ebee-11f1-a13d-afbe46c7013a.jpg",
+          "url": "https://static-2026.dezeen.com/uploads/2026/11/sq-the-long-reach-webb-yates-groupwork_dezeen_2364_col_0-1024x1024.jpg",
           "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "BBC News",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+          "credit": "Dezeen",
+          "credit_url": "https://www.dezeen.com/2026/11/30/the-long-reach-groupwork-webb-yates/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://static-2026.dezeen.com/uploads/2026/11/the-long-reach-webb-yates-groupwork_dezeen_2364_col_1-1365x2048.jpg",
+          "caption": "The Long Reach installation by Groupwork and Webb Yates for the University of Toronto",
+          "credit": "Dezeen (publisher source; original credit at source)",
+          "credit_url": "https://www.dezeen.com/2026/11/30/the-long-reach-groupwork-webb-yates/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://static-2026.dezeen.com/uploads/2026/11/the-long-reach-webb-yates-groupwork_dezeen_2364_col_0-1365x2048.jpg",
+          "caption": "The Long Reach installation by Groupwork and Webb Yates for the University of Toronto",
+          "credit": "Dezeen (publisher source; original credit at source)",
+          "credit_url": "https://www.dezeen.com/2026/11/30/the-long-reach-groupwork-webb-yates/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-15fd676c882f8650",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Jess Wilson sworn in as Victoria’s 51st premier after historic election victory",
-      "lede": "Liberal leader becomes state’s first popularly elected female premier, with the Nationals’ Danny O’Brien sworn in as deputy Victorian election results: live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast Jess Wilson has been officially sworn in as Victoria’s 51st premier at a ceremony at Government House. The swearing-in ceremony, conducted by the governor, Margaret Gardner, on Monday morning,…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
-      "published_at": "30 Nov 2026 · 09:06 WIB",
-      "published_iso": "2026-11-30T02:06:10+00:00",
+      "id": "source-eca3da2ebd1d5e6f",
+      "category": "FEATURE · CREATIVE",
+      "story_type": "feature",
+      "title": "Why the Natural History Museum’s new wayfinding is signage for the ages",
+      "lede": "Created by DNCO, the Natural History Museum’s exemplary new wayfinding helps visitors find dinosaurs and more. With a record 7.1 million people coming through its doors last year, the Natural History...",
+      "source_name": "Creative Boom",
+      "source_url": "https://www.creativeboom.com/news/why-the-natural-history-museums-new-wayfinding-is-signage-for-the-ages/",
+      "published_at": "30 Nov 2026 · 13:30 WIB",
+      "published_iso": "2026-11-30T06:30:00+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/285d94394335eec95720bda03fb4019c904bb1a2/587_0_4521_3616/master/4521.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=72796800fbf37bd578e23eeff19253f0",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
+          "url": "https://media.creativeboom.com/caf325be-34b1-47d4-911e-285dccc18163/conversions/fb0994e2fe0ef4b71907db8e8b8777ffd2190167-medium.webp",
+          "caption": "Visitors move past a black interactive wayfinding display in the Natural History Museum's grand entrance hall with stone arches and ornate architecture.",
+          "credit": "Creative Boom (publisher source; original credit at source)",
+          "credit_url": "https://www.creativeboom.com/news/why-the-natural-history-museums-new-wayfinding-is-signage-for-the-ages/",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/285d94394335eec95720bda03fb4019c904bb1a2/587_0_4521_3616/master/4521.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=ccd1bc082a71948f843bd2311b29a611",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
+          "url": "https://media.creativeboom.com/5f57e832-9cb4-4b92-8089-bf198d19795e/conversions/deadc29e34148786273137a01d8494aab53b912f-medium.webp",
+          "caption": "Directional wayfinding signage mounted on a stone pillar inside the Natural History Museum, with exhibition information displayed on a black panel among ornate architectural features",
+          "credit": "Creative Boom (publisher source; original credit at source)",
+          "credit_url": "https://www.creativeboom.com/news/why-the-natural-history-museums-new-wayfinding-is-signage-for-the-ages/",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/285d94394335eec95720bda03fb4019c904bb1a2/587_0_4521_3616/master/4521.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Jess Wilson is sworn in as Victorian premier at Government House in Melbourne. The 36-year old has officially become the state’s youngest premier since federation. Photograph: Josie Hayden/AAP Jess Wilson is sworn in as Victorian premier at Government House in Melbourne. The 36-y",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
+          "url": "https://media.creativeboom.com/a79760e4-dce7-44bb-ac39-dd57d8e034c9/conversions/7ceb07400f6171f2e8c137321de13ce8263e531d-medium.webp",
+          "caption": "Open printed map showing floor plans and a colourful directory guide for the Natural History Museum, held in someone's hands",
+          "credit": "Creative Boom (publisher source; original credit at source)",
+          "credit_url": "https://www.creativeboom.com/news/why-the-natural-history-museums-new-wayfinding-is-signage-for-the-ages/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-5cabad6a8b842b7f",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
-      "lede": "Likud leader Netanyahu, who is fighting for political survival, had offered to rotate top job with main rival Gadi Eisenkot, the former general who hopes to become Israel’s next prime minister, appears to have distanced himself from forming a unity government with Benjamin Netanyahu following talks between the two rivals. Eisenkot met Netanyahu, who is fighting for his political survival, to discuss a potential Israeli unity government with a…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-      "published_at": "29 Nov 2026 · 21:58 WIB",
-      "published_iso": "2026-11-29T14:58:55+00:00",
+      "id": "source-993f254e8986dc23",
+      "category": "FEATURE · CREATIVE",
+      "story_type": "feature",
+      "title": "How Among Equals brought contraception into the 21st century with a campaign made by women",
+      "lede": "The London-based independent creative agency has modernised contraception by comparing it to protective methods of the past. When it comes to contraceptives, most people probably think of classics lik...",
+      "source_name": "Creative Boom",
+      "source_url": "https://www.creativeboom.com/news/how-among-equals-brought-contraception-into-the-21st-century-with-a-campaign-made-by-women/",
+      "published_at": "01 Dec 2026 · 13:45 WIB",
+      "published_iso": "2026-12-01T06:45:00+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/0758487f125f891f78ade1d9041547c8d515d47f/316_0_3750_3000/master/3750.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=28ecf233c528c926874bf4763071d21e",
+          "url": "https://media.creativeboom.com/9ccfcff3-985d-49ab-9735-6fcfb5362f71/conversions/c509b9e988f08de863e02aa0abc460ad3a710403-medium.webp",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+          "credit": "Creative Boom (publisher source; original credit at source)",
+          "credit_url": "https://www.creativeboom.com/news/how-among-equals-brought-contraception-into-the-21st-century-with-a-campaign-made-by-women/",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/0758487f125f891f78ade1d9041547c8d515d47f/316_0_3750_3000/master/3750.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=51b4d9e7d13265a422e38b5ad9e52272",
+          "url": "https://media.creativeboom.com/6ed140bd-8c55-407a-b41c-5d3a8c7cb557/conversions/27ae62a6c96e55375fca0f617869530096a73a08-medium.webp",
+          "caption": "Digital contraception campaign billboard showing a blue latex glove beside a hand wearing the Natural Cycles Ring, both captioned \"Prescribed by doctors",
+          "credit": "Creative Boom (publisher source; original credit at source)",
+          "credit_url": "https://www.creativeboom.com/news/how-among-equals-brought-contraception-into-the-21st-century-with-a-campaign-made-by-women/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-de58de72ee31497e",
+      "category": "HOT NEWS · INDONESIA",
+      "story_type": "hot_news",
+      "title": "Rupiah menguat seiring rilis neraca perdagangan Oktober alami surplus",
+      "lede": "Nilai tukar rupiah terhadap dolar Amerika Serikat (AS) pada penutupan perdagangan Selasa, bergerak menguat 24 poin atau ...",
+      "source_name": "ANTARA News",
+      "source_url": "https://www.antaranews.com/berita/5890891/rupiah-menguat-seiring-rilis-neraca-perdagangan-oktober-alami-surplus",
+      "published_at": "01 Dec 2026 · 16:38 WIB",
+      "published_iso": "2026-12-01T09:38:12+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://cdn.antaranews.com/cache/1200x800/2026/05/12/nilai-tukar-rupiah-melemah-115-poin-2788415.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5890891/rupiah-menguat-seiring-rilis-neraca-perdagangan-oktober-alami-surplus",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/6fa7ad5b010e4a02729fc253d667499427d3f416/496_0_3750_3000/master/3750.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Benjamin Netanyahu said he would ‘set everything aside … and agree that Gadi Eisenkot [left] will serve first as prime minister’. Photograph: Amir Levy/Getty Images Benjamin Netanyahu said he would ‘set everything aside … and agree that Gadi Eisenkot [left] will serve first as pr",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/12/01/1637693c-4fd2-4928-ba70-122827779bf7_1.jpeg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5890891/rupiah-menguat-seiring-rilis-neraca-perdagangan-oktober-alami-surplus",
+          "kind": "feed"
+        },
+        {
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/12/01/1637693c-4fd2-4928-ba70-122827779bf7_1.jpeg",
+          "caption": "BI respons soal rupiah yang nyaris tembus Rp18.400 per dolar AS",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5890891/rupiah-menguat-seiring-rilis-neraca-perdagangan-oktober-alami-surplus",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-0ced822bb2db6f73",
+      "category": "HOT NEWS · INDONESIA",
+      "story_type": "hot_news",
+      "title": "Airlangga minta Kemenaker evaluasi kenaikan UMP Bali dan Jabar",
+      "lede": "Menteri Koordinator Bidang Perekonomian Airlangga Hartarto meminta Kementerian Ketenagakerjaan (Kemenaker) mengevaluasi ...",
+      "source_name": "ANTARA News",
+      "source_url": "https://www.antaranews.com/berita/5890579/airlangga-minta-kemenaker-evaluasi-kenaikan-ump-bali-dan-jabar",
+      "published_at": "01 Dec 2026 · 15:15 WIB",
+      "published_iso": "2026-12-01T08:15:49+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://cdn.antaranews.com/cache/1200x800/2026/12/01/19f78129-3957-4178-a954-134f2e445844_1.jpeg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5890579/airlangga-minta-kemenaker-evaluasi-kenaikan-ump-bali-dan-jabar",
+          "kind": "feed"
+        },
+        {
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/12/01/IMG_20261201_085506.jpg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5890579/airlangga-minta-kemenaker-evaluasi-kenaikan-ump-bali-dan-jabar",
+          "kind": "feed"
+        },
+        {
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/12/01/IMG_20261201_085506.jpg",
+          "caption": "BI nilai kenaikan signifikan UMP Bali 2027 potensial dongkrak konsumsi",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5890579/airlangga-minta-kemenaker-evaluasi-kenaikan-ump-bali-dan-jabar",
           "kind": "feed"
         }
       ]
