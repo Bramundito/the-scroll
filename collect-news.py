@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""THE SCROLL V4: hot news + evergreen features + publisher article images.
+"""THE SCROLL V5: hot news + evergreen features + publisher article images.
 No AI API, social login, or paid services. Source-linked publisher previews and images.
 Candidate feeds are best-effort: unavailable/invalid feeds are skipped.
 """
@@ -28,7 +28,6 @@ OUT = Path(__file__).resolve().with_name('news.json')
 NOW = datetime.now(timezone.utc)
 LOCAL = ZoneInfo('Asia/Jakarta')
 TARGET = 25
-MIN_STORIES = 8
 HOT_HOURS = 72
 FEATURE_YEARS = 3  # look back roughly three years; extend if desired
 FEATURE_HOURS = FEATURE_YEARS * 366 * 24
@@ -640,14 +639,12 @@ def main():
     seen=previous_urls()
     stories=select(candidates,seen)
     print(f'Collected {len(candidates)} candidates from {successes}/{len(FEEDS)+len(ARCHIVES)} source jobs; selected {len(stories)}: {dict(Counter(x["lane"] for x in stories))}',flush=True)
-    if len(stories)<MIN_STORIES:
-        print('Too few eligible new stories. Keeping previous stories and refreshing their image galleries.',flush=True)
-        if not OUT.exists(): raise SystemExit('No existing edition to preserve.')
-        payload=json.loads(OUT.read_text(encoding='utf-8'))
-        enrich_images(payload.get('stories',[]))
-        payload['updated_at']=NOW.astimezone(LOCAL).isoformat(timespec='seconds')
-        tmp=OUT.with_suffix('.json.tmp'); tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); tmp.replace(OUT)
-        return
+    if not stories:
+        # No new content means no new edition. Preserve the previous file exactly.
+        print('ERROR: No eligible unseen stories. Previous edition unchanged; retry collection later.',file=sys.stderr,flush=True)
+        raise SystemExit(1)
+    if len(stories)<TARGET:
+        print(f'Publishing a shorter edition: {len(stories)} genuinely new stories; no filler.',flush=True)
     enrich_images(stories)
     current=[canonical(x['link']) for x in stories]
     history=list(dict.fromkeys(current+seen))[:700]
