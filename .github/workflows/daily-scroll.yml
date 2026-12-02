@@ -1,10 +1,13 @@
-
 name: THE SCROLL — Free Source Edition
 
 on:
   schedule:
-    # 08:19 Jakarta time = 01:19 UTC
+    # Primary 05:17 WIB, backups 06:47, 08:17 and 10:47 WIB.
+    # Jakarta is UTC+7; GitHub cron uses UTC.
     - cron: '17 22 * * *'
+    - cron: '47 23 * * *'
+    - cron: '17 1 * * *'
+    - cron: '47 3 * * *'
   workflow_dispatch:
     inputs:
       mode:
@@ -44,15 +47,41 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: Check whether today needs a new edition
+        id: plan
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          REQUESTED_MODE: ${{ inputs.mode }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from datetime import datetime
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+          today = datetime.now(ZoneInfo('Asia/Jakarta')).date().isoformat()
+          try:
+              edition = json.loads(Path('news.json').read_text(encoding='utf-8'))
+              current = edition.get('date') == today and bool(edition.get('stories'))
+          except (OSError, ValueError, TypeError, AttributeError):
+              current = False
+          if os.environ['EVENT_NAME'] == 'schedule':
+              generate = not current
+          else:
+              generate = os.environ['REQUESTED_MODE'] != 'deploy-only'
+          print(f'Jakarta date: {today}; current edition: {current}; collect: {generate}')
+          with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as out:
+              out.write(f'generate={str(generate).lower()}\n')
+          PY
+
       - name: Collect free publisher news
-        if: github.event_name == 'schedule' || github.event.inputs.mode == 'generate'
+        if: steps.plan.outputs.generate == 'true'
         run: python collect-news.py
 
       - name: Validate articles and source links
         run: node validate-news.mjs
 
       - name: Save news.json to main
-        if: github.event_name == 'schedule' || github.event.inputs.mode == 'generate'
+        if: steps.plan.outputs.generate == 'true'
         run: |
           git config user.name 'the-scroll-news-bot'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -62,6 +91,8 @@ jobs:
             git push origin HEAD:main
           fi
 
+      # Even when today's news already exists, retry deployment so an earlier
+      # failed Pages deployment does not leave the public site stale.
       - name: Assemble static website
         run: |
           mkdir -p _site
@@ -75,11 +106,10 @@ jobs:
         uses: actions/upload-pages-artifact@v4
         with:
           path: _site
-          
+
       - name: Allow GitHub artifact to become available
         run: sleep 20
 
       - name: Deploy website
         id: deployment
         uses: actions/deploy-pages@v4
-
