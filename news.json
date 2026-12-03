@@ -1,10 +1,31 @@
 {
-  "date": "2026-12-02",
-  "updated_at": "2026-12-02T16:19:57+07:00",
+  "date": "2026-12-03",
+  "updated_at": "2026-12-03T22:24:06+07:00",
   "demo": false,
   "feed_based": true,
   "intro": "Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.",
   "seen_urls": [
+    "https://thedieline.com/bella-roma-brings-a-slice-of-italy-to-beer",
+    "https://thedieline.com/atelier-constant-berger-gives-community-cider-a-fresh-label",
+    "https://www.antaranews.com/berita/5895319/3915-orang-dinyatakan-tewas-akibat-banjir-bandang-nepal",
+    "https://www.designboom.com/architecture/first-look-lacma-new-zumthor-david-geffen-galleries-lens-iwan-baan-los-angeles-06-30-2025",
+    "https://www.vice.com/en/article/how-a-failed-netflix-movie-inspired-a-gorillaz-album-about-hanging-around-for-an-eternity",
+    "https://www.designboom.com/art/colorful-printed-textile-installation-historic-laundry-building-facade-switzerland-studio-hug-rachele-monti",
+    "https://thedieline.com/a24s-popcorn-bucket-for-you-can-see-everything-is-all-about-transparency-literally",
+    "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
+    "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-cash-cabs",
+    "https://www.vice.com/en/article/why-it-looked-like-the-apocalypse-came-to-australia-last-week",
+    "https://www.designboom.com/art/swimming-pool-oversized-pills-beads-cj-hendry-pharmacy-miami-design-district",
+    "https://campaignbriefasia.com/2026/12/03/the-call-sheet-tasty-pictures-on-robots-high-speed-cameras-and-making-food-look-irresistible",
+    "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_campaign=rss&at_medium=RSS",
+    "https://www.eventmarketer.com/article/experiential-marketing-month-on-demand",
+    "https://www.vice.com/en/article/melissa-auf-der-maur-on-how-hole-influenced-this-young-artist-there-are-direct-correlations",
+    "https://mixmag.net/read/new-documentary-fyre-festival-2-attempted-fyre-2-return-landed-tubi-news",
+    "https://ussfeed.com/nyobain-review-film-lilo-and-stitch-live-action/editorial",
+    "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_campaign=rss&at_medium=RSS",
+    "https://www.theguardian.com/music/2026/dec/03/youre-only-allowed-to-play-sacred-music-minimalism-makes-a-maximal-home-in-the-pantheon",
+    "https://www.theguardian.com/music/2026/dec/02/paul-mcguinness-u2-bono",
+    "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_campaign=rss&at_medium=RSS",
     "https://www.thisiscolossal.com/2025/02/eness-forest-dancer",
     "https://www.designboom.com/art/black-soil-snow-plains-beaches-giant-speech-bubbles-remote-chinese-landscapes-lonely-screen-dweller-lin-weijun",
     "https://www.antaranews.com/berita/5891743/bakom-perkuat-koordinasi-antisipasi-mobilitas-nataru-potensi-bencana",
@@ -240,921 +261,922 @@
   ],
   "stories": [
     {
-      "id": "source-83158e0e151cf79d",
-      "category": "ARCHIVE FEATURE · ART & CULTURE",
-      "story_type": "archive_feature",
-      "title": "A Monumental Immersive Installation by ENESS Prompts Joy and Togetherness",
-      "lede": "‘Forest Dancer’ encompasses a central character surrounded by psychedelic trees, mountains, insects, and boulder-like bean bags.",
-      "source_name": "Colossal",
-      "source_url": "https://www.thisiscolossal.com/2025/02/eness-forest-dancer/",
-      "published_at": "25 Feb 2025 · 00:00 WIB",
-      "published_iso": "2025-02-24T17:00:00+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 25 Feb 2025",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.thisiscolossal.com/2025/02/eness-forest-dancer/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2025/02/eness-4.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2025/02/eness-forest-dancer/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2025/02/eness-2.jpg",
-          "caption": "a detail looking skyward of a monumental illuminated archway installation with a pink-and-purple geometric pattern",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2025/02/eness-forest-dancer/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2025/02/eness-5.jpg",
-          "caption": "a person stands beneath an illuminated installation with lights resembling the underside of a mushroom",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2025/02/eness-forest-dancer/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-270bd3ef8cbddec8",
-      "category": "FEATURE · CREATIVE",
-      "story_type": "feature",
-      "title": "black soil, snow plains, and beaches become giant speech bubbles in remote chinese landscapes",
-      "lede": "the lonely screen-dweller inscribes large-scale digital speech bubble silhouettes into remote sites across china to examine smartphone isolation through land art and documentary film. The post black soil, snow plains, and beaches become giant speech bubbles in remote chinese landscapes appeared first on designboom | architecture & design magazine .",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/art/black-soil-snow-plains-beaches-giant-speech-bubbles-remote-chinese-landscapes-lonely-screen-dweller-lin-weijun/",
-      "published_at": "02 Dec 2026 · 02:10 WIB",
-      "published_iso": "2026-12-01T19:10:14+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/12/speech-bubbles-remote-chinese-landscapes-lonely-screen-dweller-lin-weijun-designboom-700-500x400-22b08q85r877.jpg",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "Designboom",
-          "credit_url": "https://www.designboom.com/art/black-soil-snow-plains-beaches-giant-speech-bubbles-remote-chinese-landscapes-lonely-screen-dweller-lin-weijun/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/dbsub/451479/2026-11-25/earth-art-the-lonely-screen-dweller-1-6b073559b2315.jpg",
-          "caption": "ice and snow construction site | all images ©Lin Weijun",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/black-soil-snow-plains-beaches-giant-speech-bubbles-remote-chinese-landscapes-lonely-screen-dweller-lin-weijun/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/dbsub/451479/2026-11-25/earth-art-the-lonely-screen-dweller-2-6b073559b2397.jpg",
-          "caption": "the project inscribes large-scale speech bubble silhouettes across remote terrains in China",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/black-soil-snow-plains-beaches-giant-speech-bubbles-remote-chinese-landscapes-lonely-screen-dweller-lin-weijun/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-67608e93355fbb2d",
-      "category": "HOT NEWS · INDONESIA",
-      "story_type": "hot_news",
-      "title": "Bakom perkuat koordinasi antisipasi mobilitas Nataru, potensi bencana",
-      "lede": "Kepala Badan Komunikasi Pemerintah (Bakom) RI Syahganda Nainggolan memastikan koordinasi pemerintah pusat dan daerah ...",
-      "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5891743/bakom-perkuat-koordinasi-antisipasi-mobilitas-nataru-potensi-bencana",
-      "published_at": "01 Dec 2026 · 20:50 WIB",
-      "published_iso": "2026-12-01T13:50:51+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://img.antaranews.com/cache/1200x800/2026/11/27/1000045325.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5891743/bakom-perkuat-koordinasi-antisipasi-mobilitas-nataru-potensi-bencana",
-          "kind": "feed"
-        },
-        {
-          "url": "https://img.antaranews.com/cache/270x180/2026/12/02/1743774.jpg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5891743/bakom-perkuat-koordinasi-antisipasi-mobilitas-nataru-potensi-bencana",
-          "kind": "feed"
-        },
-        {
-          "url": "https://img.antaranews.com/cache/270x180/2026/12/02/1743774.jpg",
-          "caption": "Bakom RI satukan komunikasi pusat-daerah antisipasi bencana Nataru",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5891743/bakom-perkuat-koordinasi-antisipasi-mobilitas-nataru-potensi-bencana",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-64f3982836fa39d5",
-      "category": "ARCHIVE FEATURE · ART & CULTURE",
-      "story_type": "archive_feature",
-      "title": "Playful Patterns Emerge from Kinetic Systems in Pinaffo & Pluvinage’s Vibrant Installations",
-      "lede": "Brightly colored wood elements, electronics, and intricate frameworks create joyful, interactive installations.",
-      "source_name": "Colossal",
-      "source_url": "https://www.thisiscolossal.com/2026/02/pinaffo-pluvinage-public-art-kinetic-immersive-sculptures/",
-      "published_at": "25 Feb 2026 · 22:16 WIB",
-      "published_iso": "2026-02-25T15:16:33+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 25 Feb 2026",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.thisiscolossal.com/2026/02/pinaffo-pluvinage-public-art-kinetic-immersive-sculptures/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/02/pinaffo-pluvinage-8-1536x1021.jpg",
-          "caption": "“Tricks & Tracks” (2025), wood, cardboard, electronics, and motors, 5 x 5.5 x 2.5 meters",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/02/pinaffo-pluvinage-public-art-kinetic-immersive-sculptures/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/02/pinaffo-pluvinage-9-1536x1026.jpg",
-          "caption": "Detail of “Tricks & Tracks”",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/02/pinaffo-pluvinage-public-art-kinetic-immersive-sculptures/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/02/pinaffo-pluvinage-4-1383x1536.jpg",
-          "caption": "Detail of ‘Appareillage Palace’",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/02/pinaffo-pluvinage-public-art-kinetic-immersive-sculptures/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-e94ccdf000cc8bbf",
-      "category": "FEATURE · CULTURE & DISCOVERY",
-      "story_type": "feature",
-      "title": "Mysterious Billboard Sparks Speculation That Drake Is Coming to ‘Fortnite’",
-      "lede": "In recent years, Fortnite has been famously featuring a wide spread of music acts and pop culture figures, along with characters from popular shows and movies. They’ve included many top music acts such as Sabrina Carpenter and Travis Scott under their tab “Music Icons”. Either players can purchase these skins in the Fortnite Shop or […] The post Mysterious Billboard Sparks Speculation That Drake Is Coming to ‘Fortnite’ appeared first on VICE .",
-      "source_name": "VICE",
-      "source_url": "https://www.vice.com/en/article/mysterious-billboard-sparks-speculation-that-drake-is-coming-to-fortnite/",
-      "published_at": "02 Dec 2026 · 01:47 WIB",
-      "published_iso": "2026-12-01T18:47:04+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Web_Photo_Editor-2026-12-01T123000.232.jpg?w=1200",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/mysterious-billboard-sparks-speculation-that-drake-is-coming-to-fortnite/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/11/Power-Trip.jpg",
-          "caption": "Photo by Samantha Tellez",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/mysterious-billboard-sparks-speculation-that-drake-is-coming-to-fortnite/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Kelly-Osbourne.jpg",
-          "caption": "Photo by Brook Mitchell / AFP via Getty Images",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/mysterious-billboard-sparks-speculation-that-drake-is-coming-to-fortnite/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-9d24fdac3d975856",
+      "id": "source-95925a058861b93f",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "Experiential Marketing Trend of the Week: Hotel Takeovers",
-      "lede": "Identifying the right venue for the right experience is among an event prof’s top challenges, but upscale-leaning brands have been solving for the pain point by checking into hotels to host pop-up experiences that offer atmosphere, built-in amenities and plenty of space to spread out. From rooftop retail cabanas to self-care suites, here’s how marketers […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-hotel-takeovers/",
-      "published_at": "24 Nov 2025 · 20:00 WIB",
-      "published_iso": "2025-11-24T13:00:15+00:00",
+      "title": "Bella Roma Brings a Slice of Italy to Beer",
+      "lede": "Duall Design brings a taste of Italy to Bella Roma’s special edition Italian Pilsner, created in collaboration with Cerveza Nemesis and Gypsy Ants. With a charming illustration of the restaurant’s storefront, elegant red typography and a warm cream label, the packaging gives craft beer a refreshing dose of Italian neighborhood charm.",
+      "source_name": "The Dieline",
+      "source_url": "https://thedieline.com/bella-roma-brings-a-slice-of-italy-to-beer/",
+      "published_at": "29 Oct 2026 · 18:17 WIB",
+      "published_iso": "2026-10-29T11:17:01+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 24 Nov 2025",
+          "title": "Originally published 29 Oct 2026",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-hotel-takeovers/"
+              "url": "https://thedieline.com/bella-roma-brings-a-slice-of-italy-to-beer/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/11/trend-of-the-week-hotel-takeovers-1024x704.png",
+          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/10/SnapInsta.to_790059394_18094615874184437_7337967330570706643_n.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Dieline (publisher source; original credit at source)",
+          "credit_url": "https://thedieline.com/bella-roma-brings-a-slice-of-italy-to-beer/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/10/SnapInsta.to_790059394_18094615874184437_7337967330570706643_n.jpg?w=1080&quality=70&ssl=1",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Dieline (publisher source; original credit at source)",
+          "credit_url": "https://thedieline.com/bella-roma-brings-a-slice-of-italy-to-beer/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://thedieline.com/wp-content/uploads/2026/10/SnapInsta.to_790059394_18094615874184437_7337967330570706643_n.jpg",
+          "caption": "Featured image from the original publisher; see original article for context and credits.",
+          "credit": "The Dieline (publisher source; see original credit)",
+          "credit_url": "https://thedieline.com/bella-roma-brings-a-slice-of-italy-to-beer/snapinsta-to_790059394_18094615874184437_7337967330570706643_n/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-1220f97eee6f3ce2",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "Atelier Constant Berger Gives Community Cider a Fresh Label",
+      "lede": "Designed by Baudouin Willemart, Atelier Constant Berger’s Cidre à Façon packaging gives Belgian craft cider a fresh identity with silver cans, oversized black typography and electric green labels. The minimalist design celebrates community sourced apples, local orchards and a more transparent approach to cider packaging.",
+      "source_name": "The Dieline",
+      "source_url": "https://thedieline.com/atelier-constant-berger-gives-community-cider-a-fresh-label/",
+      "published_at": "29 Oct 2026 · 18:23 WIB",
+      "published_iso": "2026-10-29T11:23:11+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 29 Oct 2026",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://thedieline.com/atelier-constant-berger-gives-community-cider-a-fresh-label/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/10/SnapInsta.to_763156326_18618780532008257_4746781794226894537_n.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Dieline (publisher source; original credit at source)",
+          "credit_url": "https://thedieline.com/atelier-constant-berger-gives-community-cider-a-fresh-label/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/10/SnapInsta.to_763156326_18618780532008257_4746781794226894537_n.webp?w=1440&quality=65&ssl=1",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Dieline (publisher source; original credit at source)",
+          "credit_url": "https://thedieline.com/atelier-constant-berger-gives-community-cider-a-fresh-label/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://thedieline.com/wp-content/uploads/2026/10/SnapInsta.to_763156326_18618780532008257_4746781794226894537_n.webp",
+          "caption": "Featured image from the original publisher; see original article for context and credits.",
+          "credit": "The Dieline (publisher source; see original credit)",
+          "credit_url": "https://thedieline.com/atelier-constant-berger-gives-community-cider-a-fresh-label/snapinsta-to_763156326_18618780532008257_4746781794226894537_n/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-7c169367cbe16f28",
+      "category": "HOT NEWS · INDONESIA",
+      "story_type": "hot_news",
+      "title": "3.915 orang dinyatakan tewas akibat banjir bandang Nepal",
+      "lede": "Pemerintah Nepal secara resmi menetapkan 3.915 orang dari total 5.285 orang yang sebelumnya dinyatakan hilang sebagai ...",
+      "source_name": "ANTARA News",
+      "source_url": "https://www.antaranews.com/berita/5895319/3915-orang-dinyatakan-tewas-akibat-banjir-bandang-nepal",
+      "published_at": "03 Dec 2026 · 08:57 WIB",
+      "published_iso": "2026-12-03T01:57:29+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://cdn.antaranews.com/cache/1200x800/2026/09/18/thumbs_b_ae9df8b9d8ed99d162485c384b3f6fb7.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5895319/3915-orang-dinyatakan-tewas-akibat-banjir-bandang-nepal",
+          "kind": "feed"
+        },
+        {
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/11/26/CjkinzN000008_20261126_CBMFN0A001.jpg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5895319/3915-orang-dinyatakan-tewas-akibat-banjir-bandang-nepal",
+          "kind": "feed"
+        },
+        {
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/11/26/CjkinzN000008_20261126_CBMFN0A001.jpg",
+          "caption": "Nepal, UNDP luncurkan proyek lindungi masyarakat Himalaya dari banjir",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5895319/3915-orang-dinyatakan-tewas-akibat-banjir-bandang-nepal",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-b2cbd81653c3958e",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "first look inside LACMA’s peter zumthor-designed galleries through the lens of iwan baan",
+      "lede": "as LACMA ramps up toward its 2026 opening, more previews will be announced, and the installation of its permanent collection will begin later this year.",
+      "source_name": "Designboom",
+      "source_url": "https://www.designboom.com/architecture/first-look-lacma-new-zumthor-david-geffen-galleries-lens-iwan-baan-los-angeles-06-30-2025/",
+      "published_at": "30 Jun 2025 · 16:20 WIB",
+      "published_iso": "2025-06-30T09:20:51+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 30 Jun 2025",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.designboom.com/architecture/first-look-lacma-new-zumthor-david-geffen-galleries-lens-iwan-baan-los-angeles-06-30-2025/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.designboom.com/twitterimages/uploads/2025/06/first-look-lacma-new-zumthor-david-geffen-galleries-lens-iwan-baan-los-angeles-designboom-1200.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/architecture/first-look-lacma-new-zumthor-david-geffen-galleries-lens-iwan-baan-los-angeles-06-30-2025/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2025/06/first-look-lacma-new-zumthor-david-geffen-galleries-lens-iwan-baan-los-angeles-designboom-1200.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/architecture/first-look-lacma-new-zumthor-david-geffen-galleries-lens-iwan-baan-los-angeles-06-30-2025/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2025/06/first-look-lacma-new-zumthor-david-geffen-galleries-lens-iwan-baan-los-angeles-designboom-04.jpg",
+          "caption": "all images by Iwan Baan",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/architecture/first-look-lacma-new-zumthor-david-geffen-galleries-lens-iwan-baan-los-angeles-06-30-2025/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-838180d119ec2727",
+      "category": "ARCHIVE FEATURE · CULTURE & DISCOVERY",
+      "story_type": "archive_feature",
+      "title": "How a Failed Netflix Movie Inspired a Gorillaz Album About ‘Hanging Around for an Eternity’",
+      "lede": "Gorillaz members Damon Albarn and Jamie Hewlett sat down with Zane Lowe of Apple Music in March 2026, surrounded by memorabilia of their band. In an hour-long interview, they traversed the ups and downs of the duo’s virtual band. Gorillaz debuted in 2001 with a self-titled release and, 25 years later, dropped their ninth album, […]",
+      "source_name": "VICE",
+      "source_url": "https://www.vice.com/en/article/how-a-failed-netflix-movie-inspired-a-gorillaz-album-about-hanging-around-for-an-eternity/",
+      "published_at": "01 Apr 2026 · 00:59 WIB",
+      "published_iso": "2026-03-31T17:59:42+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 01 Apr 2026",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.vice.com/en/article/how-a-failed-netflix-movie-inspired-a-gorillaz-album-about-hanging-around-for-an-eternity/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/03/Gorillaz.jpg?w=1200",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/how-a-failed-netflix-movie-inspired-a-gorillaz-album-about-hanging-around-for-an-eternity/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.vice.com/en/article/how-a-failed-netflix-movie-inspired-a-gorillaz-album-about-hanging-around-for-an-eternity/789",
+          "caption": "Screenshot: Larian Studios",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/how-a-failed-netflix-movie-inspired-a-gorillaz-album-about-hanging-around-for-an-eternity/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.vice.com/en/article/how-a-failed-netflix-movie-inspired-a-gorillaz-album-about-hanging-around-for-an-eternity/864",
+          "caption": "Screenshot: Xbox",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/how-a-failed-netflix-movie-inspired-a-gorillaz-album-about-hanging-around-for-an-eternity/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-e5a95863de138dde",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "colorful printed textile installation reimagines historic laundry building facade in switzerland",
+      "lede": "large-scale printed images recalling the building’s material history occupy the facade’s openings.",
+      "source_name": "Designboom",
+      "source_url": "https://www.designboom.com/art/colorful-printed-textile-installation-historic-laundry-building-facade-switzerland-studio-hug-rachele-monti/",
+      "published_at": "30 Jun 2026 · 16:30 WIB",
+      "published_iso": "2026-06-30T09:30:33+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 30 Jun 2026",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.designboom.com/art/colorful-printed-textile-installation-historic-laundry-building-facade-switzerland-studio-hug-rachele-monti/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.designboom.com/twitterimages/uploads/2026/06/former-laundry-villa-argentina-switzerland-temporary-installation-studio-hug-rachele-monti-designboom-1200.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/colorful-printed-textile-installation-historic-laundry-building-facade-switzerland-studio-hug-rachele-monti/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/06/former-laundry-villa-argentina-switzerland-temporary-installation-studio-hug-rachele-monti-designboom-1200.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/colorful-printed-textile-installation-historic-laundry-building-facade-switzerland-studio-hug-rachele-monti/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/dbsub/466911/2026-06-29/waiting-surfaces-a-temporary-installation-for-the-former-laundry-building-of-villa-argentina-7-6a42885a97d7c.jpg",
+          "caption": "the former laundry building sits within the historic park of Villa Argentina | all images by Luca Piffaretti",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/colorful-printed-textile-installation-historic-laundry-building-facade-switzerland-studio-hug-rachele-monti/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-a46277b2cf236f8d",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "A24’s Popcorn Bucket For ‘You Can See Everything’ Is All About Transparency, Literally",
+      "lede": "A24’s You Can See Everything popcorn bucket turns transparency into a clever packaging concept with a clear container, minimalist black typography, and a scalloped rim. Created as exclusive film merchandise, the collectible design makes the popcorn itself the star while playfully reflecting the documentary’s themes of truth and perception.",
+      "source_name": "The Dieline",
+      "source_url": "https://thedieline.com/a24s-popcorn-bucket-for-you-can-see-everything-is-all-about-transparency-literally/",
+      "published_at": "29 Oct 2026 · 22:00 WIB",
+      "published_iso": "2026-10-29T15:00:52+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 29 Oct 2026",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://thedieline.com/a24s-popcorn-bucket-for-you-can-see-everything-is-all-about-transparency-literally/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/10/a24popcorn.png",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Dieline (publisher source; original credit at source)",
+          "credit_url": "https://thedieline.com/a24s-popcorn-bucket-for-you-can-see-everything-is-all-about-transparency-literally/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/10/a24popcorn.png?w=1920&quality=65&ssl=1",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Dieline (publisher source; original credit at source)",
+          "credit_url": "https://thedieline.com/a24s-popcorn-bucket-for-you-can-see-everything-is-all-about-transparency-literally/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://thedieline.com/wp-content/uploads/2026/10/a24popcorn.png",
+          "caption": "Featured image from the original publisher; see original article for context and credits.",
+          "credit": "The Dieline (publisher source; see original credit)",
+          "credit_url": "https://thedieline.com/a24s-popcorn-bucket-for-you-can-see-everything-is-all-about-transparency-literally/a24popcorn/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-da4ddf0fe0aac7b2",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Thousands missing since Nepal flood disaster declared dead",
+      "lede": "Announcement by Nepali authorities brings death toll from August catastrophe to more than 5,000 Nepal has declared dead thousands of people who went missing during the catastrophic floods in August, taking the death toll from one of the worst natural disasters to hit the Himalayan country to more than 5,000. For months officials in Nepal have worked to identify the bodies of people who were killed when a towering wave of water, ice and debris…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
+      "published_at": "03 Dec 2026 · 17:29 WIB",
+      "published_iso": "2026-12-03T10:29:57+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/b585b3b975054b5ee413c41fd9233a84f222978c/179_0_5200_4160/master/5200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=dd08a46eefc8db237fdac9010b1e20d0",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/b585b3b975054b5ee413c41fd9233a84f222978c/179_0_5200_4160/master/5200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=4fa7b96f727e26ad99327ac894a23612",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/b585b3b975054b5ee413c41fd9233a84f222978c/179_0_5200_4160/master/5200.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Relatives praying for the missing and dead in Nepal’s Rasuwa district in Wednesday. Photograph: Subaas Shrestha/NurPhoto/Shutterstock Relatives praying for the missing and dead in Nepal’s Rasuwa district in Wednesday. Photograph: Subaas Shrestha/NurPhoto/Shutterstock",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-90436ba9cae91710",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "Experiential Marketing Trend of the Week: Cash Cabs",
+      "lede": "Remember “Cash Cab”? It’s the game show where unsuspecting passengers climb into a taxi and find themselves playing for cash on the way to their destination. Brands are putting their own spin on the concept, deploying custom fleets of interactive rides that promote products while offering consumers free transportation and the opportunity to win prizes. […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-cash-cabs/",
+      "published_at": "19 Oct 2026 · 19:00 WIB",
+      "published_iso": "2026-10-19T12:00:03+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 19 Oct 2026",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-cash-cabs/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/07/candy-crush-candy-cab-fifa-world-cup-2026-eventmarketer.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-hotel-takeovers/",
+          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-cash-cabs/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/08/sega-sonic-chaos-hunt-sdcc-2026-eventmarketer-4.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-cash-cabs/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/04/pinterest-coachella-2026-eventmarketer-no-phone-sign.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-cash-cabs/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-f7b0421b0de4979b",
+      "category": "ARCHIVE FEATURE · CULTURE & DISCOVERY",
+      "story_type": "archive_feature",
+      "title": "Why It Looked Like the Apocalypse Came to Australia Last Week",
+      "lede": "The world feels like a nightmare. So, of course, Australia, a country with a nearly cartoonish association with the horrors of Mother Nature, would experience a fairly common weather phenomenon with some very uncommon, deeply disturbing side effects that made it seem like the world was coming to an end. For a brief moment this […]",
+      "source_name": "VICE",
+      "source_url": "https://www.vice.com/en/article/why-it-looked-like-the-apocalypse-came-to-australia-last-week/",
+      "published_at": "01 Apr 2026 · 04:21 WIB",
+      "published_iso": "2026-03-31T21:21:07+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 01 Apr 2026",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.vice.com/en/article/why-it-looked-like-the-apocalypse-came-to-australia-last-week/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/03/Why-It-Looked-Like-the-Apocalypse-Came-to-Australia-Last-Week.jpg?w=2000",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/why-it-looked-like-the-apocalypse-came-to-australia-last-week/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://img.youtube.com/vi/d5D_AkyEkYo/maxresdefault.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/why-it-looked-like-the-apocalypse-came-to-australia-last-week/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://img.youtube.com/vi/d5D_AkyEkYo/hqdefault.jpg",
+          "caption": "Play",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/why-it-looked-like-the-apocalypse-came-to-australia-last-week/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-a902199dc2f414a4",
+      "category": "FEATURE · CREATIVE",
+      "story_type": "feature",
+      "title": "a swimming pool of oversized pills fills Cj hendry’s pharmacy in miami design district",
+      "lede": "thousands of collectible 'pills' fill a swimming pool-sized installation that explores our appetite for consumption during miami art week. The post a swimming pool of oversized pills fills Cj hendry’s pharmacy in miami design district appeared first on designboom | architecture & design magazine .",
+      "source_name": "Designboom",
+      "source_url": "https://www.designboom.com/art/swimming-pool-oversized-pills-beads-cj-hendry-pharmacy-miami-design-district/",
+      "published_at": "02 Dec 2026 · 23:44 WIB",
+      "published_iso": "2026-12-02T16:44:09+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/cj-hendry-pastel-pharmacy-miami-art-week-designboom-700-500x400-22b08q85r488.jpg",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "Designboom",
+          "credit_url": "https://www.designboom.com/art/swimming-pool-oversized-pills-beads-cj-hendry-pharmacy-miami-design-district/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/cj-hendry-pastel-pharmacy-miami-art-week-designboom-01.jpg",
+          "caption": "Cj Hendry presents Pastel Pharmacy during Miami Art Week 2026 | image © designboom",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/swimming-pool-oversized-pills-beads-cj-hendry-pharmacy-miami-design-district/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/cj-hendry-pastel-pharmacy-miami-art-week-designboom-02.jpg",
+          "caption": "thousands of colorful pills fill a swimming pool-sized pit",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/swimming-pool-oversized-pills-beads-cj-hendry-pharmacy-miami-design-district/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-62bf03e20e06f7e8",
+      "category": "FEATURE · CREATIVE",
+      "story_type": "feature",
+      "title": "The Call Sheet ~ Tasty Pictures on robots, high-speed cameras and making food look irresistible",
+      "lede": "The Call Sheet is Campaign Brief’s new Q&A series going behind the scenes with the production companies shaping co...",
+      "source_name": "Campaign Brief Asia",
+      "source_url": "https://campaignbriefasia.com/2026/12/03/the-call-sheet-tasty-pictures-on-robots-high-speed-cameras-and-making-food-look-irresistible/",
+      "published_at": "03 Dec 2026 · 09:35 WIB",
+      "published_iso": "2026-12-03T02:35:49+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2026/12/Tasty-Pictures-The-Call-Sheet-1024x700.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Campaign Brief Asia (publisher source; original credit at source)",
+          "credit_url": "https://campaignbriefasia.com/2026/12/03/the-call-sheet-tasty-pictures-on-robots-high-speed-cameras-and-making-food-look-irresistible/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2026/12/CB-COVERS-BASELINE-FOR-BLOG-Layout-1-2-1024x258.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Campaign Brief Asia (publisher source; original credit at source)",
+          "credit_url": "https://campaignbriefasia.com/2026/12/03/the-call-sheet-tasty-pictures-on-robots-high-speed-cameras-and-making-food-look-irresistible/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-b3622c3febf39eac",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "'I'm on a low income - this economy's like a bin fire'",
+      "lede": "Scots on a range of incomes talk about their finances and how the Scottish Budget affects them.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "03 Dec 2026 · 13:39 WIB",
+      "published_iso": "2026-12-03T06:39:10+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3790/live/ac23f450-ee5e-11f1-b874-cd6f22e3a956.png",
+          "caption": "A composite image of three people, a dark haired woman in a blue sweater, a bearded man in a beanie hat and fleece and a younger red-haired woman in a black hoodie.",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3790/live/ac23f450-ee5e-11f1-b874-cd6f22e3a956.png.webp",
+          "caption": "Image caption, Clare Anne Brown, James Holloway and Kathleen MacNicol shared their hopes for the Scottish Budget",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3790/live/ac23f450-ee5e-11f1-b874-cd6f22e3a956.png",
+          "caption": "Image caption, Clare Anne Brown, James Holloway and Kathleen MacNicol shared their hopes for the Scottish Budget",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-79c93676c6a6316e",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "Experiential Marketing Month: Digital Classes Now On Demand",
+      "lede": "There’s never been a better time to be a part of an industry built on bringing people together. Which is why Event Marketer declared October to be Experiential Marketing Month. As part of this celebration, we produced four weeks of insights, ideas, conversations and connections spanning in-person seminars across the country, meetups and digital classes, […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/experiential-marketing-month-on-demand/",
+      "published_at": "31 Oct 2025 · 22:00 WIB",
+      "published_iso": "2025-10-31T15:00:19+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 31 Oct 2025",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/experiential-marketing-month-on-demand/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/10/digital-classes-copy-1.png",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-month-on-demand/",
           "kind": "feed"
         },
         {
           "url": "https://www.eventmarketer.com/wp-content/uploads/2026/11/the-brief-featured-helsinki-airport-1536x960.png",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-hotel-takeovers/",
+          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-month-on-demand/",
           "kind": "feed"
         },
         {
           "url": "https://www.eventmarketer.com/wp-content/uploads/2026/11/the-simplest-spa-2026-simply-eventmarketer-3.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-hotel-takeovers/",
+          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-month-on-demand/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-88c6905064ae4c52",
-      "category": "ARCHIVE FEATURE · ART & CULTURE",
-      "story_type": "archive_feature",
-      "title": "Minimal Blades Flutter in the Breeze in a Shoreline Installation on China’s Chaishan Island",
-      "lede": "On an abandoned pier on Chaishan Island’s shore, an elegant installation rocks in the wind.",
-      "source_name": "Colossal",
-      "source_url": "https://www.thisiscolossal.com/2025/02/gn-architects-seaside-pavillion/",
-      "published_at": "01 Mar 2025 · 03:11 WIB",
-      "published_iso": "2025-02-28T20:11:45+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 01 Mar 2025",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.thisiscolossal.com/2025/02/gn-architects-seaside-pavillion/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2025/02/gn-6.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2025/02/gn-architects-seaside-pavillion/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2025/02/gn-1-1536x2048.jpg",
-          "caption": "Photo by Liang Wenjun",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2025/02/gn-architects-seaside-pavillion/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2025/02/gn-2-1598x2048.jpg",
-          "caption": "Photo by Liang Wenjun",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2025/02/gn-architects-seaside-pavillion/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-453d522f072cc796",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "India wants a bigger parliament – but who wins, who loses?",
-      "lede": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
-      "published_at": "02 Dec 2026 · 08:15 WIB",
-      "published_iso": "2026-12-02T01:15:13+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f59b/live/7b1275d0-ed50-11f1-9331-5f10f19f68d9.jpg",
-          "caption": "Supporters of Azad Samaj Party (Kanshi Ram) and All India Majlis-e-Ittehadul Muslimeen (AIMIM) gathered during a joint rally ahead of the 2027 Uttar Pradesh Assembly elections at Ramabai Ambedkar Rally Sthal , on November 26, 2026 in Lucknow, India.",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1b45/live/a75fe070-ed49-11f1-bdf5-6941b223d538.jpg.webp",
-          "caption": "Image caption, An election rally in Uttar Pradesh, India's most populous state, which sends 80 MPs to the Lok Sabha, the largest share of any state",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1b45/live/a75fe070-ed49-11f1-bdf5-6941b223d538.jpg",
-          "caption": "Image caption, An election rally in Uttar Pradesh, India's most populous state, which sends 80 MPs to the Lok Sabha, the largest share of any state",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-b7f59a7e5420a79a",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "studio frank havermans frames 500-year-old dutch house with timber scaffolding structures",
-      "lede": "a temporary architectural installation embraces the historic structure of a 500-year-old heritage house in the netherlands is brought into focus by a temporary architectural installation that embraces the historic structure through contrast.",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/art/studio-frank-havermans-500-year-old-dutch-house-timber-scaffolding-structures-besiendershuis-nijmegen/",
-      "published_at": "31 Jul 2026 · 01:15 WIB",
-      "published_iso": "2026-07-30T18:15:28+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 31 Jul 2026",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.designboom.com/art/studio-frank-havermans-500-year-old-dutch-house-timber-scaffolding-structures-besiendershuis-nijmegen/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.designboom.com/twitterimages/uploads/2026/07/studio-frank-havermans-500-year-old-besiendershuis-nijmegen-netherlands-timber-scaffolding-installations-designboom-1200.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/studio-frank-havermans-500-year-old-dutch-house-timber-scaffolding-structures-besiendershuis-nijmegen/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/07/studio-frank-havermans-500-year-old-besiendershuis-nijmegen-netherlands-timber-scaffolding-installations-designboom-1200.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/studio-frank-havermans-500-year-old-dutch-house-timber-scaffolding-structures-besiendershuis-nijmegen/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/dbsub/338237/2026-07-29/old-building-x-young-vibe-1-6a6a76aee6c14.jpg",
-          "caption": "Besiendershuis is one of the buildings that remained standing after Second World War | image ©William Moore",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/studio-frank-havermans-500-year-old-dutch-house-timber-scaffolding-structures-besiendershuis-nijmegen/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-9186816b6e981aae",
+      "id": "source-d06b49e4633e3f8d",
       "category": "ARCHIVE FEATURE · CULTURE & DISCOVERY",
       "story_type": "archive_feature",
-      "title": "The Best Pho in Melbourne is From a Vietnamese Restaurant That ‘Opens When We Feel Like It’",
-      "lede": "On any given night, Shop Bao Ngọc could hold a fundraising event, Pho Night [payment from $15-$30 on a sliding scale] or a queer community BBQ.",
+      "title": "Melissa Auf der Maur on How Hole Influenced This Young Artist: ‘There Are Direct Correlations’",
+      "lede": "Melissa Auf der Maur is a pillar of ’90s alt-rock with the resume to prove it. Her influential music career includes five years as Hole’s bassist, an eight-year run in The Smashing Pumpkins, and, since 2004, a successful solo career. In March 2026, she released her memoir, Even the Good Girls Will Cry, which revealed […]",
       "source_name": "VICE",
-      "source_url": "https://www.vice.com/en/article/best-pho-in-melbourne/",
-      "published_at": "24 Apr 2024 · 13:16 WIB",
-      "published_iso": "2024-04-24T06:16:19+00:00",
+      "source_url": "https://www.vice.com/en/article/melissa-auf-der-maur-on-how-hole-influenced-this-young-artist-there-are-direct-correlations/",
+      "published_at": "01 Apr 2026 · 05:05 WIB",
+      "published_iso": "2026-03-31T22:05:01+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 24 Apr 2024",
+          "title": "Originally published 01 Apr 2026",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.vice.com/en/article/best-pho-in-melbourne/"
+              "url": "https://www.vice.com/en/article/melissa-auf-der-maur-on-how-hole-influenced-this-young-artist-there-are-direct-correlations/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2024/04/1713939323382-thumb1.jpeg?w=1920",
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/03/Melissa-Auf-der-Maur.jpg?w=1200",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/best-pho-in-melbourne/",
+          "credit_url": "https://www.vice.com/en/article/melissa-auf-der-maur-on-how-hole-influenced-this-young-artist-there-are-direct-correlations/",
           "kind": "feed"
         },
         {
-          "url": "https://img.youtube.com/vi/hTMqh-KdYNk/maxresdefault.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "url": "https://www.vice.com/en/article/melissa-auf-der-maur-on-how-hole-influenced-this-young-artist-there-are-direct-correlations/789",
+          "caption": "Screenshot: Larian Studios",
           "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/best-pho-in-melbourne/",
+          "credit_url": "https://www.vice.com/en/article/melissa-auf-der-maur-on-how-hole-influenced-this-young-artist-there-are-direct-correlations/",
           "kind": "feed"
         },
         {
-          "url": "https://img.youtube.com/vi/hTMqh-KdYNk/hqdefault.jpg",
-          "caption": "Play",
+          "url": "https://www.vice.com/en/article/melissa-auf-der-maur-on-how-hole-influenced-this-young-artist-there-are-direct-correlations/864",
+          "caption": "Screenshot: Xbox",
           "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/best-pho-in-melbourne/",
+          "credit_url": "https://www.vice.com/en/article/melissa-auf-der-maur-on-how-hole-influenced-this-young-artist-there-are-direct-correlations/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-2b44aec87f77333d",
-      "category": "FEATURE · ART & CULTURE",
-      "story_type": "feature",
-      "title": "Women behind the lens: ‘It shows what it means to be young in Nigeria, striving despite the odds’",
-      "lede": "Nyancho NwaNri, a Nigerian Gambian visual artist, set out to capture the joy and beauty of Africa, and found the perfect subjects at a Lagos ballet school I was born and raised in Lagos, Nigeria. One of the aims of my documentary practice has always been to challenge negative stereotypes about the African continent. So, when I got involved in a stock photography project, I was determined to share the light, joy and beauty that exist here. The…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/global-development/2026/dec/02/women-behind-the-lens-nyancho-nwanri-nigeria-ballet-dancers-grace-youth-striving",
-      "published_at": "02 Dec 2026 · 13:00 WIB",
-      "published_iso": "2026-12-02T06:00:23+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/b89ba95d3936d2f5390c747e991ec40cd3d0337d/159_0_1250_1000/master/1250.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=896dd668de8f3d17a5d6177adba741eb",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/global-development/2026/dec/02/women-behind-the-lens-nyancho-nwanri-nigeria-ballet-dancers-grace-youth-striving",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/b89ba95d3936d2f5390c747e991ec40cd3d0337d/159_0_1250_1000/master/1250.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=2422c0efe833c3d3aadb953857c4af62",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/global-development/2026/dec/02/women-behind-the-lens-nyancho-nwanri-nigeria-ballet-dancers-grace-youth-striving",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/b89ba95d3936d2f5390c747e991ec40cd3d0337d/159_0_1250_1000/master/1250.jpg?width=1300&dpr=2&s=none&crop=none",
-          "caption": "Dancers at a ballet school in Lagos, Nigeria: ‘They led me to this abandoned lot … their grace and youth contrasted with the surroundings, grass sprouting from concrete, their head wraps crowning them as they honoured the Indigenous culture they bring to a European art form.’ Pho",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/global-development/2026/dec/02/women-behind-the-lens-nyancho-nwanri-nigeria-ballet-dancers-grace-youth-striving",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-5b67d90642c23b3f",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "The Event Marketer’s Survival Guide",
-      "lede": "Your Survival Kit for Experiential Marketing Are you maximizing the impact of your branded events? This white paper delivers tactics, frameworks, and insights you need to rise above the noise and create unforgettable experiences. Discover how to stay ahead of trends, capture audience attention, and drive return on emotion with high-impact activations. Inside you’ll learn: […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/the-event-marketers-survival-guide/",
-      "published_at": "26 Nov 2025 · 21:20 WIB",
-      "published_iso": "2025-11-26T14:20:18+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 26 Nov 2025",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/the-event-marketers-survival-guide/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/11/whitepaper-whateventmarketersneedtoknow-v3.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/the-event-marketers-survival-guide/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/05/exhibitusheader.png",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/the-event-marketers-survival-guide/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2023/12/stock-green-lights-sustainability-community-team-1536x1024.jpg",
-          "caption": "stock-green-lights-sustainability-community-team.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/the-event-marketers-survival-guide/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-0faf87fbf52a09d7",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
-      "lede": "Defence lawyers for the former Philippine president question the existence of a death squad in the city where he was once mayor.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "01 Dec 2026 · 21:11 WIB",
-      "published_iso": "2026-12-01T14:11:21+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ea0a/live/8520bf40-ed92-11f1-a094-5fdc692f3e33.jpg",
-          "caption": "Rodrigo Duterte, in white shirt and black jacket, smiles in court",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ad68/live/f7e24230-ed90-11f1-ab94-57f965707d21.jpg.webp",
-          "caption": "Image caption, Llore Pasco describes Duterte as a \"very cruel president\"",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ad68/live/f7e24230-ed90-11f1-ab94-57f965707d21.jpg",
-          "caption": "Image caption, Llore Pasco describes Duterte as a \"very cruel president\"",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-360c990b603e3d59",
+      "id": "source-bab9e1d56914444e",
       "category": "FEATURE · MUSIC & POP CULTURE",
       "story_type": "feature",
-      "title": "Placebo review – indie veterans roll back the years with spine-tingling ‘30th birthday party’",
-      "lede": "Motorpoint Arena, Nottingham A set list taken from their first two albums is still by turns bracing, energetic and haunting, sharpened by a long career of magnetic showmanship Considering how youthful Brian Molko and Stefan Olsdal look on stage, it’s sometimes difficult to believe that Placebo released their self-titled debut album 30 years ago. The band perhaps want us to feel that way, too. After asking the audience to refrain from filming,…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/music/2026/nov/29/placebo-review-motorpoint-arena-nottingham",
-      "published_at": "29 Nov 2026 · 22:09 WIB",
-      "published_iso": "2026-11-29T15:09:20+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/ab648da0636a043dcec61e7dcd46eba60cbcaa53/554_280_4046_3239/master/4046.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTQucG5n&enable=upscale&s=75b8e9a9da797757716dc181c2be4a90",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/music/2026/nov/29/placebo-review-motorpoint-arena-nottingham",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/ab648da0636a043dcec61e7dcd46eba60cbcaa53/554_280_4046_3239/master/4046.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTQucG5n&s=444228ea46267cc1b66e859190ac3f44",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/music/2026/nov/29/placebo-review-motorpoint-arena-nottingham",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/ab648da0636a043dcec61e7dcd46eba60cbcaa53/554_280_4046_3239/master/4046.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Every bit the frontman … Brian Molko of Placebo at Motorpoint Arena Nottingham. Photograph: Seanen Middleton Every bit the frontman … Brian Molko of Placebo at Motorpoint Arena Nottingham. Photograph: Seanen Middleton",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/music/2026/nov/29/placebo-review-motorpoint-arena-nottingham",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-9b641cc7eaf460fc",
-      "category": "FEATURE · CULTURE & DISCOVERY",
-      "story_type": "feature",
-      "title": "Alanis Morissette Is Under Fire From Fans For Using AI to Help Parenting",
-      "lede": "In the last five years, AI has slowly become more and more unavoidable. Especially in 2026, it seems AI is everywhere and everything. From poorly generated internet videos to being used as a tool to create music, or even how we research on the internet, AI is inevitable. Many are aiming to limit their reliance […] The post Alanis Morissette Is Under Fire From Fans For Using AI to Help Parenting appeared first on VICE .",
-      "source_name": "VICE",
-      "source_url": "https://www.vice.com/en/article/alanis-morissette-is-under-fire-from-fans-for-using-ai-to-help-parenting/",
-      "published_at": "02 Dec 2026 · 02:49 WIB",
-      "published_iso": "2026-12-01T19:49:38+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Web_Photo_Editor-2026-12-01T134017.411.jpg?w=1200",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/alanis-morissette-is-under-fire-from-fans-for-using-ai-to-help-parenting/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/11/Power-Trip.jpg",
-          "caption": "Photo by Samantha Tellez",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/alanis-morissette-is-under-fire-from-fans-for-using-ai-to-help-parenting/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Kelly-Osbourne.jpg",
-          "caption": "Photo by Brook Mitchell / AFP via Getty Images",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/alanis-morissette-is-under-fire-from-fans-for-using-ai-to-help-parenting/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-3f963862cb03cb10",
-      "category": "FEATURE · MUSIC & POP CULTURE",
-      "story_type": "feature",
-      "title": "New documentary explores the link between cocaine use and male suicide",
-      "lede": "Cocaethylene, which is created in the liver through combined use of alcohol and cocaine, is thought to put users at greater risk of sudden cardiac arrest Continue reading...",
+      "title": "New documentary on Fyre Festival’s attempted return has landed",
+      "lede": "FYRE 2 follows founder Billy McFarland after his release from prison, with “unprecedented access” to his behind-the-scenes plans Continue reading...",
       "source_name": "Mixmag",
-      "source_url": "https://mixmag.net/read/new-documentary-explores-link-between-cocaine-use-and-suicides-news",
-      "published_at": "01 Dec 2026 · 22:51 WIB",
-      "published_iso": "2026-12-01T15:51:00+00:00",
+      "source_url": "https://mixmag.net/read/new-documentary-fyre-festival-2-attempted-fyre-2-return-landed-tubi-news",
+      "published_at": "02 Dec 2026 · 20:00 WIB",
+      "published_iso": "2026-12-02T13:00:00+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/cocaine_2026-12-01-151755_xtjt.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=KyEfJLENakw5maTFw3pwCCNPtyj_vW3SyzBo1WPOVvQ",
+          "url": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/mcfarland-fyre-2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=HTwnKeizowonEaowziJ4nm0kVwsxy3F2G48IAlPqi58",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Mixmag (publisher source; original credit at source)",
-          "credit_url": "https://mixmag.net/read/new-documentary-explores-link-between-cocaine-use-and-suicides-news",
+          "credit_url": "https://mixmag.net/read/new-documentary-fyre-festival-2-attempted-fyre-2-return-landed-tubi-news",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-b30cd3c414f22de5",
-      "category": "FEATURE · ART & CULTURE",
-      "story_type": "feature",
-      "title": "Jensen Huang faces congressional scrutiny as AI breakthroughs raise new concerns",
-      "lede": "AI advances in math and cryptography challenge what humans thought was possible, while a new Whitney exhibition explores the history of internet art This was originally published in TechScape, a newsletter about how technology shapes our lives. Sign up to receive it here . Hello, and welcome to TechScape. I’m your host, Blake Montgomery, US tech editor at the Guardian, writing to you while contemplating my antipathy towards menus with photos…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/global/2026/nov/30/nvidia-jensen-huang-congressional-scrutiny-ai-breakthroughs",
-      "published_at": "01 Dec 2026 · 21:52 WIB",
-      "published_iso": "2026-12-01T14:52:12+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/cef5a8a81b369bba5300d16e44b6bde6336b4772/165_0_3502_2800/master/3502.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ceff41d1047acf24db57b56e5393bb63",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/global/2026/nov/30/nvidia-jensen-huang-congressional-scrutiny-ai-breakthroughs",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/cef5a8a81b369bba5300d16e44b6bde6336b4772/165_0_3502_2800/master/3502.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=60b7d4222ab1fbab1cfc50b4e510c734",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/global/2026/nov/30/nvidia-jensen-huang-congressional-scrutiny-ai-breakthroughs",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/cef5a8a81b369bba5300d16e44b6bde6336b4772/165_0_3502_2800/master/3502.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Jensen Huang speaks during a media briefing on the announcement regarding exploring physical AI development and implementation across industries in Tokyo on 16 July. Photograph: Kim Kyung-Hoon/Reuters Jensen Huang speaks during a media briefing on the announcement regarding explo",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/global/2026/nov/30/nvidia-jensen-huang-congressional-scrutiny-ai-breakthroughs",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-554f4cdcbae82b93",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Below-inflation public sector pay would be a 'disgrace', union says",
-      "lede": "The Treasury has warned government departments against offering more than they can afford next year.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
-      "published_at": "01 Dec 2026 · 23:46 WIB",
-      "published_iso": "2026-12-01T16:46:54+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7f2f/live/b603a640-ed38-11f1-bcdc-3d2bc943d843.jpg",
-          "caption": "Protesters carry signs and march through a London street",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7f2f/live/b603a640-ed38-11f1-bcdc-3d2bc943d843.jpg.webp",
-          "caption": "Image caption, Striking members of the Unite trade union marched over pay to the Department of Health and Social Care in September.",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7f2f/live/b603a640-ed38-11f1-bcdc-3d2bc943d843.jpg",
-          "caption": "Image caption, Striking members of the Unite trade union marched over pay to the Department of Health and Social Care in September.",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-0a0202e67f381508",
-      "category": "FEATURE · CREATIVE",
-      "story_type": "feature",
-      "title": "Traditional illustrator Gaia Alari loses control of her pencils and pastels to create uniquely intimate artwork",
-      "lede": "The Milan-based illustrator channels her background in medicine and love of beauty into curious artworks adorned with signature imperfections. Much like her illustrations, Gaia Alari’s career has not...",
-      "source_name": "Creative Boom",
-      "source_url": "https://www.creativeboom.com/inspiration/traditional-illustrator-gaia-alari-loses-control-of-her-pencils-and-pastels-to-create-uniquely-intimate-artwork/",
-      "published_at": "01 Dec 2026 · 14:00 WIB",
-      "published_iso": "2026-12-01T07:00:00+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://media.creativeboom.com/3e3847f6-d30b-409a-9350-7dce7942159b/conversions/6cef633b0ed811daf1171ef05e235e3db6ebc5ef-medium.webp",
-          "caption": "A loose ink and pastel drawing of a spindly four-legged creature with a long curved neck holding a red object in its mouth, facing a white building with dark windows on grey ground",
-          "credit": "Creative Boom (publisher source; original credit at source)",
-          "credit_url": "https://www.creativeboom.com/inspiration/traditional-illustrator-gaia-alari-loses-control-of-her-pencils-and-pastels-to-create-uniquely-intimate-artwork/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://media.creativeboom.com/39020495-33ad-4732-bbdd-0c7445a87459/conversions/7dc9f3134fc0f62a152af14daa1981ce1882dcd5-medium.webp",
-          "caption": "Whimsical illustration of a contorted red fox-like creature with expressive eyes and black line work, surrounded by flowing pink and white striped forms with circular elements",
-          "credit": "Creative Boom (publisher source; original credit at source)",
-          "credit_url": "https://www.creativeboom.com/inspiration/traditional-illustrator-gaia-alari-loses-control-of-her-pencils-and-pastels-to-create-uniquely-intimate-artwork/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://media.creativeboom.com/a858ce48-6bac-4c6d-8796-21019d2a4e98/conversions/a3d453ef06bee5fbc8324814c7e8292e19286d5e-medium.webp",
-          "caption": "A red fox with black markings sniffs pink flowers whilst a figure in grey holds a staff, surrounded by sketched botanical elements in black ink and pastel",
-          "credit": "Creative Boom (publisher source; original credit at source)",
-          "credit_url": "https://www.creativeboom.com/inspiration/traditional-illustrator-gaia-alari-loses-control-of-her-pencils-and-pastels-to-create-uniquely-intimate-artwork/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-5d14a0fc13570a4d",
-      "category": "ARCHIVE FEATURE · CREATIVE",
+      "id": "source-3bd84d63820929ee",
+      "category": "ARCHIVE FEATURE · ART & CULTURE",
       "story_type": "archive_feature",
-      "title": "Pizza Shops & Mini Marts: Inside Fordham University’s Recruitment Strategy",
-      "lede": "A large swath of universities has become accustomed to partnering with companies for their campus activations. But in some instances, the schools themselves are leaning into experiential.",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/fordham-university-experiential-recruitment/",
-      "published_at": "18 Nov 2026 · 02:30 WIB",
-      "published_iso": "2026-11-17T19:30:09+00:00",
+      "title": "Nyobain Review Film: Lilo and Stitch (Live Action)",
+      "lede": "Nostalgia film keluarga ikonis dengan fresh twist Bintang: 4/5 “Sebuah reminder bahwa kadang keluarga ga mesti sedarah” Rating: G/SU (Semua Umur) Genre: Comedy/Adventure/Science fiction Sinopsis “Seorang gadis Hawaii yang kesepian bernama Lilo bertemu dengan alien buronan bernama ‘Eksperimen 626’ yang diganti jadi ‘Stitch’. Berawal dari hasil eksperimen genetik yang dirancang untuk menghancurkan, […]",
+      "source_name": "USS Feed",
+      "source_url": "https://ussfeed.com/nyobain-review-film-lilo-and-stitch-live-action/editorial/",
+      "published_at": "26 May 2025 · 18:07 WIB",
+      "published_iso": "2025-05-26T11:07:21+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 18 Nov 2026",
+          "title": "Originally published 26 May 2025",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/fordham-university-experiential-recruitment/"
+              "url": "https://ussfeed.com/nyobain-review-film-lilo-and-stitch-live-action/editorial/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/11/fordham-university-maroon-mart-2026-event-marketer-friday-line-exterior-3.jpg",
+          "url": "https://gambar.sgp1.digitaloceanspaces.com/wp-content/uploads/2025/05/26180516/Nyobain-Review-Film-Lilo-Stitch-Live-Action.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/fordham-university-experiential-recruitment/",
+          "credit": "USS Feed (publisher source; original credit at source)",
+          "credit_url": "https://ussfeed.com/nyobain-review-film-lilo-and-stitch-live-action/editorial/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/11/the-fordham-pizza-shop-2025-eventmarketer-mascot.jpg",
-          "caption": "Photo: Courtesy of Fordham University",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/fordham-university-experiential-recruitment/",
+          "url": "https://gambar.sgp1.digitaloceanspaces.com/wp-content/uploads/2026/11/12160823/Penjualan-Tiket-Regular-Phase-2-Pokemon-RUN-30-Indonesia-Masih-Dibuka-1536x1086.png",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "USS Feed (publisher source; original credit at source)",
+          "credit_url": "https://ussfeed.com/nyobain-review-film-lilo-and-stitch-live-action/editorial/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/11/the-fordham-pizza-shop-2025-eventmarketer-3.jpg",
-          "caption": "Photo: Courtesy of Fordham University",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/fordham-university-experiential-recruitment/",
+          "url": "https://gambar.sgp1.digitaloceanspaces.com/wp-content/uploads/2026/09/24161952/Pokemon-Press-Conference_Future-Plans-for-Indonesia-2026-2027_KV-1536x1055.png",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "USS Feed (publisher source; original credit at source)",
+          "credit_url": "https://ussfeed.com/nyobain-review-film-lilo-and-stitch-live-action/editorial/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-ec87820d5f83dd46",
-      "category": "FEATURE · CREATIVE",
-      "story_type": "feature",
-      "title": "Why Victorious Festival stopped selling its headliners and started selling Portsmouth",
-      "lede": "Portsmouth’s August bank holiday festival had a bit of a problem. Too many people were buying a ticket for one act on one day, then disappearing. Wildish & Co.’s solution is an identity that puts the...",
-      "source_name": "Creative Boom",
-      "source_url": "https://www.creativeboom.com/insight/why-victorious-festival-stopped-selling-its-headliners-and-started-selling-portsmouth/",
-      "published_at": "26 Nov 2026 · 15:00 WIB",
-      "published_iso": "2026-11-26T08:00:00+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://media.creativeboom.com/309118fe-e12a-43a4-9b0c-4aba0f525e44/conversions/eecff136e900cc30abf71e00f0b22c9ae59b72b9-medium.webp",
-          "caption": "Bright cyan background with large purple text reading \"FREE FOR SEAGULLS\" and an illustration of a seagull wearing a straw hat below",
-          "credit": "Creative Boom (publisher source; original credit at source)",
-          "credit_url": "https://www.creativeboom.com/insight/why-victorious-festival-stopped-selling-its-headliners-and-started-selling-portsmouth/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://media.creativeboom.com/a19bc779-ba04-40a3-bff2-5b48699f954c/conversions/f5c77bb627b2f124d267e7924fe1fff92e50676b-medium.webp",
-          "caption": "Brightly coloured fabric wristbands printed with the Victorious Festival name and a snowflake symbol, stacked together in rainbow hues including blue, orange, purple, green and yellow",
-          "credit": "Creative Boom (publisher source; original credit at source)",
-          "credit_url": "https://www.creativeboom.com/insight/why-victorious-festival-stopped-selling-its-headliners-and-started-selling-portsmouth/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://media.creativeboom.com/483bc582-cbaa-4db1-936c-91d2209f5250/conversions/0b1f878e24d955afc79901c43c59697729076923-medium.webp",
-          "caption": "A large crowd sits on grass before a yellow wall with red lettering reading \"VICTORIOUS\", with a bright yellow starburst graphic overlaid in the centre",
-          "credit": "Creative Boom (publisher source; original credit at source)",
-          "credit_url": "https://www.creativeboom.com/insight/why-victorious-festival-stopped-selling-its-headliners-and-started-selling-portsmouth/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-79a9e69930602762",
-      "category": "HOT NEWS · INDONESIA",
+      "id": "source-91139a84c69a2fa7",
+      "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Menteri Arab Saudi kunjungi Indonesia, perkuat kemitraan investasi",
-      "lede": "Menteri Investasi Arab Saudi Fahad Al-Saif tiba di Bali, Selasa, untuk memulai kunjungan resmi ke Indonesia dalam upaya ...",
-      "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5892099/menteri-arab-saudi-kunjungi-indonesia-perkuat-kemitraan-investasi",
-      "published_at": "01 Dec 2026 · 23:01 WIB",
-      "published_iso": "2026-12-01T16:01:51+00:00",
+      "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+      "lede": "The government says it supports the decision by Neso's board that fresh leadership was needed",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+      "published_at": "03 Dec 2026 · 21:53 WIB",
+      "published_iso": "2026-12-03T14:53:09+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://img.antaranews.com/cache/1200x800/2026/12/02/1000023021.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5892099/menteri-arab-saudi-kunjungi-indonesia-perkuat-kemitraan-investasi",
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7fd4/live/f96925a0-ef17-11f1-8cfa-0705f7da6c54.jpg",
+          "caption": "Fintan Slye wears a suit and red tie",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/11/24/uang-beredar-m2-meningkat-95-persen-2913459.jpg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5892099/menteri-arab-saudi-kunjungi-indonesia-perkuat-kemitraan-investasi",
+          "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7fd4/live/f96925a0-ef17-11f1-8cfa-0705f7da6c54.jpg.webp",
+          "caption": "Image caption, Fintan Slye said he believed now was the right moment to step down",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/11/24/uang-beredar-m2-meningkat-95-persen-2913459.jpg",
-          "caption": "BI: Tekanan rupiah turut dipengaruhi kekhawatiran penilaian MSCI",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5892099/menteri-arab-saudi-kunjungi-indonesia-perkuat-kemitraan-investasi",
+          "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7fd4/live/f96925a0-ef17-11f1-8cfa-0705f7da6c54.jpg",
+          "caption": "Image caption, Fintan Slye said he believed now was the right moment to step down",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-5b7478d47d13d833",
+      "category": "FEATURE · MUSIC & POP CULTURE",
+      "story_type": "feature",
+      "title": "‘You’re only allowed to play sacred music’: minimalism makes a maximal home in the Pantheon",
+      "lede": "The Vatican might have needed some persuading but Steve Reich’s Four Organs concluded the Organum Multiplum festival in these august surrounds – and made a perfect fit At 1,900 years and counting, the Pantheon temple is nonetheless one of Rome’s most intriguingly experimental pieces of architecture. The polytheist temple’s unreinforced concrete dome – the largest in the world – is built with reactive limestone and mixed with volcanic ash,…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/music/2026/dec/03/youre-only-allowed-to-play-sacred-music-minimalism-makes-a-maximal-home-in-the-pantheon",
+      "published_at": "03 Dec 2026 · 21:40 WIB",
+      "published_iso": "2026-12-03T14:40:10+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/1ed9abc724b4b4bfd00532abbda6f7d6f48680ce/171_0_1969_1575/master/1969.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1441f6ac29a046405fa93e679c607862",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/music/2026/dec/03/youre-only-allowed-to-play-sacred-music-minimalism-makes-a-maximal-home-in-the-pantheon",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/1ed9abc724b4b4bfd00532abbda6f7d6f48680ce/171_0_1969_1575/master/1969.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=0270c6e175c354888b8e63483f6e098e",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/music/2026/dec/03/youre-only-allowed-to-play-sacred-music-minimalism-makes-a-maximal-home-in-the-pantheon",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/1ed9abc724b4b4bfd00532abbda6f7d6f48680ce/171_0_1969_1575/master/1969.jpg?width=1300&dpr=2&s=none&crop=none",
+          "caption": "Stepping into the lit-up Pantheon at night will always elicit a sharp intake of breath … Organum Multiplum. Photograph: Gaia Tamburini/courtesy Villa Lontana Stepping into the lit-up Pantheon at night will always elicit a sharp intake of breath … Organum Multiplum. Photograph: Ga",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/music/2026/dec/03/youre-only-allowed-to-play-sacred-music-minimalism-makes-a-maximal-home-in-the-pantheon",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-745be687ccc619ef",
+      "category": "FEATURE · MUSIC & POP CULTURE",
+      "story_type": "feature",
+      "title": "Paul McGuinness didn’t just manage U2’s norm-defying global ascent, he invented the modern Irish music biz",
+      "lede": "The man who made U2, in Bono’s words, ‘a corporation of five’, set about bringing them to global domination at a point when Ireland’s industry barely registered Paul McGuinness, whose death was announced on Monday, not only masterminded the global career of U2, he also built the modern Irish music business from scratch. McGuinness was working in film in Dublin in the late 1970s and had recently tried his hand at music management with the…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/music/2026/dec/02/paul-mcguinness-u2-bono",
+      "published_at": "02 Dec 2026 · 20:00 WIB",
+      "published_iso": "2026-12-02T13:00:32+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/aa7617d564380f9fd35fd575cb46aa4b0505f13e/167_0_1666_1333/master/1666.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=876a831b1fb9b9cb7977b41758365fc2",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/music/2026/dec/02/paul-mcguinness-u2-bono",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/aa7617d564380f9fd35fd575cb46aa4b0505f13e/167_0_1666_1333/master/1666.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&s=3cc99cb239421214d12026fe56c46609",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/music/2026/dec/02/paul-mcguinness-u2-bono",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/aa7617d564380f9fd35fd575cb46aa4b0505f13e/167_0_1666_1333/master/1666.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Paul McGuinness inspects proceedings as the finishing touches are made to the stage ahead of U2's three-night Vertigo tour run in Dublin in 2005. Photograph: PA Images/Alamy Paul McGuinness inspects proceedings as the finishing touches are made to the stage ahead of U2's three-ni",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/music/2026/dec/02/paul-mcguinness-u2-bono",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-44a4cead9e019767",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+      "lede": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+      "published_at": "03 Dec 2026 · 17:41 WIB",
+      "published_iso": "2026-12-03T10:41:17+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9f78/live/e3bdd240-eedc-11f1-9070-231887bae8fd.jpg",
+          "caption": "Indian Prime Minister Narendra Modi wearing a light yellow scarf and reading glasses speaks in the parliament while looking away from the camera",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9f78/live/e3bdd240-eedc-11f1-9070-231887bae8fd.jpg.webp",
+          "caption": "Image caption, Prime Minister Narendra Modi spoke in favour of the bills in the upper House on Wednesday",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9f78/live/e3bdd240-eedc-11f1-9070-231887bae8fd.jpg",
+          "caption": "Image caption, Prime Minister Narendra Modi spoke in favour of the bills in the upper House on Wednesday",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         }
       ]
