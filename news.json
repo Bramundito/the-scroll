@@ -1,10 +1,32 @@
 {
-  "date": "2026-12-04",
-  "updated_at": "2026-12-04T05:07:24+07:00",
+  "date": "2026-12-05",
+  "updated_at": "2026-12-05T05:07:18+07:00",
   "demo": false,
   "feed_based": true,
   "intro": "Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.",
   "seen_urls": [
+    "https://www.designboom.com/design/big-interactive-water-installation-roca-connect-milan-design-week-04-30-2025",
+    "https://www.designboom.com/art/ai-weiwei-memory-catastrophe-resilience-maxxi-laquila-exhibition",
+    "https://www.antaranews.com/berita/5899903/vietnam-tetapkan-status-darurat-bencana-di-provinsi-quang-ngai",
+    "https://stereogum.com/2520237/maximum-sound-a-new-immersive-music-festival-has-godspeed-you-black-emperor-merzbows-us-return-sunn-os-stephen-omalley-more/news",
+    "https://www.vice.com/en/article/what-spotify-wrapped-2026-reveals-about-the-state-of-modern-music-and-why-we-keep-going-back-to-the-past",
+    "https://www.designboom.com/art/morocco-national-pavilion-venice-biennale-monumental-ase%e1%b9%ad%e1%b9%ada-installation-interview",
+    "https://www.thisiscolossal.com/2024/11/hou-de-sousa-pavilions",
+    "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
+    "https://www.eventmarketer.com/article/10-minutes-with-shawn-silverman-global-head-of-marketing-at-pluto-tv",
+    "https://www.vice.com/en/article/former-megadeth-guitarist-reveals-how-being-fired-by-alice-cooper-changed-his-life",
+    "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-concert-tie-ins",
+    "https://www.eventmarketer.com/article/case-study-tips-for-leveraging-emotion-analytics-at-live-events",
+    "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
+    "https://thedieline.com/wonder-aroma-odyssey-is-a-scent-from-the-stars",
+    "https://www.vice.com/en/article/teyana-taylor-reveals-the-crucial-advice-beyonce-gave-her-about-dealing-with-the-music-industry",
+    "https://thedieline.com/coffee-meets-lemonade-with-daydrink",
+    "https://thedieline.com/tome-writes-a-new-chapter-in-skincare",
+    "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_campaign=rss&at_medium=RSS",
+    "https://www.gamesindustry.biz/jobs-roundup-december-2026-twin-harbour-interactive-appoints-philip-brook-as-ceo",
+    "https://www.theguardian.com/artanddesign/gallery/2026/dec/04/animal-model-200-years-of-photography-exhibition-in-pictures",
+    "https://pitchfork.com/story/kruder-and-dorfmeister-return-with-first-ever-album-of-new-music",
+    "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_campaign=rss&at_medium=RSS",
     "https://www.eventmarketer.com/article/experiential-trend-of-the-week-ai-agents-in-events",
     "https://www.designboom.com/art/soft-frequencies-sonic-signals-plants-fungi-other-beings",
     "https://www.antaranews.com/berita/5896183/mrt-jakarta-targetkan-bundaran-hi-monas-beroperasi-pada-akhir-2027",
@@ -291,505 +313,973 @@
   ],
   "stories": [
     {
-      "id": "source-6c193aaf4e51354d",
+      "id": "source-29bbbb545ed98e6e",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "Experiential Trend of the Week: AI Agents in Events",
-      "lede": "Experiential marketers have wasted no time experimenting with AI-fueled activations and applications to drive personalization and streamline the work behind the scenes. But this year, marketers are ready to accept AI as a member of the team. Enter: AI agents, which are shifting from “curiosities” to game-changing assistants for marketers and attendees. Demonstrating both its […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/experiential-trend-of-the-week-ai-agents-in-events/",
-      "published_at": "29 Sep 2025 · 19:00 WIB",
-      "published_iso": "2025-09-29T12:00:48+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 29 Sep 2025",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/experiential-trend-of-the-week-ai-agents-in-events/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/09/trend-of-the-week-ai-agents.png",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/experiential-trend-of-the-week-ai-agents-in-events/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/11/iaapa-expo-2026-zamperla-wingz-eventmarketer-creditjca.jpg",
-          "caption": "Zamperla's WingZ at IAAPA Expo",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/experiential-trend-of-the-week-ai-agents-in-events/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/11/meter-circuit-nyc-2026-eventmarketer.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/experiential-trend-of-the-week-ai-agents-in-events/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-d9037dc633c07117",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "soft frequencies: amplifying sonic signals from plants, fungi and other beings",
-      "lede": "artists and technologists are transforming plants, fungi, atmospheric data, and environmental systems into immersive sound environments that explore ecological intimacy.",
+      "title": "BIG’s interactive water installation reveals power of roca connect at milan design week 2025",
+      "lede": "roca showcases its smart water system, roca connect, through an interactive installation by BIG at fuorisalone 2025, promoting conscious water use.",
       "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/art/soft-frequencies-sonic-signals-plants-fungi-other-beings/",
-      "published_at": "30 May 2026 · 04:10 WIB",
-      "published_iso": "2026-05-29T21:10:50+00:00",
+      "source_url": "https://www.designboom.com/design/big-interactive-water-installation-roca-connect-milan-design-week-04-30-2025/",
+      "published_at": "30 Apr 2025 · 16:00 WIB",
+      "published_iso": "2025-04-30T09:00:54+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 30 May 2026",
+          "title": "Originally published 30 Apr 2025",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.designboom.com/art/soft-frequencies-sonic-signals-plants-fungi-other-beings/"
+              "url": "https://www.designboom.com/design/big-interactive-water-installation-roca-connect-milan-design-week-04-30-2025/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.designboom.com/twitterimages/uploads/2026/05/sonic-ecologies-nonhuman-systems-immersive-sound-environments-designboom-1800.jpg",
+          "url": "https://www.designboom.com/twitterimages/uploads/2025/04/roca-connect-designboom-facebook.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/soft-frequencies-sonic-signals-plants-fungi-other-beings/",
+          "credit_url": "https://www.designboom.com/design/big-interactive-water-installation-roca-connect-milan-design-week-04-30-2025/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/05/sonic-ecologies-nonhuman-systems-immersive-sound-environments-designboom-1800.jpg",
+          "url": "https://www.designboom.com/wp-content/uploads/2025/04/roca-connect-designboom-facebook.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/soft-frequencies-sonic-signals-plants-fungi-other-beings/",
+          "credit_url": "https://www.designboom.com/design/big-interactive-water-installation-roca-connect-milan-design-week-04-30-2025/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/05/sonic-ecologies-nonhuman-systems-immersive-sound-environments-designboom-03.jpg",
-          "caption": "Tom Zahuranec routes amplified plant energy into handmade Tcherepnin synthesizers | image via Data Garden",
+          "url": "https://www.designboom.com/wp-content/uploads/2025/04/roca-connect-designboom-01.jpg",
+          "caption": "‘A Beat of Water’ by Bjarke Ingels Group for Roca at Fuorisalone 2025 | all images ©Paolo Riolzi, courtesy of Roca",
           "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/soft-frequencies-sonic-signals-plants-fungi-other-beings/",
+          "credit_url": "https://www.designboom.com/design/big-interactive-water-installation-roca-connect-milan-design-week-04-30-2025/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-5de8143ca6c6d1c5",
+      "id": "source-883cb38598a858d5",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "ai weiwei confronts memory, catastrophe, and resilience at MAXXI l’aquila exhibition",
+      "lede": "spanning five decades of work, the exhibition anchors itself in ‘straight’, the artist’s reassembled steel rebar installation from the 2008 sichuan earthquake.",
+      "source_name": "Designboom",
+      "source_url": "https://www.designboom.com/art/ai-weiwei-memory-catastrophe-resilience-maxxi-laquila-exhibition/",
+      "published_at": "29 Apr 2026 · 21:00 WIB",
+      "published_iso": "2026-04-29T14:00:24+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 29 Apr 2026",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.designboom.com/art/ai-weiwei-memory-catastrophe-resilience-maxxi-laquila-exhibition/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.designboom.com/twitterimages/uploads/2026/04/ai-weiwei-memory-catastrophe-resilience-maxxi-laquila-exhibition-designboom-1200.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/ai-weiwei-memory-catastrophe-resilience-maxxi-laquila-exhibition/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/04/ai-weiwei-memory-catastrophe-resilience-maxxi-laquila-exhibition-designboom-1200.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/ai-weiwei-memory-catastrophe-resilience-maxxi-laquila-exhibition/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/04/ai-weiwei-memory-catastrophe-resilience-maxxi-laquila-exhibition-designboom-08.jpg",
+          "caption": "Ai Weiwei: Aftershock, exhibition view | image © Giorgio Benni",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/ai-weiwei-memory-catastrophe-resilience-maxxi-laquila-exhibition/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-0cf03b9de198dd2a",
       "category": "HOT NEWS · INDONESIA",
       "story_type": "hot_news",
-      "title": "MRT Jakarta targetkan Bundaran HI-Monas beroperasi pada akhir 2027",
-      "lede": "PT MRT Jakarta (Perseroda) menargetkan perpanjangan jalur MRT Fase 2A dari Stasiun Bundaran Hotel Indonesia (HI) hingga ...",
+      "title": "Vietnam tetapkan status darurat bencana di Provinsi Quang Ngai",
+      "lede": "Pemerintah Provinsi Quang Ngai di Vietnam tengah, Jumat, menetapkan status darurat menyusul banjir dan tanah longsor ...",
       "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5896183/mrt-jakarta-targetkan-bundaran-hi-monas-beroperasi-pada-akhir-2027",
-      "published_at": "03 Dec 2026 · 15:25 WIB",
-      "published_iso": "2026-12-03T08:25:42+00:00",
+      "source_url": "https://www.antaranews.com/berita/5899903/vietnam-tetapkan-status-darurat-bencana-di-provinsi-quang-ngai",
+      "published_at": "04 Dec 2026 · 22:26 WIB",
+      "published_iso": "2026-12-04T15:26:01+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://img.antaranews.com/cache/1200x800/2026/12/03/1001191080.jpg",
+          "url": "https://cdn.antaranews.com/cache/1200x800/2025/11/07/vietnam-1.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5896183/mrt-jakarta-targetkan-bundaran-hi-monas-beroperasi-pada-akhir-2027",
+          "credit_url": "https://www.antaranews.com/berita/5899903/vietnam-tetapkan-status-darurat-bencana-di-provinsi-quang-ngai",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/12/03/IMG_3187.jpeg.webp",
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/12/04/SWANSON-ACOM.jpg.webp",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5896183/mrt-jakarta-targetkan-bundaran-hi-monas-beroperasi-pada-akhir-2027",
+          "credit_url": "https://www.antaranews.com/berita/5899903/vietnam-tetapkan-status-darurat-bencana-di-provinsi-quang-ngai",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/12/03/IMG_3187.jpeg",
-          "caption": "Terowongan penghubung hotel dan MRT Bundaran HI jadi yang pertama di RI",
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/12/04/SWANSON-ACOM.jpg",
+          "caption": "Swanson Plastics Gandeng ACOM untuk Memperluas Solusi Kemasan Kopi Kedap Udara di Vietnam",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5896183/mrt-jakarta-targetkan-bundaran-hi-monas-beroperasi-pada-akhir-2027",
+          "credit_url": "https://www.antaranews.com/berita/5899903/vietnam-tetapkan-status-darurat-bencana-di-provinsi-quang-ngai",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-b9b8645d3b8c5b6d",
-      "category": "FEATURE · CREATIVE",
+      "id": "source-ca6e7554035d5c3f",
+      "category": "FEATURE · MUSIC & POP CULTURE",
       "story_type": "feature",
-      "title": "this typeface lets humans read your words but turns them into gibberish for AI",
-      "lede": "developed at RMIT University, the typeface-based tool explores how typography can become a form of digital protection, allowing writers to share their work without making its underlying text easily accessible to automated crawlers. The post this typeface lets humans read your words but turns them into gibberish for AI appeared first on designboom | architecture & design magazine .",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/design/typeface-humans-words-gibberish-sans-ai-artificial-intelligence-rmit-university-eino-korkala-daniel-coull/",
-      "published_at": "03 Dec 2026 · 16:55 WIB",
-      "published_iso": "2026-12-03T09:55:32+00:00",
+      "title": "Maximum Sound, A New “Immersive” Music Festival, Has Godspeed You! Black Emperor, Merzbow’s US Return, Sunn O)))’s Stephen O’Malley, & More",
+      "lede": "The post Maximum Sound, A New “Immersive” Music Festival, Has Godspeed You! Black Emperor, Merzbow’s US Return, Sunn O)))’s Stephen O’Malley, & More appeared first on Stereogum .",
+      "source_name": "Stereogum",
+      "source_url": "https://stereogum.com/2520237/maximum-sound-a-new-immersive-music-festival-has-godspeed-you-black-emperor-merzbows-us-return-sunn-os-stephen-omalley-more/news/",
+      "published_at": "04 Dec 2026 · 22:22 WIB",
+      "published_iso": "2026-12-04T15:22:42+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/12/typeface-humans-words-gibberish-sans-ai-artificial-intelligence-rmit-university-eino-korkala-daniel-coull-designboom-700-500x400-22b08q85r700.jpg",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "Designboom",
-          "credit_url": "https://www.designboom.com/design/typeface-humans-words-gibberish-sans-ai-artificial-intelligence-rmit-university-eino-korkala-daniel-coull/",
+          "url": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/maximum.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Stereogum (publisher source; original credit at source)",
+          "credit_url": "https://stereogum.com/2520237/maximum-sound-a-new-immersive-music-festival-has-godspeed-you-black-emperor-merzbows-us-return-sunn-os-stephen-omalley-more/news",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/12/typeface-humans-words-gibberish-sans-ai-artificial-intelligence-rmit-university-eino-korkala-daniel-coull-designboom-01.jpg",
-          "caption": "all images courtesy of RMIT University’s School of Media and Communication",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/design/typeface-humans-words-gibberish-sans-ai-artificial-intelligence-rmit-university-eino-korkala-daniel-coull/",
+          "url": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/Shatner.jpeg?resize=1536%2C1536",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Stereogum (publisher source; original credit at source)",
+          "credit_url": "https://stereogum.com/2520237/maximum-sound-a-new-immersive-music-festival-has-godspeed-you-black-emperor-merzbows-us-return-sunn-os-stephen-omalley-more/news",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/12/typeface-humans-words-gibberish-sans-ai-artificial-intelligence-rmit-university-eino-korkala-daniel-coull-designboom-02.jpg",
-          "caption": "Sans AI transforms letters into distorted characters when the underlying text is extracted",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/design/typeface-humans-words-gibberish-sans-ai-artificial-intelligence-rmit-university-eino-korkala-daniel-coull/",
+          "url": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/Charli-XCX.jpg?resize=1536%2C1536",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Stereogum (publisher source; original credit at source)",
+          "credit_url": "https://stereogum.com/2520237/maximum-sound-a-new-immersive-music-festival-has-godspeed-you-black-emperor-merzbows-us-return-sunn-os-stephen-omalley-more/news",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-5a14fca49803a540",
-      "category": "FEATURE · CREATIVE",
+      "id": "source-5519643b25c77cb5",
+      "category": "FEATURE · CULTURE & DISCOVERY",
       "story_type": "feature",
-      "title": "salvaged ethiopian taxi becomes a double-sided cinema at art basel miami beach",
-      "lede": "with a pair of digital screens, yatreda transports visitors through the streets of ethiopia inside a salvaged 1970s-era automobile. The post salvaged ethiopian taxi becomes a double-sided cinema at art basel miami beach appeared first on designboom | architecture & design magazine .",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/art/salvaged-ethiopian-taxi-becomes-a-double-sided-cinema-at-art-basel-miami-beach/",
-      "published_at": "03 Dec 2026 · 21:51 WIB",
-      "published_iso": "2026-12-03T14:51:00+00:00",
+      "title": "What Spotify Wrapped 2026 Reveals About the State of Modern Music (and Why We Keep Going Back to the Past)",
+      "lede": "Spotify Wrapped global data indicates a rise in nostalgia listening, social media music discovery, and the same mega popstars as always. The post What Spotify Wrapped 2026 Reveals About the State of Modern Music (and Why We Keep Going Back to the Past) appeared first on VICE .",
+      "source_name": "VICE",
+      "source_url": "https://www.vice.com/en/article/what-spotify-wrapped-2026-reveals-about-the-state-of-modern-music-and-why-we-keep-going-back-to-the-past/",
+      "published_at": "05 Dec 2026 · 02:44 WIB",
+      "published_iso": "2026-12-04T19:44:44+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/12/sunday-morning-load-art-basel-miami-beach-2026-designboom-700-500x400-22b08q85r802.jpg",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "Designboom",
-          "credit_url": "https://www.designboom.com/art/salvaged-ethiopian-taxi-becomes-a-double-sided-cinema-at-art-basel-miami-beach/",
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Spotify-Wrapped.jpg?w=1200",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/what-spotify-wrapped-2026-reveals-about-the-state-of-modern-music-and-why-we-keep-going-back-to-the-past/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/12/sunday-morning-load-art-basel-miami-beach-2026-designboom-01.jpg",
-          "caption": "Yatreda presents Sunday Morning at Art Basel Miami Beach 2026 | image © designboom",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/salvaged-ethiopian-taxi-becomes-a-double-sided-cinema-at-art-basel-miami-beach/",
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Web_Photo_Editor-2026-12-04T124742.488.jpg",
+          "caption": "Photo by Joseph Okpako/WireImage for ABA",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/what-spotify-wrapped-2026-reveals-about-the-state-of-modern-music-and-why-we-keep-going-back-to-the-past/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/12/sunday-morning-load-art-basel-miami-beach-2026-designboom-02.jpg",
-          "caption": "the collective cuts the salvaged 1970s Lada taxi in half to expose its interior | image © designboom",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/salvaged-ethiopian-taxi-becomes-a-double-sided-cinema-at-art-basel-miami-beach/",
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/09/GettyImages-2091236217.jpg",
+          "caption": "Photo courtesy of Getty Images",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/what-spotify-wrapped-2026-reveals-about-the-state-of-modern-music-and-why-we-keep-going-back-to-the-past/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-88b817abe36da31c",
+      "id": "source-7ef5e2057056cff3",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "The Brief: Airport Narrators and Community Baby Showers",
-      "lede": "This week’s hot takes on hot topics in experiential marketing cover community baby showers, UV laundry and the Voice of Logan.",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/brief-voice-of-logan-pampered-with-love/",
-      "published_at": "29 Sep 2026 · 06:26 WIB",
-      "published_iso": "2026-09-28T23:26:00+00:00",
+      "title": "morocco debuts national pavilion at the venice biennale with monumental asǝṭṭa installation",
+      "lede": "speaking with designboom, amina agueznay and meriem berrada unpack a process rooted in transmission.",
+      "source_name": "Designboom",
+      "source_url": "https://www.designboom.com/art/morocco-national-pavilion-venice-biennale-monumental-ase%e1%b9%ad%e1%b9%ada-installation-interview/",
+      "published_at": "30 Apr 2026 · 14:30 WIB",
+      "published_iso": "2026-04-30T07:30:20+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 29 Sep 2026",
+          "title": "Originally published 30 Apr 2026",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/brief-voice-of-logan-pampered-with-love/"
+              "url": "https://www.designboom.com/art/morocco-national-pavilion-venice-biennale-monumental-ase%e1%b9%ad%e1%b9%ada-installation-interview/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/09/the-brief-featured-image-928.png",
+          "url": "https://www.designboom.com/twitterimages/uploads/2026/04/morocco-arsenale-aseṭṭa-woven-landscape-thresholds-craft-venice-art-biennale-2026-designboom-1200.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/brief-voice-of-logan-pampered-with-love/",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/morocco-national-pavilion-venice-biennale-monumental-ase%e1%b9%ad%e1%b9%ada-installation-interview/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/09/massport-voice-of-boston-logan-2026-eventmarketer-accenttranslation.jpg",
-          "caption": "Photo: Courtesy of Massport",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/brief-voice-of-logan-pampered-with-love/",
+          "url": "https://www.designboom.com/wp-content/uploads/2026/04/morocco-arsenale-aseṭṭa-woven-landscape-thresholds-craft-venice-art-biennale-2026-designboom-1200.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/morocco-national-pavilion-venice-biennale-monumental-ase%e1%b9%ad%e1%b9%ada-installation-interview/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/09/massport-voice-of-boston-logan-2026-eventmarketer-recording-booth.jpg",
-          "caption": "Photo: Courtesy of Massport",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/brief-voice-of-logan-pampered-with-love/",
+          "url": "https://www.designboom.com/wp-content/uploads/2026/04/morocco-arsenale-aseṭṭa-woven-landscape-thresholds-craft-venice-art-biennale-2026-designboom-01.jpg",
+          "caption": "Asǝṭṭa, 2026. Detail. Created by artist Amina Agueznay | image courtesy Moroccan Ministry of Youth, Culture and Communication ©️ Ayoub El Bardii",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/morocco-national-pavilion-venice-biennale-monumental-ase%e1%b9%ad%e1%b9%ada-installation-interview/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-e7ee780927685c5b",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Lebanon’s government faces test of will in clashes with Hezbollah over arms shipment",
-      "lede": "Seizure of explosives destined for militants has sparked country’s sharpest civil confrontation in almost 20 years In early October, a grey Dodge Caravan approached a Lebanese army checkpoint at the crossroads of the Bekaa valley and Mount Lebanon. The soldiers at the checkpoint, noticing that the minivan was overloaded, waved it to the side for a routine inspection. What they found inside was anything but ordinary: the vehicle was packed full…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel",
-      "published_at": "04 Dec 2026 · 02:22 WIB",
-      "published_iso": "2026-12-03T19:22:03+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/fa8464b009f731f006989e44184dd3147a8235f1/354_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ca65772c8b69048c1d6f6ebc84fab585",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/fa8464b009f731f006989e44184dd3147a8235f1/354_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=c82c3b5167c87ba561f9ed2d34cb9ac7",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/fa8464b009f731f006989e44184dd3147a8235f1/354_0_5000_4000/master/5000.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Lebanese security forces take cover as Hezbollah supporters launch fireworks during clashes in Beirut. Photograph: AFP/Getty Images Lebanese security forces take cover as Hezbollah supporters launch fireworks during clashes in Beirut. Photograph: AFP/Getty Images",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-5fba4a3f62d7e6d9",
-      "category": "FEATURE · CREATIVE",
-      "story_type": "feature",
-      "title": "Life is reborn: inside the iconic magazine’s relaunch",
-      "lede": "We speak to director of photography Eve Lyons about that Frank Lebon x John Malkovich shoot, working with everyone from Spike Jonze to Aidan Zamiri to Stacy Kranitz, and bringing a 90-year legacy into the present.",
-      "source_name": "It's Nice That",
-      "source_url": "https://www.itsnicethat.com/features/life-magazine-relaunch-eve-lyons-photography-publication-spotlight-021226",
-      "published_at": "02 Dec 2026 · 16:00 WIB",
-      "published_iso": "2026-12-02T09:00:00+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://m.itsnicethat.com/original_images/LIFE_Magazine_ISSUE-01_Mockup_Spread_9.jpg?class=w1440",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "It's Nice That (publisher source; original credit at source)",
-          "credit_url": "https://www.itsnicethat.com/features/life-magazine-relaunch-eve-lyons-photography-publication-spotlight-021226",
-          "kind": "feed"
-        },
-        {
-          "url": "https://m.itsnicethat.com/original_images/LIFE_Magazine_ISSUE-01_Mockup_Spread_1.jpeg?class=w1440",
-          "caption": "Above Copyright © Life, 2026",
-          "credit": "It's Nice That (publisher source; original credit at source)",
-          "credit_url": "https://www.itsnicethat.com/features/life-magazine-relaunch-eve-lyons-photography-publication-spotlight-021226",
-          "kind": "feed"
-        },
-        {
-          "url": "https://m.itsnicethat.com/original_images/LIFE_Magazine_ISSUE-01_Mockup_Spread_7.jpg?class=w1440",
-          "caption": "Above Copyright © Life, 2026",
-          "credit": "It's Nice That (publisher source; original credit at source)",
-          "credit_url": "https://www.itsnicethat.com/features/life-magazine-relaunch-eve-lyons-photography-publication-spotlight-021226",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-8c8c496d1dc089de",
-      "category": "ARCHIVE FEATURE · CREATIVE",
+      "id": "source-c3ca78b385558fa1",
+      "category": "ARCHIVE FEATURE · ART & CULTURE",
       "story_type": "archive_feature",
-      "title": "Meet ABBigail: How an AI Metahuman Helped Drive Storytelling in an Exhibit",
-      "lede": "How do you explain hundreds of robotics products to thousands of global attendees with fluency, clarity and a human touch? At Automatica 2025, ABB and experiential marketing agency 2Heads answered that question with ABBigail, an AI-powered metahuman who served as the company’s technical expert, digital host and brand storyteller. ABB, a global leader in robotics […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/meet-abbigail-an-ai-metahuman-helps-drive-storytelling-in-a-trade-show-exhibit/",
-      "published_at": "22 Sep 2025 · 20:41 WIB",
-      "published_iso": "2025-09-22T13:41:41+00:00",
+      "title": "Participatory Pavilions by Hou de Sousa Emerge from Colorful Lights and Facets",
+      "lede": "Immersive installations invite passersby to wander through undulating and glowing surfaces.",
+      "source_name": "Colossal",
+      "source_url": "https://www.thisiscolossal.com/2024/11/hou-de-sousa-pavilions/",
+      "published_at": "29 Nov 2024 · 22:08 WIB",
+      "published_iso": "2024-11-29T15:08:41+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 22 Sep 2025",
+          "title": "Originally published 29 Nov 2024",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/meet-abbigail-an-ai-metahuman-helps-drive-storytelling-in-a-trade-show-exhibit/"
+              "url": "https://www.thisiscolossal.com/2024/11/hou-de-sousa-pavilions/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/09/abb.jpeg",
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/11/hou-de-sousa-3.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/meet-abbigail-an-ai-metahuman-helps-drive-storytelling-in-a-trade-show-exhibit/",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2024/11/hou-de-sousa-pavilions/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/11/iaapa-expo-2026-zamperla-wingz-eventmarketer-creditjca.jpg",
-          "caption": "Zamperla's WingZ at IAAPA Expo",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/meet-abbigail-an-ai-metahuman-helps-drive-storytelling-in-a-trade-show-exhibit/",
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/11/hou-de-sousa-4-1536x1536.jpg",
+          "caption": "“Bubble”",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2024/11/hou-de-sousa-pavilions/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/11/seagate-content-studio-eventmarketer-copy.jpg",
-          "caption": "Seagate content studio_eventmarketer copy",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/meet-abbigail-an-ai-metahuman-helps-drive-storytelling-in-a-trade-show-exhibit/",
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/11/hou-de-sousa-9-1481x1536.jpg",
+          "caption": "“Star Light Star Bright”",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2024/11/hou-de-sousa-pavilions/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-15dfde2dc9ac7f70",
+      "id": "source-7899b99b9d383e21",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
-      "lede": "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year The days of “domineering CEOs”, “underdog comebacks”, time travellers and reincarnated heroes may be numbered on China’s microdrama platforms after the state broadcasting regulator issued measures intended to reduce “vulgar” and “homogeneous” content. Microdramas – soap opera-like series with episodes…",
+      "title": "Israel’s Eisenkot races to form government before Sunday deadline",
+      "lede": "Yashar leader has made deals with Arab and ultra-Orthodox parties for unlikely coalition needed to unseat Netanyahu The Israeli prime ministerial hopeful Gadi Eisenkot has met the president as he races to shore up political alliances before a Sunday deadline to form a coalition government. Eisenkot, whose party Yashar was endorsed by a majority of 67 lawmakers, was tasked by the president , Isaac Herzog, with forming a governing coalition. To…",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
-      "published_at": "03 Dec 2026 · 10:00 WIB",
-      "published_iso": "2026-12-03T03:00:38+00:00",
+      "source_url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
+      "published_at": "04 Dec 2026 · 22:04 WIB",
+      "published_iso": "2026-12-04T15:04:53+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/181b937139ed74703f507acdab1e3177daeb9731/307_0_4341_3472/master/4341.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b685e9f756592b3e8d1c47752dc08668",
+          "url": "https://i.guim.co.uk/img/media/b410a15cb09f873253035017f6dce9efa7ba9dec/0_1079_2490_1992/master/2490.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8de0977aac33e171497686fa72af6244",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/181b937139ed74703f507acdab1e3177daeb9731/307_0_4341_3472/master/4341.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=84501ff37a9f878792488e0485efaed2",
+          "url": "https://i.guim.co.uk/img/media/b410a15cb09f873253035017f6dce9efa7ba9dec/0_1079_2490_1992/master/2490.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=30a33087987b4c188967d0567a03d2ca",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/181b937139ed74703f507acdab1e3177daeb9731/307_0_4341_3472/master/4341.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "About 430,000 microdramas – more than 90% of them AI-produced – were released in the first eight months of 2026, 13 times the number last year. Photograph: Liu Junfeng/Feature China/Future Publishing/Getty Images About 430,000 microdramas – more than 90% of them AI-produced – wer",
+          "url": "https://i.guim.co.uk/img/media/b410a15cb09f873253035017f6dce9efa7ba9dec/0_1079_2490_1992/master/2490.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Gadi Eisenkot’s party won 21 seats in the Knesset after October’s national election. Photograph: Ronen Zvulun/Reuters Gadi Eisenkot’s party won 21 seats in the Knesset after October’s national election. Photograph: Ronen Zvulun/Reuters",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-3686c9ae1ffb9ce1",
+      "id": "source-601032dba68b2617",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "10 Minutes With… Shawn Silverman, Global Head of Marketing at Pluto TV",
+      "lede": "Our monthly interview series continues as we sit down virtually with Shawn Silverman, global head of marketing at Pluto TV. The free streaming television brand brought to life its integrated “Summer of Cinema” campaign with a giant popcorn bucket-inspired activation, which was also housed in Paramount+’s The Lodge experience on-site at San Diego Comic-Con. In this […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/10-minutes-with-shawn-silverman-global-head-of-marketing-at-pluto-tv/",
+      "published_at": "21 Aug 2025 · 21:46 WIB",
+      "published_iso": "2025-08-21T14:46:45+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 21 Aug 2025",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/10-minutes-with-shawn-silverman-global-head-of-marketing-at-pluto-tv/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/08/10-minutes-with-shawn-silverman-pluto-tv-2.png",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/10-minutes-with-shawn-silverman-global-head-of-marketing-at-pluto-tv/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/12/f1-vegas-2026-sipmargs-eventmarketer-5-copy.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/10-minutes-with-shawn-silverman-global-head-of-marketing-at-pluto-tv/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/11/the-brief-featured-helsinki-airport-1536x960.png",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/10-minutes-with-shawn-silverman-global-head-of-marketing-at-pluto-tv/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-5891e0d74646fed0",
+      "category": "FEATURE · CULTURE & DISCOVERY",
+      "story_type": "feature",
+      "title": "Former Megadeth Guitarist Reveals How Being Fired by Alice Cooper Changed His Life",
+      "lede": "Why Al Pitrelli of the Trans-Siberian Orchestra found that being fired by Alice Cooper early in his career worked out in the end. The post Former Megadeth Guitarist Reveals How Being Fired by Alice Cooper Changed His Life appeared first on VICE .",
+      "source_name": "VICE",
+      "source_url": "https://www.vice.com/en/article/former-megadeth-guitarist-reveals-how-being-fired-by-alice-cooper-changed-his-life/",
+      "published_at": "05 Dec 2026 · 01:57 WIB",
+      "published_iso": "2026-12-04T18:57:05+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Former-Megadeth-Guitarist-Reveals-How-Being-Fired-by-Alice-Cooper-Changed-His-Life.jpg?w=1200",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/former-megadeth-guitarist-reveals-how-being-fired-by-alice-cooper-changed-his-life/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Web_Photo_Editor-2026-12-04T124742.488.jpg",
+          "caption": "Photo by Joseph Okpako/WireImage for ABA",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/former-megadeth-guitarist-reveals-how-being-fired-by-alice-cooper-changed-his-life/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/09/GettyImages-2091236217.jpg",
+          "caption": "Photo courtesy of Getty Images",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/former-megadeth-guitarist-reveals-how-being-fired-by-alice-cooper-changed-his-life/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-c8d628ca94604084",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "Experiential Marketing Trend of the Week: Concert Tie-ins",
+      "lede": "Stan culture in music is thriving, with social media continuing to boost superfans’ ability to connect and create content, while rallying behind and defending their favorite artists. Most recently, online fandoms have transformed concert experiences into highly coordinated events, from matching apparel to handcrafted accessories to fan chants. To amp up the collective effervescence, brands […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-concert-tie-ins/",
+      "published_at": "31 Aug 2026 · 20:35 WIB",
+      "published_iso": "2026-08-31T13:35:13+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 31 Aug 2026",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-concert-tie-ins/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/08/olivia-rodrigo-taco-bell-collab-eventmarketer-editorial-copy.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-concert-tie-ins/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/08/aperol-x-hilary-duff-tour-eventmarketer-editorial-copy.png",
+          "caption": "Photo: Courtesy of Aperol",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-concert-tie-ins/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/08/sega-sonic-chaos-hunt-sdcc-2026-eventmarketer-4.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-concert-tie-ins/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-33c4e834a112424d",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "Case Study: Tips for Leveraging Emotion Analytics at Live Events",
+      "lede": "When experiential agency TRO activated BMW’s new M series launch at the Goodwood Festival of Speed, the team needed to work within a key insight: That the people showing up to the event are already enthusiasts, and that proving the booth’s impact would require an “honest” approach. The result: Measuring granular, moment-by-moment responses to specific […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/case-study-tips-for-leveraging-emotion-analytics-at-live-events/",
+      "published_at": "19 Aug 2026 · 23:45 WIB",
+      "published_iso": "2026-08-19T16:45:49+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 19 Aug 2026",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/case-study-tips-for-leveraging-emotion-analytics-at-live-events/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/08/istock-2188669892.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/case-study-tips-for-leveraging-emotion-analytics-at-live-events/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/08/bmw-goodwood-festival-of-speed-2026-eventmarketer.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/case-study-tips-for-leveraging-emotion-analytics-at-live-events/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/11/stock-ai-agent-event-marketer-editorial.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/case-study-tips-for-leveraging-emotion-analytics-at-live-events/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-5519b25f94c18aed",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Rubio warns Ukraine war risks spreading into other countries",
-      "lede": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "title": "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan",
+      "lede": "Issue rises to top of government agenda as King Charles calls for ‘real urgency’ at palace event with tech leaders Government officials are scrambling to update Andy Burnham’s 10-year plan to include more policy on artificial intelligence after a week in which the prime minister warned the world was at a “tipping point” on AI safety and King Charles said we had “little time to lose”. Sources have told the Guardian that those close to the…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
+      "published_at": "05 Dec 2026 · 00:12 WIB",
+      "published_iso": "2026-12-04T17:12:59+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/0479c38bf4febcfb1e54381c0f744217fd1635e6/377_0_3776_3020/master/3776.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=966eef395d1a5fe6943aaa572626c6c3",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/0479c38bf4febcfb1e54381c0f744217fd1635e6/377_0_3776_3020/master/3776.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=35065f0c450076fdf465bfa4d198020e",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/0479c38bf4febcfb1e54381c0f744217fd1635e6/377_0_3776_3020/master/3776.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "King Charles and Andy Burnham at the AI reception in Buckingham Palace. The government is trying to boost policies to build UK AI capability, sources say. Photograph: Chris Jackson/PA King Charles and Andy Burnham at the AI reception in Buckingham Palace. The government is trying",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-4106d502fe849f98",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "Wonder Aroma Odyssey Is a Scent From the Stars",
+      "lede": "Wonder Aroma Odyssey by Magno Gavancho Studio transforms fine fragrance packaging through celestial symbolism, vivid color, sculptural glass, and botanical illustration, creating a collectible perfume experience where luxury design meets playful storytelling.",
+      "source_name": "The Dieline",
+      "source_url": "https://thedieline.com/wonder-aroma-odyssey-is-a-scent-from-the-stars/",
+      "published_at": "26 Aug 2026 · 19:46 WIB",
+      "published_iso": "2026-08-26T12:46:06+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 26 Aug 2026",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://thedieline.com/wonder-aroma-odyssey-is-a-scent-from-the-stars/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/08/7fa944250522745.6a2124bb398ba.jpg-scaled.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Dieline (publisher source; original credit at source)",
+          "credit_url": "https://thedieline.com/wonder-aroma-odyssey-is-a-scent-from-the-stars/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/08/7fa944250522745.6a2124bb398ba.jpg-scaled.webp?resize=1024%2C684&quality=65&ssl=1",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Dieline (publisher source; original credit at source)",
+          "credit_url": "https://thedieline.com/wonder-aroma-odyssey-is-a-scent-from-the-stars/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://thedieline.com/wp-content/uploads/2026/08/7fa944250522745.6a2124bb398ba.jpg-scaled.webp",
+          "caption": "Featured image from the original publisher; see original article for context and credits.",
+          "credit": "The Dieline (publisher source; see original credit)",
+          "credit_url": "https://thedieline.com/wonder-aroma-odyssey-is-a-scent-from-the-stars/7fa944250522745-6a2124bb398ba-jpg/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-bbc0708f57943d4a",
+      "category": "ARCHIVE FEATURE · CULTURE & DISCOVERY",
+      "story_type": "archive_feature",
+      "title": "Teyana Taylor Reveals the Crucial Advice Beyoncé Gave Her About Dealing With the Music Industry",
+      "lede": "Teyana Taylor reveals how she met and worked with Beyoncé at 15 years old and the key advice she gave to her at the time.",
+      "source_name": "VICE",
+      "source_url": "https://www.vice.com/en/article/teyana-taylor-reveals-the-crucial-advice-beyonce-gave-her-about-dealing-with-the-music-industry/",
+      "published_at": "01 Feb 2026 · 02:56 WIB",
+      "published_iso": "2026-01-31T19:56:19+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 01 Feb 2026",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.vice.com/en/article/teyana-taylor-reveals-the-crucial-advice-beyonce-gave-her-about-dealing-with-the-music-industry/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/01/Teyana-Taylor-Reveals-The-Crucial-Advice-Beyonce-Gave-Her-About-Dealing-With-The-Music-Industry.jpg?w=1200",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/teyana-taylor-reveals-the-crucial-advice-beyonce-gave-her-about-dealing-with-the-music-industry/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Web_Photo_Editor-2026-12-04T124742.488.jpg",
+          "caption": "Photo by Joseph Okpako/WireImage for ABA",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/teyana-taylor-reveals-the-crucial-advice-beyonce-gave-her-about-dealing-with-the-music-industry/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/09/GettyImages-2091236217.jpg",
+          "caption": "Photo courtesy of Getty Images",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/teyana-taylor-reveals-the-crucial-advice-beyonce-gave-her-about-dealing-with-the-music-industry/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-9413d28b36a0b407",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "Coffee Meets Lemonade With Daydrink",
+      "lede": "Daydrink Coffee Lemonade turns an unexpected coffee classic into standout RTD packaging with hand drawn typography, surreal illustrations and sunny citrus color inspired by sketchbook doodles and indie design.",
+      "source_name": "The Dieline",
+      "source_url": "https://thedieline.com/coffee-meets-lemonade-with-daydrink/",
+      "published_at": "27 Aug 2026 · 17:43 WIB",
+      "published_iso": "2026-08-27T10:43:30+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 27 Aug 2026",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://thedieline.com/coffee-meets-lemonade-with-daydrink/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/08/Daydrink_Coffee_Lemonade_16_9-37f1e539692d5489b0844f7078dd1efd-1.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Dieline (publisher source; original credit at source)",
+          "credit_url": "https://thedieline.com/coffee-meets-lemonade-with-daydrink/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/08/Daydrink_Coffee_Lemonade_16_9-37f1e539692d5489b0844f7078dd1efd-1.jpg?w=1920&quality=70&ssl=1",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Dieline (publisher source; original credit at source)",
+          "credit_url": "https://thedieline.com/coffee-meets-lemonade-with-daydrink/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://thedieline.com/wp-content/uploads/2026/08/Daydrink_Coffee_Lemonade_16_9-37f1e539692d5489b0844f7078dd1efd-1.jpg",
+          "caption": "Featured image from the original publisher; see original article for context and credits.",
+          "credit": "The Dieline (publisher source; see original credit)",
+          "credit_url": "https://thedieline.com/coffee-meets-lemonade-with-daydrink/daydrink_coffee_lemonade_16_9-37f1e539692d5489b0844f7078dd1efd/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-d06228d7ab159b22",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "Tome Writes a New Chapter in Skincare",
+      "lede": "Tome Skincare by REUNION turns skincare packaging into a book inspired ritual, pairing vivid green, scientific illustration, reference typography, and reusable design to create a fresh chapter in modern beauty.",
+      "source_name": "The Dieline",
+      "source_url": "https://thedieline.com/tome-writes-a-new-chapter-in-skincare/",
+      "published_at": "28 Aug 2026 · 19:31 WIB",
+      "published_iso": "2026-08-28T12:31:14+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 28 Aug 2026",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://thedieline.com/tome-writes-a-new-chapter-in-skincare/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/08/Tome-3-6294f0f92245293a39bb8ba071bc454b-1.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Dieline (publisher source; original credit at source)",
+          "credit_url": "https://thedieline.com/tome-writes-a-new-chapter-in-skincare/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/08/Tome-3-6294f0f92245293a39bb8ba071bc454b-1.jpg?resize=1024%2C576&quality=70&ssl=1",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Dieline (publisher source; original credit at source)",
+          "credit_url": "https://thedieline.com/tome-writes-a-new-chapter-in-skincare/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://thedieline.com/wp-content/uploads/2026/08/Tome-3-6294f0f92245293a39bb8ba071bc454b-1.jpg",
+          "caption": "Featured image from the original publisher; see original article for context and credits.",
+          "credit": "The Dieline (publisher source; see original credit)",
+          "credit_url": "https://thedieline.com/tome-writes-a-new-chapter-in-skincare/tome-3-6294f0f92245293a39bb8ba071bc454b/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-e4d8abf8404a2d01",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Who are the winners and losers from the Scottish Budget?",
+      "lede": "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "03 Dec 2026 · 06:41 WIB",
-      "published_iso": "2026-12-02T23:41:16+00:00",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
+      "published_at": "04 Dec 2026 · 13:26 WIB",
+      "published_iso": "2026-12-04T06:26:00+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg",
-          "caption": "Marco Rubio",
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1baf/live/05d54b50-ef51-11f1-8981-7532b4bad465.jpg",
+          "caption": "A picture of a white private jet flying",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/57f0/live/8709d740-ee66-11f1-99a1-253766e7ad8b.jpg.webp",
-          "caption": "Image caption, Russia's Vladimir Putin and US President Donald Trump met in China last month for the first time since August 2025",
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1baf/live/05d54b50-ef51-11f1-8981-7532b4bad465.jpg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/57f0/live/8709d740-ee66-11f1-99a1-253766e7ad8b.jpg",
-          "caption": "Image caption, Russia's Vladimir Putin and US President Donald Trump met in China last month for the first time since August 2025",
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1baf/live/05d54b50-ef51-11f1-8981-7532b4bad465.jpg",
+          "caption": "A picture of a white private jet flying",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-900b1c80e9915a34",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Scotland to freeze higher tax thresholds in effort to plug spending gap",
-      "lede": "Jenny Gilruth’s first budget, criticised by some finance bodies for lack of transparency, also includes 400% duty rise for private jets Scottish ministers have vowed to raise about £1.4bn through taxes on middle and higher earners and cuts in public sector jobs, to cope with a significant gap in the government’s spending plans. Jenny Gilruth, the Scottish finance secretary, said income tax thresholds for middle and higher earners would be…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/politics/2026/dec/03/scotland-budget-freeze-higher-tax-thresholds-private-jets-spending-gap",
-      "published_at": "04 Dec 2026 · 02:16 WIB",
-      "published_iso": "2026-12-03T19:16:09+00:00",
+      "id": "source-e62ad76fca0514b0",
+      "category": "FEATURE · GAMING & TECH",
+      "story_type": "feature",
+      "title": "Jobs roundup: December 2026 | Twin Harbour Interactive appoints Philip Brook as CEO",
+      "lede": "It can be difficult keeping track of the various comings and goings in the games industry, which is why we compile them in semi-regular round-ups. Read more",
+      "source_name": "GamesIndustry.biz",
+      "source_url": "https://www.gamesindustry.biz/jobs-roundup-december-2026-twin-harbour-interactive-appoints-philip-brook-as-ceo",
+      "published_at": "04 Dec 2026 · 15:51 WIB",
+      "published_iso": "2026-12-04T08:51:30+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/eede008ef4b4cfdb8ab3de409c1620e66bd25dd8/539_0_4408_3527/master/4408.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=737ea210b0a8b2940314972f68111ac2",
+          "url": "https://assetsio.gnwcdn.com/ed7a7b2c-9e5f-4d98-9bb9-bfacb5c828db-1796036579-(1).jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/politics/2026/dec/03/scotland-budget-freeze-higher-tax-thresholds-private-jets-spending-gap",
+          "credit": "GamesIndustry.biz (publisher source; original credit at source)",
+          "credit_url": "https://www.gamesindustry.biz/jobs-roundup-december-2026-twin-harbour-interactive-appoints-philip-brook-as-ceo",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/eede008ef4b4cfdb8ab3de409c1620e66bd25dd8/539_0_4408_3527/master/4408.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=6e5acf3c6df6173c0f0d526fb26fc793",
+          "url": "https://assetsio.gnwcdn.com/ed7a7b2c-9e5f-4d98-9bb9-bfacb5c828db-1796036579-(1).jpg?width=690&quality=85&format=jpg&auto=webp",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "GamesIndustry.biz",
+          "credit_url": "https://www.gamesindustry.biz/jobs-roundup-december-2026-twin-harbour-interactive-appoints-philip-brook-as-ceo",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-eb43dd68a25fabd1",
+      "category": "FEATURE · ART & CULTURE",
+      "story_type": "feature",
+      "title": "Animal Model: 200 Years of Photography exhibition – in pictures",
+      "lede": "Show seeks to reveal how photography has shaped our view of animals, and influenced the way we love, exploit or defend them • Animal Model: 200 Years of Photography at Photo Elysée in Lausanne, Switzerland, from 4 Dec 2026 to 4 April 2027 Continue reading...",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/04/animal-model-200-years-of-photography-exhibition-in-pictures",
+      "published_at": "04 Dec 2026 · 17:23 WIB",
+      "published_iso": "2026-12-04T10:23:12+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/6eacb6da6d813a06ee4368e549c8a869d2778f77/0_3_3404_2723/master/3404.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d8a2c466e67b3149c44e246162453c97",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/politics/2026/dec/03/scotland-budget-freeze-higher-tax-thresholds-private-jets-spending-gap",
+          "credit_url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/04/animal-model-200-years-of-photography-exhibition-in-pictures",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/eede008ef4b4cfdb8ab3de409c1620e66bd25dd8/539_0_4408_3527/master/4408.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Jenny Gilruth speaking to the media after delivering the budget. The minority SNP government needs the support of at least one other party to get it passed. Photograph: Jane Barlow/PA Jenny Gilruth speaking to the media after delivering the budget. The minority SNP government nee",
+          "url": "https://i.guim.co.uk/img/media/6eacb6da6d813a06ee4368e549c8a869d2778f77/0_3_3404_2723/master/3404.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=9166c12e6259d1172be249096f633d2d",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/politics/2026/dec/03/scotland-budget-freeze-higher-tax-thresholds-private-jets-spending-gap",
+          "credit_url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/04/animal-model-200-years-of-photography-exhibition-in-pictures",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/e31f79dce61c1c296a195918bb4878fe08e03f21/0_0_3005_2814/master/3005.jpg?width=1020&dpr=2&s=none&crop=none",
+          "caption": "Obaysch the hippopotamus at the Regent’s Park Zoological Gardens, London, UK, 1852 The exhibition traverses the work of the great photographers who have shaped our sensitivity toward living creatures. Companion, subject of study, symbol, mirror or fantasy, the animal has not left",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/04/animal-model-200-years-of-photography-exhibition-in-pictures",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-04e93d32f2ca6bb2",
+      "category": "FEATURE · MUSIC & POP CULTURE",
+      "story_type": "feature",
+      "title": "Kruder & Dorfmeister Return With First-Ever Album of New Music",
+      "lede": "Listen to the Austrian dance titans’ “Play With Me”",
+      "source_name": "Pitchfork",
+      "source_url": "https://pitchfork.com/story/kruder-and-dorfmeister-return-with-first-ever-album-of-new-music/",
+      "published_at": "04 Dec 2026 · 21:39 WIB",
+      "published_iso": "2026-12-04T14:39:54+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://media.pitchfork.com/photos/6b12bea086aecf8f3346057d/16:9/w_1280,c_limit/kruder-dorfmeister.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Pitchfork (publisher source; original credit at source)",
+          "credit_url": "https://pitchfork.com/story/kruder-and-dorfmeister-return-with-first-ever-album-of-new-music/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://media.pitchfork.com/photos/6b12bea086aecf8f3346057d/16:9/w_1280,c_limit/kruder-dorfmeister.jpg?mbid=social_retweet",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Pitchfork (publisher source; original credit at source)",
+          "credit_url": "https://pitchfork.com/story/kruder-and-dorfmeister-return-with-first-ever-album-of-new-music/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://media.pitchfork.com/photos/6b12bea086aecf8f3346057d/master/pass/kruder-dorfmeister.jpg",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "Pitchfork",
+          "credit_url": "https://pitchfork.com/story/kruder-and-dorfmeister-return-with-first-ever-album-of-new-music/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-9efcd9cb9223f1ab",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+      "lede": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+      "published_at": "04 Dec 2026 · 19:17 WIB",
+      "published_iso": "2026-12-04T12:17:21+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a075/live/5b080e90-efc0-11f1-a716-1bf9cf1a0445.jpg",
+          "caption": "Young woman wearing hi viz crouching down in front of shelves in a warehouse",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a075/live/5b080e90-efc0-11f1-a716-1bf9cf1a0445.jpg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a075/live/5b080e90-efc0-11f1-a716-1bf9cf1a0445.jpg",
+          "caption": "Young woman wearing hi viz crouching down in front of shelves in a warehouse",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         }
       ]
