@@ -18,6 +18,7 @@ from threading import Lock
 from urllib.request import HTTPRedirectHandler, Request, build_opener, urlopen
 from zoneinfo import ZoneInfo
 from collections import Counter
+from itertools import chain
 import argparse
 import hashlib
 import json
@@ -28,6 +29,7 @@ from tempfile import NamedTemporaryFile
 
 from editorial_policy import allocation, load_policy
 from source_registry import ARCHIVES, FEEDS
+from image_discovery import NASA_RIGHTS, catalog_images
 import xml.etree.ElementTree as ET
 
 OUT = Path(__file__).resolve().with_name('news.json')
@@ -194,6 +196,9 @@ class ArticleImages(HTMLParser):
         self.references = {}
         self.commons_files = {}
         self.restricted = False
+        self.subjects = []
+        self.headings = []
+        self.heading = None
     def handle_starttag(self,tag,attrs):
         a=dict(attrs); mark=' '.join([a.get('class') or '',a.get('id') or '',a.get('role') or ''])
         parent=self.stack[-1] if self.stack else ('',self.fragment,False,False)
@@ -202,6 +207,8 @@ class ArticleImages(HTMLParser):
         main=parent[3] or tag=='main' or a.get('role')=='main'
         if tag not in VOID_TAGS: self.stack.append((tag,inside,blocked,main))
         if tag=='script' and (a.get('type') or '').lower()=='application/ld+json': self.capture=[]
+        if tag in ('h2', 'h3') and inside and not blocked:
+            self.heading = []
         if tag == 'a' and inside and not blocked:
             href = urljoin(self.base, a.get('href') or '')
             if https(href):
@@ -249,8 +256,15 @@ class ArticleImages(HTMLParser):
         if tag not in VOID_TAGS: self.handle_endtag(tag)
     def handle_data(self,data):
         if self.capture is not None: self.capture.append(data)
+        if self.heading is not None:
+            self.heading.append(data)
         if self.figures and self.figures[-1]['capturing']: self.figures[-1]['caption'].append(data)
     def handle_endtag(self,tag):
+        if tag in ('h2', 'h3') and self.heading is not None:
+            heading = plain(' '.join(self.heading))
+            if 12 <= len(heading) <= 100 and len(self.headings) < 3:
+                self.headings.append(heading)
+            self.heading = None
         if tag=='script' and self.capture is not None:
             try: self.jsonld.append(json.loads(''.join(self.capture)))
             except (ValueError,TypeError): pass
@@ -274,6 +288,11 @@ class ArticleImages(HTMLParser):
                 if isinstance(types,list) and any(t in ('Article','NewsArticle','BlogPosting','ReportageNewsArticle','AnalysisNewsArticle','ReviewNewsArticle','TechArticle','CreativeWork') for t in types):
                     if value.get('isAccessibleForFree') in (False, 'false'):
                         self.restricted = True
+                    topics = value.get('about', [])
+                    for topic in topics if isinstance(topics, list) else [topics]:
+                        name = topic.get('name') if isinstance(topic, dict) else topic
+                        if isinstance(name, str) and 5 <= len(name) <= 80:
+                            self.subjects.append(name)
                     cited = value.get('citation', [])
                     for citation in cited if isinstance(cited, list) else [cited]:
                         reference = citation.get('url') if isinstance(citation, dict) else citation
@@ -362,19 +381,23 @@ def host_name(url):
 ARTICLE_HOSTS = {host_name(spec[3]) for spec in FEEDS + ARCHIVES} | {
     'bbc.com', 'bbc.co.uk', 'itsnicethat.com', 'arstechnica.com',
 }
-MEDIA_HOSTS = {'upload.wikimedia.org', 'images-assets.nasa.gov', 'science.nasa.gov'}
+MEDIA_HOSTS = {'upload.wikimedia.org', 'images-assets.nasa.gov', 'science.nasa.gov', 'images.metmuseum.org'}
 DISPLAY_TYPES = {'image/jpeg', 'image/png', 'image/webp', 'image/avif'}
 
 
 def display_license(image):
     license_url = image.get('license_url', '')
+    if image.get('permission') == 'nasa_media_guidelines':
+        return (license_url == NASA_RIGHTS and host_name(image['url']) == 'images-assets.nasa.gov'
+                and host_name(image.get('source_page_url', '')) == 'images.nasa.gov'
+                and bool(image.get('creator')))
     if not https(license_url) or urlsplit(license_url).hostname != 'creativecommons.org':
         return False
     path = urlsplit(license_url).path
-    if re.fullmatch(r'/publicdomain/(?:zero|mark)/1\.0/(?:deed\.[a-z-]+)?', path):
+    if re.fullmatch(r'/publicdomain/(?:zero|mark)/1\.0(?:/|/deed\.[a-z-]+)?', path):
         return True
     return bool(
-        re.fullmatch(r'/licenses/by(?:-sa)?/[1-4]\.[05]/(?:deed\.[a-z-]+)?', path)
+        re.fullmatch(r'/licenses/by(?:-sa)?/[1-4]\.[05](?:/|/deed\.[a-z-]+)?', path)
         and (image.get('creator') or image.get('credit'))
     )
 
@@ -389,8 +412,28 @@ def image_available(image):
         request = Request(url, method='HEAD', headers={'User-Agent': IMAGE_AGENT})
         with public_request(request, timeout=6) as response:
             return response.status == 200 and response.headers.get_content_type() in DISPLAY_TYPES
+    except HTTPError as error:
+        if error.code not in (405, 501):
+            print(f'IMAGE HTTP FAIL {url}: {error}', flush=True)
+            return False
     except OSError as error:
         print(f'IMAGE HTTP FAIL {url}: {error}', flush=True)
+        return False
+
+    # Only fall back when the method is unsupported. Do not retry access denials.
+    if not page_allowed(url):
+        return False
+    try:
+        request = Request(url, headers={'User-Agent': IMAGE_AGENT, 'Range': 'bytes=0-31'})
+        with public_request(request, timeout=6) as response:
+            if response.status not in (200, 206) or response.headers.get_content_type() not in DISPLAY_TYPES:
+                return False
+            sample = response.read(32)
+            return (sample.startswith((b'\xff\xd8\xff', b'\x89PNG\r\n\x1a\n'))
+                    or (sample.startswith(b'RIFF') and sample[8:12] == b'WEBP')
+                    or (sample[4:8] == b'ftyp' and sample[8:12] in (b'avif', b'avis')))
+    except OSError as error:
+        print(f'IMAGE GET FAIL {url}: {error}', flush=True)
         return False
 
 
@@ -413,7 +456,7 @@ def article_page(url, publisher):
     images = parser.candidates()
     if parser.restricted:
         raise ValueError('publisher marks this article as restricted')
-    return parser.description, parser.references, images, parser.commons_files
+    return parser.description, parser.references, images, parser.commons_files, parser.headings, parser.subjects
 
 
 def commons_images(files):
@@ -452,6 +495,33 @@ def commons_images(files):
         return []
 
 
+def fetch_cited_study(references):
+    for link in references:
+        if host_name(link) != 'doi.org':
+            continue
+        doi = unquote(urlsplit(link).path.lstrip('/'))
+        if not re.fullmatch(r'10\.\d{4,9}/[^\s]{1,160}', doi):
+            continue
+        try:
+            from urllib.parse import quote
+            url = 'https://api.crossref.org/works/' + quote(doi, safe='/')
+            with public_request(Request(url, headers={'User-Agent': IMAGE_AGENT}), timeout=6) as response:
+                payload = response.read(300_001)
+            if len(payload) > 300_000:
+                return None
+            record = json.loads(payload)['message']
+            if record.get('DOI', '').casefold() != doi.casefold():
+                return None
+            title = plain((record.get('title') or [''])[0])
+            venue = plain((record.get('container-title') or [''])[0])
+            year = (record.get('published', {}).get('date-parts') or [[None]])[0][0]
+            if title:
+                return {'title': title[:240], 'venue': venue[:150], 'year': year, 'url': link}
+        except (OSError, ValueError, KeyError, IndexError, TypeError):
+            continue
+    return None
+
+
 def enrich_articles(items, limit):
     def research(item):
         link = item['link']
@@ -460,8 +530,9 @@ def enrich_articles(items, limit):
         description = ''
         accessed = False
         commons = {}
+        headings, subjects = [], []
         try:
-            description, references, original_images, commons = article_page(link, item['publisher'])
+            description, references, original_images, commons, headings, subjects = article_page(link, item['publisher'])
             images = original_images + images
             accessed = True
         except (OSError, ValueError, LookupError) as error:
@@ -475,13 +546,18 @@ def enrich_articles(items, limit):
                 gallery.append(dict(image, display_allowed=True))
                 if len(gallery) == limit:
                     break
-        if len(gallery) < limit and commons:
-            used = {image_key(image['url']) for image in gallery}
-            for image in commons_images(commons):
-                key = image_key(image['url'])
-                if key not in used and image_available(image):
+        seen_assets = {image.get('asset_id') or image_key(image['url']) for image in gallery}
+        searched = set()
+        if len(gallery) < limit:
+            linked = commons_images(commons) if commons else []
+            for image in chain(linked, catalog_images(dict(item, subjects=subjects), public_request, plain)):
+                key = image.get('asset_id') or image_key(image['url'])
+                if key in seen_assets or image['url'] in searched:
+                    continue
+                searched.add(image['url'])
+                if image_available(image):
                     gallery.append(dict(image, display_allowed=True))
-                    used.add(key)
+                    seen_assets.add(key)
                     if len(gallery) == limit:
                         break
         print(f'ARTICLE {"OK" if accessed else "PREVIEW"} {item["publisher"]} [{item["category"]}] '
@@ -490,6 +566,7 @@ def enrich_articles(items, limit):
         return {
             'page_accessed': accessed, 'page_description': description,
             'references': list(references.items())[:6], 'images': gallery,
+            'page_headings': headings, 'document': fetch_cited_study(references),
         }
 
     with ThreadPoolExecutor(max_workers=6) as pool:
@@ -626,13 +703,16 @@ def classify(item, policy):
     interest = hits(text, terms['interests'])
     discovery = hits(text, terms['discovery'])
     conversation = hits(text, terms['hot_topics'])
+    hot_title = hits(title, terms['hot_topics'])
+    conversation_evidence = hot_title or conversation >= 2 or (conversation and item.get('social'))
+    immediate = item['lane'] == 'essential' and hits(title, terms['immediate_developments'])
     routine = min(hits(title, terms['routine']), 2)
     if 0 <= age <= policy['current_hours']:
         freshness = max(0, 1 - age / policy['current_hours'])
+        if conversation_evidence and not immediate and (public or interest or discovery or depth):
+            return 'hot_topics', 25 + 10 * min(conversation, 3) + 15 * freshness - 10 * routine
         if public and item['lane'] == 'essential':
             return 'hard_news', 45 * min(public / 3, 1) + 20 * freshness - 10 * routine
-        if conversation and (public or interest or discovery or depth):
-            return 'hot_topics', 25 + 10 * min(conversation, 3) + 15 * freshness - 10 * routine
 
     if age > 168 and (hits(title, terms['expiring_signals']) or not feature):
         return None
@@ -684,6 +764,8 @@ def select(items, policy, seen=None):
         key = item['category_id']
         if score >= policy['categories'][key]['minimum_score']:
             pools[key].append(item)
+
+    print('QUALIFIED CATEGORIES ' + json.dumps({key: len(pool) for key, pool in pools.items()}), flush=True)
 
     def add(item):
         link = canonical(item['link'])
@@ -761,6 +843,21 @@ def to_story(item, policy, edition_date):
             'body': 'These references were linked by the original report.',
             'sources': references,
         })
+    headings = item.get('page_headings', [])
+    if headings:
+        cards.append({
+            'side': 'left', 'type': 'ARTICLE GUIDE', 'title': 'Inside the original report',
+            'body': 'Section headings from the publisher’s article.',
+            'bullets': headings, 'sources': [{'label': item['publisher'], 'url': item['link']}],
+        })
+    study = item.get('document')
+    if study:
+        publication = ' · '.join(str(value) for value in (study['venue'], study['year']) if value)
+        cards.append({
+            'side': 'right', 'type': 'CITED STUDY', 'title': study['title'],
+            'body': f'Publication record: {publication}.' if publication else 'Publication record for a study cited by the publisher.',
+            'sources': [{'label': 'Open DOI', 'url': study['url']}],
+        })
     description = item.get('page_description', '')
     sections = []
     if description and not duplicate_title(description, item['lede'], policy['duplicate_similarity']):
@@ -782,6 +879,8 @@ def to_story(item, policy, edition_date):
             'side': 'right', 'type': 'OTHER COVERAGE', 'title': 'Related reporting',
             'body': 'These reports have similar headlines. Compare the originals for differences in claims and evidence.',
             'sources': [{'label': other['publisher'] + ': ' + other['title'], 'url': other['link']} for other in related],
+            'bullets': [f"{other['publisher']}: {other['lede'][:180].rsplit(' ', 1)[0]}…"
+                        for other in related if len(other.get('lede', '')) > 55],
         })
     if social:
         cards.append({

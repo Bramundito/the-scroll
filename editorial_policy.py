@@ -8,7 +8,7 @@ POLICY_PATH = Path(__file__).with_name('EDITORIAL_POLICY.md')
 CATEGORIES = ('hard_news', 'hot_topics', 'personal_interests', 'discoveries', 'features')
 TERM_GROUPS = (
     'feature_signals', 'expiring_signals', 'interests', 'original', 'discovery',
-    'essential', 'low_value', 'routine', 'hot_topics', 'in_depth',
+    'essential', 'low_value', 'routine', 'hot_topics', 'in_depth', 'immediate_developments',
 )
 
 

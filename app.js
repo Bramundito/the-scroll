@@ -46,7 +46,8 @@ function gallery(el, story) {
     };
     img.src = new URL(image.url).href;
     el.prepend(img);
-    media.textContent = `PUBLISHER IMAGE · ${index + 1} / ${images.length}`;
+    const kind = {contextual: 'CONTEXT IMAGE', archival: 'ARCHIVAL IMAGE'}[image.image_context] || 'SOURCE IMAGE';
+    media.textContent = `${kind} · ${index + 1} / ${images.length}`;
     caption.innerHTML = esc(label) + attribution + licenseLink;
   }
   function move(delta) {

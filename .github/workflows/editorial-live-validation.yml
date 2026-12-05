@@ -70,17 +70,18 @@ jobs:
           fi
           exit "$status"
 
-      - name: Report live results in check annotations
-        if: always()
-        run: python -B -m scripts.summarize_editorial_trial "$TRIAL_DIR"
-
       - name: Package desktop and mobile previews
         if: always()
         run: |
           if [[ ! -s "$TRIAL_DIR/edition/news.json" ]]; then
             exit 0
           fi
+          python -m pip install playwright==1.56.0
           bash scripts/capture_editorial_preview.sh "$TRIAL_DIR"
+
+      - name: Report live results in check annotations
+        if: always()
+        run: python -B -m scripts.summarize_editorial_trial "$TRIAL_DIR"
 
       - name: Upload trial edition
         if: always()

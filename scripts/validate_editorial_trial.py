@@ -6,7 +6,7 @@ from itertools import combinations
 import json
 from pathlib import Path
 from runpy import run_path
-from statistics import median
+from statistics import mean, median
 import subprocess
 from tempfile import TemporaryDirectory
 
@@ -102,6 +102,10 @@ def validate_edition(path):
         'stories': len(stories),
         'categories': {category: categories[category] for category in CATEGORIES},
         'publisher_story_counts': dict(publishers),
+        'context_cards': dict(Counter(card['type'] for story in stories for card in story['cards'])),
+        'catalog_images': dict(Counter(image.get('publisher', 'unknown') for story in stories for image in story['images'])),
+        'average_images': round(mean(len(story['images']) for story in stories), 2),
+        'maximum_images': max(len(story['images']) for story in stories),
         'coverage': dict(Counter(len(story['images']) for story in stories)),
         'image_counts_by_story': {story['id']: len(story['images']) for story in stories},
         'age_hours': {'min': round(min(ages), 1), 'median': round(median(ages), 1), 'max': round(max(ages), 1)},

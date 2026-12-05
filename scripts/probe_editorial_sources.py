@@ -2,6 +2,7 @@
 from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
 import json
+import re
 from urllib.parse import urlencode, urljoin, urlsplit
 from urllib.error import HTTPError
 from urllib.request import HTTPRedirectHandler, Request, build_opener
@@ -62,11 +63,14 @@ class FeedLinks(HTMLParser):
     def __init__(self):
         super().__init__()
         self.links = []
+        self.article_links = []
 
     def handle_starttag(self, tag, attrs):
+        values = dict(attrs)
+        if tag == 'a' and values.get('href'):
+            self.article_links.append(values['href'])
         if tag != 'link':
             return
-        values = dict(attrs)
         if ('alternate' in (values.get('rel') or '').lower().split()
                 and values.get('type') in ('application/rss+xml', 'application/atom+xml')
                 and values.get('href')):
@@ -100,6 +104,33 @@ def check_feed(url):
             'status': 'working feed' if entries else 'no RSS/Atom entries found', 'entries': len(entries)}
 
 
+def article_discovery(home, links):
+    candidates = []
+    for link in links:
+        url = urljoin(home, link)
+        parsed = urlsplit(url)
+        if (parsed.scheme == 'https' and parsed.hostname == urlsplit(home).hostname
+                and parsed.port in (None, 443) and not parsed.username and not parsed.password
+                and re.search(r'/(?:read|detail|artikel|article|fashion|design|arsitektur|berita|news)/', parsed.path, re.I)
+                and len(parsed.path.strip('/').split('/')[-1]) >= 18 and url not in candidates):
+            candidates.append(url)
+    attempts = []
+    for url in candidates[:2]:
+        try:
+            if not permitted(url):
+                status = 'robots disallowed'
+            else:
+                _, kind, body = fetch(url)
+                status = ('article metadata reachable' if kind == 'text/html' and re.search(
+                    rb'NewsArticle|BlogPosting|"@type"\s*:\s*"Article"|property=["\']og:type["\']\s+content=["\']article', body, re.I
+                ) else f'{kind} reachable; article metadata not confirmed')
+        except ERRORS as error:
+            status = str(error)
+        attempts.append({'url': url, 'status': status})
+    return {'links_found': len(candidates), 'attempts': attempts,
+            'status': 'bounded homepage link sampling' if attempts else 'no article-like link matched'}
+
+
 def probe_publisher(item):
     name, (home, *known_feeds) = item
     result = {'publisher': name, 'homepage': home, 'feeds': []}
@@ -113,6 +144,8 @@ def probe_publisher(item):
             if content_type == 'text/html':
                 parser = FeedLinks()
                 parser.feed(body.decode('utf-8', 'replace'))
+                if name in tuple(PUBLISHERS)[:6]:
+                    result['public_article_discovery'] = article_discovery(final, parser.article_links)
                 for link in parser.links:
                     candidate = urljoin(final, link)
                     address = urlsplit(candidate)

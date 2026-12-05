@@ -7,7 +7,7 @@ Inform readers about meaningful developments, educate with the context needed to
 ## Categories and selection
 
 - **Hard News** covers consequential politics, economics, international affairs, policy, society, and the environment. Seek Jakarta, Indonesian, and significant international developments.
-- **Hot Topics** explains significant conversations from communities, social media, and public discourse. Popularity alone is insufficient. Establish what the conversation concerns and why it matters.
+- **Hot Topics** explains significant conversations from communities, social media, and public discourse. Look for a documented debate, response, or discussion, supported by a substantive development or work. A single passing mention or popularity label is insufficient. Immediate consequential events remain Hard News. Establish what the conversation concerns and why it matters.
 - **Personal Interests** serves the configurable interests below. Seek specialist publications, creators, studios, professional associations, Casa Indonesia, and Ikatan Arsitek Indonesia alongside other relevant sources.
 - **Discoveries** emphasizes unusual, overlooked projects, experiments, ideas, science, and culturally meaningful work.
 - **Features & Evergreen Content** requires depth, such as a creative process, biography, historical explanation, retrospective, or original research with lasting value.
@@ -27,7 +27,7 @@ Separate facts, allegations, opinions, predictions, and uncertainties. Attribute
 
 ## Images, sources, and records
 
-Choose up to the configured target of distinct, authentic, useful visual references. Favor variety, original project documentation, relevant details, diagrams, and good resolution. Reject decorative filler, duplicate crops, unrelated or fabricated documentary imagery, and invented attribution. Record available creator, caption, alt text, source page, article URL, publisher, and licensing metadata. Keep unverified images only as source references. Exclude them from the main gallery. Honor access and licensing restrictions. Missing or broken images use a link or visual fallback and do not disqualify stories. Store references, with no third-party image files in the repository.
+Choose up to the configured target of distinct, authentic, useful visual references. Favor variety, original project documentation, relevant details, diagrams, and good resolution. Label catalog matches as contextual or archival. Require exact named-subject evidence and retain the original rights record. Reject decorative filler, duplicate crops, unrelated or fabricated documentary imagery, and invented attribution. Record available creator, caption, alt text, source page, article URL, publisher, and licensing metadata. Keep unverified images only as source references. Exclude them from the main gallery. Honor access and licensing restrictions. Missing or broken images use a link or visual fallback and do not disqualify stories. Store references, with no third-party image files in the repository.
 
 Retain original and relevant supporting reporting with concise link labels and available title, URL, publisher, author, date, type, and supported context. Keep visual attribution separate. Record what was actually checked without inventing accuracy scores or independent verification.
 
@@ -377,18 +377,8 @@ The fenced JSON is the editable configuration. Category keys are stable schema i
       "mode",
       "gim"
     ],
-    "hot_topics": [
-      "public debate",
-      "viral",
-      "online debate",
-      "community response",
-      "backlash",
-      "online discussion",
-      "public outcry",
-      "perbincangan",
-      "polemik",
-      "protes"
-    ],
+    "hot_topics": ["public debate", "public discussion", "public reaction", "public response", "heated debate", "viral debate", "online debate", "community response", "backlash", "online discussion", "public outcry", "sparked debate", "sparked criticism", "criticism from", "drawing criticism", "divided opinion", "public scrutiny", "protest", "protests", "petition", "boycott", "perbincangan", "jadi sorotan", "menuai sorotan", "polemik", "protes", "menuai protes", "menuai kritik", "kritik publik", "reaksi publik", "respons publik", "ramai dibahas", "banyak dibicarakan", "perdebatan", "kontroversi", "boikot", "petisi", "warganet", "netizen"],
+    "immediate_developments": ["earthquake", "evacuation", "tsunami", "flood", "fatal", "ceasefire", "election result", "gempa", "evakuasi", "banjir", "kebakaran", "korban jiwa", "hasil pemilu"],
     "in_depth": [
       "case study",
       "retrospective",

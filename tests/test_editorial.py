@@ -68,6 +68,14 @@ class EditorialTest(unittest.TestCase):
             'hard_news', 'hot_topics', 'personal_interests', 'discoveries', 'features', 'hard_news',
         ])
 
+    def test_substantive_indonesian_and_international_discussions(self):
+        indonesia = candidate('Polemik kebijakan transportasi Jakarta', 'jakarta', lane='essential')
+        worldwide = candidate('Public backlash over museum design', 'museum')
+        self.assertEqual(engine.classify(indonesia, self.policy)[0], 'hot_topics')
+        self.assertEqual(engine.classify(worldwide, self.policy)[0], 'hot_topics')
+        popularity = candidate('Viral celebrity gossip', 'viral')
+        self.assertIsNone(engine.classify(popularity, self.policy))
+
     def test_urgent_developments_remain_hard_news(self):
         urgent = candidate('Flood evacuation order', 'flood', lane='essential',
                            breaking_confirmed=True, urgency_evidence='Fixture warning')
@@ -134,7 +142,7 @@ class EditorialTest(unittest.TestCase):
         item['link'] = base
         with (
             patch.object(engine, 'article_page', return_value=(
-                parser.description, parser.references, parser.candidates(), parser.commons_files)),
+                parser.description, parser.references, parser.candidates(), parser.commons_files, [], [])),
             patch.object(engine, 'commons_images', return_value=[alternative, alternative]),
             patch.object(engine, 'image_available', side_effect=lambda image: image['url'] == alternative['url']),
         ):
@@ -160,7 +168,7 @@ class EditorialTest(unittest.TestCase):
                     engine.generate(self.policy, output)
             self.assertEqual(output.read_bytes(), historic)
             fresh = candidate('Flood evacuation order', 'fresh', lane='essential')
-            with patch.object(engine, 'collect', return_value=[fresh]), patch.object(engine, 'article_page', return_value=('', {}, [], {})):
+            with patch.object(engine, 'collect', return_value=[fresh]), patch.object(engine, 'article_page', return_value=('', {}, [], {}, [], [])):
                 engine.generate(self.policy, output)
             new_edition = output.read_bytes()
             with patch.object(engine, 'collect', side_effect=AssertionError('rerun attempted collection')):

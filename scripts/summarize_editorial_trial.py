@@ -26,16 +26,29 @@ def main():
                       for line in reversed(lines) if line.startswith('Published ')), None)
         working = {line.split(' [')[0].removeprefix('FEED OK ')
                    for line in lines if line.startswith('FEED OK ')}
+        qualified = next((line.removeprefix('QUALIFIED CATEGORIES ') for line in lines
+                          if line.startswith('QUALIFIED CATEGORIES ')), '{}')
         notice('Collector source access', {
+            'qualified_before_deduplication': json.loads(qualified),
             'candidates': int(match[2]) if match else None, 'working_feed_publishers': sorted(working),
         })
+
+    browser = root / 'browser-validation.json'
+    if browser.is_file():
+        data = json.loads(browser.read_text(encoding='utf-8'))
+        for viewport in data['viewports']:
+            viewport.pop('decoded_images_by_story', None)
+        notice('Visible browser coverage', data)
 
     investigation = root / 'source-investigation.json'
     if investigation.is_file():
         data = json.loads(investigation.read_text(encoding='utf-8'))
         notice('Publisher investigation', [
             {'name': item['publisher'], 'homepage': item['homepage_status'],
-             'feeds': [feed['status'] for feed in item['feeds']], 'feed_status': item.get('feed_status')}
+             'feeds': [feed['status'] for feed in item['feeds']], 'feed_status': item.get('feed_status'),
+             'article_discovery': {'links': item.get('public_article_discovery', {}).get('links_found', 0),
+                                   'attempts': [probe['status'] for probe in
+                                                item.get('public_article_discovery', {}).get('attempts', [])]}}
             for item in data['publishers'][:6]
         ])
         notice('Alternative image catalogs', [
