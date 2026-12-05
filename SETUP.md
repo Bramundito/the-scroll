@@ -1,4 +1,6 @@
-# THE SCROLL — GitHub automated edition setup
+# THE SCROLL — legacy OpenAI publishing setup
+
+These instructions describe the previous workflow. The current scheduled workflow uses the free Python collector and does not require an OpenAI key. See [the upgrade guide](EDITORIAL_UPGRADE.md) for the current setup.
 
 The 10 root-level files go in `Bramundito/the-scroll` on branch `main`. The workflow goes in `.github/workflows/daily-scroll.yml` (GitHub's upload screen may hide `.github` on macOS).
 
