@@ -44,6 +44,23 @@ def exact_subject(subject, *metadata):
     return any(key in f' {normalized(value)} ' for value in metadata if isinstance(value, str))
 
 
+CONTEXT_STOP = {
+    'about', 'across', 'after', 'another', 'around', 'before', 'could', 'during',
+    'first', 'image', 'images', 'photo', 'photos', 'project', 'shown', 'their',
+    'these', 'today', 'under', 'where', 'which', 'while', 'world', 'would',
+    'adalah', 'dalam', 'dengan', 'karena', 'ketika', 'lebih', 'untuk',
+}
+
+
+def same_subject_context(story, subject, catalog_text):
+    # Names can be homonyms. Require independent terms besides the matched
+    # phrase in the catalog record and in the actual reporting.
+    excluded = set(normalized(subject).split()) | CONTEXT_STOP
+    def terms(text):
+        return {word for word in normalized(text).split() if len(word) >= 5 and word not in excluded}
+    return len(terms(story['title'] + ' ' + story['lede']) & terms(catalog_text)) >= 2
+
+
 def read_catalog(opener, base, params=None):
     url = base + ('?' + urlencode(params) if params else '')
     request = Request(url, headers={'User-Agent': USER_AGENT, 'Accept': 'application/json'})
@@ -83,7 +100,7 @@ def commons_records(opener, params, clean, subject=None):
                        'creator': clean(metadata.get('Artist', {}).get('value'))[:160],
                        'caption': (description or title)[:230], 'publisher': 'Wikimedia Commons',
                        'license_url': metadata.get('LicenseUrl', {}).get('value', ''),
-                       'asset_id': source}
+                       'asset_id': source, '_subject_evidence': f'{title} {description}'}
 
 
 def commons_search(opener, subject, clean):
@@ -135,7 +152,7 @@ def nasa_search(opener, subject, clean):
                 yield {'url': url, 'source_page_url': source, 'credit_url': source,
                        'creator': creator, 'caption': title[:230], 'publisher': 'NASA',
                        'license_url': NASA_RIGHTS, 'permission': 'nasa_media_guidelines',
-                       'asset_id': source}
+                       'asset_id': source, '_subject_evidence': f'{title} {description}'}
                 break
 
 
@@ -155,7 +172,8 @@ def met_search(opener, subject, clean):
                'creator': creator or 'The Metropolitan Museum of Art',
                'caption': f"{title} ({record.get('objectDate') or 'date unlisted'})"[:230],
                'publisher': 'Met Open Access', 'license_url': CC0, 'permission_url': MET_RIGHTS,
-               'image_context': 'archival', 'asset_id': source}
+               'image_context': 'archival', 'asset_id': source,
+               '_subject_evidence': f"{title} {creator} {record.get('medium', '')} {record.get('culture', '')} {record.get('objectName', '')}"}
 
 
 def catalog_images(item, opener, clean):
@@ -170,6 +188,9 @@ def catalog_images(item, opener, clean):
         for label, search in sources:
             try:
                 for image in search(opener, subject, clean):
+                    evidence = image.pop('_subject_evidence', image['caption'])
+                    if not same_subject_context(item, subject, evidence):
+                        continue
                     context = image.get('image_context', 'contextual')
                     yield dict(image, image_context=context, matched_subject=subject)
             except (OSError, ValueError, TypeError, AttributeError) as error:

@@ -6,7 +6,7 @@ import unittest
 from unittest.mock import patch
 from urllib.error import HTTPError
 
-from image_discovery import NASA_RIGHTS, exact_subject, subjects
+from image_discovery import NASA_RIGHTS, exact_subject, same_subject_context, subjects
 
 root = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('trial_collector', root / 'collect-news.py')
@@ -24,6 +24,14 @@ class ImageDiscoveryTests(unittest.TestCase):
     def test_generic_quoted_term_does_not_become_a_subject(self):
         story = {'title': 'A forgotten invention inspires “super ice”', 'lede': ''}
         self.assertEqual(subjects(story), [])
+
+    def test_same_named_building_does_not_illustrate_game_publisher(self):
+        game = {'title': 'News Tower publisher Twin Sails acquired',
+                'lede': 'The video game publisher and simulation studio announced an acquisition.'}
+        self.assertFalse(same_subject_context(game, 'News Tower',
+                                             'News Tower in downtown Rockford on the Rock River'))
+        self.assertTrue(same_subject_context(game, 'News Tower',
+                                            'Screenshot of the News Tower simulation from the studio Twin Sails'))
 
     def test_head_unsupported_falls_back_to_bounded_range_get(self):
         image = {'url': 'https://upload.wikimedia.org/photo.jpg',
