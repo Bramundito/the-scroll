@@ -1,0 +1,557 @@
+{
+  "date": "2026-12-05",
+  "updated_at": "2026-12-05",
+  "demo": false,
+  "feed_based": false,
+  "editorial_pilot": true,
+  "publication_status": "draft_not_for_production",
+  "policy_ref": "0b338db9ae19fc6e156cb9d7c7a581cb6fd5e5e8",
+  "intro": "Five-story editorial intelligence pilot using leads from the December 5 website edition. This is not a complete daily edition and must not replace production news.json.",
+  "seen_urls": [
+    "https://www.vietnam.vn/en/tinh-quang-ngai-cong-bo-tinh-huong-khan-cap-ve-thien-tai",
+    "https://apnews.com/article/ccb4b34914afdf7aeec2d020ef6d2976",
+    "https://www.designboom.com/design/big-interactive-water-installation-roca-connect-milan-design-week-04-30-2025/",
+    "https://www.thisiscolossal.com/2024/11/hou-de-sousa-pavilions/",
+    "https://www.theguardian.com/artanddesign/gallery/2026/dec/04/animal-model-200-years-of-photography-exhibition-in-pictures"
+  ],
+  "stories": [
+    {
+      "id": "source-0cf03b9de198dd2a",
+      "category_id": "hard_news",
+      "category": "Hard News",
+      "tags": [
+        "Southeast Asia",
+        "Floods",
+        "Public infrastructure"
+      ],
+      "title": "Quang Ngai declares a disaster emergency after November floods",
+      "published_at": "2026-12-04",
+      "event_date": "2026-12-04",
+      "lead_url": "https://www.antaranews.com/berita/5899903/vietnam-tetapkan-status-darurat-bencana-di-provinsi-quang-ngai",
+      "lede": "Authorities in central Vietnam declared a natural-disaster emergency in Quang Ngai on December 4, following two periods of damaging rainfall and flooding in November. VietnamPlus reports that provincial decision 2876/QD-UBND concerns the November 9–12 and November 24–29 events.",
+      "sources": [
+        {
+          "publisher": "VietnamPlus via Vietnam.vn",
+          "title": "Quang Ngai province declares a state of emergency due to natural disaster",
+          "url": "https://www.vietnam.vn/en/tinh-quang-ngai-cong-bo-tinh-huong-khan-cap-ve-thien-tai",
+          "type": "report",
+          "context": "Declaration, decision number and dates",
+          "published_at": "2026-12-04"
+        },
+        {
+          "publisher": "Quang Ngai provincial government",
+          "title": "Quang Ngai proposes central government support for flood recovery",
+          "url": "https://quangngai.gov.vn/en/news/people-s-committee-news/quang-ngai-seeks-vnd2.5-trillion-in-central-government-support-for-flood-recovery.html",
+          "type": "primary",
+          "context": "Recovery request and damaged infrastructure",
+          "published_at": "2026-11-30"
+        },
+        {
+          "publisher": "VnExpress International",
+          "title": "Nearly 1,700 homes underwater as torrential rain lashes central Vietnam",
+          "url": "https://e.vnexpress.net/news/news/environment/nearly-1-700-homes-underwater-as-torrential-rain-lashes-central-vietnam-5149988.html",
+          "type": "report",
+          "context": "Earlier flooding and disruption",
+          "published_at": "2026-11-28"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What happened before the declaration",
+          "body": "VnExpress reported nearly 1,700 flooded homes in Quang Ngai on November 28, during heavy rainfall that disrupted roads and isolated communities. That is a snapshot from the earlier flooding, not a final damage count for the emergency."
+        },
+        {
+          "heading": "From emergency response to recovery",
+          "body": "The provincial government had already sought national financial assistance to repair roads, schools, irrigation systems and other infrastructure. VietnamPlus reports the requested amount as VND 2.5 trillion. A request does not establish that funding has been approved or paid."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "For communities affected by recurring flooding, the recovery of transportation and public services matters beyond the immediate weather event. The emergency declaration marks an administrative response; the current condition of individual roads and the final cost of rebuilding remain unverified."
+        }
+      ],
+      "visual_review": {
+        "status": "no approved image",
+        "reason": "Avoid using a photograph from a different flood or location."
+      },
+      "source_name": "VietnamPlus via Vietnam.vn",
+      "source_url": "https://www.vietnam.vn/en/tinh-quang-ngai-cong-bo-tinh-huong-khan-cap-ve-thien-tai",
+      "edition_date": "2026-12-05",
+      "story_type": "hard_news",
+      "breaking": false,
+      "feed_preview": false,
+      "editorial_status": "draft_review_required",
+      "verification": {
+        "status": "source_researched_draft",
+        "checks": [
+          "source comparison",
+          "dates and attribution reviewed",
+          "not independent field reporting"
+        ],
+        "limitations": "No human editorial sign-off; some sources accessed as search excerpts."
+      },
+      "images": [],
+      "cards": [
+        {
+          "side": "right",
+          "type": "CONTEXT",
+          "title": "Sources and further reading",
+          "body": "Primary records and reporting used for this draft.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "VietnamPlus via Vietnam.vn",
+              "url": "https://www.vietnam.vn/en/tinh-quang-ngai-cong-bo-tinh-huong-khan-cap-ve-thien-tai"
+            },
+            {
+              "label": "Quang Ngai provincial government",
+              "url": "https://quangngai.gov.vn/en/news/people-s-committee-news/quang-ngai-seeks-vnd2.5-trillion-in-central-government-support-for-flood-recovery.html"
+            },
+            {
+              "label": "VnExpress International",
+              "url": "https://e.vnexpress.net/news/news/environment/nearly-1-700-homes-underwater-as-torrential-rain-lashes-central-vietnam-5149988.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "source-5519643b25c77cb5",
+      "category_id": "hot_topics",
+      "category": "Hot Topics",
+      "tags": [
+        "Music",
+        "Data",
+        "Internet culture"
+      ],
+      "title": "Spotify Wrapped turns listening data into a search for musical identity",
+      "published_at": "2026-12-04",
+      "event_date": "2026-12-02",
+      "lead_url": "https://www.vice.com/en/article/what-spotify-wrapped-2026-reveals-about-the-state-of-modern-music-and-why-we-keep-going-back-to-the-past/",
+      "lede": "Spotify released its 2026 Wrapped on December 2. Its new Audio Twin feature anonymously matches listeners in different countries through shared musical interests. Associated Press reporting describes users attempting to find their matches, while discussion on Spotify's own community forum includes questions about the accuracy of the recap.",
+      "sources": [
+        {
+          "publisher": "Associated Press",
+          "title": "Spotify found your faraway musical twin. Users want to find them in real life",
+          "url": "https://apnews.com/article/ccb4b34914afdf7aeec2d020ef6d2976",
+          "type": "report",
+          "context": "Documented user response; search excerpt consulted",
+          "published_at": "2026-12-04"
+        },
+        {
+          "publisher": "Spotify",
+          "title": "2026 Wrapped Explained: How Your Listening Shapes Your Stories",
+          "url": "https://newsroom.spotify.com/2026-12-02/wrapped-explained-listening-receipts/",
+          "type": "primary",
+          "context": "Feature mechanics and data window",
+          "published_at": "2026-12-02"
+        },
+        {
+          "publisher": "Spotify Community",
+          "title": "Spotify Wrapped Content Seems Inaccurate",
+          "url": "https://community.spotify.com/forum/en/discussion/7564589/spotify-wrapped-content-seems-inaccurate",
+          "type": "firsthand discussion",
+          "context": "Individual user's complaint; not a representative sample",
+          "published_at": "2026-12-02"
+        },
+        {
+          "publisher": "VICE",
+          "title": "What Spotify Wrapped 2026 Reveals About the State of Modern Music",
+          "url": "https://www.vice.com/en/article/what-spotify-wrapped-2026-reveals-about-the-state-of-modern-music-and-why-we-keep-going-back-to-the-past/",
+          "type": "commentary",
+          "context": "Original discovery lead on music trends",
+          "published_at": "2026-12-04"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "What Wrapped actually measures",
+          "body": "Spotify says this edition covers listening between January 1 and November 15. Some activity counts toward overall listening time but is excluded from taste-related stories. The company now offers monthly breakdowns for certain rankings through Listening Receipts."
+        },
+        {
+          "heading": "A public conversation, not a popularity statistic",
+          "body": "The anonymous match makes an individual recap feel social: an algorithm identifies a shared interest without giving listeners a direct identity. The AP account and a community complaint establish examples of real discussion, but they do not measure how widespread excitement or dissatisfaction is."
+        },
+        {
+          "heading": "The creative lesson",
+          "body": "Editorial interpretation: Wrapped turns an ordinary database into a personal narrative people can compare and share. The design opportunity is also a trust issue: when a brand translates behavior into identity, users may disagree with the resulting portrait."
+        }
+      ],
+      "visual_review": {
+        "status": "no approved image",
+        "source_pages": [
+          "https://newsroom.spotify.com/2026-12-02/wrapped-explained-listening-receipts/"
+        ],
+        "reason": "Official product graphics located; display permission not established."
+      },
+      "source_name": "Associated Press",
+      "source_url": "https://apnews.com/article/ccb4b34914afdf7aeec2d020ef6d2976",
+      "edition_date": "2026-12-05",
+      "story_type": "hot_topics",
+      "breaking": false,
+      "feed_preview": false,
+      "editorial_status": "draft_review_required",
+      "verification": {
+        "status": "source_researched_draft",
+        "checks": [
+          "source comparison",
+          "dates and attribution reviewed",
+          "not independent field reporting"
+        ],
+        "limitations": "No human editorial sign-off; some sources accessed as search excerpts."
+      },
+      "images": [],
+      "cards": [
+        {
+          "side": "right",
+          "type": "CONTEXT",
+          "title": "Sources and further reading",
+          "body": "Primary records and reporting used for this draft.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Associated Press",
+              "url": "https://apnews.com/article/ccb4b34914afdf7aeec2d020ef6d2976"
+            },
+            {
+              "label": "Spotify",
+              "url": "https://newsroom.spotify.com/2026-12-02/wrapped-explained-listening-receipts/"
+            },
+            {
+              "label": "Spotify Community",
+              "url": "https://community.spotify.com/forum/en/discussion/7564589/spotify-wrapped-content-seems-inaccurate"
+            },
+            {
+              "label": "VICE",
+              "url": "https://www.vice.com/en/article/what-spotify-wrapped-2026-reveals-about-the-state-of-modern-music-and-why-we-keep-going-back-to-the-past/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "source-29bbbb545ed98e6e",
+      "category_id": "personal_interests",
+      "category": "Personal Interests",
+      "tags": [
+        "Architecture",
+        "Experiential marketing",
+        "Water"
+      ],
+      "title": "How BIG and Roca turned hidden plumbing into an interactive brand experience",
+      "published_at": "2025-04-30",
+      "event_date": "2025-04-07",
+      "lead_url": "https://www.designboom.com/design/big-interactive-water-installation-roca-connect-milan-design-week-04-30-2025/",
+      "lede": "At Milan Design Week in April 2025, architecture studio BIG designed A Beat of Water for bathroom-products company Roca. The temporary installation made the movement of water perceptible through an exposed steel-pipe structure in the University of Milan courtyard. The project is revisited here as a creative case study, not a new event.",
+      "sources": [
+        {
+          "publisher": "Designboom",
+          "title": "BIG's interactive water installation reveals power of Roca Connect",
+          "url": "https://www.designboom.com/design/big-interactive-water-installation-roca-connect-milan-design-week-04-30-2025/",
+          "type": "report",
+          "context": "Original project coverage and photo credits",
+          "published_at": "2025-04-30"
+        },
+        {
+          "publisher": "Roca",
+          "title": "Roca combines architecture, technology and sustainability at Fuorisalone",
+          "url": "https://www.roca.com/news/roca-combines-architecture-technology-and-sustainability-at-fuorisalone",
+          "type": "primary",
+          "context": "Dimensions, interaction, product connection and exhibition dates",
+          "published_at": "2025-04-07"
+        },
+        {
+          "publisher": "Wallpaper*",
+          "title": "A Beat of Water by BIG launches in Milan with Roca",
+          "url": "https://www.wallpaper.com/architecture/a-beat-of-water-roca-big-milan-italy",
+          "type": "report",
+          "context": "Independent project description"
+        },
+        {
+          "publisher": "Bjarke Ingels Group",
+          "title": "A Beat of Water",
+          "url": "https://big.dk/projects/a-beat-of-water-20839",
+          "type": "primary",
+          "context": "Architect's project portfolio"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "The physical idea",
+          "body": "The structure was 14 metres long and 3.5 metres high, using about 300 metres of galvanized steel pipe. Water circulated within a closed loop; visitors could sit beside it and experience its motion and sound. Roca says four controls allowed visitors to interrupt the flow."
+        },
+        {
+          "heading": "Connecting experience and product",
+          "body": "The installation introduced Roca Connect, a system intended to monitor and manage water use. Rather than presenting the product exclusively through a screen or a specification sheet, the installation made its subject physical and interactive."
+        },
+        {
+          "heading": "Creative analysis",
+          "body": "The transferable idea for experiential marketing is to make an invisible system tangible. The audience action is related to the underlying product function, rather than being a disconnected spectacle. This is an interpretation of the design; the sources consulted do not establish measured visitor outcomes, water savings attributable to the installation, or campaign return on investment."
+        }
+      ],
+      "visual_review": {
+        "status": "no approved image",
+        "source_pages": [
+          "https://big.dk/projects/a-beat-of-water-20839",
+          "https://www.roca.com/news/roca-combines-architecture-technology-and-sustainability-at-fuorisalone"
+        ],
+        "reason": "Original project imagery exists, but reuse or external display permission has not been established."
+      },
+      "source_name": "Designboom",
+      "source_url": "https://www.designboom.com/design/big-interactive-water-installation-roca-connect-milan-design-week-04-30-2025/",
+      "edition_date": "2026-12-05",
+      "story_type": "personal_interests",
+      "breaking": false,
+      "feed_preview": false,
+      "editorial_status": "draft_review_required",
+      "verification": {
+        "status": "source_researched_draft",
+        "checks": [
+          "source comparison",
+          "dates and attribution reviewed",
+          "not independent field reporting"
+        ],
+        "limitations": "No human editorial sign-off; some sources accessed as search excerpts."
+      },
+      "images": [],
+      "cards": [
+        {
+          "side": "right",
+          "type": "CONTEXT",
+          "title": "Sources and further reading",
+          "body": "Primary records and reporting used for this draft.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Designboom",
+              "url": "https://www.designboom.com/design/big-interactive-water-installation-roca-connect-milan-design-week-04-30-2025/"
+            },
+            {
+              "label": "Roca",
+              "url": "https://www.roca.com/news/roca-combines-architecture-technology-and-sustainability-at-fuorisalone"
+            },
+            {
+              "label": "Wallpaper*",
+              "url": "https://www.wallpaper.com/architecture/a-beat-of-water-roca-big-milan-italy"
+            },
+            {
+              "label": "Bjarke Ingels Group",
+              "url": "https://big.dk/projects/a-beat-of-water-20839"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "source-c3ca78b385558fa1",
+      "category_id": "discoveries",
+      "category": "Discoveries",
+      "tags": [
+        "Public art",
+        "Participatory design",
+        "Pavilions"
+      ],
+      "title": "A public pavilion that changes as visitors contribute their wishes",
+      "published_at": "2024-11-29",
+      "event_date": null,
+      "lead_url": "https://www.thisiscolossal.com/2024/11/hou-de-sousa-pavilions/",
+      "lede": "New York studio Hou de Sousa designed Star Light Star Bright as a public pavilion that visitors could gradually transform by attaching ribbons representing their hopes. The work appeared at 140 Broadway in the winter of 2024–25 and subsequently in Hoboken in 2025. Its continuing value is the participatory design technique.",
+      "sources": [
+        {
+          "publisher": "Colossal",
+          "title": "Participatory Pavilions by Hou de Sousa Emerge from Colorful Lights and Facets",
+          "url": "https://www.thisiscolossal.com/2024/11/hou-de-sousa-pavilions/",
+          "type": "report",
+          "context": "Original coverage of the studio's work",
+          "published_at": "2024-11-29"
+        },
+        {
+          "publisher": "Hou de Sousa",
+          "title": "Star Light Star Bright",
+          "url": "https://www.houdesousa.com/star-light-star-bright",
+          "type": "primary",
+          "context": "Design, installation locations and material detail"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Participation is part of the construction",
+          "body": "The studio describes a steel framework with 1,200 chains and more than 75,000 attachment points for ribbons. These are opportunities to contribute, not a recorded visitor count. The shape provides spaces for people to move through and look at others' contributions."
+        },
+        {
+          "heading": "Why revisit an older project?",
+          "body": "Editorial interpretation: a participatory artwork does not have to be digitally complex. A simple physical action can create a cumulative visual change, while giving later visitors evidence of earlier participation. This is particularly useful as a design reference for public installations and brand activations."
+        }
+      ],
+      "visual_review": {
+        "status": "no approved image",
+        "source_pages": [
+          "https://www.houdesousa.com/star-light-star-bright"
+        ],
+        "reason": "Colossal states permission for its own coverage, not permission for THE SCROLL."
+      },
+      "source_name": "Colossal",
+      "source_url": "https://www.thisiscolossal.com/2024/11/hou-de-sousa-pavilions/",
+      "edition_date": "2026-12-05",
+      "story_type": "discoveries",
+      "breaking": false,
+      "feed_preview": false,
+      "editorial_status": "draft_review_required",
+      "verification": {
+        "status": "source_researched_draft",
+        "checks": [
+          "source comparison",
+          "dates and attribution reviewed",
+          "not independent field reporting"
+        ],
+        "limitations": "No human editorial sign-off; some sources accessed as search excerpts."
+      },
+      "images": [],
+      "cards": [
+        {
+          "side": "right",
+          "type": "CONTEXT",
+          "title": "Sources and further reading",
+          "body": "Primary records and reporting used for this draft.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Colossal",
+              "url": "https://www.thisiscolossal.com/2024/11/hou-de-sousa-pavilions/"
+            },
+            {
+              "label": "Hou de Sousa",
+              "url": "https://www.houdesousa.com/star-light-star-bright"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "source-eb43dd68a25fabd1",
+      "category_id": "features",
+      "category": "Features & Evergreen Content",
+      "tags": [
+        "Photography",
+        "Museums",
+        "Visual culture"
+      ],
+      "title": "How two centuries of photography shaped the way we see animals",
+      "published_at": "2026-12-04",
+      "event_date": "2026-12-04",
+      "lead_url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/04/animal-model-200-years-of-photography-exhibition-in-pictures",
+      "lede": "Photo Elysée in Lausanne has opened Animal Model, a photography exhibition running from December 4, 2026 to April 4, 2027. Its curatorial premise is that images help shape human attitudes toward animals, from affection and scientific curiosity to exploitation and protection.",
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Animal Model: 200 Years of Photography exhibition – in pictures",
+          "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/04/animal-model-200-years-of-photography-exhibition-in-pictures",
+          "type": "report",
+          "context": "Original lead and exhibition dates",
+          "published_at": "2026-12-04"
+        },
+        {
+          "publisher": "Photo Elysée",
+          "title": "Modèle animal",
+          "url": "https://elysee.ch/expositions/modele-animal/",
+          "type": "primary",
+          "context": "Curatorial themes, artist roster and exhibition program"
+        },
+        {
+          "publisher": "Lausanne Tourisme",
+          "title": "Animal model. 200 Years of Photography",
+          "url": "https://www.lausanne-tourisme.ch/en/event/animal-model-200-years-of-photography/",
+          "type": "institutional",
+          "context": "Venue and confirmed event dates"
+        },
+        {
+          "publisher": "The Metropolitan Museum of Art",
+          "title": "Attitudes of Animals in Motion",
+          "url": "https://www.metmuseum.org/art/collection/search/700109",
+          "type": "primary collection record",
+          "context": "Historical context and public-domain image record"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "The camera as a way of knowing",
+          "body": "The museum's exhibition places historical and contemporary work in conversation. Its artist roster includes Eadweard Muybridge, whose sequential photographs revealed phases of animal movement that are difficult to distinguish with the unaided eye. The Metropolitan Museum of Art documents an example from 1879, printed in 1881."
+        },
+        {
+          "heading": "From observation to interpretation",
+          "body": "The exhibition brings together different modes of looking, including wildlife photography and photographs of domestic animals. The same medium can document anatomy, convey affection or construct a particular view of nature. That difference is the subject of the exhibition, rather than a claim that photographs offer an inherently neutral account."
+        },
+        {
+          "heading": "Visual literacy",
+          "body": "Editorial interpretation: a useful question for any image is not just whether it is authentic, but what its framing encourages us to see. The historical photograph attached here is from The Met, not a confirmed photograph of this exhibition or a confirmed loan."
+        }
+      ],
+      "images": [
+        {
+          "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/700109/1633090/main-image",
+          "caption": "Historical context: Eadweard Muybridge, Attitudes of Animals in Motion, 1879, printed 1881. The Met collection; not confirmed as an exhibited object at Photo Elysée.",
+          "alt": "Twelve sequential photographs of a horse and rider in motion",
+          "credit": "Eadweard Muybridge; The Metropolitan Museum of Art, Gift of Joyce F. Menschel, 2015",
+          "creator": "Eadweard Muybridge",
+          "source_page_url": "https://www.metmuseum.org/art/collection/search/700109",
+          "credit_url": "https://www.metmuseum.org/art/collection/search/700109",
+          "license": "Public Domain (institutional object record)",
+          "license_url": "https://www.metmuseum.org/art/collection/search/700109",
+          "display_allowed": true,
+          "kind": "contextual"
+        }
+      ],
+      "visual_review": {
+        "status": "one contextual public-domain image viewed via original URL",
+        "reason": "Exact artist on exhibition roster and relevant historical context. Browser rendering on THE SCROLL remains untested."
+      },
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/04/animal-model-200-years-of-photography-exhibition-in-pictures",
+      "edition_date": "2026-12-05",
+      "story_type": "features",
+      "breaking": false,
+      "feed_preview": false,
+      "editorial_status": "draft_review_required",
+      "verification": {
+        "status": "source_researched_draft",
+        "checks": [
+          "source comparison",
+          "dates and attribution reviewed",
+          "not independent field reporting"
+        ],
+        "limitations": "No human editorial sign-off; some sources accessed as search excerpts."
+      },
+      "cards": [
+        {
+          "side": "right",
+          "type": "CONTEXT",
+          "title": "Sources and further reading",
+          "body": "Primary records and reporting used for this draft.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "The Guardian",
+              "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/04/animal-model-200-years-of-photography-exhibition-in-pictures"
+            },
+            {
+              "label": "Photo Elysée",
+              "url": "https://elysee.ch/expositions/modele-animal/"
+            },
+            {
+              "label": "Lausanne Tourisme",
+              "url": "https://www.lausanne-tourisme.ch/en/event/animal-model-200-years-of-photography/"
+            },
+            {
+              "label": "The Metropolitan Museum of Art",
+              "url": "https://www.metmuseum.org/art/collection/search/700109"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
