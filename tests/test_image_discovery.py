@@ -6,7 +6,7 @@ import unittest
 from unittest.mock import patch
 from urllib.error import HTTPError
 
-from image_discovery import NASA_RIGHTS, exact_subject, same_subject_context, subjects
+from image_discovery import NASA_RIGHTS, catalog_images, exact_subject, same_subject_context, subjects
 
 root = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('trial_collector', root / 'collect-news.py')
@@ -32,6 +32,12 @@ class ImageDiscoveryTests(unittest.TestCase):
                                              'News Tower in downtown Rockford on the Rock River'))
         self.assertTrue(same_subject_context(game, 'News Tower',
                                             'Screenshot of the News Tower simulation from the studio Twin Sails'))
+
+    def test_title_case_is_not_enough_to_admit_external_images(self):
+        story = {'title': 'Jembatan Penghubung Diperbaiki Usai Diterjang Banjir', 'lede': ''}
+        with patch('image_discovery.commons_search') as search:
+            self.assertEqual(list(catalog_images(story, None, str)), [])
+            search.assert_not_called()
 
     def test_head_unsupported_falls_back_to_bounded_range_get(self):
         image = {'url': 'https://upload.wikimedia.org/photo.jpg',

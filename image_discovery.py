@@ -177,7 +177,10 @@ def met_search(opener, subject, clean):
 
 
 def catalog_images(item, opener, clean):
+    confirmed = {normalized(name) for name in item.get('subjects', [])}
     for subject in subjects(item):
+        if normalized(subject) not in confirmed:
+            continue
         sources = [('Commons search', commons_search)]
         text = item['title'] + ' ' + item['lede']
         if re.search(r'\b(NASA|telescope|spacecraft|astronaut|space station|Mars)\b', text, re.I):

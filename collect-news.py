@@ -303,8 +303,13 @@ class ArticleImages(HTMLParser):
                         self.description = plain(value['description'])[:450]
                     topics = value.get('about', [])
                     for topic in topics if isinstance(topics, list) else [topics]:
-                        name = topic.get('name') if isinstance(topic, dict) else topic
-                        if isinstance(name, str) and 5 <= len(name) <= 80:
+                        if not isinstance(topic, dict):
+                            continue
+                        kind = topic.get('@type')
+                        name = topic.get('name')
+                        if (kind in ('Person', 'Organization', 'Place', 'CreativeWork', 'VisualArtwork',
+                                     'Museum', 'LandmarksOrHistoricalBuildings', 'Building')
+                                and isinstance(name, str) and 5 <= len(name) <= 80):
                             self.subjects.append(name)
                     cited = value.get('citation', [])
                     for citation in cited if isinstance(cited, list) else [cited]:
