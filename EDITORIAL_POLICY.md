@@ -11,11 +11,11 @@ Inform readers about meaningful developments, educate with the context needed to
 - **Personal Interests** serves the configurable interests below. Seek specialist publications, creators, studios, professional associations, Casa Indonesia, and Ikatan Arsitek Indonesia alongside other relevant sources.
 - **Discoveries** emphasizes unusual, overlooked projects, experiments, ideas, science, and culturally meaningful work.
 - **Features & Evergreen Content** requires depth, such as a creative process, biography, historical explanation, retrospective, or original research with lasting value.
-- **Breaking News** is exceptional and separate from the daily target. Require a timestamped, current and independently substantiated urgent development of genuine significance and geographical relevance. The automatic feed collector leaves this classification off unless trusted editorial confirmation is supplied. There are no push notifications.
+- Significant immediate developments belong in **Hard News**. Breaking-news functionality is deferred.
 
 Aim for the target and category balance configured below. Interleave categories and publish fewer stories when evidence or quality is limited. Deduplicate links and similar headlines. Evaluate relevance, significance, rarity, originality, educational value, creative value, overlooked value, cultural significance, and evidence quality. Exclude clickbait, repetitive promotions, generic announcements, and low-value trivia.
 
-Apply current-story windows to Hard News, Hot Topics, and Breaking News. Prefer non-current material from the configured recent interval. Older material needs demonstrable continuing value. Beyond the configured maximum, require documented exceptional educational, historical, cultural, creative, or comparative value and human review. Explain why archival material deserves attention today. Keep source publication, event, edition, update, and correction dates distinct when known.
+Apply current-story windows to Hard News and Hot Topics. Prefer non-current material from the configured recent interval. Older material needs demonstrable continuing value. Beyond the configured maximum, require documented exceptional educational, historical, cultural, creative, or comparative value and human review. Explain why archival material deserves attention today. Keep source publication, event, edition, update, and correction dates distinct when known.
 
 ## Research and writing
 
@@ -27,11 +27,13 @@ Separate facts, allegations, opinions, predictions, and uncertainties. Attribute
 
 ## Images, sources, and records
 
-Choose up to the configured target of distinct, authentic, useful visual references. Favor variety, original project documentation, relevant details, diagrams, and good resolution. Reject decorative filler, duplicate crops, unrelated or fabricated documentary imagery, and invented attribution. Record available creator, caption, alt text, source page, article URL, publisher, and licensing metadata. Keep links only when display permission is unknown. Honor access and licensing restrictions. Missing or broken images use a link or visual fallback and do not disqualify stories. Store references, with no third-party image files in the repository.
+Choose up to the configured target of distinct, authentic, useful visual references. Favor variety, original project documentation, relevant details, diagrams, and good resolution. Reject decorative filler, duplicate crops, unrelated or fabricated documentary imagery, and invented attribution. Record available creator, caption, alt text, source page, article URL, publisher, and licensing metadata. Keep unverified images only as source references. Exclude them from the main gallery. Honor access and licensing restrictions. Missing or broken images use a link or visual fallback and do not disqualify stories. Store references, with no third-party image files in the repository.
 
 Retain original and relevant supporting reporting with concise link labels and available title, URL, publisher, author, date, type, and supported context. Keep visual attribution separate. Record what was actually checked without inventing accuracy scores or independent verification.
 
-Keep stable story IDs, category, topics, dates, source references, and available follow-up or correction metadata. Preserve earlier editions in Git history. A new edition must contain real, sourced material. Failed or empty generation leaves the current edition intact. Maintain structured edition JSON for future exports, including to ChatGPT, with no assumed integration.
+Use RSS for discovery. Where access is permitted, consult original reports and public primary references. Label page-checked excerpts as previews and preserve supporting citations separately.
+
+Keep stable story IDs, category, topics, dates, source references, and available follow-up or correction metadata. Preserve earlier editions in the date-indexed static archive and Git history. A new edition must contain real, sourced material. Failed or empty generation leaves the current edition intact. Maintain structured edition JSON for future exports, including to ChatGPT, with no assumed integration.
 
 ## Engine settings
 
@@ -44,7 +46,6 @@ The fenced JSON is the editable configuration. Category keys are stable schema i
   "image_target": 7,
   "publisher_cap": 3,
   "current_hours": 72,
-  "breaking_hours": 6,
   "preferred_years": 2,
   "maximum_years": 5,
   "duplicate_similarity": 0.7,
@@ -387,14 +388,6 @@ The fenced JSON is the editable configuration. Category keys are stable schema i
       "perbincangan",
       "polemik",
       "protes"
-    ],
-    "urgent": [
-      "evacuation order",
-      "emergency warning",
-      "tsunami warning",
-      "emergency evacuation",
-      "peringatan tsunami",
-      "evakuasi darurat"
     ],
     "in_depth": [
       "case study",

@@ -1,48 +1,38 @@
-# Editorial engine upgrade
+# Editorial engine and archive
 
-## How it works
+## How the edition is researched
 
-The scheduled workflow used to assign candidates to three lanes with settings embedded in the collector. It now loads and validates [EDITORIAL_POLICY.md](EDITORIAL_POLICY.md) before collection. The Markdown explains the standards and a fenced JSON block supplies category weights, quality floors, keyword signals, age limits, duplicate threshold, and image target. The optional manual OpenAI generator uses the same loader and includes the policy in its research request.
+Both generators read [EDITORIAL_POLICY.md](EDITORIAL_POLICY.md). The scheduled free collector uses five regular categories and targets up to 50 worthwhile stories. Significant immediate developments belong in Hard News. Breaking-news functionality is deferred.
 
-The scheduled path still reads publisher feeds and public archives. It ranks evidence from headlines and previews, filters stale announcements, matches related headlines, deduplicates source links, and interleaves categories. It retains short publisher excerpts and adds related coverage, social discovery links, and archival context where supported. The existing reader, GitHub Pages artifact, and deployment workflow remain in place.
+[The source registry](source_registry.py) lists discovery endpoints, publisher, subject, and relevance. It keeps the original RSS and public WordPress sources and adds CNN Indonesia, Al Jazeera, NASA, ScienceDaily, The Verge, WIRED, and Smithsonian Magazine. These additional feed routes are candidates until a publisher responds successfully. Each run logs the endpoint, relevance, accessibility, and parse or extraction outcomes.
 
-The new edition adds category IDs, breaking status, edition date, source records, verification status, and optional event or correction information. Old records still render. Git history on the publishing branch remains the archive of record. Each successful production run commits the edition as before. The current file also retains a bounded source-URL history for repeat avoidance. Same-day collection keeps an existing edition, and an empty or failed collection leaves it intact.
+RSS and Atom supply discovery leads. The collector checks selected original article pages on registered hosts when robots rules and publisher settings permit it. It can retain a short publisher description and citations to official documents, research, and other pages directly linked by a report. It labels these stories as previews even when the original page was accessible. An HTTPS link, accessible page, or cited reference does not independently substantiate a claim. Original summaries that synthesize several sources still require an editor or separately approved processing, such as a human review queue, a locally hosted summarization model evaluated against citations, or the existing optional OpenAI path. The scheduled collector remains free of paid API calls.
 
-The repository schedules runs at **05:17, 06:47, 08:17, and 10:47 Jakarta time**. Those are GitHub Actions start times and can drift. The current workflow does not specify an exact 09:00 publish time. The upgrade leaves those schedules intact.
+When adding a source, find its feed or public API from the publisher, verify the response and terms, and add one row under the appropriate subject. Keep [the policy](EDITORIAL_POLICY.md) as the authority for selection rules. Publisher endpoints still to investigate include Detik, Kompas, Tempo, Tirto, Katadata, Reuters, AP, CNA, Casa Indonesia, Ikatan Arsitek Indonesia, ArchDaily, Core77, Creative Review, Harper’s Bazaar and its Indonesia edition, Vogue, Dazed, Hypebeast, Atlas Obscura, The Conversation, Resident Advisor, Bandcamp Daily, Campaign, Marketing Interactive, Ads of the World, and agency or studio portfolios. Instagram and X are discovery or firsthand links from reports. The collector does not log in or query private content.
 
-## Editing and checking the policy
+## Photos
 
-1. Open [EDITORIAL_POLICY.md](EDITORIAL_POLICY.md). Edit the prose for editorial standards and the JSON section for settings the collector can apply directly. Keep the five category IDs. For example, change `daily_target` from `50` to `40` to allocate eight slots per category with equal weights. An allocation is a limit and unused slots may remain empty.
-2. Run `python3 -B -m unittest discover -s tests -v` and `npm run check` from the repository root. The fixture tests use temporary output and avoid external requests.
-3. Run `npm start` to open the checked-in edition locally. A direct run of `python3 collect-news.py` makes live publisher requests and can replace the local `news.json`. Use a disposable copy for an exploratory collection.
+The gallery contains images that render. The collector considers the publisher’s article images and, when a story links a specific Wikimedia Commons file, uses its public file metadata to look for a licensed alternative. It checks distinct URLs, supported image response types, and known reuse licenses. Attribution and license links are available with each displayed image. Seven remains the preferred maximum per story. Browser errors advance to the next candidate, and an empty gallery collapses. The collector cannot verify visual relevance automatically across unrelated photos and does not run a keyword image search. Images with unknown display permissions are omitted from new galleries. Legacy image references remain in older data and are shown only if they load. No image binaries are stored in the project.
 
-The free path applies machine-readable settings. Prose policies requiring reporting judgment, licensing decisions, or independently sourced background need editorial review. Hot Topics uses publisher reporting and linked discovery leads. It has no direct social feed integration or popularity measurement. Related headlines are leads for comparison, and the collector cannot synthesize independently researched full-length articles from RSS excerpts. The optional OpenAI path can prepare longer drafts with relevant sections and cards. Matching web-search citation URLs confirms that links appeared in search results. Claims still need review.
+## Static archive
 
-Automated feeds cannot confirm breaking urgency or geographical relevance. The model reserves a separate classification for editor-confirmed cases, and the automatic collector emits regular categories only. Historical exceptions beyond the configured window also require curated input. No new editor interface is included. The image collector extracts references and preserves available credits and licensing metadata. Newly collected references are linked at source until display permission is established. The reader still displays legacy galleries and handles unavailable images. The edition JSON can support a future ChatGPT export, with no connection to a separate conversation.
+`archive/index.json` maps each edition date to its file, story count, categories, and interest tags. Paths are relative to the index. The current date resolves to `../news.json`. Earlier days have one JSON snapshot per date. The snapshots retain story text, metadata, original source links, and media references. The latest recoverable committed version of each historical date seeds missing snapshots on the first run. Same-day reruns reuse the same date. Git history retains earlier versions and the original edition commits, and the site still opens the current edition by default. The workflow builds and publishes the index and snapshots with the site.
 
-## Example story record
+## Jakarta publication target
 
-This is an illustrative fragment. The test suite generates complete records from fixtures.
+The draft workflow starts collection at **04:40 Asia/Jakarta (WIB)**, which is **21:40 UTC on the preceding day**. A successful run that finishes in the 30 minutes before **05:00 WIB** waits for that time before committing and deploying. Backups start at **05:17, 06:47, 08:17, and 10:47 WIB**. A retry skips collection once that date has an edition and can retry Pages deployment. GitHub queueing, source failures, and deployment duration can move actual availability past 05:00.
 
-```json
-{
-  "id": "source-example",
-  "category": "Hard News · JAKARTA",
-  "category_id": "hard_news",
-  "breaking": false,
-  "edition_date": "2026-12-05",
-  "published_iso": "2026-12-04T23:00:00+00:00",
-  "title": "Example headline from a test fixture",
-  "source_url": "https://publisher.test/fresh",
-  "sources": [
-    {"url": "https://publisher.test/fresh", "type": "publisher feed"}
-  ],
-  "images": []
-}
-```
+GitHub run history showed both scheduled and dispatch runs. The external cron-job.org job settings could not be verified. When approving the schedule, sign in to cron-job.org, open the existing THE SCROLL dispatch job, and edit **Schedule** to run every day at **04:40** in **Asia/Jakarta**. If the job uses UTC, use **21:40 UTC every day**. Keep the existing request URL, method, headers, credentials, and body. For a direct GitHub dispatch, the existing workflow should receive `ref: main` and `inputs.mode: generate`. Save the schedule without a manual test dispatch. GitHub’s built-in schedule can serve as the sole trigger if you decide to disable the external job. The separate ChatGPT automation has its own schedule.
+
+## Local checks and trial
+
+- Run `python3 -B -m unittest discover -s tests -v` and `npm run check` from the repository root.
+- For a live trial, create a temporary directory and run `python3 -B collect-news.py --output /path/to/temporary/news.json`. Use a fresh output path to exercise collection even when today's production edition exists. The trial requires the cloud environment or local network to reach the approved publishers and their public resources. Review logged failures before trusting coverage.
+- To exercise archive creation, run `python3 archive_editions.py --root /path/to/disposable/checkout` in a checkout with Git history. Read `archive/index.json` and open the JSON path for a prior date. Use `--backfill` to fill any missing dates from available history.
+- Run `npm start` to review the existing reader. To preview a successful trial, copy the site files and server into the trial directory alongside its `news.json`, then run `node server.mjs` there.
 
 ## Review, deployment, and rollback
 
-1. Review the `editorial-policy-v1` changes alongside the tests. Check the policy settings and browse the local reader before approving the upgrade.
-2. When ready, merge the reviewed changes into `main` through the normal GitHub review process. The existing Actions schedule handles generation and Pages delivery. To verify just the website after approval, the existing workflow's `deploy-only` input deploys the current edition.
-3. If the upgrade needs to be rolled back, revert its code and documentation changes on `main` through a review. Keep daily edition commits. If the current edition also needs restoration, locate a known-good edition with `git log -- news.json`, restore just that file from the chosen commit, review it, and commit it separately. The publishing workflow can deploy that edition after approval. No history rewrite is necessary.
+Review draft PR #1 on `editorial-system-v1` before merging into `main`. After approval, the existing GitHub Actions workflow handles generation and Pages delivery. The `deploy-only` input publishes the current edition and its archive without collecting new articles.
+
+If a rollback is needed, revert the code and workflow changes through a reviewed commit while retaining daily edition and archive commits. To restore a known-good edition, use `git log -- news.json`, restore just that file from the intended commit, and review it before deployment.

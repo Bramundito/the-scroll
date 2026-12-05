@@ -8,7 +8,7 @@ POLICY_PATH = Path(__file__).with_name('EDITORIAL_POLICY.md')
 CATEGORIES = ('hard_news', 'hot_topics', 'personal_interests', 'discoveries', 'features')
 TERM_GROUPS = (
     'feature_signals', 'expiring_signals', 'interests', 'original', 'discovery',
-    'essential', 'low_value', 'routine', 'hot_topics', 'urgent', 'in_depth',
+    'essential', 'low_value', 'routine', 'hot_topics', 'in_depth',
 )
 
 
@@ -47,7 +47,6 @@ def validate(settings):
     integer('image_target', 1, 20)
     integer('publisher_cap', 1, 200)
     integer('current_hours', 1, 168)
-    integer('breaking_hours', 1, settings['current_hours'])
     integer('maximum_years', 1, 10)
     integer('preferred_years', 1, settings['maximum_years'])
     overlap = settings.get('duplicate_similarity')

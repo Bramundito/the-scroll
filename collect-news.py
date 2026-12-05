@@ -15,9 +15,10 @@ from urllib.parse import urlparse, urlsplit, urlunsplit, parse_qsl, urlencode, u
 from urllib.error import HTTPError
 from urllib.robotparser import RobotFileParser
 from threading import Lock
-from urllib.request import Request, urlopen
+from urllib.request import HTTPRedirectHandler, Request, build_opener, urlopen
 from zoneinfo import ZoneInfo
 from collections import Counter
+import argparse
 import hashlib
 import json
 import re
@@ -26,6 +27,7 @@ import os
 from tempfile import NamedTemporaryFile
 
 from editorial_policy import allocation, load_policy
+from source_registry import ARCHIVES, FEEDS
 import xml.etree.ElementTree as ET
 
 OUT = Path(__file__).resolve().with_name('news.json')
@@ -36,59 +38,6 @@ ATOM = '{http://www.w3.org/2005/Atom}'
 MEDIA = '{http://search.yahoo.com/mrss/}'
 DC = '{http://purl.org/dc/elements/1.1/}'
 CONTENT = '{http://purl.org/rss/1.0/modules/content/}'
-
-# (lane, category, publisher, feed URL, specialist affinity 0-1).
-# Includes existing feeds plus candidate specialist feeds; live availability varies.
-FEEDS = [
- ('essential','INDONESIA','ANTARA English','https://en.antaranews.com/rss/latest-news.xml',0),
- ('essential','INDONESIA','ANTARA News','https://www.antaranews.com/rss/top-news.xml',0),
- ('essential','INDONESIA','ANTARA News','https://www.antaranews.com/rss/ekonomi.xml',0),
- ('essential','JAKARTA','ANTARA News','https://www.antaranews.com/rss/metro.xml',0),
- ('essential','WORLD','BBC News','https://feeds.bbci.co.uk/news/world/rss.xml',0),
- ('essential','WORLD','The Guardian','https://www.theguardian.com/world/rss',0),
- ('essential','WORLD','BBC News','https://feeds.bbci.co.uk/news/business/rss.xml',0),
- ('personal','CREATIVE','Creative Boom','https://www.creativeboom.com/feed/',.95),
- ('personal','CREATIVE',"It's Nice That",'https://feeds2.feedburner.com/itsnicethat/SlXC',.95),
- ('personal','CREATIVE','Designboom','https://www.designboom.com/feed/',.85),
- ('personal','ART & CULTURE','Colossal','https://www.thisiscolossal.com/feed/',.95),
- ('personal','CREATIVE','Dezeen','https://www.dezeen.com/design/feed/',.80),
- ('personal','CREATIVE','Campaign Brief Asia','https://campaignbriefasia.com/feed/',.95),
- ('personal','CREATIVE','Event Marketer','https://www.eventmarketer.com/feed/',.95),
- ('personal','CREATIVE','The Dieline','https://thedieline.com/feed/',.85),
- ('personal','ART & CULTURE','Whiteboard Journal','https://www.whiteboardjournal.com/feed/',.95),
- ('personal','ART & CULTURE','USS Feed','https://ussfeed.com/feed/',.75),
- ('personal','ART & CULTURE','Manual Jakarta','https://manual.co.id/feed/',.85),
- ('personal','ART & CULTURE','The Guardian','https://www.theguardian.com/artanddesign/rss',.65),
- ('personal','ART & CULTURE','ANTARA News','https://www.antaranews.com/rss/lifestyle.xml',.25),
- ('personal','MUSIC & POP CULTURE','Pitchfork','https://pitchfork.com/rss/news/',.80),
- ('personal','MUSIC & POP CULTURE','Mixmag','https://mixmag.net/rss-category/news',.90),
- ('personal','MUSIC & POP CULTURE','MusicRadar','https://www.musicradar.com/feeds.xml',.85),
- ('personal','MUSIC & POP CULTURE','Stereogum','https://www.stereogum.com/feed/',.80),
- ('personal','MUSIC & POP CULTURE','The Guardian','https://www.theguardian.com/music/rss',.60),
- ('personal','MUSIC & POP CULTURE','ANTARA News','https://www.antaranews.com/rss/hiburan.xml',.25),
- ('personal','GAMING & TECH','GamesIndustry.biz','https://www.gamesindustry.biz/rss/gamesindustry_news_feed.rss',.55),
- ('discovery','CULTURE & DISCOVERY','VICE','https://www.vice.com/en/feed/',.70),
- ('discovery','CULTURE & DISCOVERY','The Guardian','https://www.theguardian.com/lifeandstyle/rss',.25),
- ('discovery','SCIENCE & DISCOVERY','BBC News','https://feeds.bbci.co.uk/news/science_and_environment/rss.xml',.35),
- ('discovery','SCIENCE & DISCOVERY','Ars Technica','https://feeds.arstechnica.com/arstechnica/index',.30),
-]
-
-# Candidate public WordPress archives. The APIs may be disabled, blocked, or
-# return no articles. We test at runtime and skip failures. No credentials.
-# Non-WordPress publishers remain in the RSS pool; no arbitrary scraping.
-ARCHIVES = [
- ('personal','CREATIVE','Designboom','https://www.designboom.com',.85),
- ('personal','ART & CULTURE','Colossal','https://www.thisiscolossal.com',.95),
- ('personal','CREATIVE','Campaign Brief Asia','https://campaignbriefasia.com',.95),
- ('personal','CREATIVE','The Dieline','https://thedieline.com',.85),
- ('personal','CREATIVE','Event Marketer','https://www.eventmarketer.com',.95),
- ('personal','ART & CULTURE','Whiteboard Journal','https://www.whiteboardjournal.com',.95),
- ('personal','ART & CULTURE','Manual Jakarta','https://manual.co.id',.85),
- ('personal','ART & CULTURE','USS Feed','https://ussfeed.com',.75),
- ('personal','MUSIC & POP CULTURE','Stereogum','https://www.stereogum.com',.80),
- ('discovery','CULTURE & DISCOVERY','VICE','https://www.vice.com',.70),
- ('discovery','SCIENCE & DISCOVERY','Ars Technica','https://arstechnica.com',.45),
-]
 
 class FeedHTML(HTMLParser):
     def __init__(self):
@@ -241,6 +190,10 @@ class ArticleImages(HTMLParser):
         self.base=base; self.publisher=publisher; self.fragment=feed_fragment
         self.stack=[]; self.hero=[]; self.body=[]; self.jsonld=[]; self.capture=None
         self.figures=[]
+        self.description = ''
+        self.references = {}
+        self.commons_files = {}
+        self.restricted = False
     def handle_starttag(self,tag,attrs):
         a=dict(attrs); mark=' '.join([a.get('class') or '',a.get('id') or '',a.get('role') or ''])
         parent=self.stack[-1] if self.stack else ('',self.fragment,False,False)
@@ -249,8 +202,21 @@ class ArticleImages(HTMLParser):
         main=parent[3] or tag=='main' or a.get('role')=='main'
         if tag not in VOID_TAGS: self.stack.append((tag,inside,blocked,main))
         if tag=='script' and (a.get('type') or '').lower()=='application/ld+json': self.capture=[]
+        if tag == 'a' and inside and not blocked:
+            href = urljoin(self.base, a.get('href') or '')
+            if https(href):
+                host = urlsplit(href).hostname
+                if host == 'commons.wikimedia.org' and urlsplit(href).path.startswith('/wiki/File:'):
+                    title = unquote(urlsplit(href).path.removeprefix('/wiki/'))
+                    self.commons_files.setdefault(title, href)
+                if host == 'doi.org' or host.endswith(('.gov', '.go.id', '.edu', '.ac.id')):
+                    self.references.setdefault(canonical(href), host)
         if tag=='meta':
             key=(a.get('property') or a.get('name') or a.get('itemprop') or '').lower()
+            if key in ('description', 'og:description') and not self.description:
+                self.description = plain(a.get('content'))[:450]
+            if key in ('isaccessibleforfree', 'article:content_tier') and (a.get('content') or '').lower() in ('false', 'locked', 'paid'):
+                self.restricted = True
             if key in ('og:image','og:image:url','og:image:secure_url','twitter:image','twitter:image:src'):
                 u=image_url(a.get('content'),self.base)
                 if u: self.hero.append(make_image(u,self.publisher,self.base))
@@ -306,6 +272,14 @@ class ArticleImages(HTMLParser):
             elif isinstance(value,dict):
                 types=value.get('@type',[]); types=[types] if isinstance(types,str) else types
                 if isinstance(types,list) and any(t in ('Article','NewsArticle','BlogPosting','ReportageNewsArticle','AnalysisNewsArticle','ReviewNewsArticle','TechArticle','CreativeWork') for t in types):
+                    if value.get('isAccessibleForFree') in (False, 'false'):
+                        self.restricted = True
+                    cited = value.get('citation', [])
+                    for citation in cited if isinstance(cited, list) else [cited]:
+                        reference = citation.get('url') if isinstance(citation, dict) else citation
+                        if isinstance(reference, str) and https(reference):
+                            title = citation.get('name') if isinstance(citation, dict) else ''
+                            self.references.setdefault(canonical(reference), title or urlsplit(reference).hostname)
                     imgs=value.get('image',[]); imgs=imgs if isinstance(imgs,list) else [imgs]
                     for pic in imgs:
                         raw=pic.get('contentUrl') or pic.get('url') if isinstance(pic,dict) else pic
@@ -363,7 +337,7 @@ def page_allowed(url):
             rules=None
             try:
                 request=Request(origin+'/robots.txt',headers={'User-Agent':IMAGE_AGENT,'Accept':'text/plain'})
-                with urlopen(request,timeout=5) as res:
+                with public_request(request, timeout=5) as res:
                     body=res.read(200_001)
                     if len(body)<=200_000:
                         rules=RobotFileParser(); rules.parse(body.decode('utf-8','replace').splitlines())
@@ -373,41 +347,155 @@ def page_allowed(url):
             _robots_cache[origin]=rules
     return rules is True or (rules is not None and rules.can_fetch('TheScrollReader',url))
 
-def article_images(url, publisher, limit):
-    if not https(url) or not page_allowed(url): return []
-    try:
-        request=Request(url,headers={'User-Agent':IMAGE_AGENT,'Accept':'text/html,application/xhtml+xml'})
-        with urlopen(request,timeout=10) as res:
-            final=res.geturl()
-            if not https(final): return []
-            # Do not follow cross-site publisher redirects to a new source for image selection.
-            if urlsplit(final).hostname!=urlsplit(url).hostname and not page_allowed(final): return []
-            if 'html' not in res.headers.get('Content-Type','').lower(): return []
-            html=res.read(3_000_000).decode(res.headers.get_content_charset() or 'utf-8','replace')
-        parser=ArticleImages(final,publisher); parser.feed(html); parser.close()
-        return merge_images(parser.candidates(),limit=limit)
-    except Exception as e:
-        print(f'IMAGE PAGE SKIP {publisher}: {e}',flush=True); return []
+class NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
 
-def enrich_images(items, limit):
-    def one(x):
-        existing=merge_images(x.get('images',[]), limit=limit)
-        if len(existing)>=limit: return existing
-        link=x.get('link') or x.get('source_url') or ''
-        publisher=x.get('publisher') or x.get('source_name') or 'Original publisher'
-        # The publisher page often provides a full gallery when the feed exposes one thumbnail.
-        discovered=article_images(link, publisher, limit)
-        return merge_images(discovered,existing, limit=limit)
+
+public_request = build_opener(NoRedirect()).open
+
+
+def host_name(url):
+    return (urlsplit(url).hostname or '').removeprefix('www.')
+
+
+ARTICLE_HOSTS = {host_name(spec[3]) for spec in FEEDS + ARCHIVES} | {
+    'bbc.com', 'bbc.co.uk', 'itsnicethat.com', 'arstechnica.com',
+}
+MEDIA_HOSTS = {'upload.wikimedia.org', 'images-assets.nasa.gov', 'science.nasa.gov'}
+DISPLAY_TYPES = {'image/jpeg', 'image/png', 'image/webp', 'image/avif'}
+
+
+def display_license(image):
+    license_url = image.get('license_url', '')
+    if not https(license_url) or urlsplit(license_url).hostname != 'creativecommons.org':
+        return False
+    path = urlsplit(license_url).path
+    if re.fullmatch(r'/publicdomain/(?:zero|mark)/1\.0/(?:deed\.[a-z-]+)?', path):
+        return True
+    return bool(
+        re.fullmatch(r'/licenses/by(?:-sa)?/[1-4]\.[05]/(?:deed\.[a-z-]+)?', path)
+        and (image.get('creator') or image.get('credit'))
+    )
+
+
+def image_available(image):
+    if not display_license(image):
+        return False
+    url = image['url']
+    if host_name(url) not in ARTICLE_HOSTS | MEDIA_HOSTS:
+        return False
+    try:
+        request = Request(url, method='HEAD', headers={'User-Agent': IMAGE_AGENT})
+        with public_request(request, timeout=6) as response:
+            return response.status == 200 and response.headers.get_content_type() in DISPLAY_TYPES
+    except OSError as error:
+        print(f'IMAGE HTTP FAIL {url}: {error}', flush=True)
+        return False
+
+
+def article_page(url, publisher):
+    if not https(url) or host_name(url) not in ARTICLE_HOSTS:
+        raise ValueError('article host outside the discovery registry')
+    if not page_allowed(url):
+        raise ValueError('robots policy unavailable or disallowed')
+    request = Request(url, headers={'User-Agent': IMAGE_AGENT, 'Accept': 'text/html,application/xhtml+xml'})
+    with public_request(request, timeout=10) as response:
+        if response.headers.get_content_type() not in ('text/html', 'application/xhtml+xml'):
+            raise ValueError('article response was not HTML')
+        html = response.read(3_000_001)
+        if len(html) > 3_000_000:
+            raise ValueError('oversized article response')
+        html = html.decode(response.headers.get_content_charset() or 'utf-8', 'replace')
+    parser = ArticleImages(url, publisher)
+    parser.feed(html)
+    parser.close()
+    images = parser.candidates()
+    if parser.restricted:
+        raise ValueError('publisher marks this article as restricted')
+    return parser.description, parser.references, images, parser.commons_files
+
+
+def commons_images(files):
+    if not files:
+        return []
+    query = urlencode({
+        'action': 'query', 'format': 'json', 'prop': 'imageinfo',
+        'iiprop': 'url|mime|extmetadata', 'iiurlwidth': '1200', 'titles': '|'.join(list(files)[:7]),
+    })
+    try:
+        request = Request('https://commons.wikimedia.org/w/api.php?' + query,
+                          headers={'User-Agent': IMAGE_AGENT, 'Accept': 'application/json'})
+        with public_request(request, timeout=8) as response:
+            payload = response.read(500_001)
+        if len(payload) > 500_000:
+            raise ValueError('oversized Commons response')
+        results = []
+        for page in json.loads(payload).get('query', {}).get('pages', {}).values():
+            for image in page.get('imageinfo', []):
+                url = image.get('thumburl') or image.get('url')
+                if not https(url) or urlsplit(url).hostname != 'upload.wikimedia.org':
+                    continue
+                metadata = image.get('extmetadata', {})
+                artist = plain(metadata.get('Artist', {}).get('value'))
+                page_url = image.get('descriptionurl')
+                if not https(page_url) or urlsplit(page_url).hostname != 'commons.wikimedia.org':
+                    continue
+                results.append(dict(
+                    make_image(url, 'Wikimedia Commons', page_url,
+                               plain(metadata.get('ImageDescription', {}).get('value')), artist),
+                    license_url=metadata.get('LicenseUrl', {}).get('value', ''),
+                ))
+        return results
+    except (OSError, ValueError, TypeError, AttributeError) as error:
+        print(f'COMMONS SKIP: {error}', flush=True)
+        return []
+
+
+def enrich_articles(items, limit):
+    def research(item):
+        link = item['link']
+        images = item.get('images', [])
+        references = {}
+        description = ''
+        accessed = False
+        commons = {}
+        try:
+            description, references, original_images, commons = article_page(link, item['publisher'])
+            images = original_images + images
+            accessed = True
+        except (OSError, ValueError, LookupError) as error:
+            print(f'ARTICLE SKIP {item["publisher"]} [{item["category"]}] {link}: {error}', flush=True)
+
+        # Check distinct candidates before applying the display target. Unknown or
+        # blocked images stay out of the gallery even when no replacement is found.
+        gallery = []
+        for image in merge_images(images, limit=limit * 3):
+            if image_available(image):
+                gallery.append(dict(image, display_allowed=True))
+                if len(gallery) == limit:
+                    break
+        if len(gallery) < limit and commons:
+            used = {image_key(image['url']) for image in gallery}
+            for image in commons_images(commons):
+                key = image_key(image['url'])
+                if key not in used and image_available(image):
+                    gallery.append(dict(image, display_allowed=True))
+                    used.add(key)
+                    if len(gallery) == limit:
+                        break
+        print(f'ARTICLE {"OK" if accessed else "PREVIEW"} {item["publisher"]} [{item["category"]}] '
+              f'{link}: description={bool(description)} citations={len(references)} images={len(gallery)}',
+              flush=True)
+        return {
+            'page_accessed': accessed, 'page_description': description,
+            'references': list(references.items())[:6], 'images': gallery,
+        }
+
     with ThreadPoolExecutor(max_workers=6) as pool:
-        futures={pool.submit(one,x):x for x in items}
+        futures = {pool.submit(research, item): item for item in items}
         for future in as_completed(futures):
-            item=futures[future]
-            try: item['images']=future.result()
-            except Exception as e:
-                print(f'IMAGE SKIP {item.get("title","")}: {e}',flush=True)
-                item['images']=merge_images(item.get('images',[]), limit=limit)
-    counts=Counter(len(x.get('images',[])) for x in items)
-    print(f'IMAGE COVERAGE: {dict(sorted(counts.items()))} (image count: story count)',flush=True)
+            futures[future].update(future.result())
 
 
 def feed_read(spec, policy):
@@ -418,7 +506,7 @@ def feed_read(spec, policy):
         if len(blob)>2_000_000: raise ValueError('oversized feed')
         root=ET.fromstring(blob)
     except Exception as e:
-        print(f'SKIP {publisher}: {e}',flush=True); return []
+        print(f'FEED FAIL {publisher} [{category}] {url}: {e}',flush=True); return []
     entries=root.findall('./channel/item') or root.findall(ATOM+'entry')
     output=[]
     for item in entries[:70]:
@@ -433,7 +521,7 @@ def feed_read(spec, policy):
         published = date_parse(text_at(item, 'pubDate', DC+'date', ATOM+'published'))
         updated = date_parse(text_at(item, ATOM+'updated'))
         stamp = published or updated
-        if not (title and len(preview)>=45 and https(link) and stamp): continue
+        if not (title and https(link) and stamp): continue
         age=(NOW-stamp).total_seconds()/3600
         if age < -2 or age > policy['maximum_years'] * 366 * 24: continue
         if hits(title, policy['terms']['low_value']): continue
@@ -445,7 +533,7 @@ def feed_read(spec, policy):
         images=merge_images(image_refs(item,publisher,link),fragment.candidates(), limit=policy['image_target'])
         output.append(dict(lane=lane,category=category,publisher=publisher,affinity=affinity,title=title,lede=preview,link=link,date=stamp,images=images,social=social_links(content+' '+desc),author=plain(text_at(item,DC+'creator',ATOM+'author/'+ATOM+'name','author')),source_type='publisher feed',
                            publication_known=bool(published), updated_at=updated.isoformat() if updated else None))
-    print(f'OK {publisher} [{category}]: {len(output)} eligible feed items',flush=True)
+    print(f'FEED OK {publisher} [{category}] {url}: {len(output)} eligible items',flush=True)
     return output
 
 
@@ -482,7 +570,7 @@ def archive_read(spec, policy):
             posts=get_json(base+'/wp-json/wp/v2/posts?'+query)
             if not isinstance(posts,list): raise ValueError('not a public posts list')
         except Exception as e:
-            print(f'SKIP ARCHIVE {publisher}: {e}',flush=True)
+            print(f'ARCHIVE FAIL {publisher} [{category}] {base}: {e}',flush=True)
             # WordPress archives sometimes expose dated RSS instead of REST.
             # Only accept entries genuinely published in the requested month.
             fallback=base+'/?'+urlencode({'m':start.strftime('%Y%m'),'feed':'rss2'})
@@ -532,14 +620,6 @@ def classify(item, policy):
         return None
 
     public = hits(text, terms['essential'])
-    if (
-        0 <= age <= policy['breaking_hours']
-        and item.get('breaking_confirmed') is True
-        and public and hits(title, terms['urgent'])
-        and item.get('urgency_evidence')
-    ):
-        return 'breaking_news', 100
-
     depth = hits(text, terms['in_depth'])
     feature = hits(text, terms['feature_signals'])
     original = hits(text, terms['original'])
@@ -582,14 +662,14 @@ def duplicate_title(first, second, threshold):
 
 def select(items, policy, seen=None):
     caps = allocation(policy)
-    queues = {key: [] for key in ('breaking_news', *caps)}
+    queues = {key: [] for key in caps}
     links = set(seen or [])
     counts = Counter()
     selected = []
     ranked = []
     threshold = policy['duplicate_similarity']
     for item in items:
-        if not https(item.get('link', '')) or not item.get('title') or not item.get('lede'):
+        if not https(item.get('link', '')) or not item.get('title'):
             continue
         decision = classify(item, policy)
         if decision:
@@ -602,7 +682,7 @@ def select(items, policy, seen=None):
     pools = {key: [] for key in queues}
     for score, item in ranked:
         key = item['category_id']
-        if key == 'breaking_news' or score >= policy['categories'][key]['minimum_score']:
+        if score >= policy['categories'][key]['minimum_score']:
             pools[key].append(item)
 
     def add(item):
@@ -611,17 +691,14 @@ def select(items, policy, seen=None):
         publisher = item['publisher']
         if link in links or any(duplicate_title(item['title'], old['title'], threshold) for old in selected):
             return False
-        if key != 'breaking_news' and counts[publisher] >= policy['publisher_cap']:
+        if counts[publisher] >= policy['publisher_cap']:
             return False
         queues[key].append(item)
         selected.append(item)
         links.add(link)
-        if key != 'breaking_news':
-            counts[publisher] += 1
+        counts[publisher] += 1
         return True
 
-    for item in pools['breaking_news']:
-        add(item)
     # Give each available region a chance before filling the public affairs allocation.
     news = pools['hard_news']
     for region in ('JAKARTA', 'INDONESIA', 'WORLD'):
@@ -645,7 +722,7 @@ def select(items, policy, seen=None):
                 related.setdefault(link, other)
         item['related'] = list(related.values())[:3]
 
-    ordered = list(queues.pop('breaking_news'))
+    ordered = []
     for index in range(max(caps.values())):
         ordered.extend(queue[index] for queue in queues.values() if index < len(queue))
     return ordered
@@ -667,14 +744,28 @@ def source_record(item, context):
 
 def to_story(item, policy, edition_date):
     key = item['category_id']
-    label = 'Breaking News' if key == 'breaking_news' else policy['categories'][key]['label']
+    label = policy['categories'][key]['label']
     source_date = item['date'].astimezone(LOCAL)
     publication_known = item.get('publication_known', True)
     source_date_label = 'Originally published' if publication_known else 'Source updated'
     related = item.get('related', [])
     social = item.get('social', [])
     cards = []
-    if key not in ('hard_news', 'hot_topics', 'breaking_news') and (NOW - item['date']).days > 7:
+    references = [
+        {'label': str(label)[:160], 'url': link} for link, label in item.get('references', [])
+        if canonical(link) != canonical(item['link'])
+    ]
+    if references:
+        cards.append({
+            'side': 'right', 'type': 'SOURCE REFERENCES', 'title': 'Cited research and documents',
+            'body': 'These references were linked by the original report.',
+            'sources': references,
+        })
+    description = item.get('page_description', '')
+    sections = []
+    if description and not duplicate_title(description, item['lede'], policy['duplicate_similarity']):
+        sections.append({'heading': 'From the publisher’s article page', 'body': description})
+    if key not in ('hard_news', 'hot_topics') and (NOW - item['date']).days > 7:
         reasons = {
             'features': 'Selected for its documented process or historical perspective.',
             'discoveries': 'Selected for the original idea or overlooked subject in the publisher’s report.',
@@ -698,19 +789,29 @@ def to_story(item, policy, edition_date):
             'body': 'These links are discovery leads supplied by the publisher.',
             'sources': [{'label': urlsplit(link).hostname + ' · open original post', 'url': link} for link in social],
         })
+    interests = policy['terms']['interests']
+    subjects = [term for term in interests if hits(item['title'], [term])]
+    if not subjects:
+        subjects = [term for term in interests if hits(item['lede'], [term])]
     story = {
         'id': 'source-' + hashlib.sha256(canonical(item['link']).encode()).hexdigest()[:16],
         'category': f"{label} · {item['category']}", 'category_id': key, 'story_type': key,
-        'breaking': key == 'breaking_news', 'tags': [item['category']], 'edition_date': edition_date,
+        'tags': [item['category'], *subjects[:5]], 'edition_date': edition_date,
         'title': item['title'], 'lede': item['lede'], 'source_name': item['publisher'],
         'source_url': item['link'], 'published_at': source_date.strftime('%d %b %Y · %H:%M WIB'),
-        'feed_preview': True, 'sections': [], 'cards': cards,
+        'feed_preview': True, 'sections': sections, 'cards': cards,
         'sources': [source_record(item, 'Original report and publisher preview')]
         + [source_record(other, 'Potential related coverage, matched by headline') for other in related]
+        + [{'url': ref['url'], 'title': ref['label'], 'type': 'publisher reference',
+            'context': 'Linked by the original report'} for ref in references]
         + [{'url': link, 'type': 'social lead', 'context': 'Link shared by the publisher'} for link in social],
-        'verification': {'status': 'publisher_preview', 'checks': ['source URL and feed metadata']},
+        'verification': {
+            'status': 'article_page_checked_preview' if item.get('page_accessed') else 'publisher_preview',
+            'checks': ['HTTPS source URL format', 'feed metadata']
+            + (['original article HTML accessed'] if item.get('page_accessed') else []),
+        },
         'images': [
-            dict(image, article_url=item['link'], publisher=item['publisher'],
+            dict(image, article_url=item['link'], publisher=image.get('publisher') or item['publisher'],
                  display_allowed=image.get('display_allowed') is True)
             for image in item['images']
         ],
@@ -719,7 +820,7 @@ def to_story(item, policy, edition_date):
         story['published_iso'] = item['date'].isoformat()
     else:
         story['published_at'] = 'Updated ' + story['published_at']
-    for field in ('event_date', 'updated_at', 'corrections', 'follow_up_to', 'urgency_evidence'):
+    for field in ('event_date', 'updated_at', 'corrections', 'follow_up_to'):
         if item.get(field):
             story[field] = item[field]
     return story
@@ -776,8 +877,13 @@ def generate(policy, output=OUT):
     selected = select(candidates, policy, seen)
     if not selected:
         raise ValueError('No eligible unseen stories from live sources. Existing edition preserved.')
-    enrich_images(selected, policy['image_target'])
-    stories = [to_story(item, policy, today) for item in selected]
+    enrich_articles(selected, policy['image_target'])
+    for item in selected:
+        if not item['lede']:
+            item['lede'] = item.get('page_description', '')
+    stories = [to_story(item, policy, today) for item in selected if item['lede']]
+    if not stories:
+        raise ValueError('No selected stories had a usable source preview. Existing edition preserved.')
     if len({story['id'] for story in stories}) != len(stories):
         raise ValueError('Duplicate story IDs. Existing edition preserved.')
     current = [canonical(story['source_url']) for story in stories]
@@ -794,8 +900,11 @@ def generate(policy, output=OUT):
 
 def main():
     try:
+        parser = argparse.ArgumentParser(description='Generate a daily edition from public sources.')
+        parser.add_argument('--output', type=Path, default=OUT, help='Write an isolated edition using a fresh file.')
+        args = parser.parse_args()
         _, policy = load_policy()
-        generate(policy)
+        generate(policy, args.output)
     except (OSError, ValueError, TypeError) as error:
         sys.exit(f'ERROR: {error}')
 

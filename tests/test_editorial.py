@@ -68,16 +68,12 @@ class EditorialTest(unittest.TestCase):
             'hard_news', 'hot_topics', 'personal_interests', 'discoveries', 'features', 'hard_news',
         ])
 
-    def test_breaking_is_exceptional_and_outside_target(self):
-        urgent = candidate('Flood evacuation order', 'flood', lane='essential')
-        self.assertEqual(engine.classify(urgent, self.policy)[0], 'hard_news')
-        confirmed = dict(urgent, breaking_confirmed=True, urgency_evidence='Official warning corroborated by an editor')
-        self.policy['daily_target'] = 1
-        other = candidate('Court ruling changes inflation policy', 'policy', lane='essential')
-        selected = engine.select([confirmed, other], self.policy)
-        self.assertEqual([item['category_id'] for item in selected], ['breaking_news', 'hard_news'])
-        confirmed['date'] -= timedelta(hours=7)
-        self.assertEqual(engine.classify(confirmed, self.policy)[0], 'hard_news')
+    def test_urgent_developments_remain_hard_news(self):
+        urgent = candidate('Flood evacuation order', 'flood', lane='essential',
+                           breaking_confirmed=True, urgency_evidence='Fixture warning')
+        selected = engine.select([urgent], self.policy)
+        self.assertEqual([item['category_id'] for item in selected], ['hard_news'])
+        self.assertNotIn('breaking', engine.to_story(selected[0], self.policy, '2026-12-05'))
 
     def test_age_preference_and_exception(self):
         recent = candidate('Oral history of experimental music sampling', 'recent', hours=365 * 24)
@@ -115,6 +111,42 @@ class EditorialTest(unittest.TestCase):
         self.assertEqual(story['images'][0]['article_url'], first['link'])
         self.assertEqual(engine.merge_images([], limit=7), [])
 
+    def test_article_metadata_and_displayable_alternative(self):
+        base = 'https://www.nasa.gov/report'
+        parser = engine.ArticleImages(base, 'NASA')
+        parser.feed('''<meta name="description" content="Publisher page description">
+          <article><a href="https://doi.org/10.1234/paper">Study</a>
+          <a href="https://commons.wikimedia.org/wiki/File:Probe.jpg">Probe</a></article>
+          <script type="application/ld+json">
+          {"@type":"NewsArticle","image":{"url":"https://www.nasa.gov/blocked.jpg",
+          "license":"https://creativecommons.org/licenses/by/4.0/","creator":{"name":"NASA"}}}
+          </script>''')
+        self.assertEqual(parser.description, 'Publisher page description')
+        self.assertIn('https://doi.org/10.1234/paper', parser.references)
+        self.assertIn('File:Probe.jpg', parser.commons_files)
+        first = parser.candidates()[0]
+        self.assertTrue(engine.display_license(first))
+        self.assertFalse(engine.display_license(dict(first, creator='', credit='')))
+        self.assertFalse(engine.display_license(dict(first, license_url='https://other.test/licenses/by/4.0/')))
+        alternative = dict(first, url='https://upload.wikimedia.org/probe.jpg', publisher='Wikimedia Commons')
+        item = candidate('Flood evacuation order', 'flood', lane='essential',
+                         images=[dict(first, url='https://www.nasa.gov/unknown.jpg', license_url='')])
+        item['link'] = base
+        with (
+            patch.object(engine, 'article_page', return_value=(
+                parser.description, parser.references, parser.candidates(), parser.commons_files)),
+            patch.object(engine, 'commons_images', return_value=[alternative, alternative]),
+            patch.object(engine, 'image_available', side_effect=lambda image: image['url'] == alternative['url']),
+        ):
+            engine.enrich_articles([item], self.policy['image_target'])
+        story = engine.to_story(dict(item, category_id='hard_news'), self.policy, '2026-12-05')
+        self.assertEqual([image['url'] for image in story['images']], [alternative['url']])
+        self.assertTrue(story['images'][0]['display_allowed'])
+        self.assertEqual(story['images'][0]['publisher'], 'Wikimedia Commons')
+        self.assertEqual(story['verification']['status'], 'article_page_checked_preview')
+        self.assertEqual(story['sections'][0]['body'], 'Publisher page description')
+        self.assertIn('https://doi.org/10.1234/paper', [source['url'] for source in story['sources']])
+
     def test_rerun_and_failed_generation_preserve_edition(self):
         original = (ROOT / 'news.json').read_bytes()
         with tempfile.TemporaryDirectory() as directory:
@@ -128,7 +160,7 @@ class EditorialTest(unittest.TestCase):
                     engine.generate(self.policy, output)
             self.assertEqual(output.read_bytes(), historic)
             fresh = candidate('Flood evacuation order', 'fresh', lane='essential')
-            with patch.object(engine, 'collect', return_value=[fresh]), patch.object(engine, 'article_images', return_value=[]):
+            with patch.object(engine, 'collect', return_value=[fresh]), patch.object(engine, 'article_page', return_value=('', {}, [], {})):
                 engine.generate(self.policy, output)
             new_edition = output.read_bytes()
             with patch.object(engine, 'collect', side_effect=AssertionError('rerun attempted collection')):
