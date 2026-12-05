@@ -20,8 +20,6 @@ jobs:
     defaults:
       run:
         shell: bash
-    env:
-      TRIAL_DIR: ${{ runner.temp }}/scroll-editorial-validation
     steps:
       - name: Check out exact pull request head
         uses: actions/checkout@v4
@@ -40,6 +38,8 @@ jobs:
           EXPECTED_HEAD: ${{ github.event.pull_request.head.sha }}
         run: |
           test "$(git rev-parse HEAD)" = "$EXPECTED_HEAD"
+          TRIAL_DIR="$RUNNER_TEMP/scroll-editorial-validation"
+          printf 'TRIAL_DIR=%s\n' "$TRIAL_DIR" >> "$GITHUB_ENV"
           mkdir -p "$TRIAL_DIR/reports" "$TRIAL_DIR/edition"
           printf '%s\n' "$EXPECTED_HEAD" > "$TRIAL_DIR/reports/pr-head.txt"
 
