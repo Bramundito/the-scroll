@@ -1,3 +1,5 @@
+This is a previous release’s installation handout. For this upgrade, use EDITORIAL_UPGRADE.md and review the branch before merging.
+
 THE SCROLL — FREE, SOURCE-FIRST WEBSITE UPDATE
 
 WHAT THIS DOES

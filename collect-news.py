@@ -22,23 +22,16 @@ import hashlib
 import json
 import re
 import sys
+import os
+from tempfile import NamedTemporaryFile
+
+from editorial_policy import allocation, load_policy
 import xml.etree.ElementTree as ET
 
 OUT = Path(__file__).resolve().with_name('news.json')
 NOW = datetime.now(timezone.utc)
 LOCAL = ZoneInfo('Asia/Jakarta')
-TARGET = 25
-HOT_HOURS = 72
-FEATURE_YEARS = 3  # look back roughly three years; extend if desired
-FEATURE_HOURS = FEATURE_YEARS * 366 * 24
 ARCHIVE_PER_PAGE = 18
-# Prefer substantive evergreen discoveries, not breaking-news freshness.
-FEATURE_WEIGHTS = {'relevance': 35, 'originality': 30, 'culture': 25, 'feature_depth': 10}
-
-# Editorial targets, not fill quotas. Change these to adjust the feed.
-MIX = {'essential': .20, 'personal': .65, 'discovery': .15}
-# Keyword/source proxies, not human editorial judgments or measured popularity.
-WEIGHTS = {'relevance': 35, 'originality': 25, 'culture': 20, 'freshness': 15, 'popularity': 5}
 ATOM = '{http://www.w3.org/2005/Atom}'
 MEDIA = '{http://search.yahoo.com/mrss/}'
 DC = '{http://purl.org/dc/elements/1.1/}'
@@ -96,18 +89,6 @@ ARCHIVES = [
  ('discovery','CULTURE & DISCOVERY','VICE','https://www.vice.com',.70),
  ('discovery','SCIENCE & DISCOVERY','Ars Technica','https://arstechnica.com',.45),
 ]
-# These are evidence proxies, not proof that a story is a feature.
-FEATURE_SIGNALS = ('how','why','inside','behind the scenes','making of','interview','profile','retrospective','documentary','case study','explores','exploring','process','technique','craft','story behind','history','archives','transformed','installation','immersive','interactive','artwork','design','recording','sampling','subculture','community','wawancara','sejarah','proses','di balik','karya','eksperimen')
-EXPIRING_SIGNALS = ('tickets on sale','buy tickets','this weekend','next week','opens tomorrow','coming soon','pre-order','preorder','lineup announced','announces tour','release date','event schedule','registration','daftar sekarang','tiket','jadwal','promo','coming to','to open','set to open','will open','will release','announces','announced','upcoming','nominees','nominations','chart','box office','recap today','breaking','live updates','price cut','discount','award winners','rumor','rumour')
-
-CREATIVE = ('brand activation','experiential','immersive','installation','interactive','projection mapping','scenography','stage design','festival design','public art','artwork','exhibition','museum','visual identity','graphic design','creative direction','illustration','typography','photography','animation','motion design','art direction','campaign','art collective','pameran','seni rupa','instalasi','aktivasi','desain','karya seni')
-MUSIC = ('electronic music','music production','music producer','sampling','synthesizer','synth','sound design','recording studio','live performance','album','music video','dj set','soundtrack','remix','club culture','festival','concert','indie','experimental music','musisi','konser','musik elektronik','produser musik')
-CULTURE = ('subculture','independent artist','emerging artist','creative community','community art','documentary','film festival','cinema','independent film','video game','game design','internet culture','fashion show','runway','jakarta','indonesia','komunitas','budaya','film','seniman')
-ORIGINAL = ('transforms','turns into','built','creates','designed','reimagines','interactive','immersive','unusual','experiment','first-ever','invention','installation','collaboration','responds to','sound design','behind the scenes','making of','recycled','handmade','craft','eksperimen','kolaborasi','inovasi')
-DISCOVERY = ('discovery','discovered','unusual','unexpected','subculture','researchers','archaeology','architecture','community','phenomenon','invention','new species','documentary','internet culture','culture','creative','art','music','found','penemuan','budaya')
-ESSENTIAL = ('earthquake','flood','disaster','evacuation','public transport','transjakarta','mrt','lrt','commuter','minimum wage','inflation','interest rate','budget','law passed','court ruling','earthquake','election result','ceasefire','war','sanctions','trade agreement','power outage','water supply','public health','banjir','gempa','upah minimum','ump','umk','transportasi','kebijakan','undang-undang','putusan','bencana','kebakaran','harga pangan','pajak','rupiah','resmi','parliament','president','election','government','policy','regulation','economy','minister')
-LOW_VALUE = ('sponsored','advertorial','partner content','horoscope','zodiac','black friday','coupon','discount code','shopping deals','best deals','celebrity gossip','dating rumors','box office predictions','chart rankings','daily horoscope','weton','ramalan','promo diskon','opinion:','opini:')
-ROUTINE = ('says','urges','calls for','hopes','vows','pledges','responds to','reacts to','komentar','menanggapi','berharap','mengimbau','menyebut','mendorong','menegaskan')
 
 class FeedHTML(HTMLParser):
     def __init__(self):
@@ -196,12 +177,10 @@ def image_refs(item,publisher,link):
         if key in seen: continue
         seen.add(key)
         out.append({'url':u,'caption':'Publisher-supplied feed image; see the source for its original context.','credit':credit,'credit_url':link,'kind':'feed'})
-        if len(out)==3: break
     return out
 
 # V4: article-level image discovery, only from the original publisher's
 # public feed / article metadata and editorial image containers.
-IMAGE_LIMIT = 3
 IMAGE_AGENT = 'TheScrollReader/4.0 (+personal RSS reader)'
 IMAGE_BAD = re.compile(r'(?:^|[\W_])(?:logo|favicon|avatar|sprite|placeholder|spacer|pixel|tracking|gravatar|newsletter|advertisement|sponsor-logo|social-icon|icon|badge|default-share|default-social)(?:$|[\W_])', re.I)
 BLOCK_SCOPE = re.compile(r'(?:^|[\s_-])(?:related|recommended|recommendations|trending|sidebar|footer|newsletter|advertisement|advertising|advert|ads|comments|author-bio|masthead|navigation|promo|cookie|recirculation|more-stories|read-more)(?:$|[\s_-])',re.I)
@@ -232,7 +211,12 @@ def image_key(url):
     return (p.netloc.lower(),path,urlencode(sorted(q)))
 
 def make_image(u,publisher,link,caption='',credit=''):
-    return {'url':u,'caption':plain(caption)[:280] or 'Image from the original publisher’s article; see the source for its context.', 'credit':plain(credit)[:160] or publisher+' (publisher source; original credit at source)', 'credit_url':link,'kind':'feed'}
+    caption = plain(caption)[:280]
+    return {
+        'url': u, 'caption': caption or 'Image from the original publisher’s article.',
+        'credit': plain(credit)[:160], 'credit_url': link, 'source_page_url': link,
+        'publisher': publisher, 'kind': 'feed',
+    }
 
 def best_srcset(raw,base):
     options=[]
@@ -291,6 +275,7 @@ class ArticleImages(HTMLParser):
                 if u: break
         if not u: return
         img=make_image(u,self.publisher,self.base,alt)
+        if alt: img['alt'] = plain(alt)
         if self.figures: self.figures[-1]['images'].append(img)
         else: self.body.append(img)
     def handle_startendtag(self,tag,attrs):
@@ -328,7 +313,18 @@ class ArticleImages(HTMLParser):
                         if u:
                             caption=pic.get('caption','') if isinstance(pic,dict) else ''
                             credit=pic.get('creditText','') if isinstance(pic,dict) else ''
-                            result.append(make_image(u,self.publisher,self.base,caption if isinstance(caption,str) else '',credit if isinstance(credit,str) else ''))
+                            image = make_image(u, self.publisher, self.base,
+                                               caption if isinstance(caption, str) else '',
+                                               credit if isinstance(credit, str) else '')
+                            if isinstance(pic, dict):
+                                for key, field in (('license', 'license_url'),
+                                                   ('acquireLicensePage', 'licensing_page_url')):
+                                    if https(pic.get(key, '')):
+                                        image[field] = pic[key]
+                                creator = pic.get('creator')
+                                if isinstance(creator, dict) and isinstance(creator.get('name'), str):
+                                    image['creator'] = plain(creator['name'])
+                            result.append(image)
                 # Restrict traversal to top-level graph/article entries, not unrelated recommendations.
                 for k in ('@graph','mainEntity','mainEntityOfPage'):
                     if isinstance(value.get(k),(dict,list)): walk(value[k])
@@ -338,17 +334,22 @@ class ArticleImages(HTMLParser):
         # Metadata hero then editorial body, then structured variants. No sidebar pictures.
         return self.hero+self.body+self.structured()
 
-def merge_images(*groups,limit=IMAGE_LIMIT):
-    seen=set(); result=[]
+def merge_images(*groups, limit):
+    seen={}; result=[]
     for group in groups:
         for im in group or []:
             if not isinstance(im,dict): continue
             raw=im.get('url',''); u=image_url(raw,im.get('credit_url',''))
             if not u: continue
             key=image_key(u)
-            if key in seen: continue
-            seen.add(key); result.append(dict(im,url=u))
-            if len(result)>=limit: return result
+            if key in seen:
+                for field, value in im.items():
+                    if field != 'url' and value and not seen[key].get(field):
+                        seen[key][field] = value
+            elif len(result) < limit:
+                entry = dict(im, url=u)
+                seen[key] = entry
+                result.append(entry)
     return result
 
 # Respect robots.txt for article-page collection. No login/paywall bypass,
@@ -372,7 +373,7 @@ def page_allowed(url):
             _robots_cache[origin]=rules
     return rules is True or (rules is not None and rules.can_fetch('TheScrollReader',url))
 
-def article_images(url,publisher):
+def article_images(url, publisher, limit):
     if not https(url) or not page_allowed(url): return []
     try:
         request=Request(url,headers={'User-Agent':IMAGE_AGENT,'Accept':'text/html,application/xhtml+xml'})
@@ -384,19 +385,19 @@ def article_images(url,publisher):
             if 'html' not in res.headers.get('Content-Type','').lower(): return []
             html=res.read(3_000_000).decode(res.headers.get_content_charset() or 'utf-8','replace')
         parser=ArticleImages(final,publisher); parser.feed(html); parser.close()
-        return merge_images(parser.candidates(),limit=12)
+        return merge_images(parser.candidates(),limit=limit)
     except Exception as e:
         print(f'IMAGE PAGE SKIP {publisher}: {e}',flush=True); return []
 
-def enrich_images(items):
+def enrich_images(items, limit):
     def one(x):
-        existing=merge_images(x.get('images',[]))
-        if len(existing)>=IMAGE_LIMIT: return existing
+        existing=merge_images(x.get('images',[]), limit=limit)
+        if len(existing)>=limit: return existing
         link=x.get('link') or x.get('source_url') or ''
         publisher=x.get('publisher') or x.get('source_name') or 'Original publisher'
         # The publisher page often provides a full gallery when the feed exposes one thumbnail.
-        discovered=article_images(link,publisher)
-        return merge_images(discovered,existing)
+        discovered=article_images(link, publisher, limit)
+        return merge_images(discovered,existing, limit=limit)
     with ThreadPoolExecutor(max_workers=6) as pool:
         futures={pool.submit(one,x):x for x in items}
         for future in as_completed(futures):
@@ -404,12 +405,12 @@ def enrich_images(items):
             try: item['images']=future.result()
             except Exception as e:
                 print(f'IMAGE SKIP {item.get("title","")}: {e}',flush=True)
-                item['images']=merge_images(item.get('images',[]))
+                item['images']=merge_images(item.get('images',[]), limit=limit)
     counts=Counter(len(x.get('images',[])) for x in items)
     print(f'IMAGE COVERAGE: {dict(sorted(counts.items()))} (image count: story count)',flush=True)
 
 
-def feed_read(spec):
+def feed_read(spec, policy):
     lane,category,publisher,url,affinity=spec
     try:
         req=Request(url,headers={'User-Agent':'Mozilla/5.0 (compatible; TheScrollReader/2.0; RSS reader)','Accept':'application/rss+xml,application/atom+xml,application/xml,text/xml;q=0.8'})
@@ -429,27 +430,32 @@ def feed_read(spec):
         if not link:
             for el in item.findall(ATOM+'link'):
                 if el.get('rel','alternate')=='alternate': link=el.get('href',''); break
-        stamp=date_parse(text_at(item,'pubDate',DC+'date',ATOM+'published',ATOM+'updated'))
+        published = date_parse(text_at(item, 'pubDate', DC+'date', ATOM+'published'))
+        updated = date_parse(text_at(item, ATOM+'updated'))
+        stamp = published or updated
         if not (title and len(preview)>=45 and https(link) and stamp): continue
         age=(NOW-stamp).total_seconds()/3600
-        if age < -2 or age > (HOT_HOURS if lane=='essential' else FEATURE_HOURS): continue
-        if hits(title,LOW_VALUE): continue
+        if age < -2 or age > policy['maximum_years'] * 366 * 24: continue
+        if hits(title, policy['terms']['low_value']): continue
         # Do not republish full feed bodies. Preserve a source-linked excerpt.
         preview=preview if len(preview)<=450 else preview[:450].rsplit(' ',1)[0]+'…'
         fragment=ArticleImages(link,publisher,feed_fragment=True)
         try: fragment.feed(content); fragment.close()
         except Exception: pass
-        images=merge_images(image_refs(item,publisher,link),fragment.candidates())
-        output.append(dict(lane=lane,category=category,publisher=publisher,affinity=affinity,title=title,lede=preview,link=link,date=stamp,images=images,social=social_links(content+' '+desc)))
+        images=merge_images(image_refs(item,publisher,link),fragment.candidates(), limit=policy['image_target'])
+        output.append(dict(lane=lane,category=category,publisher=publisher,affinity=affinity,title=title,lede=preview,link=link,date=stamp,images=images,social=social_links(content+' '+desc),author=plain(text_at(item,DC+'creator',ATOM+'author/'+ATOM+'name','author')),source_type='publisher feed',
+                           publication_known=bool(published), updated_at=updated.isoformat() if updated else None))
     print(f'OK {publisher} [{category}]: {len(output)} eligible feed items',flush=True)
     return output
 
 
-def archive_windows(publisher):
-    """Two rotating historical months: one in past year and one 1-3 years ago."""
+def archive_windows(publisher, maximum_years):
+    """Sample two rotating historical months within the policy window."""
     today=NOW.astimezone(LOCAL).date()
     salt=int(hashlib.sha256(publisher.encode()).hexdigest()[:8],16)
-    for offset in (1+(today.toordinal()+salt)%12, 13+(today.toordinal()+salt)%max(1,FEATURE_YEARS*12-12)):
+    months = maximum_years * 12
+    offsets = {1 + (today.toordinal() + salt) % 12, 1 + (today.toordinal() + salt) % months}
+    for offset in sorted(offsets):
         month_index=today.year*12+today.month-1-offset
         year,month=divmod(month_index,12)
         start=datetime(year,month+1,1,tzinfo=timezone.utc)
@@ -467,10 +473,10 @@ def wp_rendered(post,key):
     value=post.get(key,{})
     return value.get('rendered','') if isinstance(value,dict) else ''
 
-def archive_read(spec):
+def archive_read(spec, policy):
     lane,category,publisher,base,affinity=spec
     results=[]
-    for start,end in archive_windows(publisher):
+    for start,end in archive_windows(publisher, policy['maximum_years']):
         query=urlencode({'after':start.strftime('%Y-%m-%dT%H:%M:%S'),'before':end.strftime('%Y-%m-%dT%H:%M:%S'),'per_page':ARCHIVE_PER_PAGE,'orderby':'date','order':'desc','_fields':'date,date_gmt,link,title,excerpt,_links,_embedded','_embed':'wp:featuredmedia'})
         try:
             posts=get_json(base+'/wp-json/wp/v2/posts?'+query)
@@ -480,7 +486,7 @@ def archive_read(spec):
             # WordPress archives sometimes expose dated RSS instead of REST.
             # Only accept entries genuinely published in the requested month.
             fallback=base+'/?'+urlencode({'m':start.strftime('%Y%m'),'feed':'rss2'})
-            old=feed_read((lane,category,publisher,fallback,affinity))
+            old=feed_read((lane,category,publisher,fallback,affinity), policy)
             results.extend(dict(x,archive=True) for x in old if start-timedelta(days=1)<=x['date']<=end+timedelta(days=1))
             continue
         for post in posts:
@@ -492,18 +498,18 @@ def archive_read(spec):
             if not (title and len(preview)>=45 and https(link) and stamp): continue
             # Verify the API really returned the requested historical interval.
             if not start-timedelta(days=1)<=stamp<=end+timedelta(days=1): continue
-            if (NOW-stamp).total_seconds()/3600>FEATURE_HOURS or stamp>NOW: continue
-            if hits(title,LOW_VALUE): continue
+            if stamp>NOW: continue
+            if hits(title, policy['terms']['low_value']): continue
             preview=preview if len(preview)<=450 else preview[:450].rsplit(' ',1)[0]+'…'
             images=[]
             embedded=post.get('_embedded') or {}
             media=embedded.get('wp:featuredmedia',[]) if isinstance(embedded,dict) else []
-            for pic in media[:3] if isinstance(media,list) else []:
+            for pic in media if isinstance(media,list) else []:
                 if not isinstance(pic,dict) or not https(pic.get('source_url','')): continue
                 caption=plain(wp_rendered(pic,'caption')) or 'Featured image from the original publisher; see original article for context and credits.'
                 credit_url=pic.get('link','')
                 images.append({'url':pic['source_url'],'caption':caption,'credit':publisher+' (publisher source; see original credit)','credit_url':credit_url if https(credit_url) else link,'kind':'feed'})
-            results.append(dict(lane=lane,category=category,publisher=publisher,affinity=affinity,title=title,lede=preview,link=link,date=stamp,images=images,social=social_links(desc),archive=True))
+            results.append(dict(lane=lane,category=category,publisher=publisher,affinity=affinity,title=title,lede=preview,link=link,date=stamp,images=images,social=social_links(desc),archive=True,source_type='publisher archive'))
     print(f'ARCHIVE {publisher}: {len(results)} candidate posts',flush=True)
     return results
 
@@ -516,142 +522,283 @@ def similarity(a,b):
     if inter<3: return 0
     return max(inter/len(wa|wb),.85*inter/min(len(wa),len(wb)))
 
-def score(item):
-    title=item['title'].lower(); text=title+' '+item['lede'].lower()
-    age=max(0,(NOW-item['date']).total_seconds()/3600)
-    fresh=max(0,1-age/HOT_HOURS)
-    if item['lane']=='essential' and age>HOT_HOURS: return -1
-    if item['lane']!='essential' and age>FEATURE_HOURS: return -1
-    feature_hits=hits(text,FEATURE_SIGNALS)
-    # Archived announcements, expired offers and forecasts aren't evergreen features.
-    if item['lane']!='essential' and age>168 and (hits(title,EXPIRING_SIGNALS) or not feature_hits): return -1
-    relevance=hits(text,CREATIVE)+hits(text,MUSIC)+hits(text,CULTURE)
-    if item['lane']=='essential':
-        impact=hits(title,ESSENTIAL)*2+hits(text,ESSENTIAL)
-        if not impact: return -1
-        return 45*min(impact/6,1)+20*fresh+10*(item['category']=='JAKARTA')-10*min(hits(title,ROUTINE),2)
-    if item['lane']=='discovery':
-        if not hits(text,DISCOVERY): return -1
-        return 40*min(hits(text,DISCOVERY)/4,1)+25*min(hits(text,ORIGINAL)/3,1)+20*min(feature_hits/3,1)+15*item['affinity']-10*hits(title,ROUTINE)
-    # Require creative/cultural signals, not just a specialist publisher's name.
-    if relevance<1: return -1
-    if not feature_hits and not hits(text,ORIGINAL): return -1
-    rel=min(1,.5*item['affinity']+.5*min(relevance/4,1))
-    original=min(hits(text,ORIGINAL)/3,1)
-    culture=min((hits(text,CULTURE)+hits(text,MUSIC)+hits(text,CREATIVE))/5,1)
-    # Popularity is not available from publisher feeds. Do not invent it.
-    available=sum(FEATURE_WEIGHTS.values()) or 1
-    depth=min(feature_hits/3,1)
-    value=100*(FEATURE_WEIGHTS['relevance']*rel+FEATURE_WEIGHTS['originality']*original+FEATURE_WEIGHTS['culture']*culture+FEATURE_WEIGHTS['feature_depth']*depth)/available
-    if hits(title,('gossip','rumor','rumour','chart','price cut','deal','discount')): value-=20
-    if item['category']=='GAMING & TECH' and not hits(text,CREATIVE+MUSIC+('game design','soundtrack','video game','indie game','internet culture')): value-=15
-    return value
+def classify(item, policy):
+    """Classify and rank feed evidence. A score is for selection, not accuracy."""
+    terms = policy['terms']
+    title = item['title']
+    text = f"{title} {item['lede']}"
+    age = (NOW - item['date']).total_seconds() / 3600
+    if age < -2 or hits(title, terms['low_value']):
+        return None
 
-def previous_urls():
-    if not OUT.exists(): return []
-    try:
-        edition=json.loads(OUT.read_text(encoding='utf-8'))
-        # Keep a bounded URL history in the edition itself: no additional workflow files.
-        return list(dict.fromkeys([canonical(s['source_url']) for s in edition.get('stories',[]) if s.get('source_url')]+[canonical(x) for x in edition.get('seen_urls',[]) if isinstance(x,str)]))
-    except (ValueError,OSError,TypeError): return []
+    public = hits(text, terms['essential'])
+    if (
+        0 <= age <= policy['breaking_hours']
+        and item.get('breaking_confirmed') is True
+        and public and hits(title, terms['urgent'])
+        and item.get('urgency_evidence')
+    ):
+        return 'breaking_news', 100
 
-def allocation(total=TARGET):
-    raw={k:total*v/sum(MIX.values()) for k,v in MIX.items()}
-    n={k:int(v) for k,v in raw.items()}
-    for k in sorted(raw,key=lambda k:raw[k]-n[k],reverse=True)[:total-sum(n.values())]: n[k]+=1
-    return n
+    depth = hits(text, terms['in_depth'])
+    feature = hits(text, terms['feature_signals'])
+    original = hits(text, terms['original'])
+    interest = hits(text, terms['interests'])
+    discovery = hits(text, terms['discovery'])
+    conversation = hits(text, terms['hot_topics'])
+    routine = min(hits(title, terms['routine']), 2)
+    if 0 <= age <= policy['current_hours']:
+        freshness = max(0, 1 - age / policy['current_hours'])
+        if public and item['lane'] == 'essential':
+            return 'hard_news', 45 * min(public / 3, 1) + 20 * freshness - 10 * routine
+        if conversation and (public or interest or discovery or depth):
+            return 'hot_topics', 25 + 10 * min(conversation, 3) + 15 * freshness - 10 * routine
 
-def select(items,seen=None):
-    seen=set(seen or [])
-    all_items=sorted(items,key=lambda x:(score(x), x['date'] if x['lane']=='essential' else datetime.min.replace(tzinfo=timezone.utc), hashlib.sha256((NOW.astimezone(LOCAL).date().isoformat()+x['link']).encode()).hexdigest()),reverse=True)
-    selected=[]; links=set(); counts=Counter(); categories=Counter(); related={}
-    caps=allocation()
-    thresholds={'essential':8,'personal':28,'discovery':24}
-    def add(x):
-        url=canonical(x['link'])
-        if url in seen or url in links: return False
-        if counts[x['publisher']]>=3: return False
-        if x['lane']=='personal' and categories[x['category']]>=9: return False
-        for y in selected:
-            if similarity(x['title'],y['title'])>=.70:
-                if x['publisher']!=y['publisher']: related.setdefault(y['link'],[]).append(x)
-                return False
-        selected.append(x); links.add(url); counts[x['publisher']]+=1; categories[x['category']]+=1
+    if age > 168 and (hits(title, terms['expiring_signals']) or not feature):
+        return None
+    if age > policy['maximum_years'] * 366 * 24 and not (
+        depth and item.get('historical_exception_reason')
+    ):
+        return None
+    age_penalty = 10 if age > policy['preferred_years'] * 366 * 24 else 0
+    merit = 10 * min(original, 3) + 10 * min(feature, 3) + 15 * item['affinity']
+    merit -= age_penalty + 10 * routine
+    if item['lane'] != 'essential' and depth:
+        return 'features', merit + 15 * min(depth, 3)
+    if discovery and (item['lane'] == 'discovery' or original >= 2):
+        return 'discoveries', merit + 10 * min(discovery, 4)
+    if interest and (feature or original):
+        return 'personal_interests', merit + 10 * min(interest, 4)
+    return None
+
+
+def duplicate_title(first, second, threshold):
+    return (
+        re.sub(r'\W+', ' ', first.casefold()).strip()
+        == re.sub(r'\W+', ' ', second.casefold()).strip()
+        or similarity(first, second) >= threshold
+    )
+
+
+def select(items, policy, seen=None):
+    caps = allocation(policy)
+    queues = {key: [] for key in ('breaking_news', *caps)}
+    links = set(seen or [])
+    counts = Counter()
+    selected = []
+    ranked = []
+    threshold = policy['duplicate_similarity']
+    for item in items:
+        if not https(item.get('link', '')) or not item.get('title') or not item.get('lede'):
+            continue
+        decision = classify(item, policy)
+        if decision:
+            category, score = decision
+            ranked.append((score, dict(item, category_id=category)))
+
+    ranked.sort(key=lambda entry: (-entry[0], -entry[1]['date'].timestamp(),
+                                  canonical(entry[1]['link']), entry[1]['title'],
+                                  entry[1]['publisher']))
+    pools = {key: [] for key in queues}
+    for score, item in ranked:
+        key = item['category_id']
+        if key == 'breaking_news' or score >= policy['categories'][key]['minimum_score']:
+            pools[key].append(item)
+
+    def add(item):
+        link = canonical(item['link'])
+        key = item['category_id']
+        publisher = item['publisher']
+        if link in links or any(duplicate_title(item['title'], old['title'], threshold) for old in selected):
+            return False
+        if key != 'breaking_news' and counts[publisher] >= policy['publisher_cap']:
+            return False
+        queues[key].append(item)
+        selected.append(item)
+        links.add(link)
+        if key != 'breaking_news':
+            counts[publisher] += 1
         return True
-    # Allocate creative-first, then essentials and discovery. Display an interleaved feed.
-    for lane in ('personal','essential','discovery'):
-        used=0
-        candidates=[x for x in all_items if x['lane']==lane and score(x)>=thresholds[lane]]
-        if lane=='essential':
-            # Try one national, one Jakarta, one global story before other essentials.
-            for cat in ('INDONESIA','JAKARTA','WORLD'):
-                if used>=caps[lane]: break
-                for x in candidates:
-                    if x['category']==cat and add(x): used+=1; break
-        if lane!='essential':
-            # Reserve up to a third of the feature lane for strong older pieces,
-            # but release the space when there are no worthy archives.
-            archive_goal=caps[lane]//3
-            for x in candidates:
-                if used>=archive_goal: break
-                if (NOW-x['date']).total_seconds()>14*86400 and score(x)>=max(42,thresholds[lane]) and add(x): used+=1
-        for x in candidates:
-            if used>=caps[lane]: break
-            if add(x): used+=1
-    # Never backfill an empty creative lane with routine politics.
-    for x in selected:
-        matches=related.get(x['link'],[])+[y for y in all_items if y['publisher']!=x['publisher'] and canonical(y['link'])!=canonical(x['link']) and similarity(x['title'],y['title'])>=.78]
-        x['related']=[]; used=set()
-        for y in matches:
-            u=canonical(y['link'])
-            if u not in used: used.add(u); x['related'].append(y)
-            if len(x['related'])>=3: break
-    queues={k:[x for x in selected if x['lane']==k] for k in MIX}
-    ordered=[]
-    while any(queues.values()):
-        for lane in ('personal','personal','essential','personal','discovery'):
-            if queues[lane]: ordered.append(queues[lane].pop(0))
+
+    for item in pools['breaking_news']:
+        add(item)
+    # Give each available region a chance before filling the public affairs allocation.
+    news = pools['hard_news']
+    for region in ('JAKARTA', 'INDONESIA', 'WORLD'):
+        if len(queues['hard_news']) == caps['hard_news']:
+            break
+        next((item for item in news if item['category'] == region and add(item)), None)
+    for key, cap in caps.items():
+        for item in pools[key]:
+            if len(queues[key]) >= cap:
+                break
+            add(item)
+
+    for item in selected:
+        related = {}
+        for _, other in ranked:
+            link = canonical(other['link'])
+            if (
+                other['publisher'] != item['publisher'] and link != canonical(item['link'])
+                and duplicate_title(item['title'], other['title'], threshold)
+            ):
+                related.setdefault(link, other)
+        item['related'] = list(related.values())[:3]
+
+    ordered = list(queues.pop('breaking_news'))
+    for index in range(max(caps.values())):
+        ordered.extend(queue[index] for queue in queues.values() if index < len(queue))
     return ordered
 
-def to_story(x):
-    dt=x['date'].astimezone(LOCAL).strftime('%d %b %Y · %H:%M WIB')
-    cards=[]
-    feature=x['lane']!='essential'
-    archive=feature and (NOW-x['date']).total_seconds()>7*86400
-    label='ARCHIVE FEATURE' if archive else ('FEATURE' if feature else 'HOT NEWS')
-    if archive:
-        cards.append({'side':'left','type':'FROM THE ARCHIVE','title':'Originally published '+x['date'].astimezone(LOCAL).strftime('%d %b %Y'),'body':'An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.','color':'purple','bullets':[],'sources':[{'label':'Read original publication','url':x['link']}]})
-    if x.get('related'):
-        cards.append({'side':'right','type':'OTHER COVERAGE','title':'Related reporting','body':'These reports have similar headlines; compare the original articles before treating their claims as equivalent.','color':'lime','bullets':[],'sources':[{'label':y['publisher']+': '+y['title'],'url':y['link']} for y in x['related']]})
-    if x.get('social'):
-        cards.append({'side':'left','type':'SOCIAL LINKS','title':'Posts and videos linked by the publisher','body':'These links were supplied by the publisher. They are discovery leads, not independently verified claims.','color':'purple','bullets':[],'sources':[{'label':urlsplit(u).hostname+' · open original post','url':u} for u in x['social']]})
-    return {'id':'source-'+hashlib.sha256(canonical(x['link']).encode()).hexdigest()[:16],'category':label+' · '+x['category'],'story_type':label.lower().replace(' ','_'),'title':x['title'],'lede':x['lede'],'source_name':x['publisher'],'source_url':x['link'],'published_at':dt,'published_iso':x['date'].isoformat(),'feed_preview':True,'sections':[],'cards':cards,'images':x['images']}
+
+def source_record(item, context):
+    source = {
+        'title': item['title'], 'url': item['link'], 'publisher': item['publisher'],
+        'type': item.get('source_type', 'publisher feed'), 'context': context,
+    }
+    if item.get('publication_known', True):
+        source['published_at'] = item['date'].isoformat()
+    if item.get('updated_at'):
+        source['updated_at'] = item['updated_at']
+    if item.get('author'):
+        source['author'] = item['author']
+    return source
+
+
+def to_story(item, policy, edition_date):
+    key = item['category_id']
+    label = 'Breaking News' if key == 'breaking_news' else policy['categories'][key]['label']
+    source_date = item['date'].astimezone(LOCAL)
+    publication_known = item.get('publication_known', True)
+    source_date_label = 'Originally published' if publication_known else 'Source updated'
+    related = item.get('related', [])
+    social = item.get('social', [])
+    cards = []
+    if key not in ('hard_news', 'hot_topics', 'breaking_news') and (NOW - item['date']).days > 7:
+        reasons = {
+            'features': 'Selected for its documented process or historical perspective.',
+            'discoveries': 'Selected for the original idea or overlooked subject in the publisher’s report.',
+            'personal_interests': 'Selected for its continuing relevance to the reader’s interests.',
+        }
+        cards.append({
+            'side': 'left', 'type': 'FROM THE ARCHIVE',
+            'title': f'{source_date_label} {source_date:%d %b %Y}',
+            'body': item.get('historical_exception_reason') or reasons[key],
+            'sources': [{'label': 'Read original publication', 'url': item['link']}],
+        })
+    if related:
+        cards.append({
+            'side': 'right', 'type': 'OTHER COVERAGE', 'title': 'Related reporting',
+            'body': 'These reports have similar headlines. Compare the originals for differences in claims and evidence.',
+            'sources': [{'label': other['publisher'] + ': ' + other['title'], 'url': other['link']} for other in related],
+        })
+    if social:
+        cards.append({
+            'side': 'left', 'type': 'SOCIAL LINKS', 'title': 'Links shared by the publisher',
+            'body': 'These links are discovery leads supplied by the publisher.',
+            'sources': [{'label': urlsplit(link).hostname + ' · open original post', 'url': link} for link in social],
+        })
+    story = {
+        'id': 'source-' + hashlib.sha256(canonical(item['link']).encode()).hexdigest()[:16],
+        'category': f"{label} · {item['category']}", 'category_id': key, 'story_type': key,
+        'breaking': key == 'breaking_news', 'tags': [item['category']], 'edition_date': edition_date,
+        'title': item['title'], 'lede': item['lede'], 'source_name': item['publisher'],
+        'source_url': item['link'], 'published_at': source_date.strftime('%d %b %Y · %H:%M WIB'),
+        'feed_preview': True, 'sections': [], 'cards': cards,
+        'sources': [source_record(item, 'Original report and publisher preview')]
+        + [source_record(other, 'Potential related coverage, matched by headline') for other in related]
+        + [{'url': link, 'type': 'social lead', 'context': 'Link shared by the publisher'} for link in social],
+        'verification': {'status': 'publisher_preview', 'checks': ['source URL and feed metadata']},
+        'images': [
+            dict(image, article_url=item['link'], publisher=item['publisher'],
+                 display_allowed=image.get('display_allowed') is True)
+            for image in item['images']
+        ],
+    }
+    if publication_known:
+        story['published_iso'] = item['date'].isoformat()
+    else:
+        story['published_at'] = 'Updated ' + story['published_at']
+    for field in ('event_date', 'updated_at', 'corrections', 'follow_up_to', 'urgency_evidence'):
+        if item.get(field):
+            story[field] = item[field]
+    return story
+
+
+def read_previous(output):
+    if not output.exists():
+        return {}
+    previous = json.loads(output.read_text(encoding='utf-8'))
+    if not isinstance(previous, dict) or not isinstance(previous.get('stories'), list):
+        raise ValueError(f'{output}: existing edition has invalid structure')
+    return previous
+
+
+def atomic_write(output, edition):
+    temporary = None
+    try:
+        with NamedTemporaryFile(mode='w', encoding='utf-8', dir=output.parent, delete=False) as stream:
+            temporary = Path(stream.name)
+            if output.exists():
+                os.chmod(temporary, output.stat().st_mode & 0o777)
+            json.dump(edition, stream, indent=2, ensure_ascii=False, allow_nan=False)
+            stream.write('\n')
+        temporary.replace(output)
+    finally:
+        if temporary is not None:
+            temporary.unlink(missing_ok=True)
+
+
+def collect(policy):
+    candidates = []
+    with ThreadPoolExecutor(max_workers=12) as pool:
+        jobs = [pool.submit(feed_read, spec, policy) for spec in FEEDS]
+        jobs += [pool.submit(archive_read, spec, policy) for spec in ARCHIVES]
+        for future in as_completed(jobs):
+            try:
+                candidates.extend(future.result())
+            except Exception as error:
+                print(f'SKIP SOURCE JOB: {error}', flush=True)
+    return candidates
+
+
+def generate(policy, output=OUT):
+    previous = read_previous(output)
+    today = NOW.astimezone(LOCAL).date().isoformat()
+    if previous.get('date') == today and previous.get('stories') and previous.get('demo') is not True:
+        print(f'{today}: edition already exists. Kept the current edition.')
+        return
+
+    candidates = collect(policy)
+    links = [story.get('source_url') for story in previous.get('stories', []) if isinstance(story, dict)]
+    links += previous.get('seen_urls', [])
+    seen = list(dict.fromkeys(canonical(link) for link in links if isinstance(link, str) and https(link)))
+    selected = select(candidates, policy, seen)
+    if not selected:
+        raise ValueError('No eligible unseen stories from live sources. Existing edition preserved.')
+    enrich_images(selected, policy['image_target'])
+    stories = [to_story(item, policy, today) for item in selected]
+    if len({story['id'] for story in stories}) != len(stories):
+        raise ValueError('Duplicate story IDs. Existing edition preserved.')
+    current = [canonical(story['source_url']) for story in stories]
+    edition = {
+        'date': today, 'updated_at': NOW.astimezone(LOCAL).isoformat(timespec='seconds'),
+        'demo': False, 'feed_based': True, 'policy_version': policy['version'],
+        'intro': 'Publisher previews and selected context. Open the original reports for full coverage.',
+        'seen_urls': list(dict.fromkeys(current + seen))[:700], 'stories': stories,
+    }
+    atomic_write(output, edition)
+    print(f'Published {len(stories)} stories from {len(candidates)} candidates: '
+          f'{dict(Counter(story["category_id"] for story in stories))}', flush=True)
+
 
 def main():
-    candidates=[]; successes=0
-    with ThreadPoolExecutor(max_workers=12) as pool:
-        jobs=[pool.submit(feed_read,s) for s in FEEDS]+[pool.submit(archive_read,s) for s in ARCHIVES]
-        for future in as_completed(jobs):
-            try: result=future.result()
-            except Exception as e:
-                print(f'SKIP SOURCE JOB: {e}',flush=True); continue
-            if result: successes+=1; candidates.extend(result)
-    seen=previous_urls()
-    stories=select(candidates,seen)
-    print(f'Collected {len(candidates)} candidates from {successes}/{len(FEEDS)+len(ARCHIVES)} source jobs; selected {len(stories)}: {dict(Counter(x["lane"] for x in stories))}',flush=True)
-    if not stories:
-        # No new content means no new edition. Preserve the previous file exactly.
-        print('ERROR: No eligible unseen stories. Previous edition unchanged; retry collection later.',file=sys.stderr,flush=True)
-        raise SystemExit(1)
-    if len(stories)<TARGET:
-        print(f'Publishing a shorter edition: {len(stories)} genuinely new stories; no filler.',flush=True)
-    enrich_images(stories)
-    current=[canonical(x['link']) for x in stories]
-    history=list(dict.fromkeys(current+seen))[:700]
-    payload={'date':NOW.astimezone(LOCAL).strftime('%Y-%m-%d'),'updated_at':NOW.astimezone(LOCAL).isoformat(timespec='seconds'),'demo':False,'feed_based':True,'intro':'Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.','seen_urls':history,'stories':[to_story(x) for x in stories]}
-    tmp=OUT.with_suffix('.json.tmp')
-    tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    json.loads(tmp.read_text(encoding='utf-8')); tmp.replace(OUT)
-    print('Published',len(stories),'stories.',flush=True)
+    try:
+        _, policy = load_policy()
+        generate(policy)
+    except (OSError, ValueError, TypeError) as error:
+        sys.exit(f'ERROR: {error}')
 
-if __name__=='__main__': main()
+
+if __name__ == '__main__':
+    main()

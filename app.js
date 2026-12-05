@@ -7,7 +7,69 @@ const num=n=>String(n).padStart(2,'0');
 function card(c){const color=({coral:'peach',blue:'blue',yellow:'sand',lime:'sand'})[c.color]||'';return `<section class="card ${color}"><div class="label">${esc(c.type||'CONTEXT')}</div><h3>${esc(c.title)}</h3><p>${esc(c.body)}</p>${Array.isArray(c.bullets)&&c.bullets.length?`<ul>${c.bullets.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${(c.sources||[]).filter(x=>url(x.url)).map(x=>`<a href="${url(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.label||'Source')} ↗</a>`).join('')}</section>`}
 function context(s,side){const cards=(s.cards||[]).filter(c=>(c.side==='right'?'right':'left')===side);return `<div class="intro"><h2>${side==='left'?'Understand<br>the bigger picture.':'Explore<br>additional context.'}</h2></div><p>${side==='left'?'Background, facts and details that help explain the story.':'Further reporting, perspectives and useful explanations.'}</p>${cards.map(card).join('')||'<p class="empty">No independently sourced additional context is attached yet.</p>'}`}
 function render(s,i){const link=url(s.source_url);return `<section class="screen" id="story-${i}"><aside class="panel left"><div class="panel-head label">The details behind it <span>↗</span></div><div class="panel-body">${context(s,'left')}</div></aside><article class="panel center"><div class="panel-head"><strong>${num(i+1)} / ${num(stories.length)}</strong><span class="label pill">${esc(s.category)}</span></div><div class="panel-body" tabindex="0"><div class="hero" data-index="${i}"><button class="back" aria-label="Previous image">←</button><button class="forward" aria-label="Next image">→</button><span class="media"></span></div><div class="caption"></div><div class="meta"><span>${s.feed_preview?'ORIGINAL REPORT — SOURCE PREVIEW':'SOURCE-ATTRIBUTED REPORTING'}</span><span>${esc(s.published_at)}</span></div><h1>${esc(s.title)}</h1><p class="publisher">Reported by <strong>${esc(s.source_name)}</strong></p><p class="lead">${esc(s.lede)}</p>${link?`<a class="cta" href="${link}" target="_blank" rel="noopener noreferrer">↗ &nbsp; READ ORIGINAL REPORT <span>→</span></a>`:''}${s.feed_preview?'<p class="source-note">Publisher-feed preview, not the full article. Open the original report to read all the details.</p>':''}${(s.sections||[]).length?`<div class="article">${s.sections.map(x=>`<h3>${esc(x.heading)}</h3><p>${esc(x.body)}</p>`).join('')}</div>`:''}<div class="mobile-context">${context(s,'left')}${context(s,'right')}</div></div></article><aside class="panel right"><div class="panel-head label">Another angle <span>↗</span></div><div class="panel-body">${context(s,'right')}</div></aside></section>`}
-function gallery(el,s){const images=(s.images||[]).filter(x=>url(x.url)).slice(0,3);let n=0;const cap=el.nextElementSibling,media=el.querySelector('.media'),back=el.querySelector('.back'),forward=el.querySelector('.forward');function show(){el.querySelector('img')?.remove();const p=images[n];back.hidden=forward.hidden=images.length<2;if(!p){media.textContent='EDITORIAL PLACEHOLDER';cap.textContent='No publisher photo supplied. Abstract graphic, not an event photograph.';return}const img=document.createElement('img');img.src=new URL(p.url).href;img.alt=p.caption||'Publisher image';img.loading='lazy';img.referrerPolicy='no-referrer';el.prepend(img);media.textContent=`PUBLISHER IMAGE · ${n+1} / ${images.length}`;cap.innerHTML=esc(p.caption||'Publisher image')+(url(p.credit_url)?` · <a href="${url(p.credit_url)}" target="_blank" rel="noopener noreferrer">${esc(p.credit||'Source')}</a>`:'');img.onerror=()=>{img.remove();media.textContent='IMAGE UNAVAILABLE';cap.textContent='Publisher image could not load. Open the original report.'}}back.onclick=()=>{n=(n+images.length-1)%images.length;show()};forward.onclick=()=>{n=(n+1)%images.length;show()};let x,y;el.addEventListener('touchstart',e=>{x=e.touches[0].clientX;y=e.touches[0].clientY},{passive:true});el.addEventListener('touchend',e=>{if(images.length<2)return;const dx=e.changedTouches[0].clientX-x,dy=e.changedTouches[0].clientY-y;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)){n=(n+(dx<0?1:-1)+images.length)%images.length;show()}},{passive:true});show()}
+function gallery(el, story) {
+  const images = (story.images || []).filter(image => url(image.url));
+  const caption = el.nextElementSibling;
+  const media = el.querySelector('.media');
+  const back = el.querySelector('.back');
+  const forward = el.querySelector('.forward');
+  let index = 0;
+
+  function show() {
+    el.querySelector('img')?.remove();
+    const image = images[index];
+    back.hidden = forward.hidden = images.length < 2;
+    if (!image) {
+      media.textContent = 'EDITORIAL PLACEHOLDER';
+      caption.textContent = 'No publisher photo supplied. Abstract graphic, not an event photograph.';
+      return;
+    }
+
+    const label = image.caption || 'Publisher image';
+    const source = url(image.source_page_url) || url(image.credit_url) || url(image.article_url) || url(story.source_url);
+    const attribution = () => source
+      ? ` · <a href="${source}" target="_blank" rel="noopener noreferrer">${esc(image.creator || image.credit || 'View original source')} ↗</a>`
+      : '';
+    if (image.display_allowed === false) {
+      media.textContent = `IMAGE AT SOURCE · ${index + 1} / ${images.length}`;
+      caption.innerHTML = esc(label) + attribution();
+      return;
+    }
+
+    const img = document.createElement('img');
+    img.alt = image.alt || label;
+    img.loading = 'lazy';
+    img.referrerPolicy = 'no-referrer';
+    img.onerror = () => {
+      if (!img.isConnected) return;
+      img.remove();
+      media.textContent = 'IMAGE UNAVAILABLE';
+      caption.innerHTML = 'Publisher image could not load.' + attribution();
+    };
+    img.src = new URL(image.url).href;
+    el.prepend(img);
+    media.textContent = `PUBLISHER IMAGE · ${index + 1} / ${images.length}`;
+    caption.innerHTML = esc(label) + attribution();
+  }
+  function move(delta) {
+    if (images.length < 2) return;
+    index = (index + delta + images.length) % images.length;
+    show();
+  }
+  back.onclick = () => move(-1);
+  forward.onclick = () => move(1);
+  let x, y;
+  el.addEventListener('touchstart', event => {
+    x = event.touches[0].clientX;
+    y = event.touches[0].clientY;
+  }, {passive: true});
+  el.addEventListener('touchend', event => {
+    const dx = event.changedTouches[0].clientX - x;
+    const dy = event.changedTouches[0].clientY - y;
+    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) move(dx < 0 ? 1 : -1);
+  }, {passive: true});
+  show();
+}
 function update(i){if(!stories.length)return;current=Math.max(0,Math.min(stories.length-1,i));document.getElementById('status').innerHTML=`${num(current+1)} / ${num(stories.length)} <span class="notice"> · ${esc(stories[current].category)}</span>`;[...dots.children].forEach((d,j)=>{d.classList.toggle('active',j===current);d.setAttribute('aria-current',j===current?'step':'false')});const active=dots.children[current];if(active)dots.scrollLeft=active.offsetLeft-dots.offsetLeft-dots.clientWidth/2;prev.disabled=current===0;next.disabled=current===stories.length-1;next.textContent=next.disabled?'CAUGHT UP ✓':'NEXT STORY →'}
 function go(i){if(i<0||i>=stories.length)return;deck.scrollTo({top:i*deck.clientHeight,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});update(i)}
 prev.onclick=()=>go(current-1);next.onclick=()=>go(current+1);deck.addEventListener('scroll',()=>update(Math.round(deck.scrollTop/Math.max(1,deck.clientHeight))),{passive:true});deck.addEventListener('wheel',e=>{if(Math.abs(e.deltaY)<Math.abs(e.deltaX))return;const inner=e.target.closest('.panel-body');if(inner&&(e.deltaY>0?inner.scrollTop+inner.clientHeight<inner.scrollHeight-2:inner.scrollTop>2))return;if(Math.abs(e.deltaY)<10)return;e.preventDefault();if(performance.now()-wheel>700){wheel=performance.now();go(current+Math.sign(e.deltaY))}},{passive:false});window.addEventListener('keydown',e=>{if(e.target.closest('a,button,input,textarea'))return;if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();go(current+(e.key==='ArrowRight'?1:-1))}});window.addEventListener('resize',()=>deck.scrollTo({top:current*deck.clientHeight,behavior:'instant'}));
