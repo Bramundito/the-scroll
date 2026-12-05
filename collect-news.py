@@ -11,12 +11,13 @@ from email.utils import parsedate_to_datetime
 from html import unescape
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urlparse, urlsplit, urlunsplit, parse_qsl, urlencode, urljoin, unquote
+from urllib.parse import urlparse, urlsplit, urlunsplit, parse_qsl, urlencode, urljoin, unquote, quote
 from urllib.error import HTTPError
 from urllib.robotparser import RobotFileParser
 from threading import Lock
 from urllib.request import HTTPRedirectHandler, Request, build_opener, urlopen
 from zoneinfo import ZoneInfo
+from time import sleep
 from collections import Counter
 from itertools import chain
 import argparse
@@ -28,7 +29,7 @@ import os
 from tempfile import NamedTemporaryFile
 
 from editorial_policy import allocation, load_policy
-from source_registry import ARCHIVES, FEEDS
+from source_registry import ARCHIVES, ARTICLE_PAGES, FEEDS
 from image_discovery import NASA_RIGHTS, catalog_images
 import xml.etree.ElementTree as ET
 
@@ -199,6 +200,8 @@ class ArticleImages(HTMLParser):
         self.subjects = []
         self.headings = []
         self.heading = None
+        self.headline = ''
+        self.published = ''
     def handle_starttag(self,tag,attrs):
         a=dict(attrs); mark=' '.join([a.get('class') or '',a.get('id') or '',a.get('role') or ''])
         parent=self.stack[-1] if self.stack else ('',self.fragment,False,False)
@@ -220,6 +223,10 @@ class ArticleImages(HTMLParser):
                     self.references.setdefault(canonical(href), host)
         if tag=='meta':
             key=(a.get('property') or a.get('name') or a.get('itemprop') or '').lower()
+            if key == 'og:title' and not self.headline:
+                self.headline = plain(a.get('content'))
+            if key in ('article:published_time', 'datepublished') and not self.published:
+                self.published = a.get('content') or ''
             if key in ('description', 'og:description') and not self.description:
                 self.description = plain(a.get('content'))[:450]
             if key in ('isaccessibleforfree', 'article:content_tier') and (a.get('content') or '').lower() in ('false', 'locked', 'paid'):
@@ -288,6 +295,12 @@ class ArticleImages(HTMLParser):
                 if isinstance(types,list) and any(t in ('Article','NewsArticle','BlogPosting','ReportageNewsArticle','AnalysisNewsArticle','ReviewNewsArticle','TechArticle','CreativeWork') for t in types):
                     if value.get('isAccessibleForFree') in (False, 'false'):
                         self.restricted = True
+                    if not self.headline and isinstance(value.get('headline'), str):
+                        self.headline = plain(value['headline'])
+                    if not self.published and isinstance(value.get('datePublished'), str):
+                        self.published = value['datePublished']
+                    if not self.description and isinstance(value.get('description'), str):
+                        self.description = plain(value['description'])[:450]
                     topics = value.get('about', [])
                     for topic in topics if isinstance(topics, list) else [topics]:
                         name = topic.get('name') if isinstance(topic, dict) else topic
@@ -378,7 +391,7 @@ def host_name(url):
     return (urlsplit(url).hostname or '').removeprefix('www.')
 
 
-ARTICLE_HOSTS = {host_name(spec[3]) for spec in FEEDS + ARCHIVES} | {
+ARTICLE_HOSTS = {host_name(spec[3]) for spec in FEEDS + ARCHIVES + ARTICLE_PAGES} | {
     'bbc.com', 'bbc.co.uk', 'itsnicethat.com', 'arstechnica.com',
 }
 MEDIA_HOSTS = {'upload.wikimedia.org', 'images-assets.nasa.gov', 'science.nasa.gov', 'images.metmuseum.org'}
@@ -411,7 +424,8 @@ def image_available(image):
     try:
         request = Request(url, method='HEAD', headers={'User-Agent': IMAGE_AGENT})
         with public_request(request, timeout=6) as response:
-            return response.status == 200 and response.headers.get_content_type() in DISPLAY_TYPES
+            if response.status != 200 or response.headers.get_content_type() not in DISPLAY_TYPES:
+                return False
     except HTTPError as error:
         if error.code not in (405, 501):
             print(f'IMAGE HTTP FAIL {url}: {error}', flush=True)
@@ -420,7 +434,8 @@ def image_available(image):
         print(f'IMAGE HTTP FAIL {url}: {error}', flush=True)
         return False
 
-    # Only fall back when the method is unsupported. Do not retry access denials.
+    # A successful HEAD can still mask a GET hotlink denial. Check a small
+    # byte range, or read only the prefix if the server ignores Range.
     if not page_allowed(url):
         return False
     try:
@@ -437,7 +452,7 @@ def image_available(image):
         return False
 
 
-def article_page(url, publisher):
+def parse_article_page(url, publisher):
     if not https(url) or host_name(url) not in ARTICLE_HOSTS:
         raise ValueError('article host outside the discovery registry')
     if not page_allowed(url):
@@ -456,7 +471,58 @@ def article_page(url, publisher):
     images = parser.candidates()
     if parser.restricted:
         raise ValueError('publisher marks this article as restricted')
+    return parser, images
+
+
+def article_page(url, publisher):
+    parser, images = parse_article_page(url, publisher)
     return parser.description, parser.references, images, parser.commons_files, parser.headings, parser.subjects
+
+
+def homepage_read(spec, policy):
+    lane, category, publisher, home, affinity = spec
+    try:
+        if not page_allowed(home):
+            raise ValueError('robots policy unavailable or disallowed')
+        with public_request(Request(home, headers={'User-Agent': IMAGE_AGENT}), timeout=8) as response:
+            if response.headers.get_content_type() != 'text/html':
+                raise ValueError('landing page did not return HTML')
+            body = response.read(1_000_001)
+            if len(body) > 1_000_000:
+                raise ValueError('oversized landing page response')
+        links = {}
+        for raw in parse_html(body.decode('utf-8', 'replace')).links:
+            link = canonical(urljoin(home, raw))
+            address = urlsplit(link)
+            if (https(link) and address.port in (None, 443) and address.hostname == urlsplit(home).hostname
+                    and re.search(r'/(?:read|detail|artikel|article|fashion|design|arsitektur|berita|news)/', address.path, re.I)
+                    and len(address.path.strip('/').split('/')[-1]) >= 18):
+                links[link] = None
+    except (OSError, ValueError) as error:
+        print(f'PAGE FAIL {publisher} [{category}] {home}: {error}', flush=True)
+        return []
+    stories = []
+    for link in list(links)[:8]:
+        sleep(.3)
+        try:
+            parser, images = parse_article_page(link, publisher)
+            stamp = date_parse(parser.published)
+            if not (stamp and parser.headline and parser.description):
+                continue
+            age = (NOW - stamp).total_seconds() / 3600
+            if not -2 <= age <= policy['maximum_years'] * 366 * 24:
+                continue
+            stories.append(dict(
+                lane=lane, category=category, publisher=publisher, affinity=affinity,
+                title=parser.headline, lede=parser.description, link=link, date=stamp,
+                images=images, social=[], source_type='publisher page',
+                research=(parser.description, parser.references, [], parser.commons_files,
+                          parser.headings, parser.subjects),
+            ))
+        except (OSError, ValueError, LookupError, AttributeError, TypeError) as error:
+            print(f'PAGE ARTICLE SKIP {publisher} {link}: {error}', flush=True)
+    print(f'PAGE OK {publisher} [{category}] {home}: {len(stories)} dated candidates from {min(8, len(links))} links', flush=True)
+    return stories
 
 
 def commons_images(files):
@@ -503,7 +569,6 @@ def fetch_cited_study(references):
         if not re.fullmatch(r'10\.\d{4,9}/[^\s]{1,160}', doi):
             continue
         try:
-            from urllib.parse import quote
             url = 'https://api.crossref.org/works/' + quote(doi, safe='/')
             with public_request(Request(url, headers={'User-Agent': IMAGE_AGENT}), timeout=6) as response:
                 payload = response.read(300_001)
@@ -532,10 +597,12 @@ def enrich_articles(items, limit):
         commons = {}
         headings, subjects = [], []
         try:
-            description, references, original_images, commons, headings, subjects = article_page(link, item['publisher'])
+            description, references, original_images, commons, headings, subjects = (
+                item.get('research') or article_page(link, item['publisher'])
+            )
             images = original_images + images
             accessed = True
-        except (OSError, ValueError, LookupError) as error:
+        except (OSError, ValueError, LookupError, AttributeError, TypeError) as error:
             print(f'ARTICLE SKIP {item["publisher"]} [{item["category"]}] {link}: {error}', flush=True)
 
         # Check distinct candidates before applying the display target. Unknown or
@@ -767,13 +834,19 @@ def select(items, policy, seen=None):
 
     print('QUALIFIED CATEGORIES ' + json.dumps({key: len(pool) for key, pool in pools.items()}), flush=True)
 
+    hot_exclusions = Counter()
+
     def add(item):
         link = canonical(item['link'])
         key = item['category_id']
         publisher = item['publisher']
         if link in links or any(duplicate_title(item['title'], old['title'], threshold) for old in selected):
+            if key == 'hot_topics':
+                hot_exclusions['duplicate_or_seen'] += 1
             return False
         if counts[publisher] >= policy['publisher_cap']:
+            if key == 'hot_topics':
+                hot_exclusions['publisher_cap'] += 1
             return False
         queues[key].append(item)
         selected.append(item)
@@ -792,6 +865,8 @@ def select(items, policy, seen=None):
             if len(queues[key]) >= cap:
                 break
             add(item)
+
+    print('HOT TOPICS EXCLUSIONS ' + json.dumps(dict(hot_exclusions)), flush=True)
 
     for item in selected:
         related = {}
@@ -954,6 +1029,7 @@ def collect(policy):
     with ThreadPoolExecutor(max_workers=12) as pool:
         jobs = [pool.submit(feed_read, spec, policy) for spec in FEEDS]
         jobs += [pool.submit(archive_read, spec, policy) for spec in ARCHIVES]
+        jobs += [pool.submit(homepage_read, spec, policy) for spec in ARTICLE_PAGES]
         for future in as_completed(jobs):
             try:
                 candidates.extend(future.result())

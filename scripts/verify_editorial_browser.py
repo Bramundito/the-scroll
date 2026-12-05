@@ -1,5 +1,6 @@
 """Decode trial images in real Chromium and verify visible galleries on both layouts."""
 import argparse
+from collections import Counter
 import json
 from pathlib import Path
 from statistics import mean
@@ -17,6 +18,11 @@ def check(site, trial, chrome):
         for label, width, height in (('desktop', 1280, 900), ('mobile', 390, 844)):
             page = browser.new_page(viewport={'width': width, 'height': height}, reduced_motion='reduce')
             errors = []
+            network = Counter()
+            page.on('response', lambda response: network.update([str(response.status)])
+                    if response.request.resource_type == 'image' else None)
+            page.on('requestfailed', lambda request: network.update([request.failure or 'failed'])
+                    if request.resource_type == 'image' else None)
             page.on('pageerror', lambda error: errors.append(str(error)))
             page.goto(site, wait_until='domcontentloaded')
             page.locator(f'#story-{len(stories) - 1} h1').wait_for(state='attached')
@@ -65,6 +71,7 @@ def check(site, trial, chrome):
                 raise ValueError(f'Uncaught reader errors: {errors}')
             stats.append({
                 'viewport': label, 'stories_with_visible_attributed_image': len(visible),
+                'image_requests': dict(network),
                 'coverage_percent': round(100 * len(visible) / len(stories), 1),
                 'average_decoded_images': round(mean(counts), 2), 'maximum_decoded_images': max(counts),
                 'decoded_images_by_story': {story['id']: count for story, count in zip(stories, counts)},

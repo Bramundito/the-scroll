@@ -105,6 +105,11 @@ def validate_edition(path):
         'context_cards': dict(Counter(card['type'] for story in stories for card in story['cards'])),
         'catalog_images': dict(Counter(image.get('publisher', 'unknown') for story in stories for image in story['images'])),
         'average_images': round(mean(len(story['images']) for story in stories), 2),
+        'image_audit_sample': [
+            {'story': story['title'], 'subject': image.get('matched_subject'), 'caption': image['caption'],
+             'credit': image.get('creator') or image.get('credit'), 'license': image['license_url']}
+            for story in stories for image in story['images']
+        ][:5],
         'maximum_images': max(len(story['images']) for story in stories),
         'coverage': dict(Counter(len(story['images']) for story in stories)),
         'image_counts_by_story': {story['id']: len(story['images']) for story in stories},
@@ -125,7 +130,7 @@ def main():
     access_path = reports / 'source-access.log'
     access = access_path.read_text(encoding='utf-8') if access_path.exists() else ''
     source_counts = {key: sum(line.startswith(key) for line in access.splitlines())
-                     for key in ('FEED OK', 'FEED FAIL', 'ARCHIVE FAIL', 'ARTICLE OK', 'ARTICLE SKIP')}
+                     for key in ('FEED OK', 'FEED FAIL', 'PAGE OK', 'PAGE FAIL', 'ARCHIVE FAIL', 'ARTICLE OK', 'ARTICLE SKIP')}
     summary = ['## Editorial live validation', '', f'Source log outcomes: `{source_counts}`.', '']
     result = {'source_outcomes': source_counts}
     error = None

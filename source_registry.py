@@ -60,3 +60,12 @@ ARCHIVES = [
  ('discovery','CULTURE & DISCOVERY','VICE','https://www.vice.com',.70),
  ('discovery','SCIENCE & DISCOVERY','Ars Technica','https://arstechnica.com',.45),
 ]
+
+# Same-host article discovery routes verified on the GitHub-hosted trial.
+# Reserve this for public landing pages that advertise dated article links.
+ARTICLE_PAGES = [
+    ('essential', 'INDONESIA', 'Kompas', 'https://www.kompas.com/', .35),
+    ('personal', 'FASHION', "Harper's Bazaar", 'https://www.harpersbazaar.com/', .8),
+    ('personal', 'FASHION', "Harper's Bazaar Indonesia", 'https://harpersbazaar.co.id/', .9),
+    ('personal', 'ARCHITECTURE & DESIGN', 'Casa Indonesia', 'https://casaindonesia.com/', .95),
+]

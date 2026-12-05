@@ -28,8 +28,12 @@ def main():
                    for line in lines if line.startswith('FEED OK ')}
         qualified = next((line.removeprefix('QUALIFIED CATEGORIES ') for line in lines
                           if line.startswith('QUALIFIED CATEGORIES ')), '{}')
+        exclusions = next((line.removeprefix('HOT TOPICS EXCLUSIONS ') for line in lines
+                           if line.startswith('HOT TOPICS EXCLUSIONS ')), '{}')
         notice('Collector source access', {
+            'hot_topics_exclusions': json.loads(exclusions),
             'qualified_before_deduplication': json.loads(qualified),
+            'direct_page_results': [line for line in lines if line.startswith(('PAGE OK ', 'PAGE FAIL '))],
             'candidates': int(match[2]) if match else None, 'working_feed_publishers': sorted(working),
         })
 
