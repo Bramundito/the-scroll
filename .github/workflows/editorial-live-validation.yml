@@ -1,0 +1,103 @@
+name: Editorial live validation
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: editorial-live-validation-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  trial:
+    if: github.event.pull_request.number == 1 && github.event.pull_request.head.ref == 'editorial-system-v1' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        shell: bash
+    env:
+      TRIAL_DIR: ${{ runner.temp }}/scroll-editorial-validation
+    steps:
+      - name: Check out exact pull request head
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Prepare Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Confirm revision and prepare trial output
+        env:
+          EXPECTED_HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          test "$(git rev-parse HEAD)" = "$EXPECTED_HEAD"
+          mkdir -p "$TRIAL_DIR/reports" "$TRIAL_DIR/edition"
+          printf '%s\n' "$EXPECTED_HEAD" > "$TRIAL_DIR/reports/pr-head.txt"
+
+      - name: Run editorial regression tests
+        if: always()
+        run: |
+          python -B -m unittest discover -s tests -v > "$TRIAL_DIR/reports/unit-tests.log" 2>&1
+
+      - name: Investigate publisher discovery and licensed image sources
+        if: always()
+        run: |
+          python -B -m scripts.probe_editorial_sources > "$TRIAL_DIR/reports/source-investigation.json"
+
+      - name: Generate a fresh isolated live edition
+        if: always()
+        run: |
+          output="$TRIAL_DIR/edition/news.json"
+          test ! -e "$output"
+          python -B collect-news.py --output "$output" > "$TRIAL_DIR/reports/source-access.log" 2>&1
+
+      - name: Validate live edition and archive
+        if: always()
+        run: |
+          status=0
+          python -B -m scripts.validate_editorial_trial "$TRIAL_DIR" > "$TRIAL_DIR/reports/trial-validation.log" 2>&1 || status=$?
+          if [[ -f "$TRIAL_DIR/reports/summary.md" ]]; then
+            cat "$TRIAL_DIR/reports/summary.md" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          exit "$status"
+
+      - name: Package desktop and mobile previews
+        if: always()
+        run: |
+          if [[ ! -s "$TRIAL_DIR/edition/news.json" ]]; then
+            exit 0
+          fi
+          bash scripts/capture_editorial_preview.sh "$TRIAL_DIR"
+
+      - name: Upload trial edition
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: editorial-trial-edition
+          path: ${{ env.TRIAL_DIR }}/edition/news.json
+          if-no-files-found: ignore
+
+      - name: Upload reports and test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: editorial-validation-reports
+          path: ${{ env.TRIAL_DIR }}/reports/
+          if-no-files-found: error
+
+      - name: Upload preview bundle
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: editorial-preview
+          path: ${{ env.TRIAL_DIR }}/preview/
+          if-no-files-found: ignore
