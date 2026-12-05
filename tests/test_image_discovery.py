@@ -21,6 +21,10 @@ class ImageDiscoveryTests(unittest.TestCase):
         self.assertFalse(exact_subject('James Webb Space Telescope', 'Webb telescope photo'))
         self.assertTrue(exact_subject('James Webb Space Telescope', 'NASA James Webb Space Telescope launch'))
 
+    def test_generic_quoted_term_does_not_become_a_subject(self):
+        story = {'title': 'A forgotten invention inspires “super ice”', 'lede': ''}
+        self.assertEqual(subjects(story), [])
+
     def test_head_unsupported_falls_back_to_bounded_range_get(self):
         image = {'url': 'https://upload.wikimedia.org/photo.jpg',
                  'license_url': 'https://creativecommons.org/publicdomain/zero/1.0'}

@@ -20,7 +20,10 @@ def normalized(text):
 
 def subjects(item):
     title = item['title']
-    names = re.findall(r'[“"]([^”"]{5,70})[”"]', title)
+    names = [
+        name for name in re.findall(r'[“"]([^”"]{5,70})[”"]', title)
+        if CAPITALS.fullmatch(name)
+    ]
     for value in CAPITALS.findall(title):
         parts = value.split()
         if parts[0].casefold() in NON_SUBJECT_START:

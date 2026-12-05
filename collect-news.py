@@ -854,17 +854,26 @@ def select(items, policy, seen=None):
         counts[publisher] += 1
         return True
 
-    # Give each available region a chance before filling the public affairs allocation.
+    def fill_one(key):
+        for item in remaining[key]:
+            if item not in queues[key] and add(item):
+                return
+
+    remaining = {key: iter(pool) for key, pool in pools.items()}
+    # Give each category an early opportunity to use a publisher slot.
+    for key, cap in caps.items():
+        if key != 'hard_news' and cap:
+            fill_one(key)
+    # Preserve regional breadth in Hard News, subject to the same publisher cap.
     news = pools['hard_news']
     for region in ('JAKARTA', 'INDONESIA', 'WORLD'):
         if len(queues['hard_news']) == caps['hard_news']:
             break
         next((item for item in news if item['category'] == region and add(item)), None)
-    for key, cap in caps.items():
-        for item in pools[key]:
-            if len(queues[key]) >= cap:
-                break
-            add(item)
+    for _ in range(max(caps.values())):
+        for key, cap in caps.items():
+            if len(queues[key]) < cap:
+                fill_one(key)
 
     print('HOT TOPICS EXCLUSIONS ' + json.dumps(dict(hot_exclusions)), flush=True)
 

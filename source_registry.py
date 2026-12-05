@@ -3,6 +3,7 @@
 # (lane, category, publisher, feed URL, specialist affinity 0-1).
 # Active discovery feeds. HTTP and extraction outcomes are logged per run.
 FEEDS = [
+ ('essential','INDONESIA','Detik','https://news.detik.com/rss',.25),
  ('essential','INDONESIA','CNN Indonesia','https://www.cnnindonesia.com/nasional/rss',0),
  ('essential','WORLD','Al Jazeera','https://www.aljazeera.com/xml/rss/all.xml',0),
  ('discovery','SCIENCE & DISCOVERY','NASA','https://www.nasa.gov/rss/dyn/breaking_news.rss',.95),

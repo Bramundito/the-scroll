@@ -76,6 +76,16 @@ class EditorialTest(unittest.TestCase):
         popularity = candidate('Viral celebrity gossip', 'viral')
         self.assertIsNone(engine.classify(popularity, self.policy))
 
+    def test_category_selection_reserves_opportunity_under_publisher_cap(self):
+        self.policy['publisher_cap'] = 1
+        urgent = candidate('Flood evacuation order', 'flood', lane='essential', publisher='Shared')
+        discussion = candidate('Polemik kebijakan transportasi Jakarta', 'jakarta',
+                               lane='essential', publisher='Shared')
+        alternative = candidate('Court ruling changes inflation policy', 'court', lane='essential')
+        selected = engine.select([urgent, discussion, alternative], self.policy)
+        self.assertEqual({item['category_id'] for item in selected}, {'hard_news', 'hot_topics'})
+        self.assertIn(discussion['link'], {item['link'] for item in selected})
+
     def test_urgent_developments_remain_hard_news(self):
         urgent = candidate('Flood evacuation order', 'flood', lane='essential',
                            breaking_confirmed=True, urgency_evidence='Fixture warning')
