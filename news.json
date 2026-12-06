@@ -1,10 +1,25 @@
 {
-  "date": "2026-12-06",
-  "updated_at": "2026-12-06T05:07:15+07:00",
+  "date": "2026-12-07",
+  "updated_at": "2026-12-07T05:07:15+07:00",
   "demo": false,
   "feed_based": true,
   "intro": "Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.",
   "seen_urls": [
+    "https://www.eventmarketer.com/article/2025-fab-50-the-trade-group-case-study",
+    "https://www.eventmarketer.com/article/2025-it-list-pinpoint-case-study",
+    "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_campaign=rss&at_medium=RSS",
+    "https://thedieline.com/thoughtmatters-interactive-exhibit-asks-who-is-nyc-for",
+    "https://www.vice.com/en/article/anthropic-used-claude-to-discover-a-new-cryptographic-attack-method",
+    "https://www.eventmarketer.com/article/2025-fab-50-visual-communications-case-study",
+    "https://www.designboom.com/design/diesel-fall-winter-runway-show-inflatable-graffiti-02-27-2025",
+    "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
+    "https://www.designboom.com/design/hongik-university-design-graduation-exhibition",
+    "https://www.designboom.com/art/cyprien-gaillard-tutti-zitti-public-space-35mm-film",
+    "https://ussfeed.com/ed-sheeran-cetak-sejarah-jadi-artis-internasional-pertama-yang-tampil-di-bhutan/music",
+    "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
+    "https://www.theguardian.com/music/2026/dec/06/la-monte-young-us-minimalist-composer-conceptual-artist-dies",
+    "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_campaign=rss&at_medium=RSS",
+    "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_campaign=rss&at_medium=RSS",
     "https://www.designboom.com/art/artwork-uses-floating-fabric-corridor-and-bodily-movement-to-visualize-climate-change",
     "https://www.designboom.com/design/artists-reimagine-lexus-ls-concept-mobility-individual-lifestyles",
     "https://www.antaranews.com/berita/5901319/pos-pga-imbau-warga-waspadai-potensi-banjir-lahar-dingin-karangetang",
@@ -332,855 +347,669 @@
   ],
   "stories": [
     {
-      "id": "source-454337f6f8216488",
+      "id": "source-7103f082920992c5",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "artwork uses floating fabric corridor and bodily movement to visualize climate change",
-      "lede": "measuring approximately 40 meters in length, the installation cuts diagonally across the gallery, forming a corridor constructed from suspended fabric panels.",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/art/artwork-uses-floating-fabric-corridor-and-bodily-movement-to-visualize-climate-change/",
-      "published_at": "31 Mar 2026 · 09:00 WIB",
-      "published_iso": "2026-03-31T02:00:13+00:00",
+      "title": "2025 Fab 50: The Trade Group Case Study",
+      "lede": "CAMPAIGN: The Rainbow Six Siege X Showcase CLIENT: Ubisoft FABRICATOR: The Trade Group Ubisoft Launches Siege X with Live, Cinematic Global Experience The Challenge – Break the Franchise Mold Ubisoft, one of the world’s most influential video game publishers and developers, wanted to support the release of Rainbow Six Siege X with an immersive […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/2025-fab-50-the-trade-group-case-study/",
+      "published_at": "27 Jun 2025 · 20:50 WIB",
+      "published_iso": "2025-06-27T13:50:25+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 31 Mar 2026",
+          "title": "Originally published 27 Jun 2025",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.designboom.com/art/artwork-uses-floating-fabric-corridor-and-bodily-movement-to-visualize-climate-change/"
+              "url": "https://www.eventmarketer.com/article/2025-fab-50-the-trade-group-case-study/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.designboom.com/twitterimages/dbsub/465757/2026-03-24/perception-corridor-40-metres-and-40-seconds-2-69c258e1e32d3.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/stock-building-fab-50-teamwork.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/artwork-uses-floating-fabric-corridor-and-bodily-movement-to-visualize-climate-change/",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-the-trade-group-case-study/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/dbsub/465757/2026-03-24/perception-corridor-40-metres-and-40-seconds-2-69c258e1e32d3.jpg",
-          "caption": "40m length corridor by non woven 70 fabric | all images courtesy of Ryo Yamada",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/artwork-uses-floating-fabric-corridor-and-bodily-movement-to-visualize-climate-change/",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/trade-group-siege-x.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-the-trade-group-case-study/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/dbsub/465757/2026-03-24/perception-corridor-40-metres-and-40-seconds-9-69c258e1e34fa.jpg",
-          "caption": "a mirror board inscribed with words that describe environmental change is installed at the end of the corridor",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/artwork-uses-floating-fabric-corridor-and-bodily-movement-to-visualize-climate-change/",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/trade-2.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-the-trade-group-case-study/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-ba6bcafa14d7b571",
+      "id": "source-995eeab426022a27",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "artists reimagine LEXUS LS Concept to explore how mobility shapes individual lifestyles",
-      "lede": "lexus joins milan design week 2026 with SPACE, an installation reimagining the LS CONCEPT through the lens of four global creative teams.",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/design/artists-reimagine-lexus-ls-concept-mobility-individual-lifestyles/",
-      "published_at": "31 Mar 2026 · 17:30 WIB",
-      "published_iso": "2026-03-31T10:30:17+00:00",
+      "title": "2025 It List: Pinpoint Case Study",
+      "lede": "CAMPAIGN: Huda Beauty Re-Brand & Product Launch Influencer Event CLIENT: Colina Group FABRICATOR: Pinpoint Immersive. Influential. Unforgettable. Huda Beauty’s Blur Labs Sets a New Standard for Brand Experiences When Huda Beauty set out to debut its rebrand and latest product line last June, it tapped Colina to lead concepting, creative direction, and full-scale production of […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/2025-it-list-pinpoint-case-study/",
+      "published_at": "27 Jun 2025 · 20:49 WIB",
+      "published_iso": "2025-06-27T13:49:25+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 31 Mar 2026",
+          "title": "Originally published 27 Jun 2025",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.designboom.com/design/artists-reimagine-lexus-ls-concept-mobility-individual-lifestyles/"
+              "url": "https://www.eventmarketer.com/article/2025-it-list-pinpoint-case-study/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.designboom.com/twitterimages/uploads/2026/03/lexus-FB.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/stock-building-fab-50-teamwork.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/design/artists-reimagine-lexus-ls-concept-mobility-individual-lifestyles/",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/2025-it-list-pinpoint-case-study/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/03/lexus-FB.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/pinpoint-huda-163.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/design/artists-reimagine-lexus-ls-concept-mobility-individual-lifestyles/",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/2025-it-list-pinpoint-case-study/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/03/lexus-mdw26-designboom-01.jpg",
-          "caption": "LEXUS participates in Milan Design Week 2026 | all images courtesy of LEXUS",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/design/artists-reimagine-lexus-ls-concept-mobility-individual-lifestyles/",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/pinpoint-new.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/2025-it-list-pinpoint-case-study/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-d57971baecb33b4c",
-      "category": "HOT NEWS · INDONESIA",
-      "story_type": "hot_news",
-      "title": "Pos PGA imbau warga waspadai potensi banjir lahar dingin Karangetang",
-      "lede": "Pos Pengamatan Gunung Api (PGA) mengimbau warga mewaspadai potensi banjir lahar dingin Gunung Karangetang, di Pulau ...",
-      "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5901319/pos-pga-imbau-warga-waspadai-potensi-banjir-lahar-dingin-karangetang",
-      "published_at": "05 Dec 2026 · 21:22 WIB",
-      "published_iso": "2026-12-05T14:22:48+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://img.antaranews.com/cache/1200x800/2026/12/05/1002218481_2.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5901319/pos-pga-imbau-warga-waspadai-potensi-banjir-lahar-dingin-karangetang",
-          "kind": "feed"
-        },
-        {
-          "url": "https://img.antaranews.com/cache/270x180/2026/11/30/1002209670.jpg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5901319/pos-pga-imbau-warga-waspadai-potensi-banjir-lahar-dingin-karangetang",
-          "kind": "feed"
-        },
-        {
-          "url": "https://img.antaranews.com/cache/270x180/2026/11/30/1002209670.jpg",
-          "caption": "Badan Geologi rekam 2.777 gempa embusan Gunung Karangetang",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5901319/pos-pga-imbau-warga-waspadai-potensi-banjir-lahar-dingin-karangetang",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-c7ce54677f94f9ad",
-      "category": "FEATURE · ART & CULTURE",
-      "story_type": "feature",
-      "title": "Ethereal figures: the photography of Lilli Waters – in pictures",
-      "lede": "Australian photographic artist Lilli Waters ’ work explores the relationship between the female body, mythology and the elemental forces that shape our world. Her exhibition, Physis: Elemental Bodies , is showing at Melbourne’s Hellenic Museum until 25 March 2027 Head On Portrait awards 2026 – in pictures Continue reading...",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/05/lilli-waters-photography-ethereal-figures-in-pictures",
-      "published_at": "05 Dec 2026 · 06:00 WIB",
-      "published_iso": "2026-12-04T23:00:09+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/1a98a64e618c0d80bf0e3bd2d2c98d6a01af16e6/72_0_3413_2732/master/3413.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9abced3f576beccd12777cf48157aa3a",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/05/lilli-waters-photography-ethereal-figures-in-pictures",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/1a98a64e618c0d80bf0e3bd2d2c98d6a01af16e6/72_0_3413_2732/master/3413.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=8d785e998530830be5b54f31fe03920e",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/05/lilli-waters-photography-ethereal-figures-in-pictures",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/371357dac4892b7ed0673591d48fc368d96e2314/0_0_4096_2732/master/4096.jpg?width=1020&dpr=2&s=none&crop=none",
-          "caption": "Liminal Creatures 2026 Share",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/05/lilli-waters-photography-ethereal-figures-in-pictures",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-b71d54db4a9f721a",
-      "category": "ARCHIVE FEATURE · CULTURE & DISCOVERY",
-      "story_type": "archive_feature",
-      "title": "Watch a Baby-Faced Post Malone Tell His Origin Story, Including the Surprisingly Simple Way He Found His Name",
-      "lede": "Post Malone has one of the most recognizable stage names in modern music. But how’d he get it? It’s a funny, simple origin story, actually, and one that he told us here at Noisey several years ago. “My name’s Austin Post. I was looking for a name, ’cause I already had all these songsdone,” Malone […]",
-      "source_name": "VICE",
-      "source_url": "https://www.vice.com/en/article/watch-a-baby-faced-post-malone-tell-his-origin-story-including-the-surprisingly-simple-way-he-found-his-name/",
-      "published_at": "01 Jan 2026 · 01:00 WIB",
-      "published_iso": "2025-12-31T18:00:00+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 01 Jan 2026",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.vice.com/en/article/watch-a-baby-faced-post-malone-tell-his-origin-story-including-the-surprisingly-simple-way-he-found-his-name/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2019/09/1568121525098-post-malone-stampa-scaled.jpeg?resize=2000,1334",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/watch-a-baby-faced-post-malone-tell-his-origin-story-including-the-surprisingly-simple-way-he-found-his-name/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://img.youtube.com/vi/a4uwfNSfkwU/maxresdefault.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/watch-a-baby-faced-post-malone-tell-his-origin-story-including-the-surprisingly-simple-way-he-found-his-name/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://img.youtube.com/vi/a4uwfNSfkwU/hqdefault.jpg",
-          "caption": "Play",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/watch-a-baby-faced-post-malone-tell-his-origin-story-including-the-surprisingly-simple-way-he-found-his-name/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-31955fd0ff3a687b",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "how olafur eliasson invites viewers to co-create a more hopeful world through art",
-      "lede": "through immersive environments, the icelandic–danish artist makes perception collective, engaging audiences in the experience of a changing and fragile world.",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/art/olafur-eliasson-shift-perception-participation/",
-      "published_at": "30 Mar 2026 · 17:50 WIB",
-      "published_iso": "2026-03-30T10:50:20+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 30 Mar 2026",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.designboom.com/art/olafur-eliasson-shift-perception-participation/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.designboom.com/twitterimages/uploads/2026/03/olafur-eliasson-shift-perception-participation-designboom-1800-1.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/olafur-eliasson-shift-perception-participation/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/03/olafur-eliasson-shift-perception-participation-designboom-1800-1.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/olafur-eliasson-shift-perception-participation/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/03/olafur-eliasson-shift-perception-participation-designboom-17.jpg",
-          "caption": "Olafur Eliasson A symphony of disappearing sounds for the Great Salt Lake, 2026 Installation view: Memory Grove, Salt Lake City, Utah, United States | image by Kim Raff Commissioned for Wake the Great Salt Lake. Supported by Salt Lake City Arts Council, Salt Lake City Mayor’s Off",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/olafur-eliasson-shift-perception-participation/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-7f203fd52fc8d697",
-      "category": "ARCHIVE FEATURE · ART & CULTURE",
-      "story_type": "archive_feature",
-      "title": "Jean Jullien’s Immersive ‘Paper Society’ Mirrors Our Cultures, Customs, and Daily Lives",
-      "lede": "Jullien’s ‘Paper People’ check their phones, visit cafes, and work on a production line in a lighthearted and sympathetic vision of everyday life.",
-      "source_name": "Colossal",
-      "source_url": "https://www.thisiscolossal.com/2024/10/jean-jullien-paper-society/",
-      "published_at": "28 Oct 2024 · 23:47 WIB",
-      "published_iso": "2024-10-28T16:47:09+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 28 Oct 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.thisiscolossal.com/2024/10/jean-jullien-paper-society/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/10/jullien-2.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/10/jean-jullien-paper-society/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/10/jullien-6-1365x2048.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/10/jean-jullien-paper-society/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/10/jullien-4-1638x2048.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/10/jean-jullien-paper-society/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-7e2fa72237699fb4",
+      "id": "source-65af3cf00a7ef243",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Greece tax site temporarily taken offline over cyber-attack",
-      "lede": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+      "title": "Gambian president wins third term in tight election",
+      "lede": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-      "published_at": "06 Dec 2026 · 03:16 WIB",
-      "published_iso": "2026-12-05T20:16:36+00:00",
+      "source_url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+      "published_at": "07 Dec 2026 · 01:53 WIB",
+      "published_iso": "2026-12-06T18:53:33+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg",
-          "caption": "Woman typing on laptop wearing smart watch and rings.",
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f076/live/6c6ddc00-f19b-11f1-83d1-754153def42c.jpg",
+          "caption": "President Barrow speaking into microphones at a press conference",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f076/live/6c6ddc00-f19b-11f1-83d1-754153def42c.jpg.webp",
+          "caption": "Image caption, Adama Barrow (pictured) narrowly beat his main rival and former vice-president Ousainu Darboe",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg",
-          "caption": "Woman typing on laptop wearing smart watch and rings.",
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f076/live/6c6ddc00-f19b-11f1-83d1-754153def42c.jpg",
+          "caption": "Image caption, Adama Barrow (pictured) narrowly beat his main rival and former vice-president Ousainu Darboe",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-08ed21ca8aea2646",
+      "id": "source-c87a06e01af114d1",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "Designing Theatrical, Immersive Worlds, with Dr. Ilana Gilovich-Stossel",
-      "lede": "Since childhood, Dr. Ilana Gilovich-Stossel has been drawn to magic of storytelling and the world-building and imagination that go into it, especially in the theatrical medium. Through her English literature studies and Ph.D. earned at Columbia University, she homed in on the academic side of theatrical performance, which has influenced her career as a creative […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/podcast-designing-theatrical-immersive-worlds-ilana-gilovich-stossel/",
-      "published_at": "30 Jul 2026 · 22:25 WIB",
-      "published_iso": "2026-07-30T15:25:12+00:00",
+      "title": "ThoughtMatter’s Interactive Exhibit Asks WHO IS NYC FOR?",
+      "lede": "ThoughtMatter’s immersive exhibit explored who truly profits from New York City’s systems, to call out governmental and societal shortcomings, and to inspire creative solutions.",
+      "source_name": "The Dieline",
+      "source_url": "https://thedieline.com/thoughtmatters-interactive-exhibit-asks-who-is-nyc-for/",
+      "published_at": "28 Jun 2024 · 10:00 WIB",
+      "published_iso": "2024-06-28T03:00:00+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 30 Jul 2026",
+          "title": "Originally published 28 Jun 2024",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/podcast-designing-theatrical-immersive-worlds-ilana-gilovich-stossel/"
+              "url": "https://thedieline.com/thoughtmatters-interactive-exhibit-asks-who-is-nyc-for/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/07/event-peeps-ilana-gilovich-stossel-featured-graphic.png",
+          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2024/06/TM_NYCxDesign_DielineAsset_11.png",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/podcast-designing-theatrical-immersive-worlds-ilana-gilovich-stossel/",
+          "credit": "The Dieline (publisher source; original credit at source)",
+          "credit_url": "https://thedieline.com/thoughtmatters-interactive-exhibit-asks-who-is-nyc-for/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2024/06/TM_NYCxDesign_DielineAsset_11.png?w=1200&quality=65&ssl=1",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Dieline (publisher source; original credit at source)",
+          "credit_url": "https://thedieline.com/thoughtmatters-interactive-exhibit-asks-who-is-nyc-for/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://thedieline.com/wp-content/uploads/2024/06/TM_NYCxDesign_DielineAsset_11.png",
+          "caption": "Featured image from the original publisher; see original article for context and credits.",
+          "credit": "The Dieline (publisher source; see original credit)",
+          "credit_url": "https://thedieline.com/thoughtmatters-interactive-exhibit-asks-who-is-nyc-for/tm_nycxdesign_dielineasset_11/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-95390f12e95ceb31",
-      "category": "ARCHIVE FEATURE · CULTURE & DISCOVERY",
-      "story_type": "archive_feature",
-      "title": "‘Good Luck, Babe!’ Co-Writer Reveals How the Iconic Song Came To Be (And What Inspired Him to Work With Chappell Roan)",
-      "lede": "Chappell Roan took the music industry by storm with her debut LP, The Rise and Fall of a Midwest Princess, and the subsequent single, “Good Luck, Babe!” delighted fans further. It was co-written by Roan and Justin Tranter, who also co-wrote “My Kink is Karma” off the album. The single showcased not only narrative prowess […]",
+      "id": "source-eec6b5cbe9c6a394",
+      "category": "FEATURE · CULTURE & DISCOVERY",
+      "story_type": "feature",
+      "title": "Anthropic Used Claude to Discover a New Cryptographic Attack Method",
+      "lede": "Anthropic, the company behind Claude, just revealed that its AI helped researchers discover something new about online security. But to understand what they discovered, you first need to understand how online security works at the most basic level. Much of online security depends on hard math problems. These math problems are essentially digital “locks” that […]",
       "source_name": "VICE",
-      "source_url": "https://www.vice.com/en/article/good-luck-babe-co-writer-reveals-how-the-iconic-song-came-to-be-and-what-inspired-him-to-work-with-chappell-roan/",
-      "published_at": "01 Jan 2026 · 03:00 WIB",
-      "published_iso": "2025-12-31T20:00:00+00:00",
+      "source_url": "https://www.vice.com/en/article/anthropic-used-claude-to-discover-a-new-cryptographic-attack-method/",
+      "published_at": "01 Dec 2026 · 09:11 WIB",
+      "published_iso": "2026-12-01T02:11:16+00:00",
       "feed_preview": true,
       "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 01 Jan 2026",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.vice.com/en/article/good-luck-babe-co-writer-reveals-how-the-iconic-song-came-to-be-and-what-inspired-him-to-work-with-chappell-roan/"
-            }
-          ]
-        }
-      ],
+      "cards": [],
       "images": [
         {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2025/12/Chappell-Roan-3.jpg?w=1200",
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/11/Anthropic-Used-Claude-to-Discover-a-New-Cryptographic-Attack-Method.jpg?resize=2000,1333",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/good-luck-babe-co-writer-reveals-how-the-iconic-song-came-to-be-and-what-inspired-him-to-work-with-chappell-roan/",
+          "credit_url": "https://www.vice.com/en/article/anthropic-used-claude-to-discover-a-new-cryptographic-attack-method/",
           "kind": "feed"
         },
         {
-          "url": "https://www.vice.com/en/article/good-luck-babe-co-writer-reveals-how-the-iconic-song-came-to-be-and-what-inspired-him-to-work-with-chappell-roan/768",
-          "caption": "Screenshot: Wizards of the Coast",
+          "url": "https://www.vice.com/en/article/anthropic-used-claude-to-discover-a-new-cryptographic-attack-method/768",
+          "caption": "Screenshot: Tecmo/Hamster",
           "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/good-luck-babe-co-writer-reveals-how-the-iconic-song-came-to-be-and-what-inspired-him-to-work-with-chappell-roan/",
+          "credit_url": "https://www.vice.com/en/article/anthropic-used-claude-to-discover-a-new-cryptographic-attack-method/",
           "kind": "feed"
         },
         {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/4-Things-You-Should-Know-About-Someone-Before-Agreeing-to-a-Fourth-Date.jpg",
-          "caption": "4 Things You Should Know About Someone Before Agreeing to a Fourth Date",
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/The-Anna-Nicole-Show-Has-Aged-About-as-Horribly-as-Youd-Expect.jpg",
+          "caption": "'The Anna Nicole Show' Has Aged About as Horribly as You'd Expect",
           "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/good-luck-babe-co-writer-reveals-how-the-iconic-song-came-to-be-and-what-inspired-him-to-work-with-chappell-roan/",
+          "credit_url": "https://www.vice.com/en/article/anthropic-used-claude-to-discover-a-new-cryptographic-attack-method/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-2aef3ff1c378cf13",
-      "category": "ARCHIVE FEATURE · ART & CULTURE",
-      "story_type": "archive_feature",
-      "title": "Ibrahim Said Nods to Ancient Islamic and Egyptian Pottery Traditions in ‘Shaping Time’",
-      "lede": "The artist’s solo exhibition at Yossi Milo delves into traditional craft with a contemporary twist.",
-      "source_name": "Colossal",
-      "source_url": "https://www.thisiscolossal.com/2026/10/ibrahim-said-shaping-time-ceramic-sculptures/",
-      "published_at": "22 Oct 2026 · 21:12 WIB",
-      "published_iso": "2026-10-22T14:12:43+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 22 Oct 2026",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.thisiscolossal.com/2026/10/ibrahim-said-shaping-time-ceramic-sculptures/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/10/said-8.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/10/ibrahim-said-shaping-time-ceramic-sculptures/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/10/said-1.jpg",
-          "caption": "“Delta Vase” (2025), white earthenware, 24 x 13 x 13 inches",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/10/ibrahim-said-shaping-time-ceramic-sculptures/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/10/said-3-1431x1536.jpg",
-          "caption": "“Floating Vase – Gold Twist” (2026), white earthenware, 16 x 7 1/4 inches",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/10/ibrahim-said-shaping-time-ceramic-sculptures/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-4f905ef992d9e469",
+      "id": "source-cbb6959e425f85f5",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "Experiential Marketing Trend of the Week: Creator Summits",
-      "lede": "The brand trip is evolving. It’s no longer just about whisking away influencers to a luxury destination for a vacation filled with product sampling, demos and gifting. Now, brands are collaborating with content creators on summits that fold them into the marketing engine as brand ambassadors and partners. The itineraries are stacked with brand-focused educational […]",
+      "title": "2025 Fab 50: Visual Communications Case Study",
+      "lede": "CAMPAIGN: ASH 2024 CLIENT: PharmaEssentia FABRICATOR: Visual Communications Design is in Our Blood PharmaEssentia develops therapies for patients living with hematologic diseases. The American Society of Hematology show is its biggest event of the year. In the past, Visual collaborated with PharmaEsssentia and its agency to create exhibits that included an immersive 3D photo opportunity […]",
       "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-creator-summits/",
-      "published_at": "20 Jul 2026 · 19:00 WIB",
-      "published_iso": "2026-07-20T12:00:37+00:00",
+      "source_url": "https://www.eventmarketer.com/article/2025-fab-50-visual-communications-case-study/",
+      "published_at": "27 Jun 2025 · 20:50 WIB",
+      "published_iso": "2025-06-27T13:50:32+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 20 Jul 2026",
+          "title": "Originally published 27 Jun 2025",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-creator-summits/"
+              "url": "https://www.eventmarketer.com/article/2025-fab-50-visual-communications-case-study/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/07/vrbo-dinner-scaled.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/stock-building-fab-50-teamwork.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-creator-summits/",
+          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-visual-communications-case-study/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/07/vrbo-dinner-1536x1056.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/the-trade-group2.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-creator-summits/",
+          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-visual-communications-case-study/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/11/the-simplest-spa-2026-simply-eventmarketer-3.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/the-trade-group1.jpg",
+          "caption": "visual fab 50 2",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-creator-summits/",
+          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-visual-communications-case-study/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-957e96cd6ff57668",
-      "category": "HOT NEWS · INDONESIA",
-      "story_type": "hot_news",
-      "title": "Kebakaran Tangki R3 Kilang Balikpapan berhasil dipadamkan",
-      "lede": "Kebakaran pada Tangki R3 di area Kilang Balikpapan, Kalimantan Timur, Sabtu (5/12) siang, berhasil dipadamkan dalam ...",
-      "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5900715/kebakaran-tangki-r3-kilang-balikpapan-berhasil-dipadamkan",
-      "published_at": "05 Dec 2026 · 14:17 WIB",
-      "published_iso": "2026-12-05T07:17:49+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://img.antaranews.com/cache/1200x800/2026/12/05/kebakaran-tangki-bbm-kilang-balikpapan-2922503.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5900715/kebakaran-tangki-r3-kilang-balikpapan-berhasil-dipadamkan",
-          "kind": "feed"
-        },
-        {
-          "url": "https://img.antaranews.com/cache/270x180/2026/12/05/IMG_20261205_194628.v1_1.jpg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5900715/kebakaran-tangki-r3-kilang-balikpapan-berhasil-dipadamkan",
-          "kind": "feed"
-        },
-        {
-          "url": "https://img.antaranews.com/cache/270x180/2026/12/05/IMG_20261205_194628.v1_1.jpg",
-          "caption": "Kebakaran melanda sejumlah lapak di Kalideres Jakbar",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5900715/kebakaran-tangki-r3-kilang-balikpapan-berhasil-dipadamkan",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-c53a23ab761b0253",
-      "category": "ARCHIVE FEATURE · ART & CULTURE",
+      "id": "source-901287249bf40d9e",
+      "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "Playfully Vibrant Abstract Murals by Zebu Enliven Urban Walls",
-      "lede": "The Berlin-based duo draw on their background in illustration and graphic design to create eye-popping compositions.",
-      "source_name": "Colossal",
-      "source_url": "https://www.thisiscolossal.com/2026/10/zebu-vibrant-abstract-murals/",
-      "published_at": "28 Oct 2026 · 02:00 WIB",
-      "published_iso": "2026-10-27T19:00:00+00:00",
+      "title": "diesel fall/winter 2025 runway show takes over inflatable graffiti-covered installation",
+      "lede": "for the collaborative installation, fabric was sent to street artists across the globe, from the UAE to italy and japan.",
+      "source_name": "Designboom",
+      "source_url": "https://www.designboom.com/design/diesel-fall-winter-runway-show-inflatable-graffiti-02-27-2025/",
+      "published_at": "28 Feb 2025 · 01:10 WIB",
+      "published_iso": "2025-02-27T18:10:08+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 28 Oct 2026",
+          "title": "Originally published 28 Feb 2025",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.thisiscolossal.com/2026/10/zebu-vibrant-abstract-murals/"
+              "url": "https://www.designboom.com/design/diesel-fall-winter-runway-show-inflatable-graffiti-02-27-2025/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/10/zebu-1.jpg",
+          "url": "https://www.designboom.com/twitterimages/uploads/2025/02/diesel-fall-winter-2025-runway-show-set-inflatable-grafitti-designboom-FB.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/10/zebu-vibrant-abstract-murals/",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/design/diesel-fall-winter-runway-show-inflatable-graffiti-02-27-2025/",
           "kind": "feed"
         },
         {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/10/zebu-5-1638x2048.jpg",
-          "caption": "a colorful, geometric abstract mural on an urban wall",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/10/zebu-vibrant-abstract-murals/",
+          "url": "https://www.designboom.com/wp-content/uploads/2025/02/diesel-fall-winter-2025-runway-show-set-inflatable-grafitti-designboom-FB.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/design/diesel-fall-winter-runway-show-inflatable-graffiti-02-27-2025/",
           "kind": "feed"
         },
         {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/10/zebu-8-1417x1536.jpg",
-          "caption": "a colorful, geometric abstract mural on an urban wall",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/10/zebu-vibrant-abstract-murals/",
+          "url": "https://www.designboom.com/wp-content/uploads/2025/02/diesel-fall-winter-2025-runway-show-set-inflatable-grafitti-designboom-01.jpg",
+          "caption": "image courtesy Diesel",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/design/diesel-fall-winter-runway-show-inflatable-graffiti-02-27-2025/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-0b02fc21f6cac11f",
-      "category": "FEATURE · ART & CULTURE",
-      "story_type": "feature",
-      "title": "‘My world flipped upside down’: Shannon Abloh on husband Virgil’s legacy and life without him",
-      "lede": "As a 1,000-piece exhibition opens in New York City, Virgil Abloh’s widow opens up about overcoming grief with art and why underrepresented creatives deserve a seat at the table In November 2021, the world was stunned to learn of the death of designer and artist Virgil Abloh. As the acclaimed artistic director of menswear for Louis Vuitton and the founder of Off-White – and the first-ever Black American to head a major luxury French fashion house…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/artanddesign/2026/dec/05/shannon-virgil-abloh-interview",
-      "published_at": "05 Dec 2026 · 17:00 WIB",
-      "published_iso": "2026-12-05T10:00:24+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/33db4b7d45f932d8cd0e7a7dec1c2acebf3d0f26/0_1638_8736_6989/master/8736.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3f6d393c87ad435b8dd4771c7babf103",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/artanddesign/2026/dec/05/shannon-virgil-abloh-interview",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/33db4b7d45f932d8cd0e7a7dec1c2acebf3d0f26/0_1638_8736_6989/master/8736.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=ca83c880e06bb4f47126b27337f3d564",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/artanddesign/2026/dec/05/shannon-virgil-abloh-interview",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/33db4b7d45f932d8cd0e7a7dec1c2acebf3d0f26/0_1137_8409_10511/master/8409.jpg?width=1300&dpr=2&s=none&crop=none",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/artanddesign/2026/dec/05/shannon-virgil-abloh-interview",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-a8c5a3a63a6cb6d2",
-      "category": "FEATURE · ART & CULTURE",
-      "story_type": "feature",
-      "title": "The Guide #272: Inside Nan Goldin’s visceral, emotionally-charged new exhibition",
-      "lede": "In this week’s newsletter: The acclaimed artist and activist arrives at the Hayward Gallery – and no one elicits feelings quite like her I’m not someone who is known for holding in their feelings, and yet rarely have I ever cried in an art gallery or museum. On the odd occasion this has happened, I’m more likely to be found sobbing over an upsetting email or text, received by chance while visiting an exhibition, than a work of art. As the art…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/culture/2026/dec/04/inside-nan-goldins-visceral-emotionally-charged-new-exhibition",
-      "published_at": "05 Dec 2026 · 14:00 WIB",
-      "published_iso": "2026-12-05T07:00:20+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/3f971a337ee902bb03452c3e957e91927a3e80cb/757_0_6719_5379/master/6719.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c5c652f1cd8df9ef422beabe28a9f798",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/culture/2026/dec/04/inside-nan-goldins-visceral-emotionally-charged-new-exhibition",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/3f971a337ee902bb03452c3e957e91927a3e80cb/757_0_6719_5379/master/6719.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=ded5b398500eb69fdd86d2f66eedb461",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/culture/2026/dec/04/inside-nan-goldins-visceral-emotionally-charged-new-exhibition",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/3f971a337ee902bb03452c3e957e91927a3e80cb/757_0_6719_5379/master/6719.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Tearjerker … Nan Goldin, photographed in Brooklyn, New York in 2022. Photograph: Ali Smith/The Observer Tearjerker … Nan Goldin, photographed in Brooklyn, New York in 2022. Photograph: Ali Smith/The Observer",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/culture/2026/dec/04/inside-nan-goldins-visceral-emotionally-charged-new-exhibition",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-85aa2ab8795f6b1e",
+      "id": "source-dd7698eb15b35664",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-      "lede": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "published_at": "05 Dec 2026 · 22:55 WIB",
-      "published_iso": "2026-12-05T15:55:50+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg",
-          "caption": "Leaflets fall from aircraft over Cuba’s capital, Havana, Cuba, in this still picture obtained from a social media video.",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg",
-          "caption": "Leaflets fall from aircraft over Cuba’s capital, Havana, Cuba, in this still picture obtained from a social media video.",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-3e6d2b0ed765e5f0",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "5 Big Experiential Themes from Fanatics Fest 2026",
-      "lede": "To know the fan, you must be the fan. And brands that showed up to Fanatics Fest 2026 proved it. We navigated around talent walkways—how stars get from backstage to in-booth panels and appearances—drops and more. Here’s what stuck out.",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/5-big-experiential-themes-from-fanatics-fest-2026/",
-      "published_at": "25 Jul 2026 · 00:00 WIB",
-      "published_iso": "2026-07-24T17:00:55+00:00",
+      "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
+      "lede": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister The American Israel Public Affairs Committee (Aipac), the most prominent pro-Israel lobby group in the US, said in a statement : “Earlier today, Gadi Eisenkot took the next step toward forming a new Israeli governing coalition, announcing that he has the votes needed to be sworn into office later this week.” “As we await the…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
+      "published_at": "07 Dec 2026 · 04:47 WIB",
+      "published_iso": "2026-12-06T21:47:36+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 25 Jul 2026",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "type": "SOCIAL LINKS",
+          "title": "Posts and videos linked by the publisher",
+          "body": "These links were supplied by the publisher. They are discovery leads, not independently verified claims.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/5-big-experiential-themes-from-fanatics-fest-2026/"
+              "label": "x.com · open original post",
+              "url": "https://x.com/AIPAC/status/2129672619225936135?s=20"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/07/fanatics-fest-hero-1.jpg",
+          "url": "https://i.guim.co.uk/img/media/a15be6238ef56fd54818567236892c0c6c2b08ee/261_0_2855_2284/master/2855.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=d5c914fc215f62808994acca945fc41c",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/5-big-experiential-themes-from-fanatics-fest-2026/",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/07/fanatics-fests-wwe-the-walk-event-marketer-2026.jpg",
-          "caption": "(Photo: Rachel Boucher/Event Marketer)",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/5-big-experiential-themes-from-fanatics-fest-2026/",
+          "url": "https://i.guim.co.uk/img/media/a15be6238ef56fd54818567236892c0c6c2b08ee/261_0_2855_2284/master/2855.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&s=1301a612e1f71102390c50e0375cdb48",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/07/fanatics-fest-wwe-hero-leaderboard-event-marketer-2026.jpg",
-          "caption": "(Photo: Rachel Boucher/Event Marketer)",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/5-big-experiential-themes-from-fanatics-fest-2026/",
+          "url": "https://i.guim.co.uk/img/media/a15be6238ef56fd54818567236892c0c6c2b08ee/261_0_2855_2284/master/2855.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Yashar party leader Gadi Eisenkot pictured in the Knesset on 2 December Photograph: Abir Sultan/EPA Yashar party leader Gadi Eisenkot pictured in the Knesset on 2 December Photograph: Abir Sultan/EPA",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-d03c187b54732a69",
-      "category": "HOT NEWS · INDONESIA",
-      "story_type": "hot_news",
-      "title": "Kementerian PKP tuntaskan penyaluran program Gentengisasi Jatiwangi",
-      "lede": "Kementerian Perumahan dan Kawasan Permukiman (PKP) resmi menuntaskan penyaluran program \"Gentengisasi\" yang ...",
-      "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5900619/kementerian-pkp-tuntaskan-penyaluran-program-gentengisasi-jatiwangi",
-      "published_at": "05 Dec 2026 · 13:25 WIB",
-      "published_iso": "2026-12-05T06:25:15+00:00",
+      "id": "source-4d4797f85cf00b2f",
+      "category": "FEATURE · CREATIVE",
+      "story_type": "feature",
+      "title": "robotics, mobility, and spatial design find common ground at hongik university’s graduation exhibition",
+      "lede": "the 2026 industrial design graduation exhibition at seoul’s hongik university puts coexistence in reach, featuring everyday objects, vehicles, and living environments built on shared understanding between humans, society, and nature. The post robotics, mobility, and spatial design find common ground at hongik university’s graduation exhibition appeared first on designboom | architecture & design magazine .",
+      "source_name": "Designboom",
+      "source_url": "https://www.designboom.com/design/hongik-university-design-graduation-exhibition/",
+      "published_at": "04 Dec 2026 · 18:00 WIB",
+      "published_iso": "2026-12-04T11:00:20+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://img.antaranews.com/cache/1200x800/2026/12/05/Distribusi-Genteng-Program-Gentengisasi-081126-DS-9.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5900619/kementerian-pkp-tuntaskan-penyaluran-program-gentengisasi-jatiwangi",
+          "url": "https://www.designboom.com/wp-content/uploads/2026/11/hongik-university_designboom_700--500x400-22b08q85r917.jpg",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "Designboom",
+          "credit_url": "https://www.designboom.com/design/hongik-university-design-graduation-exhibition/",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/12/03/1001800335.jpg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5900619/kementerian-pkp-tuntaskan-penyaluran-program-gentengisasi-jatiwangi",
+          "url": "https://www.designboom.com/wp-content/uploads/2026/11/granoche_kim-taehee_hongik-university_designboom_01.jpg",
+          "caption": "GRANOCHE by Taehee Kim",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/design/hongik-university-design-graduation-exhibition/",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/12/03/1001800335.jpg",
-          "caption": "Kementerian PKP tingkatkan bantuan bedah rumah Bali Jadi 4.184 unit",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5900619/kementerian-pkp-tuntaskan-penyaluran-program-gentengisasi-jatiwangi",
+          "url": "https://www.designboom.com/wp-content/uploads/2026/11/amp-square_junseong-yoon_jimin-kim_hongik-university_designboom_02.jpg",
+          "caption": "AMP SQUARE by Junseong Yoon and Jimin Kim",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/design/hongik-university-design-graduation-exhibition/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-a8a8c9bc36deac9e",
+      "category": "FEATURE · CREATIVE",
+      "story_type": "feature",
+      "title": "cyprien gaillard’s tutti zitti looks at the loss of public space through 35mm film",
+      "lede": "opera, surveillance, and hostile architecture converge in this fondazione prada exhibition on the deterioration of public space. The post cyprien gaillard’s tutti zitti looks at the loss of public space through 35mm film appeared first on designboom | architecture & design magazine .",
+      "source_name": "Designboom",
+      "source_url": "https://www.designboom.com/art/cyprien-gaillard-tutti-zitti-public-space-35mm-film/",
+      "published_at": "06 Dec 2026 · 22:45 WIB",
+      "published_iso": "2026-12-06T15:45:54+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/cyprien-gaillard-tutti-zitti-designboom-700-02-500x400-22b08q85r686.jpg",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "Designboom",
+          "credit_url": "https://www.designboom.com/art/cyprien-gaillard-tutti-zitti-public-space-35mm-film/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/cyprien-gaillard-tutti-zitti-designboom-04.jpg",
+          "caption": "exhibition view of DETERRENT, 2026 in “Tutti zitti” by Cyprien Gaillard Osservatorio Fondazione Prada, Milan | image by Andrea Rossetti, courtesy Fondazione",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/cyprien-gaillard-tutti-zitti-public-space-35mm-film/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/cyprien-gaillard-tutti-zitti-designboom-18.jpg",
+          "caption": "exhibition view of Formation (2022) in “Tutti zitti” by Cyprien Gaillard Osservatorio Fondazione Prada, Milan | image by Andrea Rossetti, courtesy Fondazione Prada",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/cyprien-gaillard-tutti-zitti-public-space-35mm-film/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-730ef4ff7855364e",
+      "category": "ARCHIVE FEATURE · ART & CULTURE",
+      "story_type": "archive_feature",
+      "title": "Ed Sheeran Cetak Sejarah: Jadi Artis Internasional Pertama yang Tampil di Bhutan",
+      "lede": "“Pertunjukan yang luar biasa, negara yang luar biasa, tempat yang indah dengan orang-orang yang luar biasa,” tulis Ed di Instagram-nya. Konser Bersejarah di Changlimithang Ed Sheeran resmi mencatatkan namanya dalam sejarah sebagai musisi internasional pertama yang tampil di Bhutan. Pada 24 Januari 2025, penyanyi asal Inggris ini menggelar konser bersejarah di Stadion Changlimithang, Thimphu. Melalui […]",
+      "source_name": "USS Feed",
+      "source_url": "https://ussfeed.com/ed-sheeran-cetak-sejarah-jadi-artis-internasional-pertama-yang-tampil-di-bhutan/music/",
+      "published_at": "26 Jan 2025 · 16:22 WIB",
+      "published_iso": "2025-01-26T09:22:24+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 26 Jan 2025",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://ussfeed.com/ed-sheeran-cetak-sejarah-jadi-artis-internasional-pertama-yang-tampil-di-bhutan/music/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://gambar.sgp1.digitaloceanspaces.com/wp-content/uploads/2025/01/26162122/AFP__20230606__1496393550__v4__HighRes__EdSheeranPerformsOnNbcSToday-scaled.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "USS Feed (publisher source; original credit at source)",
+          "credit_url": "https://ussfeed.com/ed-sheeran-cetak-sejarah-jadi-artis-internasional-pertama-yang-tampil-di-bhutan/music/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://gambar.sgp1.digitaloceanspaces.com/wp-content/uploads/2026/11/12160823/Penjualan-Tiket-Regular-Phase-2-Pokemon-RUN-30-Indonesia-Masih-Dibuka-1536x1086.png",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "USS Feed (publisher source; original credit at source)",
+          "credit_url": "https://ussfeed.com/ed-sheeran-cetak-sejarah-jadi-artis-internasional-pertama-yang-tampil-di-bhutan/music/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://gambar.sgp1.digitaloceanspaces.com/wp-content/uploads/2026/09/24161952/Pokemon-Press-Conference_Future-Plans-for-Indonesia-2026-2027_KV-1536x1055.png",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "USS Feed (publisher source; original credit at source)",
+          "credit_url": "https://ussfeed.com/ed-sheeran-cetak-sejarah-jadi-artis-internasional-pertama-yang-tampil-di-bhutan/music/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-a2da2b667e294e68",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
+      "lede": "Confidence vote expected within days to determine whether opposition leader can unseat current PM After three decades and two comebacks, is this the end of Netanyahu’s political career? Israel politics live – latest updates Gadi Eisenkot announced late on Sunday that he has formed an “emergency government” to oust Benjamin Netanyahu, which he will put to a vote in the Knesset this week. If it passes, the former head of Israel’s military will…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
+      "published_at": "07 Dec 2026 · 02:22 WIB",
+      "published_iso": "2026-12-06T19:22:11+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/a15be6238ef56fd54818567236892c0c6c2b08ee/261_0_2855_2284/master/2855.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=704231db0abb02a1c42a1739643d8ed8",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/a15be6238ef56fd54818567236892c0c6c2b08ee/261_0_2855_2284/master/2855.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=c0ef34421e163149c44bf37ac028476b",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/a15be6238ef56fd54818567236892c0c6c2b08ee/261_0_2855_2284/master/2855.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Gadi Eisenkot named his party ‘honesty’, and put that value at the heart of his appeal to voters. Photograph: Abir Sultan/EPA Gadi Eisenkot named his party ‘honesty’, and put that value at the heart of his appeal to voters. Photograph: Abir Sultan/EPA",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-2b5459056ef1bef1",
+      "category": "FEATURE · ART & CULTURE",
+      "story_type": "feature",
+      "title": "La Monte Young, US minimalist composer and conceptual artist, dies aged 91",
+      "lede": "Young was known for longform works such as the ever-evolving The Well-Tuned Piano and his permanent installation Dream House La Monte Young, the composer and conceptual artist who was a founding figure in 20th century American minimalism, has died aged 91. The news was announced by Jung Hee Choi, executive director of the Mela arts organisation that Young co-founded in 1985. Choi said Young died peacefully of natural causes at his home in New…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/music/2026/dec/06/la-monte-young-us-minimalist-composer-conceptual-artist-dies",
+      "published_at": "06 Dec 2026 · 21:46 WIB",
+      "published_iso": "2026-12-06T14:46:02+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "right",
+          "type": "OTHER COVERAGE",
+          "title": "Related reporting",
+          "body": "These reports have similar headlines; compare the original articles before treating their claims as equivalent.",
+          "color": "lime",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Pitchfork: La Monte Young Dies at 91",
+              "url": "https://pitchfork.com/story/la-monte-young-dies-at-91/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/5b2cba3f2be7a08d8685ba996f31da8fe52c5cf0/0_44_4462_3570/master/4462.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=bfebf27c65b0b6a1389f3b472d05e49a",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/music/2026/dec/06/la-monte-young-us-minimalist-composer-conceptual-artist-dies",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/5b2cba3f2be7a08d8685ba996f31da8fe52c5cf0/0_44_4462_3570/master/4462.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=31d3e50abab60db12032e5d89fcda037",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/music/2026/dec/06/la-monte-young-us-minimalist-composer-conceptual-artist-dies",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/5b2cba3f2be7a08d8685ba996f31da8fe52c5cf0/0_44_4462_3570/master/4462.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Blurring boundaries between composition, performance and art … La Monte Young. Photograph: Sueddeutsche Zeitung Photo/Alamy Blurring boundaries between composition, performance and art … La Monte Young. Photograph: Sueddeutsche Zeitung Photo/Alamy",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/music/2026/dec/06/la-monte-young-us-minimalist-composer-conceptual-artist-dies",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-c16599a2be83c87b",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "lede": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "published_at": "07 Dec 2026 · 01:02 WIB",
+      "published_iso": "2026-12-06T18:02:44+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9d75/live/ac9cdcb0-f1b2-11f1-99a1-253766e7ad8b.jpg",
+          "caption": "Schumer, wearing a bright blue suit and tie with a US flag lapel pin, and dark rimmed glasses, walks down a hallway with white walls and a beige tilled floor.. A handful of people are in the background",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d75/live/ac9cdcb0-f1b2-11f1-99a1-253766e7ad8b.jpg",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "BBC News",
+          "credit_url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-3287f902a912607e",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+      "lede": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "06 Dec 2026 · 19:58 WIB",
+      "published_iso": "2026-12-06T12:58:27+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0b9d/live/32ebeb40-f16c-11f1-99b6-a35a62fa4264.jpg",
+          "caption": "Andy Burnham leaves Number 10 Downing Street's black door while wearing a black suit and purple tie, with a red folder under his arm.",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0b9d/live/32ebeb40-f16c-11f1-99b6-a35a62fa4264.jpg.webp",
+          "caption": "Image caption, Prime Minister Andy Burnham has faced questions over the Man City saga",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0b9d/live/32ebeb40-f16c-11f1-99b6-a35a62fa4264.jpg",
+          "caption": "Image caption, Prime Minister Andy Burnham has faced questions over the Man City saga",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         }
       ]
