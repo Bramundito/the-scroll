@@ -1,10 +1,28 @@
 {
-  "date": "2026-12-08",
-  "updated_at": "2026-12-08T05:07:15+07:00",
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09T05:07:17+07:00",
   "demo": false,
   "feed_based": true,
   "intro": "Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.",
   "seen_urls": [
+    "https://www.designboom.com/art/christo-jeanne-claude-gates-20th-anniversary-exhibition-shed-new-york-central-park-12-30-2024",
+    "https://www.designboom.com/design/atelier-heimat-burning-perforated-wooden-installation-theater-festival-china-aranya-fire-wings-12-31-2024",
+    "https://www.antaranews.com/berita/5907331/bnpb-jumlah-penyintas-banjir-bener-meriah-bertambah-jadi-28460-jiwa",
+    "https://www.thisiscolossal.com/2024/07/tavares-strachan-there-is-light-somewhere",
+    "https://www.creativeboom.com/news/colourful-new-exhibition-explores-the-lesser-known-side-of-tove-jansson",
+    "https://www.creativeboom.com/inspiration/jack-emery-has-turned-his-portfolio-into-a-playable-gta-inspired-city",
+    "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+    "https://www.thisiscolossal.com/2024/07/michael-chandler-tile-facade",
+    "https://www.dezeen.com/2026/12/08/christopher-joshua-benton-miami-art-week-2026-lore-supreme-disco-ball",
+    "https://www.creativeboom.com/inspiration/from-libyan-stamps-to-the-language-of-home-inside-the-archive-driven-graphic-design-of-bushra-mettawa",
+    "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
+    "https://ussfeed.com/usai-tur-asia-tenggara-dean-isyaratkan-kolaborasi-epic-bersama-fkj-di-29-november/music",
+    "https://www.eventmarketer.com/article/ems-2025-day-two-recap",
+    "https://www.eventmarketer.com/article/the-modern-marketers-guide-to-mobile-experiences",
+    "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_campaign=rss&at_medium=RSS",
+    "https://www.eventmarketer.com/article/coachella-2026-experiential",
+    "https://mixmag.net/read/banksy-reveals-michael-caine-tribute-art-news",
+    "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
     "https://ussfeed.com/usai-dibredel-yos-suprapto-putuskan-turunkan-seluruh-lukisan-dan-batalkan-pameran/pop-culture",
     "https://thedieline.com/shelf-life-138-why-is-everyone-modernizing-old-english-typography",
     "https://www.antaranews.com/berita/5904179/rupiah-menguat-dipengaruhi-kenaikan-cadev-indonesia",
@@ -367,899 +385,773 @@
   ],
   "stories": [
     {
-      "id": "source-7aee4474ac05d9ac",
-      "category": "ARCHIVE FEATURE · ART & CULTURE",
+      "id": "source-8a4eee0b538c4f4a",
+      "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "Usai Dibredel, Yos Suprapto Putuskan Turunkan Seluruh Lukisan dan Batalkan Pameran",
-      "lede": "Seakan ingin mengakhiri polemik lukisan-lukisannya bertema “Kebangkitan: Tanah Untuk Kedaulatan Pangan”, Yos Suprapto secara resmi menurunkan seluruh 37 karya seni miliknya yang dipajang dan membatalkan pameran di Galeri Nasional Indonesia. Putuskan turunkan seluruh lukisannya dari Galeri Nasional, Yos Suprapto: Kita sepakat untuk tidak sepakat Keputusan Seniman asal Yogyakarta tersebut untuk menarik seluruh karya seninya yang […]",
-      "source_name": "USS Feed",
-      "source_url": "https://ussfeed.com/usai-dibredel-yos-suprapto-putuskan-turunkan-seluruh-lukisan-dan-batalkan-pameran/pop-culture/",
-      "published_at": "24 Dec 2024 · 12:38 WIB",
-      "published_iso": "2024-12-24T05:38:09+00:00",
+      "title": "NYC to celebrate 20th anniversary of christo & jeanne-claude’s ‘the gates’ at the shed",
+      "lede": "along with the exhibition, an AR installation reimagines ‘the gates’ with hundreds of virtual gates marching across central park.",
+      "source_name": "Designboom",
+      "source_url": "https://www.designboom.com/art/christo-jeanne-claude-gates-20th-anniversary-exhibition-shed-new-york-central-park-12-30-2024/",
+      "published_at": "01 Jan 2025 · 00:01 WIB",
+      "published_iso": "2024-12-31T17:01:06+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 24 Dec 2024",
+          "title": "Originally published 01 Jan 2025",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://ussfeed.com/usai-dibredel-yos-suprapto-putuskan-turunkan-seluruh-lukisan-dan-batalkan-pameran/pop-culture/"
+              "url": "https://www.designboom.com/art/christo-jeanne-claude-gates-20th-anniversary-exhibition-shed-new-york-central-park-12-30-2024/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://gambar.sgp1.digitaloceanspaces.com/wp-content/uploads/2024/12/24121933/Usai-Dibredel-Yos-Suprapto-Putuskan-Turunkan-Seluruh-Lukisan-dan-Batalkan-Pameran-scaled.jpg",
+          "url": "https://www.designboom.com/twitterimages/uploads/2024/12/christo-jeanne-claude-gates-central-park-20th-anniversary-exhibition-shed-new-york-designboom-FB.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/christo-jeanne-claude-gates-20th-anniversary-exhibition-shed-new-york-central-park-12-30-2024/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2024/12/christo-jeanne-claude-gates-central-park-20th-anniversary-exhibition-shed-new-york-designboom-FB.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/christo-jeanne-claude-gates-20th-anniversary-exhibition-shed-new-york-central-park-12-30-2024/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2024/12/christo-jeanne-claude-gates-central-park-20th-anniversary-exhibition-shed-new-york-designboom-01.jpg",
+          "caption": "Christo and Jeanne-Claude, The Gates, Central Park, New York City, 1979-2005, New York City, 2005 | photo by Wolfgang Volz © 2005 Christo and Jeanne-Claude Foundation",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/christo-jeanne-claude-gates-20th-anniversary-exhibition-shed-new-york-central-park-12-30-2024/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-1158cac9f8d6dab7",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "atelier heimat crafts burning perforated wooden installation for theater festival in china",
+      "lede": "black wooden shingles and a glowing orange interior outline the ephemeral installation’s geometric form.",
+      "source_name": "Designboom",
+      "source_url": "https://www.designboom.com/design/atelier-heimat-burning-perforated-wooden-installation-theater-festival-china-aranya-fire-wings-12-31-2024/",
+      "published_at": "31 Dec 2024 · 18:50 WIB",
+      "published_iso": "2024-12-31T11:50:41+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 31 Dec 2024",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.designboom.com/design/atelier-heimat-burning-perforated-wooden-installation-theater-festival-china-aranya-fire-wings-12-31-2024/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.designboom.com/twitterimages/uploads/2024/11/fire-wings-atelier-heimat-designboom-1200-1.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/design/atelier-heimat-burning-perforated-wooden-installation-theater-festival-china-aranya-fire-wings-12-31-2024/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2024/11/fire-wings-atelier-heimat-designboom-1200-1.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/design/atelier-heimat-burning-perforated-wooden-installation-theater-festival-china-aranya-fire-wings-12-31-2024/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/dbsub/419217/2024-11-27/fire-wings-ephemeral-flames-by-the-sea-1-6746f5359491f.jpg",
+          "caption": "all images by ©Lv Xiaobin unless stated otherwise",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/design/atelier-heimat-burning-perforated-wooden-installation-theater-festival-china-aranya-fire-wings-12-31-2024/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-5384a5fe90c406f6",
+      "category": "HOT NEWS · INDONESIA",
+      "story_type": "hot_news",
+      "title": "BNPB: Jumlah penyintas banjir Bener Meriah bertambah jadi 28.460 jiwa",
+      "lede": "Badan Nasional Penanggulangan Bencana (BNPB) mengkonfirmasi jumlah warga terdampak atau penyintas bencana banjir ...",
+      "source_name": "ANTARA News",
+      "source_url": "https://www.antaranews.com/berita/5907331/bnpb-jumlah-penyintas-banjir-bener-meriah-bertambah-jadi-28460-jiwa",
+      "published_at": "08 Dec 2026 · 18:10 WIB",
+      "published_iso": "2026-12-08T11:10:50+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://img.antaranews.com/cache/1200x800/2026/12/08/333448_1.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5907331/bnpb-jumlah-penyintas-banjir-bener-meriah-bertambah-jadi-28460-jiwa",
+          "kind": "feed"
+        },
+        {
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/08/1002530454_1.jpg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5907331/bnpb-jumlah-penyintas-banjir-bener-meriah-bertambah-jadi-28460-jiwa",
+          "kind": "feed"
+        },
+        {
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/08/1002530454_1.jpg",
+          "caption": "Pangdam IM pastikan penanganan di Bener Meriah berjalan optimal",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5907331/bnpb-jumlah-penyintas-banjir-bener-meriah-bertambah-jadi-28460-jiwa",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-f334176063690d3b",
+      "category": "ARCHIVE FEATURE · ART & CULTURE",
+      "story_type": "archive_feature",
+      "title": "Tavares Strachan’s ‘There Is Light Somewhere’ Illuminates the Past and Envisions Hope for the Future",
+      "lede": "From the 14-meter-long “Black Star,” a ship docked in an elevated pool, to a series of immersive, luminescent installations, Tavares Strachan highlights hidden histories at the Hayward Gallery at London’s Southbank Centre. The artist’s large-scale survey, There Is Light Somewhere, explores his continuing interest in history and its intersections with science, exploration, and culture. Strachan Continue reading “Tavares Strachan’s ‘There Is Light…",
+      "source_name": "Colossal",
+      "source_url": "https://www.thisiscolossal.com/2024/07/tavares-strachan-there-is-light-somewhere/",
+      "published_at": "24 Jul 2024 · 17:00 WIB",
+      "published_iso": "2024-07-24T10:00:23+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 24 Jul 2024",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.thisiscolossal.com/2024/07/tavares-strachan-there-is-light-somewhere/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/07/strachan-7.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2024/07/tavares-strachan-there-is-light-somewhere/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/07/strachan-8-1536x1024.jpg",
+          "caption": "an art installation featuring rice in quadrants and totem-like sculptures in the middle of the room",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2024/07/tavares-strachan-there-is-light-somewhere/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/07/strachan-10-1365x2048.jpg",
+          "caption": "Installation view of ‘Tavares Strachan: There Is Light Somewhere.’ “Ruin of a Giant (King Tubby)” (2024). Photos by Mark Blower",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2024/07/tavares-strachan-there-is-light-somewhere/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-9334f4510a20dadb",
+      "category": "FEATURE · CREATIVE",
+      "story_type": "feature",
+      "title": "Colourful new exhibition explores the lesser-known side of Tove Jansson",
+      "lede": "London-based organisation Assemble has designed a stunning new exhibition for the Quentin Blake Centre for Illustration. If Tove Jansson is known for one thing, it’s the Moomins. The troll-like charac...",
+      "source_name": "Creative Boom",
+      "source_url": "https://www.creativeboom.com/news/colourful-new-exhibition-explores-the-lesser-known-side-of-tove-jansson/",
+      "published_at": "08 Dec 2026 · 13:30 WIB",
+      "published_iso": "2026-12-08T06:30:00+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://media.creativeboom.com/1fd01cff-36d8-4476-a730-5516619aa6bc/conversions/0f94bda4d9fe5d5a6fee08531990c907b306fc20-medium.webp",
+          "caption": "Gallery interior with blue and terracotta walls displaying framed sketches and drawings, with a display case in the foreground beneath exposed industrial ceiling beams",
+          "credit": "Creative Boom (publisher source; original credit at source)",
+          "credit_url": "https://www.creativeboom.com/news/colourful-new-exhibition-explores-the-lesser-known-side-of-tove-jansson/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://media.creativeboom.com/9c60bd21-1f8f-4cd2-b77e-43852e697abf/conversions/7321a18e6d958c558ec8f877cd0bda155bd527e4-medium.webp",
+          "caption": "Two visitors view a gallery wall display of framed sketches and illustrations by Tove Jansson featuring the word GARM, mounted on a yellow wall.",
+          "credit": "Creative Boom (publisher source; original credit at source)",
+          "credit_url": "https://www.creativeboom.com/news/colourful-new-exhibition-explores-the-lesser-known-side-of-tove-jansson/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://media.creativeboom.com/d1ad162f-f9c0-4133-b78b-f7c4bfe47a81/conversions/0e67fe22b06568a4c40f59b8efa9d508752f9019-medium.webp",
+          "caption": "Gallery space with grey walls displaying framed artwork and photographs beneath a glass skylight roof",
+          "credit": "Creative Boom (publisher source; original credit at source)",
+          "credit_url": "https://www.creativeboom.com/news/colourful-new-exhibition-explores-the-lesser-known-side-of-tove-jansson/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-61f51a50f1cb91a6",
+      "category": "FEATURE · CREATIVE",
+      "story_type": "feature",
+      "title": "Jack Emery has turned his portfolio into a playable GTA-inspired city",
+      "lede": "The creative director has turned his accomplishments into an immersive experience in honour of Rockstar Games. Have you taken days off work to play the much-anticipated Grand Theft Auto 6? Repeatedly...",
+      "source_name": "Creative Boom",
+      "source_url": "https://www.creativeboom.com/inspiration/jack-emery-has-turned-his-portfolio-into-a-playable-gta-inspired-city/",
+      "published_at": "08 Dec 2026 · 13:45 WIB",
+      "published_iso": "2026-12-08T06:45:00+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://media.creativeboom.com/2f991c59-6e23-42e6-ac18-6da085e0bf4e/conversions/9ba4e7b5e44e60170c1d17ed3ac419dc34bf35cc-medium.webp",
+          "caption": "Man in casual clothing standing in a sunlit classical arcade with arched ceilings and city skyline visible through the opening behind him",
+          "credit": "Creative Boom (publisher source; original credit at source)",
+          "credit_url": "https://www.creativeboom.com/inspiration/jack-emery-has-turned-his-portfolio-into-a-playable-gta-inspired-city/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://media.creativeboom.com/f66518bd-5a81-41b7-a850-0dfb98110d7f/conversions/ac930771a76695bc8e6e2f89b0c81eceec233167-medium.webp",
+          "caption": "Nike and Jack City billboard advertising \"Your Victory Pose\" victory booth with black and white photograph of person standing in urban setting",
+          "credit": "Creative Boom (publisher source; original credit at source)",
+          "credit_url": "https://www.creativeboom.com/inspiration/jack-emery-has-turned-his-portfolio-into-a-playable-gta-inspired-city/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://media.creativeboom.com/221ad80a-ed74-4f3f-a2aa-6e6a729b3c5d/conversions/a3bb8668732a3cf981526cf8bac61c0bc68e0464-medium.webp",
+          "caption": "A figure in a white shirt stands in a virtual room facing a large screen displaying a man in a purple shirt and glasses in an office setting",
+          "credit": "Creative Boom (publisher source; original credit at source)",
+          "credit_url": "https://www.creativeboom.com/inspiration/jack-emery-has-turned-his-portfolio-into-a-playable-gta-inspired-city/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-f1ec0469cab84159",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
+      "lede": "German chancellor insists ‘liberal democracy is strong’ as AfD’s Ulrich Siegmund elected state premier in Saxony-Anhalt Far-right politician elected as German state premier for first time since 1945 Berlin correspondent As well as the protests taking place outside the parliament building in Magdeburg, there have been disturbances inside the chamber, with a member of the far-left Die Linke party producing a loudspeaker from a black briefcase,…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+      "published_at": "08 Dec 2026 · 23:27 WIB",
+      "published_iso": "2026-12-08T16:27:37+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/b46491def341c03fdb170c998d02b4c6989e39dc/522_0_5648_4520/master/5648.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=2dd2391b09059cf7b5f50332eaed4b01",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/b46491def341c03fdb170c998d02b4c6989e39dc/522_0_5648_4520/master/5648.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&s=56ebafc02eec19937fc4234530c40b81",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/b46491def341c03fdb170c998d02b4c6989e39dc/522_0_5648_4520/master/5648.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Ulrich Siegmund (centre) reacts after winning with 44 votes during a special plenary session to vote on the next state governor. Photograph: Sean Gallup/Getty Images Ulrich Siegmund (centre) reacts after winning with 44 votes during a special plenary session to vote on the next s",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-107ae83569704302",
+      "category": "ARCHIVE FEATURE · ART & CULTURE",
+      "story_type": "archive_feature",
+      "title": "A Life-Giving Tree in Blue Sprawls Across a Mosaic Tile Facade by Michael Chandler",
+      "lede": "A fashion boutique in Miami features a one-of-a-kind facade thanks to Michael Chandler, artist and founder of Cape Town-based Chandler House. He created a bespoke, hand-painted, nature-inspired tile installation with “May all the doors of the world always be open to you” appearing on a ribbon floating above the entryway. A large tree unfurls throughout Continue reading “A Life-Giving Tree in Blue Sprawls Across a Mosaic Tile Facade by Michael…",
+      "source_name": "Colossal",
+      "source_url": "https://www.thisiscolossal.com/2024/07/michael-chandler-tile-facade/",
+      "published_at": "31 Jul 2024 · 19:15 WIB",
+      "published_iso": "2024-07-31T12:15:24+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 31 Jul 2024",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.thisiscolossal.com/2024/07/michael-chandler-tile-facade/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://dev.thisiscolossal.com/wp-content/uploads/2024/07/Cult-Gaia-6-scaled-e1722382981570.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2024/07/michael-chandler-tile-facade/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/07/Cult-Gaia-6-scaled-e1722382981570-1676x2048.jpg",
+          "caption": "Photo by Kris Tamburello",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2024/07/michael-chandler-tile-facade/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/07/Cult-Gaia-2-1366x2048.jpg",
+          "caption": "Photo by Kris Tamburello. All images © Chandler House, shared with permission",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2024/07/michael-chandler-tile-facade/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-d8abbeffd4284934",
+      "category": "FEATURE · CREATIVE",
+      "story_type": "feature",
+      "title": "Christopher Joshua Benton calls Miami disco ball \"mission accomplished\"",
+      "lede": "Artist Christopher Joshua Benton collaborated with architecture studio Cutwork to create the now-viral Lore Supreme disco ball installation during Miami art week, informed by the global migration of Black club music. The post Christopher Joshua Benton calls Miami disco ball \"mission accomplished\" appeared first on Dezeen .",
+      "source_name": "Dezeen",
+      "source_url": "https://www.dezeen.com/2026/12/08/christopher-joshua-benton-miami-art-week-2026-lore-supreme-disco-ball/",
+      "published_at": "08 Dec 2026 · 13:00 WIB",
+      "published_iso": "2026-12-08T06:00:00+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://static-2026.dezeen.com/uploads/2026/12/lore-supreme-christopher-benton-cutwork-miami-2026_dezeen_2364_sq-1-1024x1024.jpg",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "Dezeen",
+          "credit_url": "https://www.dezeen.com/2026/12/08/christopher-joshua-benton-miami-art-week-2026-lore-supreme-disco-ball/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://static-2026.dezeen.com/uploads/2026/12/lore-supreme-christopher-benton-cutwork-miami-2026_dezeen_2364_col_10-1536x1100.jpg",
+          "caption": "Lore Supreme",
+          "credit": "Dezeen (publisher source; original credit at source)",
+          "credit_url": "https://www.dezeen.com/2026/12/08/christopher-joshua-benton-miami-art-week-2026-lore-supreme-disco-ball/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://static-2026.dezeen.com/uploads/2026/12/lore-supreme-christopher-benton-cutwork-miami-2026_dezeen_2364_col_1-1638x2048.jpg",
+          "caption": "Lore Supreme",
+          "credit": "Dezeen (publisher source; original credit at source)",
+          "credit_url": "https://www.dezeen.com/2026/12/08/christopher-joshua-benton-miami-art-week-2026-lore-supreme-disco-ball/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-60e183de4c297849",
+      "category": "FEATURE · CREATIVE",
+      "story_type": "feature",
+      "title": "From Libyan stamps to the language of home: inside the archive-driven graphic design of Bushra Mettawa",
+      "lede": "The Libyan designer explores the ties between language, identity and belonging through embroidered tapestries, sound installations and a growing archive of postage stamps. When Libyan graphic designer...",
+      "source_name": "Creative Boom",
+      "source_url": "https://www.creativeboom.com/inspiration/from-libyan-stamps-to-the-language-of-home-inside-the-archive-driven-graphic-design-of-bushra-mettawa/",
+      "published_at": "08 Dec 2026 · 13:15 WIB",
+      "published_iso": "2026-12-08T06:15:00+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://media.creativeboom.com/8799a644-8d67-4967-8454-b978fe0473c9/conversions/ab5f3cf013ae5bf74f400496ca60bc0d9ed7fc1d-medium.webp",
+          "caption": "Pixelated monochrome pattern featuring two peacocks flanking a central doorway with geometric motifs and decorative borders, reminiscent of traditional textile design",
+          "credit": "Creative Boom (publisher source; original credit at source)",
+          "credit_url": "https://www.creativeboom.com/inspiration/from-libyan-stamps-to-the-language-of-home-inside-the-archive-driven-graphic-design-of-bushra-mettawa/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://media.creativeboom.com/7d4e4894-f068-4825-af3e-8fada70840fa/conversions/ba52133a3dc00696e8f2c73680352631ab5eddce-medium.webp",
+          "caption": "Pixelated monochromatic embroidery pattern showing two figures holding up a symmetrical tree with flowering branches, bordered by geometric designs",
+          "credit": "Creative Boom (publisher source; original credit at source)",
+          "credit_url": "https://www.creativeboom.com/inspiration/from-libyan-stamps-to-the-language-of-home-inside-the-archive-driven-graphic-design-of-bushra-mettawa/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://media.creativeboom.com/d3b58b95-4d31-47fb-8d8f-587f762a06af/conversions/586b9d9b5e4295297cf59b9a6d2f54babfa444e6-medium.webp",
+          "caption": "Geometric black and white pattern with radiating lines from a central diamond surrounded by pixelated Islamic-inspired motifs and decorative borders",
+          "credit": "Creative Boom (publisher source; original credit at source)",
+          "credit_url": "https://www.creativeboom.com/inspiration/from-libyan-stamps-to-the-language-of-home-inside-the-archive-driven-graphic-design-of-bushra-mettawa/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-f4fbd68c87a96eae",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Far-right politician elected as German state premier for first time since 1945",
+      "lede": "Chancellor Friedrich Merz calls election of AfD’s Ulrich Siegmund in Saxony-Anhalt a ‘profound turning point’ The far right is to head a German state for the first time since the second world war, after MPs in the eastern state of Saxony-Anhalt voted for the Alternative für Deutschland’s candidate as the state’s leader in what the chancellor, Friedrich Merz, called a “profound turning point” for the country. It was a political earthquake in a…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
+      "published_at": "08 Dec 2026 · 22:45 WIB",
+      "published_iso": "2026-12-08T15:45:55+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/4560ad61ecb1a66ad572770c3cc3bf5fad1d0677/405_0_4048_3238/master/4048.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2d67f75b2d578bff6e9ffec5718558bb",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/4560ad61ecb1a66ad572770c3cc3bf5fad1d0677/405_0_4048_3238/master/4048.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=feac4c6e0dfd0d1a04fc51e93e5b3dd6",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/52d6944f1c2becb0061b51e938e94e01c9cc0fe7/0_69_2607_1467/2607.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "First far-right politician elected as German state premier since Nazi era – video",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-a8351708f735424b",
+      "category": "ARCHIVE FEATURE · ART & CULTURE",
+      "story_type": "archive_feature",
+      "title": "Usai Tur Asia Tenggara, DEAN Isyaratkan Kolaborasi Epic Bersama FKJ di 29 November?",
+      "lede": "Penyanyi bergenre Korea R&B (KR&B), produser, sekaligus penulis lagu asal Korea Selatan, DEAN, akhirnya kembali menunjukkan produktivitasnya dengan merilis sejumlah karya baru di sepanjang 2024 ini. DEAN upload postingan kriptik yang isyaratkan kolaborasi bersama FKJ Dalam unggahan di akun Instagram miliknya, DEAN mengunggah sebuah pesan kriptik yang mengisyaratkan kolaborasinya bersama musisi electro-funk sekaligus produser asal […]",
+      "source_name": "USS Feed",
+      "source_url": "https://ussfeed.com/usai-tur-asia-tenggara-dean-isyaratkan-kolaborasi-epic-bersama-fkj-di-29-november/music/",
+      "published_at": "28 Nov 2024 · 15:48 WIB",
+      "published_iso": "2024-11-28T08:48:27+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 28 Nov 2024",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://ussfeed.com/usai-tur-asia-tenggara-dean-isyaratkan-kolaborasi-epic-bersama-fkj-di-29-november/music/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://gambar.sgp1.digitaloceanspaces.com/wp-content/uploads/2024/11/28153903/Usai-Tur-Asia-Tenggara-DEAN-Isyaratkan-Kolaborasi-Epic-Bersama-FKJ.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "USS Feed (publisher source; original credit at source)",
-          "credit_url": "https://ussfeed.com/usai-dibredel-yos-suprapto-putuskan-turunkan-seluruh-lukisan-dan-batalkan-pameran/pop-culture/",
+          "credit_url": "https://ussfeed.com/usai-tur-asia-tenggara-dean-isyaratkan-kolaborasi-epic-bersama-fkj-di-29-november/music/",
           "kind": "feed"
         },
         {
           "url": "https://gambar.sgp1.digitaloceanspaces.com/wp-content/uploads/2026/11/12160823/Penjualan-Tiket-Regular-Phase-2-Pokemon-RUN-30-Indonesia-Masih-Dibuka-1536x1086.png",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "USS Feed (publisher source; original credit at source)",
-          "credit_url": "https://ussfeed.com/usai-dibredel-yos-suprapto-putuskan-turunkan-seluruh-lukisan-dan-batalkan-pameran/pop-culture/",
+          "credit_url": "https://ussfeed.com/usai-tur-asia-tenggara-dean-isyaratkan-kolaborasi-epic-bersama-fkj-di-29-november/music/",
           "kind": "feed"
         },
         {
           "url": "https://gambar.sgp1.digitaloceanspaces.com/wp-content/uploads/2026/09/24161952/Pokemon-Press-Conference_Future-Plans-for-Indonesia-2026-2027_KV-1536x1055.png",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "USS Feed (publisher source; original credit at source)",
-          "credit_url": "https://ussfeed.com/usai-dibredel-yos-suprapto-putuskan-turunkan-seluruh-lukisan-dan-batalkan-pameran/pop-culture/",
+          "credit_url": "https://ussfeed.com/usai-tur-asia-tenggara-dean-isyaratkan-kolaborasi-epic-bersama-fkj-di-29-november/music/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-f9c8865affa56121",
-      "category": "FEATURE · CREATIVE",
-      "story_type": "feature",
-      "title": "Shelf Life 138: Why Is Everyone Modernizing Old English Typography?",
-      "lede": "From Netflix's The Body to food creators' Instagram feeds, the medieval lettering Gutenberg printed his Bible in is showing up in neon, glitter, and rhinestones. Nostalgia explains part of the appeal. The craft explains the rest. The post Shelf Life 138: Why Is Everyone Modernizing Old English Typography? appeared first on DIELINE .",
-      "source_name": "The Dieline",
-      "source_url": "https://thedieline.com/shelf-life-138-why-is-everyone-modernizing-old-english-typography/",
-      "published_at": "07 Dec 2026 · 10:00 WIB",
-      "published_iso": "2026-12-07T03:00:00+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/12/X6cJF9QYzYpnLKLJ.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Dieline (publisher source; original credit at source)",
-          "credit_url": "https://thedieline.com/shelf-life-138-why-is-everyone-modernizing-old-english-typography/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/12/X6cJF9QYzYpnLKLJ.jpg?w=1200&quality=70&ssl=1",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Dieline (publisher source; original credit at source)",
-          "credit_url": "https://thedieline.com/shelf-life-138-why-is-everyone-modernizing-old-english-typography/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-2.37.38-PM.png?w=1682&quality=65&ssl=1",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Dieline (publisher source; original credit at source)",
-          "credit_url": "https://thedieline.com/shelf-life-138-why-is-everyone-modernizing-old-english-typography/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-f78b380c93ed1d6d",
-      "category": "HOT NEWS · INDONESIA",
-      "story_type": "hot_news",
-      "title": "Rupiah menguat dipengaruhi kenaikan cadev Indonesia",
-      "lede": "Nilai tukar rupiah terhadap dolar AS pada penutupan perdagangan Senin, bergerak menguat 22 poin atau 0,12 persen ...",
-      "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5904179/rupiah-menguat-dipengaruhi-kenaikan-cadev-indonesia",
-      "published_at": "07 Dec 2026 · 16:32 WIB",
-      "published_iso": "2026-12-07T09:32:11+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://img.antaranews.com/cache/1200x800/2025/10/07/Rupiah-Menguat-150525-Adm-4.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5904179/rupiah-menguat-dipengaruhi-kenaikan-cadev-indonesia",
-          "kind": "feed"
-        },
-        {
-          "url": "https://img.antaranews.com/cache/270x180/2025/09/04/tempImagefFdrRQ.jpg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5904179/rupiah-menguat-dipengaruhi-kenaikan-cadev-indonesia",
-          "kind": "feed"
-        },
-        {
-          "url": "https://img.antaranews.com/cache/270x180/2025/09/04/tempImagefFdrRQ.jpg",
-          "caption": "Ekonom: Industri perlu segmentasi ulang di tengah dinamika ekonomi",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5904179/rupiah-menguat-dipengaruhi-kenaikan-cadev-indonesia",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-58fc521c36970ca0",
+      "id": "source-9692a36b7e5378f6",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "hungarian pavilion at expo 2025 osaka embraces sustainability through organic materials",
-      "lede": "inside, a wooden dome shaped like a haystack houses an immersive theater space accessible via a forest path.",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/architecture/hungarian-pavilion-expo-2025-osaka-sustainability-organic-materials-01-30-2025/",
-      "published_at": "30 Jan 2025 · 22:45 WIB",
-      "published_iso": "2025-01-30T15:45:36+00:00",
+      "title": "EMS 2025: Creativity as a Practice, Hot Topics and Community Experiences",
+      "lede": "A cohort of ambitious attendees rose with the sun on April 15 for day two of the Experiential Marketing Summit (EMS) at the annual morning 5K through the Las Vegas Strip, while others kicked things off with a moment of mindfulness during a guided morning meditation inside the MGM Grand. And then it was off […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/ems-2025-day-two-recap/",
+      "published_at": "17 Apr 2025 · 00:24 WIB",
+      "published_iso": "2025-04-16T17:24:11+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 30 Jan 2025",
+          "title": "Originally published 17 Apr 2025",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.designboom.com/architecture/hungarian-pavilion-expo-2025-osaka-sustainability-organic-materials-01-30-2025/"
+              "url": "https://www.eventmarketer.com/article/ems-2025-day-two-recap/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.designboom.com/twitterimages/uploads/2025/01/hungarian-pavilion-expo-2025-osaka-sustainability-organic-materials-designboom-1200.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/04/ems-2025-day-2-5.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/hungarian-pavilion-expo-2025-osaka-sustainability-organic-materials-01-30-2025/",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/ems-2025-day-two-recap/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2025/01/hungarian-pavilion-expo-2025-osaka-sustainability-organic-materials-designboom-1200.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/04/ems-2025-day-2-15.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/hungarian-pavilion-expo-2025-osaka-sustainability-organic-materials-01-30-2025/",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/ems-2025-day-two-recap/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2025/01/hungarian-pavilion-expo-2025-osaka-sustainability-organic-materials-designboom-04.jpg",
-          "caption": "images courtesy of Hungarian Pavilion and Expo 2025 Osaka",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/hungarian-pavilion-expo-2025-osaka-sustainability-organic-materials-01-30-2025/",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/04/ems-2025-day-2-12.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/ems-2025-day-two-recap/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-b2b6e242c83cb824",
-      "category": "ARCHIVE FEATURE · CULTURE & DISCOVERY",
+      "id": "source-29f4ab470c60a2a1",
+      "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "“I Know Every Billie Song Like the Back of My Hand”: Madison Beer Opens up About Being Influenced by Billie Eilish",
-      "lede": "Madison Beer opens up about how big a fan she is of Billie Eilish and the impact and influence she has on her blossoming music career.",
-      "source_name": "VICE",
-      "source_url": "https://www.vice.com/en/article/i-know-every-billie-song-like-the-back-of-my-hand-madison-beer-opens-up-about-being-influenced-by-billie-eilish/",
-      "published_at": "01 Nov 2025 · 02:33 WIB",
-      "published_iso": "2025-10-31T19:33:04+00:00",
+      "title": "The Modern Marketer’s Guide to Mobile Experiences",
+      "lede": "A Planning Guide for Best-in-Class Vehicle Selection, Creative, and Tour Strategy Mobile tours have evolved from pure door-to-door sales mechanisms to sampling ecosystems to experiences that are literally driving today’s most impactful, strategic and integrated campaigns—and brands are cashing in. Download this free guide to explore strategies and tips to get the most out of […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/the-modern-marketers-guide-to-mobile-experiences/",
+      "published_at": "15 Apr 2025 · 05:03 WIB",
+      "published_iso": "2025-04-14T22:03:33+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 01 Nov 2025",
+          "title": "Originally published 15 Apr 2025",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.vice.com/en/article/i-know-every-billie-song-like-the-back-of-my-hand-madison-beer-opens-up-about-being-influenced-by-billie-eilish/"
+              "url": "https://www.eventmarketer.com/article/the-modern-marketers-guide-to-mobile-experiences/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2025/10/22I-Know-Every-Billie-Song-Like-The-Back-of-My-Hand-Madison-Beer-Opens-Up-About-Being-Influenced-by-Billie-Eilish.jpg?w=1200",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/04/the-modern-marketers-guide-to-mobile-experiences-2025-pdf-1.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/i-know-every-billie-song-like-the-back-of-my-hand-madison-beer-opens-up-about-being-influenced-by-billie-eilish/",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/the-modern-marketers-guide-to-mobile-experiences/",
           "kind": "feed"
         },
         {
-          "url": "https://www.vice.com/en/article/i-know-every-billie-song-like-the-back-of-my-hand-madison-beer-opens-up-about-being-influenced-by-billie-eilish/864",
-          "caption": "Renpho",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/i-know-every-billie-song-like-the-back-of-my-hand-madison-beer-opens-up-about-being-influenced-by-billie-eilish/",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/05/exhibitusheader.png",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/the-modern-marketers-guide-to-mobile-experiences/",
           "kind": "feed"
         },
         {
-          "url": "https://www.vice.com/en/article/i-know-every-billie-song-like-the-back-of-my-hand-madison-beer-opens-up-about-being-influenced-by-billie-eilish/768",
-          "caption": "Screenshot: Wizards of the Coast",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/i-know-every-billie-song-like-the-back-of-my-hand-madison-beer-opens-up-about-being-influenced-by-billie-eilish/",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2023/12/stock-green-lights-sustainability-community-team-1536x1024.jpg",
+          "caption": "stock-green-lights-sustainability-community-team.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/the-modern-marketers-guide-to-mobile-experiences/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-e5a34665577ce989",
-      "category": "ARCHIVE FEATURE · ART & CULTURE",
-      "story_type": "archive_feature",
-      "title": "Across Rural Europe, Ashley Suszczynski Photographs Remarkable and Ancient Masked Traditions",
-      "lede": "As a child, Ashley Suszczynski used to draw copiously in her school notebooks and escape into the chimerical worlds of books. “I loved the imaginative illustrations,” she tells Colossal. “Each story sent me into a new world, and I kind of dissociated from my own… Every page was full of magic and mystery—an immersive adventure into Continue reading “Across Rural Europe, Ashley Suszczynski Photographs Remarkable and Ancient Masked Traditions”",
-      "source_name": "Colossal",
-      "source_url": "https://www.thisiscolossal.com/2024/08/ashley-suszczynski-masked-traditions/",
-      "published_at": "26 Aug 2024 · 23:00 WIB",
-      "published_iso": "2024-08-26T16:00:29+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 26 Aug 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.thisiscolossal.com/2024/08/ashley-suszczynski-masked-traditions/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/08/suszczynski-8.jpeg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/08/ashley-suszczynski-masked-traditions/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/08/suszczynski-startsi-voynyagovo-bulgarial.jpeg-1.jpeg",
-          "caption": "“Startsi,” Voynyagovo Village, Karlovo Municipality, Plovdiv Province, Bulgaria",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/08/ashley-suszczynski-masked-traditions/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/08/suszczynski.jpeg",
-          "caption": "“Kukeri,” Kolarovo Village, Petrich Municipality, Blagoevgrad Province, Bulgaria",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/08/ashley-suszczynski-masked-traditions/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-688004df10038d71",
-      "category": "ARCHIVE FEATURE · ART & CULTURE",
-      "story_type": "archive_feature",
-      "title": "Catherine Prowse Invokes Joy, Comfort, and Community in a New Animation for Palliative Care Queensland",
-      "lede": "Palliative Care Queensland is a charity centered on the belief that the way we care for our dying is a powerful indicator of society’s values. The hospice organization recently commissioned a poignant and empowering short film titled “The Cassette” by animator Catherine Prowse, with help from creative agency Cocogun, focused on living the end of Continue reading “Catherine Prowse Invokes Joy, Comfort, and Community in a New Animation for…",
-      "source_name": "Colossal",
-      "source_url": "https://www.thisiscolossal.com/2024/08/catherine-prowse-the-cassette/",
-      "published_at": "27 Aug 2024 · 21:33 WIB",
-      "published_iso": "2024-08-27T14:33:38+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 27 Aug 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.thisiscolossal.com/2024/08/catherine-prowse-the-cassette/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/09/colossal-og.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/08/catherine-prowse-the-cassette/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/08/prowse-1-1536x861.jpeg",
-          "caption": "a still of an animated character sitting in a chair with a reflection of the grim reaper in the window",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/08/catherine-prowse-the-cassette/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/08/prowse-2-1536x869.jpeg",
-          "caption": "a still of a felted animated character playing the guitar and looking up at a screen",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/08/catherine-prowse-the-cassette/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-a86dff05c8527c4b",
+      "id": "source-297ccc5fc238de19",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – as it happened",
-      "lede": "Speaker Matan Kahana formally notified Knesset on Monday that Gadi Eisenkot was ready to form government Israel’s Eisenkot announces he can form government and oust Netanyahu Over in Tehran, Iran’s foreign minister has given his weekly briefing where he commented on Israel’s coalition-building. “Their internal disputes and which of them ultimately becomes the leader of this regime make no difference to us,” foreign ministry spokesman Esmaeil…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
-      "published_at": "08 Dec 2026 · 00:50 WIB",
-      "published_iso": "2026-12-07T17:50:13+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/3fe596f228dd31c620c353de960e5ee320d60061/1797_368_3116_2494/master/3116.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=6bc845779856dc820d1738144a30980b",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/3fe596f228dd31c620c353de960e5ee320d60061/1797_368_3116_2494/master/3116.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&s=b3206efe21543660786365db9d630450",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/3fe596f228dd31c620c353de960e5ee320d60061/1797_368_3116_2494/master/3116.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Gadi Eisenkot – pictured, centre in November – announced late Sunday that he had formed an ‘emergency government’ to oust Benjamin Netanyahu, which he will put to a vote in the Knesset this week. Photograph: Ohad Zwigenberg/AP Gadi Eisenkot – pictured, centre in November – announ",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-7ba5f789bb077452",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "hay bale amphitheater by atelier VRAC emerges as temporary installation in romania",
-      "lede": "the installation provides a space for quiet observation, featuring a two-sided facade framed with locally sourced wood.",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/architecture/hay-bale-amphitheater-atelier-vrac-temporary-installation-romania-01-30-2025/",
-      "published_at": "30 Jan 2025 · 17:00 WIB",
-      "published_iso": "2025-01-30T10:00:16+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 30 Jan 2025",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.designboom.com/architecture/hay-bale-amphitheater-atelier-vrac-temporary-installation-romania-01-30-2025/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.designboom.com/twitterimages/uploads/2025/01/hay-bale-amphitheater-atelier-vrac-temporary-installation-romania-designboom-1200.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/hay-bale-amphitheater-atelier-vrac-temporary-installation-romania-01-30-2025/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2025/01/hay-bale-amphitheater-atelier-vrac-temporary-installation-romania-designboom-1200.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/hay-bale-amphitheater-atelier-vrac-temporary-installation-romania-01-30-2025/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2025/01/hay-bale-amphitheater-atelier-vrac-temporary-installation-romania-designboom-03.jpg",
-          "caption": "images courtesy of Atelier VRAC",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/hay-bale-amphitheater-atelier-vrac-temporary-installation-romania-01-30-2025/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-9372c7212b1c03cf",
-      "category": "ARCHIVE FEATURE · CULTURE & DISCOVERY",
-      "story_type": "archive_feature",
-      "title": "Billie Eilish Poses Question ‘Why Are You Billionaires?’ to Room of Wealthy Celebrities",
-      "lede": "While accepting the Music Innovator Award, Billie Eilish called out the room of billionaires and celebrities for their excessive wealth.",
-      "source_name": "VICE",
-      "source_url": "https://www.vice.com/en/article/billie-eilish-poses-question-why-are-you-billionaires-to-room-of-wealthy-celebrities/",
-      "published_at": "01 Nov 2025 · 04:00 WIB",
-      "published_iso": "2025-10-31T21:00:33+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 01 Nov 2025",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.vice.com/en/article/billie-eilish-poses-question-why-are-you-billionaires-to-room-of-wealthy-celebrities/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2025/10/Billie-Eilish-2.jpg?w=1200",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/billie-eilish-poses-question-why-are-you-billionaires-to-room-of-wealthy-celebrities/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.vice.com/en/article/billie-eilish-poses-question-why-are-you-billionaires-to-room-of-wealthy-celebrities/864",
-          "caption": "Renpho",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/billie-eilish-poses-question-why-are-you-billionaires-to-room-of-wealthy-celebrities/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.vice.com/en/article/billie-eilish-poses-question-why-are-you-billionaires-to-room-of-wealthy-celebrities/768",
-          "caption": "Screenshot: Wizards of the Coast",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/billie-eilish-poses-question-why-are-you-billionaires-to-room-of-wealthy-celebrities/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-e46d39288ce8425e",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "BARN arch.’s temporary scaffolding installation forms modular vertical garden in istanbul",
-      "lede": "BARN arch. emphasizes the landscape installation’s tower-like form through solid fabric elements.",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/architecture/barn-arch-temporary-scaffolding-installation-modular-vertical-garden-istanbul-bomontiada-01-31-2025/",
-      "published_at": "31 Jan 2025 · 18:50 WIB",
-      "published_iso": "2025-01-31T11:50:55+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 31 Jan 2025",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.designboom.com/architecture/barn-arch-temporary-scaffolding-installation-modular-vertical-garden-istanbul-bomontiada-01-31-2025/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.designboom.com/twitterimages/uploads/2025/01/bomontiada-temporary-landscape-installation-barn-arch-designboom-1200-1.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/barn-arch-temporary-scaffolding-installation-modular-vertical-garden-istanbul-bomontiada-01-31-2025/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2025/01/bomontiada-temporary-landscape-installation-barn-arch-designboom-1200-1.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/barn-arch-temporary-scaffolding-installation-modular-vertical-garden-istanbul-bomontiada-01-31-2025/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/dbsub/460641/2025-01-30/bomontiada-temporary-landscape-installation-barn-arch-11-679b443905e8d.jpg",
-          "caption": "all images by Studio So-Alt",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/barn-arch-temporary-scaffolding-installation-modular-vertical-garden-istanbul-bomontiada-01-31-2025/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-da5a86809d5ed55b",
-      "category": "ARCHIVE FEATURE · ART & CULTURE",
-      "story_type": "archive_feature",
-      "title": "A New Book Branches Out Across 3,500 Years to Explore Our Enchantment with Trees",
-      "lede": "Spanning 3,500 years of art, science, culture, and history, Tree: Exploring the Arboreal World surveys the awe-inspiring beauty and romance of trees. Forthcoming from Phaidon, the volume includes more than 300 illustrations ranging from ancient wall paintings and botanical illustrations to captivating photography and multimedia work by today’s leading artists. Tree takes an expansive approach to the Continue reading “A New Book Branches Out…",
-      "source_name": "Colossal",
-      "source_url": "https://www.thisiscolossal.com/2024/08/tree-exploring-the-arboreal-world/",
-      "published_at": "27 Aug 2024 · 05:18 WIB",
-      "published_iso": "2024-08-26T22:18:00+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 27 Aug 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.thisiscolossal.com/2024/08/tree-exploring-the-arboreal-world/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/08/144-moon-2.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/08/tree-exploring-the-arboreal-world/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/08/226-nix-gerber-2-1536x1202.jpg",
-          "caption": "Lori Nix and Kathleen Gerber, “Library” (2007), archival pigment print, 48 x 60 inches. Image courtesy of Columbus Museum of Art, Ohio, and Harn Museum of Art, Gainesville, Florida",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/08/tree-exploring-the-arboreal-world/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/08/027-wilkinson-1536x858.jpg",
-          "caption": "Charles K. Wilkinson, “Funeral Ritual in a Garden” (1921), tempera on paper, 28 × 48 inches. Image courtesy of Metropolitan Museum of Art/Rogers Fund, 1930",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/08/tree-exploring-the-arboreal-world/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-d494854f6d2f86e7",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Warning ticket prices will rise if more budget airlines collapse",
-      "lede": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "lede": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-      "published_at": "07 Dec 2026 · 16:09 WIB",
-      "published_iso": "2026-12-07T09:09:20+00:00",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "published_at": "08 Dec 2026 · 19:18 WIB",
+      "published_iso": "2026-12-08T12:18:11+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg",
-          "caption": "A Norse Atlantic Airways Boeing 787-9 Dreamliner preparing for take-off at Los Angeles International Airport.",
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
+          "caption": "Secretary of War Pete Hegseth listens as U.S. President Donald Trump delivers remarks",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg.webp",
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg.webp",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg",
-          "caption": "A Norse Atlantic Airways Boeing 787-9 Dreamliner preparing for take-off at Los Angeles International Airport.",
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
+          "caption": "Secretary of War Pete Hegseth listens as U.S. President Donald Trump delivers remarks",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-9cc6c8c4bac344b3",
+      "id": "source-185789b4dd749c01",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "Coachella 2026: How 25 Brands Took Experiential Marketing to the Desert",
+      "lede": "Headliners rocked the Empire Polo Grounds at Coachella 2026, but it was the brands that truly reached fever pitch.",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/coachella-2026-experiential/",
+      "published_at": "24 Apr 2026 · 01:53 WIB",
+      "published_iso": "2026-04-23T18:53:22+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 24 Apr 2026",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/coachella-2026-experiential/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/04/pinterest-coachella-2026-eventmarketer-people.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/coachella-2026-experiential/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/04/818-tequila-outpost-coachella-2026-eventmarketer-2.jpg",
+          "caption": "818 Tequila Outpost_Coachella2026_eventmarketer_cash app treats",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/coachella-2026-experiential/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/04/818-tequila-outpost-coachella2026-eventmarketer-5.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/coachella-2026-experiential/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-d06528ac7dcc29f9",
       "category": "FEATURE · MUSIC & POP CULTURE",
       "story_type": "feature",
-      "title": "From 10cc to Duran Duran, jazz legends to reincarnated pharaohs, Kevin Godley’s career was inspiringly weird",
-      "lede": "He started out with dismal failure and then repeatedly wrongfooted his audience – but as a musician, director and inventor, always ended up somewhere remarkable • News: Kevin Godley, 10cc drummer, singer-songwriter and music video director, dies aged 81 In 1985, Kevin Godley and his childhood friend – turned long-term artistic partner – Lol Creme released their album, History Mix Volume 1. It was deeply strange: two lengthy tracks consisting of…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/music/2026/dec/07/kevin-godley-tribute-10cc-duran-duran",
-      "published_at": "08 Dec 2026 · 01:28 WIB",
-      "published_iso": "2026-12-07T18:28:36+00:00",
+      "title": "Banksy pays homage to Michael Caine with latest London artwork",
+      "lede": "The elusive street artist claimed the piece, located on a brick wall on Gwydyr House, Whitehall, as a tribute to the Oscar-winning actor who died last week, aged 93 Continue reading...",
+      "source_name": "Mixmag",
+      "source_url": "https://mixmag.net/read/banksy-reveals-michael-caine-tribute-art-news",
+      "published_at": "08 Dec 2026 · 20:30 WIB",
+      "published_iso": "2026-12-08T13:30:00+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/60a127e0ed4be98edc5d6883a8068e8c7507de74/0_252_2480_1983/master/2480.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=6737d4f8945d8a51beb1f0134863a921",
+          "url": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Banksy_2026-12-08-134331_ufqt.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=TjkeQrtt3bB0WIjBWdQ4rbAabIzm0nd4EB3DkdM1QI0",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/music/2026/dec/07/kevin-godley-tribute-10cc-duran-duran",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/60a127e0ed4be98edc5d6883a8068e8c7507de74/0_252_2480_1983/master/2480.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&s=3114f893bd71df3f5219cde48cddd785",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/music/2026/dec/07/kevin-godley-tribute-10cc-duran-duran",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/60a127e0ed4be98edc5d6883a8068e8c7507de74/0_252_2480_1983/master/2480.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "‘There was never a gameplan’ … Kevin Godley. Photograph: Ian Dickson/Shutterstock ‘There was never a gameplan’ … Kevin Godley. Photograph: Ian Dickson/Shutterstock",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/music/2026/dec/07/kevin-godley-tribute-10cc-duran-duran",
+          "credit": "Mixmag (publisher source; original credit at source)",
+          "credit_url": "https://mixmag.net/read/banksy-reveals-michael-caine-tribute-art-news",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-3876196e3347cf8a",
-      "category": "FEATURE · ART & CULTURE",
-      "story_type": "feature",
-      "title": "‘They had something beautiful to offer the world’: the exhibition showing the brilliance of Black writers",
-      "lede": "A new show at New York’s Grolier Club showcases literary gems from Harlem Renaissance heavyweights to under-sung classics Where would reading culture be without Black brilliance? The question lingers in my mind as I walk the dignified halls of New York’s Grolier Club on a recent December morning. America’s oldest and largest society for bibliophiles is currently presenting its first-ever exhibit entirely dedicated to Black literature, titled…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/artanddesign/2026/dec/07/black-brilliance-exhibition-new-york",
-      "published_at": "07 Dec 2026 · 18:00 WIB",
-      "published_iso": "2026-12-07T11:00:24+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/d7e62c552fbd74d1aef327167521bda7541d652b/100_261_5827_4658/master/5827.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fb678374a7592916c54ca6a2d22b68ae",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/artanddesign/2026/dec/07/black-brilliance-exhibition-new-york",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/d7e62c552fbd74d1aef327167521bda7541d652b/100_261_5827_4658/master/5827.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=774c1e9b2740388fdee2312ab7239f42",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/artanddesign/2026/dec/07/black-brilliance-exhibition-new-york",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/d7e62c552fbd74d1aef327167521bda7541d652b/100_261_5827_4658/master/5827.jpg?width=1300&dpr=2&s=none&crop=none",
-          "caption": "A portrait of James Baldwin in New York, 1975. Photograph: Anthony Barboza/Getty Images A portrait of James Baldwin in New York, 1975. Photograph: Anthony Barboza/Getty Images",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/artanddesign/2026/dec/07/black-brilliance-exhibition-new-york",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-167f64cf13cc5f95",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "Q&A: Dating App Yuzu Builds Community with an Event-driven Campaign for AAPI Month",
-      "lede": "A trend rising among several dating apps of late is taking meetups offline by hosting in-person events for users to connect outside of the endless digital swirl of swipes, likes and chats that often go nowhere. So when Yuzu, Match Group’s new dating and social app for the Asian community, launched in January 2024, Cindy […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/dating-app-yuzu-aapi-month-campaign/",
-      "published_at": "23 May 2025 · 22:30 WIB",
-      "published_iso": "2025-05-23T15:30:42+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 23 May 2025",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/dating-app-yuzu-aapi-month-campaign/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/05/yuzu-haapi-meal-photo-booth.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/dating-app-yuzu-aapi-month-campaign/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/05/yuzu-haapi-events-1.jpg",
-          "caption": "Yuzu users attend a hAAPI event",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/dating-app-yuzu-aapi-month-campaign/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/05/yuzu-haapi-events-5.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/dating-app-yuzu-aapi-month-campaign/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-4e84b3b14fe3f347",
+      "id": "source-8bb4ecd79741a537",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-      "lede": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-      "published_at": "07 Dec 2026 · 20:10 WIB",
-      "published_iso": "2026-12-07T13:10:26+00:00",
+      "title": "Fourteen sailors took their lives during Iran war, raising questions about war management",
+      "lede": "Another 124 sailors assigned to carrier groups have attempted suicide in the same period Fourteen sailors took their lives while deployed during the months of the Iran conflict this year, raising questions about whether the strain of increased operational tempo contributed to mental health crises aboard ship. The office of Hung Cao, the acting navy secretary, provided the fatality figures to the US senator Tammy Duckworth’s office after he faced…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
+      "published_at": "09 Dec 2026 · 04:41 WIB",
+      "published_iso": "2026-12-08T21:41:20+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0262/live/bc554ac0-f239-11f1-a094-5fdc692f3e33.jpg",
-          "caption": "Yashar party leader Gadi Eisenkot (R) smiles next to fellow Knesset members during the swearing-in ceremony for Israel's new state comptroller, at the Knesset, Jerusalem (2 December 2026)",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0262/live/bc554ac0-f239-11f1-a094-5fdc692f3e33.jpg.webp",
-          "caption": "Image caption, Gadi Eisenkot told Israel's president on Sunday that he was ready to form an \"emergency government\"",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0262/live/bc554ac0-f239-11f1-a094-5fdc692f3e33.jpg",
-          "caption": "Image caption, Gadi Eisenkot told Israel's president on Sunday that he was ready to form an \"emergency government\"",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-517de42195a889bd",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "Event Marketer and The Exhibitor Advocate Announce Strategic Alliance",
-      "lede": "Exclusive content, research and event experiences will help elevate the trade show exhibitor community Event Marketer, the world’s most trusted and widely read media brand covering experiential and event marketing, today announced a landmark strategic alliance with The Exhibitor Advocate, the only nonprofit organization exclusively dedicated to championing the interests and success of the […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/event-marketer-and-the-exhibitor-advocate-announce-strategic-alliance/",
-      "published_at": "18 May 2026 · 08:44 WIB",
-      "published_iso": "2026-05-18T01:44:14+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 18 May 2026",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/event-marketer-and-the-exhibitor-advocate-announce-strategic-alliance/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/05/event-measurement-partners-4.png",
+          "url": "https://i.guim.co.uk/img/media/dafb032915fb96312424078df8a64a2241309d41/318_0_3165_2533/master/3165.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9395b99737db3c6bedbeaf3a39bcc346",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/event-marketer-and-the-exhibitor-advocate-announce-strategic-alliance/",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/09/outdoor-retailer-2026-eventmarketer-anna-huddleston-2-copy.jpg",
+          "url": "https://i.guim.co.uk/img/media/dafb032915fb96312424078df8a64a2241309d41/318_0_3165_2533/master/3165.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=66c172c7a3135071917a10cab97a7d64",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/event-marketer-and-the-exhibitor-advocate-announce-strategic-alliance/",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/08/carlyle-sema-eventmarketer-copy.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/event-marketer-and-the-exhibitor-advocate-announce-strategic-alliance/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-7377eb0d94989f99",
-      "category": "FEATURE · GAMING & TECH",
-      "story_type": "feature",
-      "title": "\"The games that had delays of a year usually got worse\" – industry veterans Bing Gordon and Danny Bilson on GTA 6, Saints Row, and the eternal value of game design",
-      "lede": "In the first part of our interview with Electronic Arts veterans Bing Gordon and Danny Bilson, they discussed the skills that graduates need to succeed in video games, the benefits of switching to a Hollywood-style production model, and how AI tools will shape how games are made . Read more",
-      "source_name": "GamesIndustry.biz",
-      "source_url": "https://www.gamesindustry.biz/the-games-that-had-delays-of-a-year-usually-got-worse-industry-veterans-bing-gordon-and-danny-bilson-on-gta-6-saints-row-and-the-eternal-value-of-game-design",
-      "published_at": "08 Dec 2026 · 00:20 WIB",
-      "published_iso": "2026-12-07T17:20:50+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://assetsio.gnwcdn.com/Grand-Theft-Auto-VI_20261206232050_.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "GamesIndustry.biz (publisher source; original credit at source)",
-          "credit_url": "https://www.gamesindustry.biz/the-games-that-had-delays-of-a-year-usually-got-worse-industry-veterans-bing-gordon-and-danny-bilson-on-gta-6-saints-row-and-the-eternal-value-of-game-design",
-          "kind": "feed"
-        },
-        {
-          "url": "https://assetsio.gnwcdn.com/Grand-Theft-Auto-VI_20261206232050_.jpg?width=690&quality=85&format=jpg&auto=webp",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "GamesIndustry.biz",
-          "credit_url": "https://www.gamesindustry.biz/the-games-that-had-delays-of-a-year-usually-got-worse-industry-veterans-bing-gordon-and-danny-bilson-on-gta-6-saints-row-and-the-eternal-value-of-game-design",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-958125d572848514",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Report calls for government spending transparency",
-      "lede": "Report says it is more important than ever the government can demonstrate how public money is spent.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmewv781exqgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "07 Dec 2026 · 22:36 WIB",
-      "published_iso": "2026-12-07T15:36:27+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/42b8/live/5e3072d0-d876-11f1-a364-a1fce50dd192.png",
-          "caption": "Karen Wilson pictured in the Royal Square next to the States building. She is wearing a blue blazer and red lanyard. She has shoulder length blonde hair.",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cmewv781exqgo?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/42b8/live/5e3072d0-d876-11f1-a364-a1fce50dd192.png.webp",
-          "caption": "Image caption, Deputy Karen Wilson said the government needed to \"demonstrate how public money is being spent\"",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cmewv781exqgo?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/42b8/live/5e3072d0-d876-11f1-a364-a1fce50dd192.png",
-          "caption": "Image caption, Deputy Karen Wilson said the government needed to \"demonstrate how public money is being spent\"",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cmewv781exqgo?at_medium=RSS&at_campaign=rss",
+          "url": "https://i.guim.co.uk/img/media/dafb032915fb96312424078df8a64a2241309d41/0_0_3800_2533/master/3800.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "The flight deck of the USS Abraham Lincoln as it heads towards Laem Chabang port, near the city of Pattaya in Thailand, on 2 September. Photograph: Anthony Wallace/AFP/Getty Images The flight deck of the USS Abraham Lincoln as it heads towards Laem Chabang port, near the city of ",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
           "kind": "feed"
         }
       ]
