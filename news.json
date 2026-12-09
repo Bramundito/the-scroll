@@ -1,10 +1,23 @@
 {
   "date": "2026-12-10",
-  "updated_at": "2026-12-10T00:25:08+07:00",
+  "updated_at": "2026-12-10T05:07:28+07:00",
   "demo": false,
   "feed_based": true,
   "intro": "Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.",
   "seen_urls": [
+    "https://www.thisiscolossal.com/2026/12/sangmin-oh-the-river-remembers-the-hands",
+    "https://www.designboom.com/art/sculptural-chef-hats-checkered-aprons-restaurant-runway-dutch-design-week-afternoon-tea-reality-reality-psd",
+    "https://www.antaranews.com/berita/5910631/basarnas-perkuat-kesiapsiagaan-hadapi-libur-natal-dan-tahun-baru",
+    "https://www.designboom.com/architecture/factory-kitchen-window-cultural-space-sepide-elmi-iranian-gallery-11-29-2024",
+    "https://www.vice.com/en/article/the-legend-bows-out-jose-chameleone-the-afropop-pioneer-who-helped-shape-east-africas-modern-music-scene-dead-at-47",
+    "https://www.eventmarketer.com/article/field-report-20-best-exhibits-from-natural-products-expo-west",
+    "https://www.eventmarketer.com/article/ciroc-athletic-club-experiential-platform",
+    "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_campaign=rss&at_medium=RSS",
+    "https://www.eventmarketer.com/article/crowd-safety-pink-bows-foundation",
+    "https://www.vice.com/en/article/gta-6-money-glitch-after-patch",
+    "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
+    "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+    "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
     "https://www.designboom.com/art/stine-goya-ethereal-pink-universe-kunsten-museum-modern-aalborg-separation-interview-11-29-2024",
     "https://www.eventmarketer.com/article/gortons-shrimp-cocktail-experienceseafood-first-sxsw",
     "https://www.antaranews.com/berita/5909999/bnpb-dua-desa-di-kabupaten-aceh-tengah-masih-terisolir-akibat-banjir",
@@ -403,15 +416,126 @@
   ],
   "stories": [
     {
-      "id": "source-b974a0332b0b3ebe",
+      "id": "source-a7ab8ad204353dee",
+      "category": "FEATURE · ART & CULTURE",
+      "story_type": "feature",
+      "title": "Sangmin Oh’s Monumental Textile Installation Highlights Hidden Labor in Luxembourg",
+      "lede": "The artist brings a hidden history to light in the courtyard of a 17th-century Luxembourg abbey. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article Sangmin Oh’s Monumental Textile Installation Highlights Hidden Labor in Luxembourg appeared first on Colossal .",
+      "source_name": "Colossal",
+      "source_url": "https://www.thisiscolossal.com/2026/12/sangmin-oh-the-river-remembers-the-hands/",
+      "published_at": "10 Dec 2026 · 02:34 WIB",
+      "published_iso": "2026-12-09T19:34:41+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/oh-2.jpg",
+          "caption": "Sangmin Oh’s Monumental Textile Installation Highlights Hidden Labor in Luxembourg",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2026/12/sangmin-oh-the-river-remembers-the-hands/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/oh-3-1536x1152.jpg",
+          "caption": "An aerial view of a large-scale installation on the floor of a courtyard of a historic abbey featuring an abstract composition of textile patterns and textures in a square format.",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2026/12/sangmin-oh-the-river-remembers-the-hands/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/oh-8-1536x1152.jpg",
+          "caption": "A detail of a large-scale installation on the floor of a courtyard of a historic abbey featuring an abstract composition of textile patterns and textures in a square format.",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2026/12/sangmin-oh-the-river-remembers-the-hands/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-0594121a2917c072",
+      "category": "FEATURE · CREATIVE",
+      "story_type": "feature",
+      "title": "sculptural chef hats and checkered aprons turn restaurant into runway at dutch design week",
+      "lede": "before serving looks, what's your tea order? presented at dutch design week 2026, afternoon-tea reality by reality psd reimagines hospitality through experimental uniforms, playful gastronomy and collective performance, questioning the invisible hierarchies of labour within the restaurant. The post sculptural chef hats and checkered aprons turn restaurant into runway at dutch design week appeared first on designboom | architecture & design…",
+      "source_name": "Designboom",
+      "source_url": "https://www.designboom.com/art/sculptural-chef-hats-checkered-aprons-restaurant-runway-dutch-design-week-afternoon-tea-reality-reality-psd/",
+      "published_at": "10 Dec 2026 · 02:10 WIB",
+      "published_iso": "2026-12-09T19:10:20+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/afternoon-tea-reality-reality-psd-fashion-gastronomy-performance-restaurant-designboom-700-500x400-22b08q85r768.jpg",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "Designboom",
+          "credit_url": "https://www.designboom.com/art/sculptural-chef-hats-checkered-aprons-restaurant-runway-dutch-design-week-afternoon-tea-reality-reality-psd/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/dbsub/466049/2026-11-29/reality-psd-reimagines-restaurant-uniforms-through-an-immersive-fashion-performance-at-dutch-design-week-1-6b0be8349300a.jpg",
+          "caption": "all images by Tianai Zhang",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/sculptural-chef-hats-checkered-aprons-restaurant-runway-dutch-design-week-afternoon-tea-reality-reality-psd/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/dbsub/466049/2026-11-29/reality-psd-reimagines-restaurant-uniforms-through-an-immersive-fashion-performance-at-dutch-design-week-10-6b0be83493272.jpg",
+          "caption": "reality psd reimagines restaurant uniforms through an immersive fashion performance at dutch design week 10",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/sculptural-chef-hats-checkered-aprons-restaurant-runway-dutch-design-week-afternoon-tea-reality-reality-psd/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-ffcd2436e002506f",
+      "category": "HOT NEWS · INDONESIA",
+      "story_type": "hot_news",
+      "title": "Basarnas perkuat kesiapsiagaan hadapi libur Natal dan Tahun Baru",
+      "lede": "Basarnas meningkatkan kesiapsiagaan di seluruh kantor perwakilan daerah untuk mengantisipasi potensi bencana ...",
+      "source_name": "ANTARA News",
+      "source_url": "https://www.antaranews.com/berita/5910631/basarnas-perkuat-kesiapsiagaan-hadapi-libur-natal-dan-tahun-baru",
+      "published_at": "09 Dec 2026 · 21:15 WIB",
+      "published_iso": "2026-12-09T14:15:48+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://img.antaranews.com/cache/1200x800/2026/12/09/IMG_20261209_205943.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5910631/basarnas-perkuat-kesiapsiagaan-hadapi-libur-natal-dan-tahun-baru",
+          "kind": "feed"
+        },
+        {
+          "url": "https://img.antaranews.com/cache/270x180/2025/08/22/FotoGrid_20250822_131740322.jpg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5910631/basarnas-perkuat-kesiapsiagaan-hadapi-libur-natal-dan-tahun-baru",
+          "kind": "feed"
+        },
+        {
+          "url": "https://img.antaranews.com/cache/270x180/2025/08/22/FotoGrid_20250822_131740322.jpg",
+          "caption": "Anggota DPR: Bangun kesiapsiagaan hadapi varian PJ.2.1 COVID-19",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5910631/basarnas-perkuat-kesiapsiagaan-hadapi-libur-natal-dan-tahun-baru",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-20b6cd7239e2fe4e",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "stine goya curates ethereal pink universe at kunsten museum, exploring separation & longing",
-      "lede": "stine goya transforms the gallery with heavy fabrics, soft drapery, and gentle hues to create an immersive experience at kunsten museum.",
+      "title": "factory kitchen becomes window-filled cultural space in sepide elmi’s iranian gallery",
+      "lede": "large windows replace traditional walls, creating an interactive environment that challenges conventional gallery structures.",
       "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/art/stine-goya-ethereal-pink-universe-kunsten-museum-modern-aalborg-separation-interview-11-29-2024/",
-      "published_at": "29 Nov 2024 · 18:55 WIB",
-      "published_iso": "2024-11-29T11:55:32+00:00",
+      "source_url": "https://www.designboom.com/architecture/factory-kitchen-window-cultural-space-sepide-elmi-iranian-gallery-11-29-2024/",
+      "published_at": "29 Nov 2024 · 17:50 WIB",
+      "published_iso": "2024-11-29T10:50:50+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
@@ -425,171 +549,45 @@
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.designboom.com/art/stine-goya-ethereal-pink-universe-kunsten-museum-modern-aalborg-separation-interview-11-29-2024/"
+              "url": "https://www.designboom.com/architecture/factory-kitchen-window-cultural-space-sepide-elmi-iranian-gallery-11-29-2024/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.designboom.com/twitterimages/uploads/2024/11/stine-goya-curates-ethereal-pink-universe-kunsten-museum-designboom-1200.jpg",
+          "url": "https://www.designboom.com/twitterimages/uploads/2024/11/factory-kitchen-window-cultural-space-sepide-elmi-iranian-gallery-11-29-2024-designboom-1200.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/stine-goya-ethereal-pink-universe-kunsten-museum-modern-aalborg-separation-interview-11-29-2024/",
+          "credit_url": "https://www.designboom.com/architecture/factory-kitchen-window-cultural-space-sepide-elmi-iranian-gallery-11-29-2024/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2024/11/stine-goya-curates-ethereal-pink-universe-kunsten-museum-designboom-1200.jpg",
+          "url": "https://www.designboom.com/wp-content/uploads/2024/11/factory-kitchen-window-cultural-space-sepide-elmi-iranian-gallery-11-29-2024-designboom-1200.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/stine-goya-ethereal-pink-universe-kunsten-museum-modern-aalborg-separation-interview-11-29-2024/",
+          "credit_url": "https://www.designboom.com/architecture/factory-kitchen-window-cultural-space-sepide-elmi-iranian-gallery-11-29-2024/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2024/11/stine-goya-curates-ethereal-pink-universe-kunsten-museum-designboom-01.jpg",
-          "caption": "all images courtesy of Andreas Bach",
+          "url": "https://www.designboom.com/wp-content/uploads/2024/11/factory-kitchen-window-cultural-space-sepide-elmi-iranian-gallery-11-29-2024-designboom-07.jpg",
+          "caption": "all images by Parham Taghioff , courtesy of Sepide Elmi",
           "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/stine-goya-ethereal-pink-universe-kunsten-museum-modern-aalborg-separation-interview-11-29-2024/",
+          "credit_url": "https://www.designboom.com/architecture/factory-kitchen-window-cultural-space-sepide-elmi-iranian-gallery-11-29-2024/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-57343325fc6aff51",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "How Gorton’s Seafood Brought Gloucester to Austin for its First-ever SXSW Activation",
-      "lede": "After 176 years in business, Gorton’s Seafood is no stranger to evolving with the times and keeping up with changing consumer habits. So for 2025, it tried something different by activating at SXSW for the first time. While the Gloucester, MA-headquartered brand had previously dabbled in experiential marketing with small-scale food sampling events, this was […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/gortons-shrimp-cocktail-experienceseafood-first-sxsw/",
-      "published_at": "21 Mar 2025 · 03:09 WIB",
-      "published_iso": "2025-03-20T20:09:54+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 21 Mar 2025",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/gortons-shrimp-cocktail-experienceseafood-first-sxsw/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/03/gortons-shrimp-cocktail-sxsw-2025-1.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/gortons-shrimp-cocktail-experienceseafood-first-sxsw/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/03/gortons-shrimp-cocktail-sxsw-2025-2.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/gortons-shrimp-cocktail-experienceseafood-first-sxsw/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/03/gortons-shrimp-cocktail-sxsw-2025-4.jpg",
-          "caption": "Gorton's Shrimp & Cocktail experience - SXSW 2025_4",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/gortons-shrimp-cocktail-experienceseafood-first-sxsw/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-987cc59918eb7747",
-      "category": "HOT NEWS · INDONESIA",
-      "story_type": "hot_news",
-      "title": "BNPB: Dua desa di Kabupaten Aceh Tengah masih terisolir akibat banjir",
-      "lede": "Badan Nasional dan Penanggulangan Bencana (BNPB) melaporkan banjir dan longsor yang melanda Kabupaten Aceh Tengah sejak ...",
-      "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5909999/bnpb-dua-desa-di-kabupaten-aceh-tengah-masih-terisolir-akibat-banjir",
-      "published_at": "09 Dec 2026 · 18:25 WIB",
-      "published_iso": "2026-12-09T11:25:44+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://cdn.antaranews.com/cache/1200x800/2026/12/09/421127.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5909999/bnpb-dua-desa-di-kabupaten-aceh-tengah-masih-terisolir-akibat-banjir",
-          "kind": "feed"
-        },
-        {
-          "url": "https://cdn.antaranews.com/cache/270x180/2026/12/09/WhatsApp-Image-2026-12-08-at-11.57.21_1.jpeg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5909999/bnpb-dua-desa-di-kabupaten-aceh-tengah-masih-terisolir-akibat-banjir",
-          "kind": "feed"
-        },
-        {
-          "url": "https://cdn.antaranews.com/cache/270x180/2026/12/09/WhatsApp-Image-2026-12-08-at-11.57.21_1.jpeg",
-          "caption": "BPBD pastikan bantuan masuk ke 12 kampung terisolir di Aceh Tengah",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5909999/bnpb-dua-desa-di-kabupaten-aceh-tengah-masih-terisolir-akibat-banjir",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-7dcca3cb243e3137",
-      "category": "FEATURE · CREATIVE",
-      "story_type": "feature",
-      "title": "Spazio Leone replicates Venetian gallery in London for exhibition of saws",
-      "lede": "Collectible design gallery Spazio Leone and Jasper Morrison Studio have unveiled Why an exhibition of saws?, an installation of hand saws, in a miniature gallery inside Spazio Leone's London showroom. The post Spazio Leone replicates Venetian gallery in London for exhibition of saws appeared first on Dezeen .",
-      "source_name": "Dezeen",
-      "source_url": "https://www.dezeen.com/2026/12/09/spazio-leone-replicates-venetian-gallery-london-exhibition-saws/",
-      "published_at": "09 Dec 2026 · 13:00 WIB",
-      "published_iso": "2026-12-09T06:00:00+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://static-2026.dezeen.com/uploads/2026/12/why-an-exhibition-of-saws-spazio-leone-gallery_dezeen_2364_col_sq-1024x1024.jpg",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "Dezeen",
-          "credit_url": "https://www.dezeen.com/2026/12/09/spazio-leone-replicates-venetian-gallery-london-exhibition-saws/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://static-2026.dezeen.com/uploads/2026/12/why-an-exhibition-of-saws-spazio-leone-gallery_dezeen_2364_col_9-1536x1025.jpg",
-          "caption": "A replica of the Venetian gallery was installed in London",
-          "credit": "Dezeen (publisher source; original credit at source)",
-          "credit_url": "https://www.dezeen.com/2026/12/09/spazio-leone-replicates-venetian-gallery-london-exhibition-saws/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://static-2026.dezeen.com/uploads/2026/12/why-an-exhibition-of-saws-spazio-leone-gallery_dezeen_2364_col_11-1536x1025.jpg",
-          "caption": "Why an exhibition of saws? nods to an Enzo Mari exhibition",
-          "credit": "Dezeen (publisher source; original credit at source)",
-          "credit_url": "https://www.dezeen.com/2026/12/09/spazio-leone-replicates-venetian-gallery-london-exhibition-saws/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-12ec0384c5ac1d2e",
+      "id": "source-e132d3059d79a383",
       "category": "FEATURE · CULTURE & DISCOVERY",
       "story_type": "feature",
-      "title": "Fortnite Post Malone Skin Revealed – Release Date, Cosmetics and Price",
-      "lede": "Post Malone is officially getting his own Icon Series skin in Fortnite Infinite Season 1. The collaboration will feature two outfits, millions of edit style combinations, and a collection of cosmetics inspired by the singer’s music and personal style. Here is when the Post Malone Fortnite skin comes out, all of its cosmetics, and how much […] The post Fortnite Post Malone Skin Revealed – Release Date, Cosmetics and Price appeared first on VICE .",
+      "title": "‘The Legend Bows Out’: Jose Chameleone, the Afropop Pioneer Who Helped Shape East Africa’s Modern Music Scene, Dead at 47",
+      "lede": "Afropop pioneer Jose Chameleone has died. He was 47. At this time, no cause of death has been disclosed. Reuters reports the African music icon had reportedly given a televised interview hours before his death. The beloved musician built a dedicated following over the years and helped shape East Africa’s modern music scene. In a […] The post ‘The Legend Bows Out’: Jose Chameleone, the Afropop Pioneer Who Helped Shape East Africa’s Modern Music…",
       "source_name": "VICE",
-      "source_url": "https://www.vice.com/en/article/fortnite-post-malone-skin-release-date-cosmetics-price/",
-      "published_at": "09 Dec 2026 · 23:56 WIB",
-      "published_iso": "2026-12-09T16:56:58+00:00",
+      "source_url": "https://www.vice.com/en/article/the-legend-bows-out-jose-chameleone-the-afropop-pioneer-who-helped-shape-east-africas-modern-music-scene-dead-at-47/",
+      "published_at": "10 Dec 2026 · 02:20 WIB",
+      "published_iso": "2026-12-09T19:20:08+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
@@ -602,582 +600,370 @@
           "bullets": [],
           "sources": [
             {
-              "label": "x.com · open original post",
-              "url": "https://x.com/HYPEX/status/2130677073551208722"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/post-malone-fortnite-wallpaper.jpg?w=150&h=150&crop=1",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "VICE",
-          "credit_url": "https://www.vice.com/en/article/fortnite-post-malone-skin-release-date-cosmetics-price/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/fortnite-post-malone-outfits.jpg",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "VICE",
-          "credit_url": "https://www.vice.com/en/article/fortnite-post-malone-skin-release-date-cosmetics-price/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/fortnite-post-malone-edit-styles.jpg",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "VICE",
-          "credit_url": "https://www.vice.com/en/article/fortnite-post-malone-skin-release-date-cosmetics-price/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-ef2f2d7f2ae8f897",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "breathing earth sphere: olafur eliasson installation in south korea comprises 1,200 lava tiles",
-      "lede": "artist olafur eliasson works with ranieri to design the intricate composition of lava tiles in twenty-four individual colors.",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/architecture/breathing-earth-sphere-olafur-eliasson-installation-south-korea-lava-tiles-ranieri-11-30-2024/",
-      "published_at": "30 Nov 2024 · 13:15 WIB",
-      "published_iso": "2024-11-30T06:15:36+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 30 Nov 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
+              "label": "www.instagram.com · open original post",
+              "url": "https://www.instagram.com/p/DgfIBZ0xUgz?hl=en"
+            },
             {
-              "label": "Read original publication",
-              "url": "https://www.designboom.com/architecture/breathing-earth-sphere-olafur-eliasson-installation-south-korea-lava-tiles-ranieri-11-30-2024/"
+              "label": "www.instagram.com · open original post",
+              "url": "https://www.instagram.com/reel/DglADsoRyfM"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.designboom.com/twitterimages/uploads/2024/11/RANIERI-olafur-eliasson-breathing-earth-sphere-docho-island-south-korea-designboom-FB.jpg",
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/09/GettyImages-2219449614.jpg?w=1200",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/breathing-earth-sphere-olafur-eliasson-installation-south-korea-lava-tiles-ranieri-11-30-2024/",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/the-legend-bows-out-jose-chameleone-the-afropop-pioneer-who-helped-shape-east-africas-modern-music-scene-dead-at-47/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2024/11/RANIERI-olafur-eliasson-breathing-earth-sphere-docho-island-south-korea-designboom-FB.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/breathing-earth-sphere-olafur-eliasson-installation-south-korea-lava-tiles-ranieri-11-30-2024/",
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Ed-ONeill.jpg",
+          "caption": "Photo by Tommaso Boddi/Getty Images",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/the-legend-bows-out-jose-chameleone-the-afropop-pioneer-who-helped-shape-east-africas-modern-music-scene-dead-at-47/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2024/11/RANIERI-olafur-eliasson-breathing-earth-sphere-docho-island-south-korea-designboom-01.jpg",
-          "caption": "installation view, Docho Island, South Jeolla, South Korea, 2024 | image © Kyungsub Shin",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/breathing-earth-sphere-olafur-eliasson-installation-south-korea-lava-tiles-ranieri-11-30-2024/",
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Childish-Gambinos-Price-for-a-Guest-Verse-Might-Surprise-You.jpg",
+          "caption": "(Photo by Mila Gruber/WireImage)",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/the-legend-bows-out-jose-chameleone-the-afropop-pioneer-who-helped-shape-east-africas-modern-music-scene-dead-at-47/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-7cdd115da626b973",
+      "id": "source-2bb619ae393d957b",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "mycelium alcove installation explores interconnectedness between organic matter and sound",
-      "lede": "a suspended golden gong resonates within the alcove, creating sustained vibrations that envelop the body.",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/architecture/mycelium-alcove-installation-interconnectedness-organic-matter-sound-song-origins-come-di-meglio-11-30-2024/",
-      "published_at": "30 Nov 2024 · 21:30 WIB",
-      "published_iso": "2024-11-30T14:30:52+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 30 Nov 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.designboom.com/architecture/mycelium-alcove-installation-interconnectedness-organic-matter-sound-song-origins-come-di-meglio-11-30-2024/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.designboom.com/twitterimages/uploads/2024/11/song-of-the-origins-mycelium-installation-come-di-meglio-designboom-1200.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/mycelium-alcove-installation-interconnectedness-organic-matter-sound-song-origins-come-di-meglio-11-30-2024/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2024/11/song-of-the-origins-mycelium-installation-come-di-meglio-designboom-1200.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/mycelium-alcove-installation-interconnectedness-organic-matter-sound-song-origins-come-di-meglio-11-30-2024/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/dbsub/455004/2024-11-28/song-of-the-origins-where-mycelium-sings-the-universe-into-being-7-67488d7449efd.jpg",
-          "caption": "all images by Alexandre Zimmermann – Night Visions – Films & Reports",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/mycelium-alcove-installation-interconnectedness-organic-matter-sound-song-origins-come-di-meglio-11-30-2024/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-7462f04a9ff79f2c",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
-      "lede": "President ridiculed for sleeping in his clothes to set an example as one-day shutdown exposes lack of refining capability People in Iran: how are you affected by soaring costs? Iran has ordered the temporary closure of government offices and businesses in a glaring admission that a shortage of energy supplies due to the war and continued sanctions requires emergency measures to conserve fuel. The one-day nationwide shutdown on Wednesday was…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
-      "published_at": "09 Dec 2026 · 19:32 WIB",
-      "published_iso": "2026-12-09T12:32:30+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/091011c070cc5eaad1e0622d575c62ed77854d8a/426_0_4373_3499/master/4373.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=77b134adcd1aad30d3e569624da02e12",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/091011c070cc5eaad1e0622d575c62ed77854d8a/426_0_4373_3499/master/4373.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=29356317ef5d8c247bdd5b79f167b5e6",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/091011c070cc5eaad1e0622d575c62ed77854d8a/426_0_4373_3499/master/4373.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "An anti-US billboard in Tehran saying 'Hormuz catch'. Schools and universities switched to online learning for the day, while sports facilities were closed across Iran. Photograph: Abedin Taherkenareh/EPA An anti-US billboard in Tehran saying 'Hormuz catch'. Schools and universit",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-d57b5954b91b42f2",
-      "category": "FEATURE · ART & CULTURE",
-      "story_type": "feature",
-      "title": "‘I might make a musical!’ Mark Leckey to represent Britain at 2028 Venice Biennale",
-      "lede": "Birkenhead-born artist, whose eerie film of ravers became a classic, described himself as ‘starstruck and lovestruck’ at the commission to make an exhibition for the British pavilion He built a flyover in Tate Britain, inhaled coolant to understand fridges and recently compared medieval cultists to millennial ravers in a film the Guardian called “almost unfollowable, but mesmerising” . Now Mark Leckey has been awarded one of art’s highest…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/artanddesign/2026/dec/09/mark-leckey-to-represent-britain-at-2028-venice-biennale",
-      "published_at": "09 Dec 2026 · 16:59 WIB",
-      "published_iso": "2026-12-09T09:59:36+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/b9032072e478f02b43098997935fdcc1af2f20d5/400_0_4000_3200/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=69015d9cb9a6e7eb908fff77b022eb38",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/artanddesign/2026/dec/09/mark-leckey-to-represent-britain-at-2028-venice-biennale",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/b9032072e478f02b43098997935fdcc1af2f20d5/400_0_4000_3200/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=97e6f482bf1fc0edf71cb982ea27f8df",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/artanddesign/2026/dec/09/mark-leckey-to-represent-britain-at-2028-venice-biennale",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/b9032072e478f02b43098997935fdcc1af2f20d5/400_0_4000_3200/master/4000.jpg?width=1020&dpr=2&s=none&crop=none",
-          "caption": "‘It’s as if something monumental has happened to me’ … Mark Leckey. Photograph: Benjamin McMahon ‘It’s as if something monumental has happened to me’ … Mark Leckey. Photograph: Benjamin McMahon",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/artanddesign/2026/dec/09/mark-leckey-to-represent-britain-at-2028-venice-biennale",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-e9d02feec3eda47f",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "Experiential Marketing Trend of the Week: Scientific Methods",
-      "lede": "In an age of decreased attention spans, digital fatigue and discerning, label-checking consumers, brands are zooming in on the secret sauce of their products by taking a decidedly scientific approach to engagement. From sampling laboratories, to hands-on learning and demos, experiential deep dives are helping audiences get to the core (or, shall we say, the […]",
+      "title": "Exhibit Design and Sampling Ideas from the Natural Products Expo West Show",
+      "lede": "If your soda doesn’t pack protein and your gummies, creatine, you need to up your snacking game. Protein-fortified everything, products with fewer ingredients, and women’s health products dominated the aisles at the Natural Products Expo 2026, which brought about 60,000 attendees from health and nutrition communities to the Anaheim Convention Center, March 3-6. Consumers are in […]",
       "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/trend-of-the-week-scientific-methods/",
-      "published_at": "31 Mar 2025 · 19:00 WIB",
-      "published_iso": "2025-03-31T12:00:28+00:00",
+      "source_url": "https://www.eventmarketer.com/article/field-report-20-best-exhibits-from-natural-products-expo-west/",
+      "published_at": "16 Mar 2026 · 23:00 WIB",
+      "published_iso": "2026-03-16T16:00:18+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 31 Mar 2025",
+          "title": "Originally published 16 Mar 2026",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/trend-of-the-week-scientific-methods/"
+              "url": "https://www.eventmarketer.com/article/field-report-20-best-exhibits-from-natural-products-expo-west/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/03/trend-of-the-week-science-option-1.png",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/03/expo-west-event-marketer-featured-2026.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/trend-of-the-week-scientific-methods/",
+          "credit_url": "https://www.eventmarketer.com/article/field-report-20-best-exhibits-from-natural-products-expo-west/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/12/heineken-hut-new-zealand-2026-credit-db-breweries-copy.png",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/03/expo-west-event-marketer-chobani-samples-2026.jpg",
+          "caption": "(Photo: Anna Huddleston/Event Marketer)",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/trend-of-the-week-scientific-methods/",
+          "credit_url": "https://www.eventmarketer.com/article/field-report-20-best-exhibits-from-natural-products-expo-west/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/11/the-simplest-spa-2026-simply-eventmarketer-3.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/03/expo-west-event-marketer-oatly-2026.jpg",
+          "caption": "(Photo: Anna Huddleston/Event Marketer)",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/trend-of-the-week-scientific-methods/",
+          "credit_url": "https://www.eventmarketer.com/article/field-report-20-best-exhibits-from-natural-products-expo-west/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-2b0d85cc4affdfe3",
-      "category": "FEATURE · MUSIC & POP CULTURE",
-      "story_type": "feature",
-      "title": "Drugs, music and sex work: inside the long-lost documentary on the Ramones",
-      "lede": "As the 2003 film returns to theaters, the film-makers behind End of the Century open up about the 10-year journey to tell the punk band’s real story On a stone-cold winter night in 1977, the Ramones took the stage at Nassau Coliseum on Long Island, New York, as the opening act for Blue Öyster Cult. The arena, located just 15 miles from where the Ramones grew up in Queens, and less than 30 miles from CBGB nightclub where they made their name,…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/music/2026/dec/09/lost-ramones-documentary",
-      "published_at": "09 Dec 2026 · 17:00 WIB",
-      "published_iso": "2026-12-09T10:00:06+00:00",
+      "id": "source-3888d7eacdeaded2",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "How Cîroc Tailors its Athletic Club to Tap into Pickleball, Dance",
+      "lede": "With the news cycle in flux and doomscrolling becoming a daily norm, leisure isn’t necessarily top of mind for consumers, but Cîroc is looking to change that with the Cîroc Athletic Club. The vodka brand’s new experiential platform brings together sports, fashion and culinary culture to create a country club-inspired space of “luxury leisure.” Since launching […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/ciroc-athletic-club-experiential-platform/",
+      "published_at": "27 Mar 2026 · 01:57 WIB",
+      "published_iso": "2026-03-26T18:57:00+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
-          "type": "SOCIAL LINKS",
-          "title": "Posts and videos linked by the publisher",
-          "body": "These links were supplied by the publisher. They are discovery leads, not independently verified claims.",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 27 Mar 2026",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
-              "label": "www.youtube.com · open original post",
-              "url": "https://www.youtube.com/watch?v=bs0vRruydJI"
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/ciroc-athletic-club-experiential-platform/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/ed434e2c2ad2c6d4f24b37cd1543326e2b8da1f5/33_0_1149_919/master/1149.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ea57198abd6516652abecceab3faf51f",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/03/the-ciroc-cup-new-york-eventmarketer-court-1.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/music/2026/dec/09/lost-ramones-documentary",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/ciroc-athletic-club-experiential-platform/",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/ed434e2c2ad2c6d4f24b37cd1543326e2b8da1f5/33_0_1149_919/master/1149.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=1f122b4ab3a61b15a052053f9f1474a9",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/03/ciroc-pickleball-tournament-napa-valley-eventmarketer-3.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/music/2026/dec/09/lost-ramones-documentary",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/ciroc-athletic-club-experiential-platform/",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/ed434e2c2ad2c6d4f24b37cd1543326e2b8da1f5/33_0_1149_919/master/1149.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Dee Dee, Tommy, Joey and Johnny Ramone in a still from End of the Century: The Story of the Ramones. Photograph: Courtesy of Magnolia Pictures Dee Dee, Tommy, Joey and Johnny Ramone in a still from End of the Century: The Story of the Ramones. Photograph: Courtesy of Magnolia Pic",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/music/2026/dec/09/lost-ramones-documentary",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/03/the-ciroc-cup-new-york-eventmarketer-minigolf.jpg",
+          "caption": "The CÎROC athletic club cirocCup, New York_eventmarketer_minigolf",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/ciroc-athletic-club-experiential-platform/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-c2a60ba9793da8b4",
+      "id": "source-fb4b58c9cacd627e",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "UK government drops JCB from event after claims it sold diggers to Russia",
-      "lede": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "lede": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "09 Dec 2026 · 23:08 WIB",
-      "published_iso": "2026-12-09T16:08:16+00:00",
+      "source_url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "published_at": "10 Dec 2026 · 04:02 WIB",
+      "published_iso": "2026-12-09T21:02:37+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/db56/live/bfd01190-f355-11f1-8968-a1a462b8c8fa.jpg",
-          "caption": "A JCB logo on the side of one of the company's diggers.",
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dcf2/live/bf058e30-f41c-11f1-90a5-01f102bdb52c.jpg",
+          "caption": "Traders work on the floor of the New York Stock Exchange on 09 December 2026",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/db56/live/bfd01190-f355-11f1-8968-a1a462b8c8fa.jpg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db56/live/bfd01190-f355-11f1-8968-a1a462b8c8fa.jpg",
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcf2/live/bf058e30-f41c-11f1-90a5-01f102bdb52c.jpg",
           "caption": "Publisher-supplied feed image; see the source for its original context.",
           "credit": "BBC News",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-daf7a0bf5bbc8823",
-      "category": "FEATURE · GAMING & TECH",
-      "story_type": "feature",
-      "title": "Paradox explains how AI is used in development workflows following Crusader Kings 3 DLC backlash",
-      "lede": "Several leads at Paradox Interactive have outlined how AI is used as a tool during development following backlash over its use in DLC for Crusader Kings 3. Read more",
-      "source_name": "GamesIndustry.biz",
-      "source_url": "https://www.gamesindustry.biz/paradox-explains-how-ai-is-used-in-development-workflows-following-crusader-kings-3-dlc-backlash",
-      "published_at": "09 Dec 2026 · 19:09 WIB",
-      "published_iso": "2026-12-09T12:09:20+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://assetsio.gnwcdn.com/crusader-kings-3-silk-and-silver-release-date-01.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "GamesIndustry.biz (publisher source; original credit at source)",
-          "credit_url": "https://www.gamesindustry.biz/paradox-explains-how-ai-is-used-in-development-workflows-following-crusader-kings-3-dlc-backlash",
-          "kind": "feed"
-        },
-        {
-          "url": "https://assetsio.gnwcdn.com/crusader-kings-3-silk-and-silver-release-date-01.webp?width=690&quality=85&format=jpg&auto=webp",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "GamesIndustry.biz",
-          "credit_url": "https://www.gamesindustry.biz/paradox-explains-how-ai-is-used-in-development-workflows-following-crusader-kings-3-dlc-backlash",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-4a87e0a40f9e8ac6",
+      "id": "source-8f975e60d3247583",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "Experiential Marketing Trend of the Week: Streetscapes",
-      "lede": "From street signs and lights to curbs and crosswalks, experience builders are borrowing inspiration from the rhythms of movement in real life within activations and trade show exhibits, creating a sense of place and an intentional journey. Let’s stop and look both ways at this accelerating design tactic. First, a look at the “why” of […]",
+      "title": "Crowd Safety: How One Nonprofit is Improving Training for Event Profs Globally",
+      "lede": "The Pink Bows Foundation, launched after the Astroworld Festival tragedy, is co-producing training events across the world in partnership with leading safety experts On Nov. 5, 2021, 23-year-old Madison Dubiski was one of 10 concertgoers who lost their lives in the Astroworld Festival tragedy. About 50,000 people gathered at NRG Park in Houston to watch […]",
       "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-streetscapes/",
-      "published_at": "30 Mar 2026 · 19:00 WIB",
-      "published_iso": "2026-03-30T12:00:09+00:00",
+      "source_url": "https://www.eventmarketer.com/article/crowd-safety-pink-bows-foundation/",
+      "published_at": "28 Mar 2025 · 21:00 WIB",
+      "published_iso": "2025-03-28T14:00:15+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 30 Mar 2026",
+          "title": "Originally published 28 Mar 2025",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-streetscapes/"
+              "url": "https://www.eventmarketer.com/article/crowd-safety-pink-bows-foundation/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/03/trend-of-the-week-streetscapes-lego-eventmarketer-1024x640.png",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/03/pink-bows-foundation-bayou-city-ocotber13-1.jpeg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-streetscapes/",
+          "credit_url": "https://www.eventmarketer.com/article/crowd-safety-pink-bows-foundation/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/12/heineken-hut-new-zealand-2026-credit-db-breweries-copy.png",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/03/pink-bows-poster8.png",
+          "caption": "Pink Bows Poster crowd safety",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-streetscapes/",
+          "credit_url": "https://www.eventmarketer.com/article/crowd-safety-pink-bows-foundation/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/11/the-simplest-spa-2026-simply-eventmarketer-3.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/03/pink-bows-restaurant.png",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-streetscapes/",
+          "credit_url": "https://www.eventmarketer.com/article/crowd-safety-pink-bows-foundation/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-5fa42ec7ffa3c9d8",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "Northern Pasta Co. Brings the Neighborhood Bistro To Your Home",
-      "lede": "Northern Pasta Co. by Roleplay brings restaurant inspired design to the shelf with bold typography, vibrant color blocking, and playful illustrations that redefine how modern pasta branding can look and feel.",
-      "source_name": "The Dieline",
-      "source_url": "https://thedieline.com/northern-pasta-co-brings-the-neighborhood-bistro-to-your-home/",
-      "published_at": "30 Mar 2026 · 18:40 WIB",
-      "published_iso": "2026-03-30T11:40:02+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 30 Mar 2026",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://thedieline.com/northern-pasta-co-brings-the-neighborhood-bistro-to-your-home/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/03/1-group-scaled.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Dieline (publisher source; original credit at source)",
-          "credit_url": "https://thedieline.com/northern-pasta-co-brings-the-neighborhood-bistro-to-your-home/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/03/1-group-scaled.jpg?resize=1024%2C576&quality=70&ssl=1",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Dieline (publisher source; original credit at source)",
-          "credit_url": "https://thedieline.com/northern-pasta-co-brings-the-neighborhood-bistro-to-your-home/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/03/new-closeup-scaled.jpg?resize=1024%2C576&quality=70&ssl=1",
-          "caption": "Colorful packaging for Northern Pasta Co. featuring playful illustrations of people enjoying pasta dishes and cooking utensils.",
-          "credit": "The Dieline (publisher source; original credit at source)",
-          "credit_url": "https://thedieline.com/northern-pasta-co-brings-the-neighborhood-bistro-to-your-home/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-b48221d8e0e07dd7",
-      "category": "HOT NEWS · INDONESIA",
-      "story_type": "hot_news",
-      "title": "Presiden salurkan tiga ekskavator untuk pemulihan pasca-bencana Solok",
-      "lede": "Pemerintah Kabupaten Solok, Sumatera Barat, menerima tiga ekskavator bantuan Presiden Prabowo Subianto untuk ...",
-      "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5909751/presiden-salurkan-tiga-ekskavator-untuk-pemulihan-pasca-bencana-solok",
-      "published_at": "09 Dec 2026 · 16:50 WIB",
-      "published_iso": "2026-12-09T09:50:20+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://cdn.antaranews.com/cache/1200x800/2026/12/09/eksavator.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5909751/presiden-salurkan-tiga-ekskavator-untuk-pemulihan-pasca-bencana-solok",
-          "kind": "feed"
-        },
-        {
-          "url": "https://cdn.antaranews.com/cache/270x180/2026/12/09/1002142086.jpg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5909751/presiden-salurkan-tiga-ekskavator-untuk-pemulihan-pasca-bencana-solok",
-          "kind": "feed"
-        },
-        {
-          "url": "https://cdn.antaranews.com/cache/270x180/2026/12/09/1002142086.jpg",
-          "caption": "Pakar: Pilwapres momentum hadirkan penerjemah visi misi Presiden",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5909751/presiden-salurkan-tiga-ekskavator-untuk-pemulihan-pasca-bencana-solok",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-4ee47dd0575e1b77",
-      "category": "FEATURE · CREATIVE",
+      "id": "source-025633e6fc39298e",
+      "category": "FEATURE · CULTURE & DISCOVERY",
       "story_type": "feature",
-      "title": "Why are people shaping their beards like the Heinz logo?",
-      "lede": "Africa Creative’s Heinz Trim campaign in Brazil encourages burger fans to shave their facial hair in a specific way. I grew a beard once, in my twenties. Not only did I look less like a hipster and mo...",
-      "source_name": "Creative Boom",
-      "source_url": "https://www.creativeboom.com/news/why-are-brazilians-wearing-beards-inspired-by-the-heinz-logo/",
-      "published_at": "09 Dec 2026 · 13:15 WIB",
-      "published_iso": "2026-12-09T06:15:00+00:00",
+      "title": "GTA 6 Money Glitch After Patch – How to Duplicate Money",
+      "lede": "Grand Theft Auto VI players have discovered a new money glitch after update 1.003.001 patched the old method out on December 8. The new trick involves passing a stash bag between Jason and Lucia while taking cover, and it can duplicate millions in minutes once you get the timing down. Here’s how to do the […] The post GTA 6 Money Glitch After Patch – How to Duplicate Money appeared first on VICE .",
+      "source_name": "VICE",
+      "source_url": "https://www.vice.com/en/article/gta-6-money-glitch-after-patch/",
+      "published_at": "10 Dec 2026 · 03:25 WIB",
+      "published_iso": "2026-12-09T20:25:46+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://media.creativeboom.com/aae25a0b-ce26-4a87-a002-69c89606eee6/conversions/eac84ce1288673c8a8684fd9f23cf8b4bdadafba-medium.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Creative Boom (publisher source; original credit at source)",
-          "credit_url": "https://www.creativeboom.com/news/why-are-brazilians-wearing-beards-inspired-by-the-heinz-logo/",
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/gta-6-money-glitch-after-patch.jpg?w=150&h=150&crop=1",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "VICE",
+          "credit_url": "https://www.vice.com/en/article/gta-6-money-glitch-after-patch/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/gta-6-money-glitch-after-patch-stash.jpg",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "VICE",
+          "credit_url": "https://www.vice.com/en/article/gta-6-money-glitch-after-patch/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/how-to-do-gta-6-money-glitch-after-patch-step-1.jpg",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "VICE",
+          "credit_url": "https://www.vice.com/en/article/gta-6-money-glitch-after-patch/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-de82f021b7fba0ec",
-      "category": "HOT NEWS · INDONESIA",
+      "id": "source-f4d3e91b77ebed2f",
+      "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Upah Minimum Provinsi 2027",
-      "lede": "Kementerian Ketenagakerjaan (Kemnaker) mencatat seluruh pemerintah provinsi telah menetapkan Upah Minimum Provinsi ...",
-      "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/infografik/5909475/upah-minimum-provinsi-2027",
-      "published_at": "09 Dec 2026 · 15:50 WIB",
-      "published_iso": "2026-12-09T08:50:00+00:00",
+      "title": "Knesset to vote on installing new Israeli government on Thursday",
+      "lede": "Opposition tables vote as it repeals key parts of Benjamin Netanyahu’s policies undermining independent judiciary Israel’s opposition has repealed key parts of Benjamin Netanyahu’s attack on the independence of the judicial system and tabled a vote to install a new government for 2pm (12 noon GMT) on Thursday. Prime minister-in-waiting Gadi Eisenkot sealed his path to power by persuading an ultra-Orthodox party to break its long-term alliance…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
+      "published_at": "10 Dec 2026 · 00:28 WIB",
+      "published_iso": "2026-12-09T17:28:04+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://img.antaranews.com/cache/infografis/800x533/2026/12/09/20261209-Upah-Minimum-Provinsi-2027.jpg",
+          "url": "https://i.guim.co.uk/img/media/d8858c9bafa76923999f03c7f18a91a30bd510da/421_70_2782_2226/master/2782.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e546fbcf2b6f30212e6b5c2b985325ee",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/infografik/5909475/upah-minimum-provinsi-2027",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/infografis/1140x2100/2026/12/09/20261209-Upah-Minimum-Provinsi-2027.jpg.webp",
+          "url": "https://i.guim.co.uk/img/media/d8858c9bafa76923999f03c7f18a91a30bd510da/421_70_2782_2226/master/2782.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=1fde627b5d4f0a543149b2cc490dc4fb",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/infografik/5909475/upah-minimum-provinsi-2027",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/11/27/IMG_6808.jpeg.webp",
+          "url": "https://i.guim.co.uk/img/media/d8858c9bafa76923999f03c7f18a91a30bd510da/421_70_2782_2226/master/2782.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Yashar party leader Gadi Eisenkot, who hopes to be sworn in imminently as prime minister, at the Knesset on Wednesday. Photograph: Abir Sultan/EPA Yashar party leader Gadi Eisenkot, who hopes to be sworn in imminently as prime minister, at the Knesset on Wednesday. Photograph: Ab",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-adbb1f22f9a3e9bc",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+      "lede": "Board hikes rates by quarter-percentage point despite pressure from Trump and signals more hikes next year The US Federal Reserve voted to raise interest rates for the second time this year and signaled more rate hikes next year as the central bank attempts to curb inflation that has accelerated in recent months. In a unanimous decision, members of the central bank’s rate-setting board on Wednesday raised interest rates by a quarter-percentage…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+      "published_at": "10 Dec 2026 · 04:24 WIB",
+      "published_iso": "2026-12-09T21:24:10+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/e775d7c1d92457939118a449ae566f81ede4cc7d/0_0_1920_1536/master/1920.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=eebc347338ef85da5cb6947633d1ff48",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/infografik/5909475/upah-minimum-provinsi-2027",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/e775d7c1d92457939118a449ae566f81ede4cc7d/0_0_1920_1536/master/1920.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=8abf6acc5bca031a3046dacc485840ce",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/3af3ebf31961d0a276ba6f6c92ac9a4479cb3f35/0_0_8165_5443/master/8165.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Kevin Warsh, the Federal Reserve chair, in Washington DC in October. Photograph: Julia Demaree Nikhinson/AP Kevin Warsh, the Federal Reserve chair, in Washington DC in October. Photograph: Julia Demaree Nikhinson/AP",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-d71347bca21aa810",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
+      "lede": "First major update in two decades focuses on Ottawa’s ‘cornerstone’ relations with Europe, and underlines importance of China and India Canada says it will no longer be “overly reliant on any one partner” in its first new foreign policy plan in two decades, which outlines a pivot away from the country’s longstanding dependence on the US after a series of threats and aggressions from its southern ally. In the major foreign policy update, released…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
+      "published_at": "10 Dec 2026 · 02:04 WIB",
+      "published_iso": "2026-12-09T19:04:07+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/00ec2c231c1ff9196462a7ad6c4f931209db2815/458_0_4583_3668/master/4583.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7957f79aa787e7eaafd1c05585e454fb",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/00ec2c231c1ff9196462a7ad6c4f931209db2815/458_0_4583_3668/master/4583.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=ac20c9aa03e6e136755e638936bb9283",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/00ec2c231c1ff9196462a7ad6c4f931209db2815/458_0_4583_3668/master/4583.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "The Canadian prime minister, Mark Carney, (right) has paused the purchase of F-35 fighter jets from the United States. Photograph: Evelyn Hockstein/Reuters The Canadian prime minister, Mark Carney, (right) has paused the purchase of F-35 fighter jets from the United States. Photo",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
           "kind": "feed"
         }
       ]
