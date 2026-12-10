@@ -1,10 +1,21 @@
 {
   "date": "2026-12-11",
-  "updated_at": "2026-12-11T01:57:45+07:00",
+  "updated_at": "2026-12-11T05:07:16+07:00",
   "demo": false,
   "feed_based": true,
   "intro": "Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.",
   "seen_urls": [
+    "https://www.theguardian.com/artanddesign/2026/dec/10/simeon-barclay-wins-turner-prize",
+    "https://www.designboom.com/art/20000-hand-painted-tiles-mosaic-memory-ik-joong-kang-installation-new-york-hangeul-wall-10-31-2024",
+    "https://www.antaranews.com/berita/5912943/bpba-tujuh-daerah-di-aceh-kembali-dilanda-bencana-hidrometeorologi",
+    "https://www.designboom.com/architecture/colorful-arches-hammocks-mirrors-modular-installation-riga-dome-square-dome-next-door-toms-kampars-10-30-2024",
+    "https://www.vice.com/en/article/astronomers-find-evidence-of-3-massive-moons-orbiting-a-mysterious-rogue-planet",
+    "https://www.designboom.com/art/past-prologue-national-academy-design-sara-reisman-interview-10-30-2024",
+    "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+    "https://www.vice.com/en/article/shane-macgowan-left-behind-two-unreleased-albums-before-his-death",
+    "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings",
+    "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_campaign=rss&at_medium=RSS",
+    "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_campaign=rss&at_medium=RSS",
     "https://www.designboom.com/art/olafur-eliasson-new-york-your-psychoacoustic-light-ensemble-tanya-bonakdar-gallery-10-31-2024",
     "https://www.designboom.com/art/iacopo-capone-doumas-summer-winter-together-immersive-world-childhood",
     "https://www.antaranews.com/berita/5913239/bi-siapkan-dua-fokus-kebijakan-sistem-pembayaran-pada-2027",
@@ -431,15 +442,52 @@
   ],
   "stories": [
     {
-      "id": "source-c79cf97fc8a21c0e",
+      "id": "source-2b2aa49b2e7a94e6",
+      "category": "FEATURE · ART & CULTURE",
+      "story_type": "feature",
+      "title": "Simeon Barclay wins Turner prize with exploration of masculinity, memory and M62",
+      "lede": "West Yorkshire-based artist’s video installation capturing landscape of post-industrial north picks up £25,000 award Jonathan Jones’s view: ‘A pretentious verdict that will leave many puzzled and unengaged’ An artwork exploring masculinity, memory and the lesser-known joys of the M62 has earned Simeon Barclay the 2026 Turner prize. The Huddersfield-born, Leeds-based artist was crowned winner of Britain’s most important contemporary art prize at…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/artanddesign/2026/dec/10/simeon-barclay-wins-turner-prize",
+      "published_at": "11 Dec 2026 · 02:50 WIB",
+      "published_iso": "2026-12-10T19:50:00+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/5a77708a7e37dfcf49cdde11ba1bea9045c19ddf/392_0_4717_3773/master/4717.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ca5cb0ee7b70cd4a6bdeb6a70de9d8e8",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/artanddesign/2026/dec/10/simeon-barclay-wins-turner-prize",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/5a77708a7e37dfcf49cdde11ba1bea9045c19ddf/392_0_4717_3773/master/4717.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=89f218254b92126168918a4c25721d55",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/artanddesign/2026/dec/10/simeon-barclay-wins-turner-prize",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/5a77708a7e37dfcf49cdde11ba1bea9045c19ddf/392_0_4717_3773/master/4717.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "A gallery employee poses in front of The Ruin by Simeon Barclay. Photograph: Ian Forsyth/Getty Images A gallery employee poses in front of The Ruin by Simeon Barclay. Photograph: Ian Forsyth/Getty Images",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/artanddesign/2026/dec/10/simeon-barclay-wins-turner-prize",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-60cc71978ba85765",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "olafur eliasson’s solo show ‘your psychoacoustic light ensemble’ glows in new york",
-      "lede": "two immersive light installations, two sculptures, and new watercolors are showcased at olafur eliasson’s new york exhibition.",
+      "title": "20,000 hand-painted tiles shape mosaic of memory at ik-joong kang’s installation in new york",
+      "lede": "the hand-painted tiles feature the korean alphabet, hangeul, bringing together perspectives from the global community.",
       "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/art/olafur-eliasson-new-york-your-psychoacoustic-light-ensemble-tanya-bonakdar-gallery-10-31-2024/",
-      "published_at": "31 Oct 2024 · 09:05 WIB",
-      "published_iso": "2024-10-31T02:05:14+00:00",
+      "source_url": "https://www.designboom.com/art/20000-hand-painted-tiles-mosaic-memory-ik-joong-kang-installation-new-york-hangeul-wall-10-31-2024/",
+      "published_at": "31 Oct 2024 · 17:30 WIB",
+      "published_iso": "2024-10-31T10:30:14+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
@@ -453,119 +501,171 @@
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.designboom.com/art/olafur-eliasson-new-york-your-psychoacoustic-light-ensemble-tanya-bonakdar-gallery-10-31-2024/"
+              "url": "https://www.designboom.com/art/20000-hand-painted-tiles-mosaic-memory-ik-joong-kang-installation-new-york-hangeul-wall-10-31-2024/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.designboom.com/twitterimages/uploads/2024/10/olafur-eliasson-your-psychoacoustic-light-ensemble-tanya-bonakdar-gallery-new-york-designboom-FB.jpg",
+          "url": "https://www.designboom.com/twitterimages/uploads/2024/10/Ik-joong-kang-hangeul-wall-korea-designboom-1200.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/olafur-eliasson-new-york-your-psychoacoustic-light-ensemble-tanya-bonakdar-gallery-10-31-2024/",
+          "credit_url": "https://www.designboom.com/art/20000-hand-painted-tiles-mosaic-memory-ik-joong-kang-installation-new-york-hangeul-wall-10-31-2024/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2024/10/olafur-eliasson-your-psychoacoustic-light-ensemble-tanya-bonakdar-gallery-new-york-designboom-FB.jpg",
+          "url": "https://www.designboom.com/wp-content/uploads/2024/10/Ik-joong-kang-hangeul-wall-korea-designboom-1200.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/olafur-eliasson-new-york-your-psychoacoustic-light-ensemble-tanya-bonakdar-gallery-10-31-2024/",
+          "credit_url": "https://www.designboom.com/art/20000-hand-painted-tiles-mosaic-memory-ik-joong-kang-installation-new-york-hangeul-wall-10-31-2024/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2024/10/olafur-eliasson-your-psychoacoustic-light-ensemble-tanya-bonakdar-gallery-new-york-designboom-02.jpg",
-          "caption": "Olafur Eliasson, Your psychoacoustic light ensemble, 2024",
+          "url": "https://www.designboom.com/wp-content/uploads/2024/10/Ik-joong-kang-hangeul-wall-korea-designboom-6.jpg",
+          "caption": "all images by Kunning Huang",
           "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/olafur-eliasson-new-york-your-psychoacoustic-light-ensemble-tanya-bonakdar-gallery-10-31-2024/",
+          "credit_url": "https://www.designboom.com/art/20000-hand-painted-tiles-mosaic-memory-ik-joong-kang-installation-new-york-hangeul-wall-10-31-2024/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-6c5eef2d6868ec3f",
-      "category": "FEATURE · CREATIVE",
-      "story_type": "feature",
-      "title": "iacopo capone-doumas brings summer and winter together in an immersive world of childhood",
-      "lede": "through beach-inspired and snow-covered landscapes, the exhibition explores the emotional connection between play, memory, and the changing seasons. The post iacopo capone-doumas brings summer and winter together in an immersive world of childhood appeared first on designboom | architecture & design magazine .",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/art/iacopo-capone-doumas-summer-winter-together-immersive-world-childhood/",
-      "published_at": "10 Dec 2026 · 16:15 WIB",
-      "published_iso": "2026-12-10T09:15:40+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/11/iacopo-capone-doumas-summer-winter-together-immersive-world-childhood-designboom-700-500x400-22b08q85r177.jpg",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "Designboom",
-          "credit_url": "https://www.designboom.com/art/iacopo-capone-doumas-summer-winter-together-immersive-world-childhood/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/11/iacopo-capone-doumas-summer-winter-together-immersive-world-childhood-designboom-01.jpg",
-          "caption": "all images by Yorgos Kaplanidis",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/iacopo-capone-doumas-summer-winter-together-immersive-world-childhood/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/11/iacopo-capone-doumas-summer-winter-together-immersive-world-childhood-designboom-02.jpg",
-          "caption": "the summer landscape recreates a beach scene with sand, beach toys, and FILOS",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/iacopo-capone-doumas-summer-winter-together-immersive-world-childhood/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-cd12fcf98e81c70e",
+      "id": "source-8b2373b3fb59c7f1",
       "category": "HOT NEWS · INDONESIA",
       "story_type": "hot_news",
-      "title": "BI siapkan dua fokus kebijakan sistem pembayaran pada 2027",
-      "lede": "Deputi Gubernur Bank Indonesia (BI) Filianingsih Hendarta mengungkapkan bahwa pihaknya menyiapkan dua fokus kebijakan ...",
+      "title": "BPBA: Tujuh daerah di Aceh kembali dilanda bencana hidrometeorologi",
+      "lede": "Badan Penanggulangan Bencana Aceh (BPBA) melaporkan sebanyak tujuh kabupaten/kota di Aceh kembali terdampak bencana ...",
       "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5913239/bi-siapkan-dua-fokus-kebijakan-sistem-pembayaran-pada-2027",
-      "published_at": "10 Dec 2026 · 20:31 WIB",
-      "published_iso": "2026-12-10T13:31:03+00:00",
+      "source_url": "https://www.antaranews.com/berita/5912943/bpba-tujuh-daerah-di-aceh-kembali-dilanda-bencana-hidrometeorologi",
+      "published_at": "10 Dec 2026 · 18:58 WIB",
+      "published_iso": "2026-12-10T11:58:14+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://cdn.antaranews.com/cache/1200x800/2026/12/10/WhatsApp-Image-2026-12-10-at-19.07.04.jpeg",
+          "url": "https://img.antaranews.com/cache/1200x800/2026/12/10/345161.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5913239/bi-siapkan-dua-fokus-kebijakan-sistem-pembayaran-pada-2027",
+          "credit_url": "https://www.antaranews.com/berita/5912943/bpba-tujuh-daerah-di-aceh-kembali-dilanda-bencana-hidrometeorologi",
           "kind": "feed"
         },
         {
-          "url": "https://cdn.antaranews.com/cache/270x180/2026/12/10/1003600385.jpg.webp",
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/10/1000685465.jpg.webp",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5913239/bi-siapkan-dua-fokus-kebijakan-sistem-pembayaran-pada-2027",
+          "credit_url": "https://www.antaranews.com/berita/5912943/bpba-tujuh-daerah-di-aceh-kembali-dilanda-bencana-hidrometeorologi",
           "kind": "feed"
         },
         {
-          "url": "https://cdn.antaranews.com/cache/270x180/2026/12/10/1003600385.jpg",
-          "caption": "Pemkot Bogor dan BI hadirkan kios pangan murah di Pasar Jambu Dua",
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/10/1000685465.jpg",
+          "caption": "Pimpinan DPR lepas relawan AMPG bantu korban bencana di Aceh",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5913239/bi-siapkan-dua-fokus-kebijakan-sistem-pembayaran-pada-2027",
+          "credit_url": "https://www.antaranews.com/berita/5912943/bpba-tujuh-daerah-di-aceh-kembali-dilanda-bencana-hidrometeorologi",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-8f2b8b418d9c19ef",
+      "id": "source-19919129e2977895",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "levitating pebble installation defies gravity at mies van der rohe’s barcelona pavilion",
-      "lede": "from october 25 to november 3, 2024, in(visible) energy explores the fundamental forces of the universe at the mies van der rohe pavilion.",
+      "title": "colorful arches, hammocks and mirrors shape up modular installation in riga’s dome square",
+      "lede": "dome next door by toms kampars forms an adaptable timber grid crafted from locally sourced, sustainable materials.",
       "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/art/levitating-pebbles-gravity-invisible-energy-installation-barcelona-pavilion-10-30-2024/",
-      "published_at": "30 Oct 2024 · 18:20 WIB",
-      "published_iso": "2024-10-30T11:20:28+00:00",
+      "source_url": "https://www.designboom.com/architecture/colorful-arches-hammocks-mirrors-modular-installation-riga-dome-square-dome-next-door-toms-kampars-10-30-2024/",
+      "published_at": "31 Oct 2024 · 01:30 WIB",
+      "published_iso": "2024-10-30T18:30:39+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 31 Oct 2024",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.designboom.com/architecture/colorful-arches-hammocks-mirrors-modular-installation-riga-dome-square-dome-next-door-toms-kampars-10-30-2024/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.designboom.com/twitterimages/uploads/2024/10/dome-next-door-toms-kampars-designboom-1200-1.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/architecture/colorful-arches-hammocks-mirrors-modular-installation-riga-dome-square-dome-next-door-toms-kampars-10-30-2024/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2024/10/dome-next-door-toms-kampars-designboom-1200-1.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/architecture/colorful-arches-hammocks-mirrors-modular-installation-riga-dome-square-dome-next-door-toms-kampars-10-30-2024/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/dbsub/459584/2024-10-29/modular-urban-installation-enhances-rigas-historic-dome-square-creating-a-playful-and-vibrant-social-hub-12-6720e3e3c0c5f.jpg",
+          "caption": "Dome Next Door by Toms Kampars Studio revives Riga’s Dome Square | image by Drone Day",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/architecture/colorful-arches-hammocks-mirrors-modular-installation-riga-dome-square-dome-next-door-toms-kampars-10-30-2024/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-74c74dd3bc00eeaa",
+      "category": "FEATURE · CULTURE & DISCOVERY",
+      "story_type": "feature",
+      "title": "Astronomers Find Evidence of 3 Massive Moons Orbiting a Mysterious Rogue Planet",
+      "lede": "Our solar system is loaded with moons, and that suggests other solar systems out there are probably loaded with moons, too. The problem is, there is scant evidence supporting that idea. Moons are actually quite difficult to find. That’s why it’s a bit nuts that a team of researchers publishing their findings in The Astrophysical […] The post Astronomers Find Evidence of 3 Massive Moons Orbiting a Mysterious Rogue Planet appeared first on VICE .",
+      "source_name": "VICE",
+      "source_url": "https://www.vice.com/en/article/astronomers-find-evidence-of-3-massive-moons-orbiting-a-mysterious-rogue-planet/",
+      "published_at": "11 Dec 2026 · 03:09 WIB",
+      "published_iso": "2026-12-10T20:09:30+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Astronomers-Find-Evidence-of-3-Massive-Moons-Orbiting-a-Mysterious-Rogue-Planet.jpg?w=1280",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/astronomers-find-evidence-of-3-massive-moons-orbiting-a-mysterious-rogue-planet/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Meet-Magnus-a-Massive-2215-Pound-Great-White-Shark-Swimming-Off-the-Coast-of-North-Carolina.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/astronomers-find-evidence-of-3-massive-moons-orbiting-a-mysterious-rogue-planet/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Twin-Peaks-Is-Officially-Getting-a-Survival-Horror-Video-Game.-Heres-Everything-We-Know.jpg",
+          "caption": "'Twin Peaks' Is Officially Getting a Survival Horror Video Game. Here's Everything We Know.",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/astronomers-find-evidence-of-3-massive-moons-orbiting-a-mysterious-rogue-planet/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-a1ff77a41365cd81",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "from 19th-century portraits to modern protest: exploring ‘past as prologue’ with sara reisman",
+      "lede": "as the national academy of design approaches its 200th anniversary, chief curator discusses its reflective exhibition, ‘past as prologue.’",
+      "source_name": "Designboom",
+      "source_url": "https://www.designboom.com/art/past-prologue-national-academy-design-sara-reisman-interview-10-30-2024/",
+      "published_at": "30 Oct 2024 · 22:05 WIB",
+      "published_iso": "2024-10-30T15:05:03+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
@@ -579,513 +679,216 @@
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.designboom.com/art/levitating-pebbles-gravity-invisible-energy-installation-barcelona-pavilion-10-30-2024/"
+              "url": "https://www.designboom.com/art/past-prologue-national-academy-design-sara-reisman-interview-10-30-2024/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.designboom.com/twitterimages/uploads/2024/10/levitating-pebbles-gravity-invisible-energy-installation-barcelona-pavilion-10-30-2024-designboom-1200-1.jpg",
+          "url": "https://www.designboom.com/twitterimages/uploads/2024/10/national-academy-design-past-prologue-historical-acknowledgment-sara-reisman-interview-designboom-FB.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/levitating-pebbles-gravity-invisible-energy-installation-barcelona-pavilion-10-30-2024/",
+          "credit_url": "https://www.designboom.com/art/past-prologue-national-academy-design-sara-reisman-interview-10-30-2024/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2024/10/levitating-pebbles-gravity-invisible-energy-installation-barcelona-pavilion-10-30-2024-designboom-1200-1.jpg",
+          "url": "https://www.designboom.com/wp-content/uploads/2024/10/national-academy-design-past-prologue-historical-acknowledgment-sara-reisman-interview-designboom-FB.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/levitating-pebbles-gravity-invisible-energy-installation-barcelona-pavilion-10-30-2024/",
+          "credit_url": "https://www.designboom.com/art/past-prologue-national-academy-design-sara-reisman-interview-10-30-2024/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2024/10/levitating-pebbles-gravity-invisible-energy-installation-barcelona-pavilion-10-30-2024-designboom-02.jpg",
-          "caption": "all images by Flavio Coddou",
+          "url": "https://www.designboom.com/wp-content/uploads/2024/10/national-academy-design-past-prologue-historical-acknowledgment-sara-reisman-interview-designboom-01.jpg",
+          "caption": "install view, image © Etienne Frossard, courtesy National Academy of Design",
           "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/levitating-pebbles-gravity-invisible-energy-installation-barcelona-pavilion-10-30-2024/",
+          "credit_url": "https://www.designboom.com/art/past-prologue-national-academy-design-sara-reisman-interview-10-30-2024/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-52c65270530fe211",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "Experiential Marketing Trend of the Week: Opportunistic Stunts",
-      "lede": "Experiential stunts used to be executed for the sake of causing a stir, but marketers are replacing the “just because” approach with more research-driven tactics. By tapping into data and audience pain points, savvy brands are pouncing on the opportunity to craft more meaningful stunts that offer both relevance and wow-factor. Let’s look at the […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/trend-of-the-week-opportunistic-stunts/",
-      "published_at": "17 Feb 2025 · 20:00 WIB",
-      "published_iso": "2025-02-17T13:00:56+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 17 Feb 2025",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/trend-of-the-week-opportunistic-stunts/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/02/trend-stunts-yasso-2024.png",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/trend-of-the-week-opportunistic-stunts/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/12/heineken-hut-new-zealand-2026-credit-db-breweries-copy.png",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/trend-of-the-week-opportunistic-stunts/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/11/the-simplest-spa-2026-simply-eventmarketer-3.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/trend-of-the-week-opportunistic-stunts/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-d814d8ddab2731ad",
-      "category": "ARCHIVE FEATURE · ART & CULTURE",
-      "story_type": "archive_feature",
-      "title": "Lush Sod Blankets 16,000 Square Feet of a Historic Detroit Warehouse for Lisa Waud’s ‘Petrichor’",
-      "lede": "Petrichor describes the fresh, earthy scent that emanates from dry soil after rainfall. For three days in a historic Detroit warehouse, that sensory experience travels indoors, cloaking 16,000 square feet of an old factory floor in lush, green grass. The latest pop-up project from artist Lisa Waud (previously), “petrichor” is a site-specific installation at the Continue reading “Lush Sod Blankets 16,000 Square Feet of a Historic Detroit…",
-      "source_name": "Colossal",
-      "source_url": "https://www.thisiscolossal.com/2024/05/lisa-waud-petrichor/",
-      "published_at": "31 May 2024 · 00:04 WIB",
-      "published_iso": "2024-05-30T17:04:34+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 31 May 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.thisiscolossal.com/2024/05/lisa-waud-petrichor/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/05/waud-7.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/05/lisa-waud-petrichor/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/05/waud-2-1536x1024.jpg",
-          "caption": "lush green grass fills a white-walled warehouse with a door opening",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/05/lisa-waud-petrichor/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/05/waud-3-1536x1024.jpg",
-          "caption": "lush green grass fills a white-walled warehouse with columns",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/05/lisa-waud-petrichor/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-343d391f454c9fed",
+      "id": "source-52d81c49b0913cf2",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Chileans turn on far-right president who took power after election landslide",
-      "lede": "José Antonio Kast’s poll ratings have plunged amid anger over rising fuel prices and public spending cuts Breaking the wave? Latin America’s ‘orange’ tide of Trumpism turns sallow Eight months after taking office on the back of a landslide electoral victory, José Antonio Kast is suffering some of the lowest poll ratings of his presidency. Chileans across the political spectrum appear to be turning against their most rightwing president since…",
+      "title": "World leaders welcome Eisenkot’s election as Israeli prime minister after he ousts Netanyahu in Knesset vote – live",
+      "lede": "Leaders of France, UK, EU and Ukraine welcome swearing in of Eisenkot, who appeared emotional as he read and signed pledge of allegiance Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu Explained: is this the end of Netanyahu’s political career? About an hour after Netanyahu’s arrival at the Knesset , Gadi Eisenkot has been pictured walking into the Israeli parliament. He is on course to pull off a narrow victory in a confidence…",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
-      "published_at": "10 Dec 2026 · 18:00 WIB",
-      "published_iso": "2026-12-10T11:00:26+00:00",
+      "source_url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+      "published_at": "11 Dec 2026 · 04:57 WIB",
+      "published_iso": "2026-12-10T21:57:33+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/06eee304ae03144b7510eb5531900f9c3e7edb56/52_0_4560_3648/master/4560.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=174d2ff443336e0c8d35187217f8d1e1",
+          "url": "https://i.guim.co.uk/img/media/05ce7a33f317e04f34f84fb41dc403aa3b492931/381_0_4035_3228/master/4035.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=80ca34b22319e4dea1758ef48a16d185",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
+          "credit_url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/06eee304ae03144b7510eb5531900f9c3e7edb56/52_0_4560_3648/master/4560.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=7f390918a1fa2ab0d8df39b60810fa72",
+          "url": "https://i.guim.co.uk/img/media/05ce7a33f317e04f34f84fb41dc403aa3b492931/381_0_4035_3228/master/4035.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&s=dd98d98dbf4121515e11b9946c2033be",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
+          "credit_url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/06eee304ae03144b7510eb5531900f9c3e7edb56/675_0_4560_3648/master/4560.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "A protest in Santiago in favour of higher pensions. Chileans have suffered from fuel price increases and cuts to social programmes. Photograph: Elvis Gonzalez/EPA A protest in Santiago in favour of higher pensions. Chileans have suffered from fuel price increases and cuts to soci",
+          "url": "https://i.guim.co.uk/img/media/05ce7a33f317e04f34f84fb41dc403aa3b492931/381_0_4035_3228/master/4035.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Israel’s new PM Gadi Eisenkot, center left, sits with Israeli president Isaac Herzog, center right, as they pose for an official photo with ministers of the new Israeli government in Jerusalem. Photograph: Ohad Zwigenberg/AP Israel’s new PM Gadi Eisenkot, center left, sits with I",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
+          "credit_url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-2d032fb015eb93ae",
-      "category": "FEATURE · ART & CULTURE",
+      "id": "source-b060d8ed24661c26",
+      "category": "FEATURE · CULTURE & DISCOVERY",
       "story_type": "feature",
-      "title": "Jean-Michel Basquiat review – dazzling life of New York painter homes in on cult of celebrity",
-      "lede": "This new documentary of the famed young artist uses access to his family and their home movie archives to demystify him, but doesn’t dig deep enough into his work The dazzling and heartbreakingly short life of New York artist Jean-Michel Basquiat is retold by film-makers Viridiana Lieberman and Quinn Whitney Wilson; unlike other earlier movies on this subject, like Sara Driver’s Boom for Real , which became a rather inexact celebration of…",
+      "title": "Shane MacGowan Left Behind Two Unreleased Albums Before His Death",
+      "lede": "November 30, 2026 marked the third anniversary of former Pogues frontman Shane MacGowan’s death. In a December 2026 interview with NME, his widow, Victoria Mary Clarke, revealed MacGowan left behind at least two entire albums of unreleased music. Some of it he recorded, but many other songs existed only as words on a page. Clarke […] The post Shane MacGowan Left Behind Two Unreleased Albums Before His Death appeared first on VICE .",
+      "source_name": "VICE",
+      "source_url": "https://www.vice.com/en/article/shane-macgowan-left-behind-two-unreleased-albums-before-his-death/",
+      "published_at": "11 Dec 2026 · 04:29 WIB",
+      "published_iso": "2026-12-10T21:29:35+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Shane-MacGowan.jpg?w=1200",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/shane-macgowan-left-behind-two-unreleased-albums-before-his-death/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Astronomers-Find-Evidence-of-3-Massive-Moons-Orbiting-a-Mysterious-Rogue-Planet.jpg",
+          "caption": "Astronomers Find Evidence of 3 Massive Moons Orbiting a Mysterious Rogue Planet",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/shane-macgowan-left-behind-two-unreleased-albums-before-his-death/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Meet-Magnus-a-Massive-2215-Pound-Great-White-Shark-Swimming-Off-the-Coast-of-North-Carolina.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/shane-macgowan-left-behind-two-unreleased-albums-before-his-death/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-a60bdb57d6c0a5fd",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Jim Chalmers announces cuts to infrastructure, NDIS and home battery programs as part of $13bn in Myefo savings",
+      "lede": "Slowing economy and rising unemployment leave the deficit a combined $13.4bn worse off over four years despite cuts, midyear economic and fiscal outlook says Myefo 2026 live updates Jim Chalmers will delay infrastructure and defence spending into the 2030s, trim home battery subsidies, and move to further curtail disability support as part of an austere midyear budget update aimed squarely at establishing the government’s inflation-fighting…",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/film/2026/dec/10/jean-michel-basquiat-review-personal-testimony-and-emotional-accounts-of-the-new-york-painter",
-      "published_at": "10 Dec 2026 · 14:00 WIB",
-      "published_iso": "2026-12-10T07:00:20+00:00",
+      "source_url": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings",
+      "published_at": "11 Dec 2026 · 04:39 WIB",
+      "published_iso": "2026-12-10T21:39:26+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/253b1d1612c9a3a0fbdd88c42898c6e64a7bbf74/282_0_3819_3056/master/3819.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&enable=upscale&s=a2cba261ee5337da48897af54d97bb12",
+          "url": "https://i.guim.co.uk/img/media/c63614f29481a5b210a017741a425e5bcc3c6375/2_0_4686_3749/master/4686.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0c4e2e6557add3e6ee17b427c5ef9e81",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/film/2026/dec/10/jean-michel-basquiat-review-personal-testimony-and-emotional-accounts-of-the-new-york-painter",
+          "credit_url": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/253b1d1612c9a3a0fbdd88c42898c6e64a7bbf74/282_0_3819_3056/master/3819.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTMucG5n&s=59dbef052d5e5262b84c83458ea028d2",
+          "url": "https://i.guim.co.uk/img/media/c63614f29481a5b210a017741a425e5bcc3c6375/2_0_4686_3749/master/4686.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=c2eac21545515690c1bb42893c8eb557",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/film/2026/dec/10/jean-michel-basquiat-review-personal-testimony-and-emotional-accounts-of-the-new-york-painter",
+          "credit_url": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/253b1d1612c9a3a0fbdd88c42898c6e64a7bbf74/282_0_3819_3056/master/3819.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Personal … Jean-Michel Basquiat Photograph: Lee Jaffe Personal … Jean-Michel Basquiat Photograph: Lee Jaffe",
+          "url": "https://i.guim.co.uk/img/media/c63614f29481a5b210a017741a425e5bcc3c6375/2_0_4686_3749/master/4686.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Jim Chalmers at Parliament House before delivering the 2026 midyear economic fiscal outlook (Myefo) on Friday. Photograph: Lukas Coch/AAP Jim Chalmers at Parliament House before delivering the 2026 midyear economic fiscal outlook (Myefo) on Friday. Photograph: Lukas Coch/AAP",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/film/2026/dec/10/jean-michel-basquiat-review-personal-testimony-and-emotional-accounts-of-the-new-york-painter",
+          "credit_url": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-0db392f3eba62661",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "How Brands Swapped the Runway for Pop-up Events During New York Fashion Week",
-      "lede": "Twice a year, the fashion elite gather in Manhattan for couture runway shows and exclusive soirees during New York Fashion Week (NYFW). But sponsors and brands are increasingly showing up with approachable experiences that help democratize the high-profile event and unchain those velvet ropes. From Sensodyne to Jinx to the Idaho Potato Commission (no, really), […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/pop-up-events-new-york-fashion-week-2026/",
-      "published_at": "21 Feb 2026 · 01:15 WIB",
-      "published_iso": "2026-02-20T18:15:54+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 21 Feb 2026",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/pop-up-events-new-york-fashion-week-2026/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/02/nyfw2026-vital-diner-exterior.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/pop-up-events-new-york-fashion-week-2026/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/02/nyfw2026-crown-soulection-founder-joe-kay-global-record-producer-chase-b-partner-with-crown-royal-marquis-for-electrifying-pop-up-performance-in-new-york-city.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/pop-up-events-new-york-fashion-week-2026/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/02/nyfw2026-crown-exterior-scarrs-pizza-for-national-launch.jpg",
-          "caption": "nyfw 2026 crown royal scarr's pizza takeover",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/pop-up-events-new-york-fashion-week-2026/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-ff5fa0cf6077c31c",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "USAA’s Sponsorships Director Talks NFL Talent Partnerships and Optimizing a Lounge",
-      "lede": "What started as a place for NFL talent to have conversations with USAA guests 15 years ago has evolved into a dynamic experience that continues to connect the military community at Super Bowl Experience (SBX) year after year. USAA’s annual Salute to Service Lounge at the NFL fan festival offers an exclusive space for military […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/usaa-nfl-partnerships-salue-to-service-lounge/",
-      "published_at": "26 Feb 2026 · 05:55 WIB",
-      "published_iso": "2026-02-25T22:55:07+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 26 Feb 2026",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/usaa-nfl-partnerships-salue-to-service-lounge/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/02/usaa-salute-to-service-lounge-2026-event-marketer-signage-jca.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/usaa-nfl-partnerships-salue-to-service-lounge/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/02/usaa-salute-to-service-lounge-2026-event-marketer-jca-empty.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/usaa-nfl-partnerships-salue-to-service-lounge/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/02/usaa-salute-to-service-lounge-2026-event-marketer-1.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/usaa-nfl-partnerships-salue-to-service-lounge/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-367ab0ba484bc858",
+      "id": "source-051c654fb11b9194",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
-      "lede": "Africa minister Kirsty McNeill says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’ The use of starvation as a weapon of war in Sudan is “an affront to our shared humanity”, the UK’s Africa minister, Kirsty McNeill, has said after studying a report on the conflict. The investigation by the Centre for Information Resilience (CIR) blames the government’s Sudanese Armed Forces for exploiting food shortages. But…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
-      "published_at": "10 Dec 2026 · 19:00 WIB",
-      "published_iso": "2026-12-10T12:00:27+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/06a019b5803421bb2731f707928db52e142e6fdd/244_0_4850_3880/master/4850.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=15c0a26ab1ad75ae912052384f875db9",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/06a019b5803421bb2731f707928db52e142e6fdd/244_0_4850_3880/master/4850.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=b0392252a4bbba3a577edffe5844db60",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/06a019b5803421bb2731f707928db52e142e6fdd/244_0_4850_3880/master/4850.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Displaced children at a camp in Al-Dabbah, Sudan. The UN is seeking $2.8bn (£2.15bn) to bring humanitarian relief to the country. Photograph: El Tayeb Siddig/Reuters Displaced children at a camp in Al-Dabbah, Sudan. The UN is seeking $2.8bn (£2.15bn) to bring humanitarian relief ",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-7036228d195d52ec",
-      "category": "ARCHIVE FEATURE · ART & CULTURE",
-      "story_type": "archive_feature",
-      "title": "JR’s ‘TEHACHAPI’ Goes Behind-the-Scenes of His Monumental Collective Portrait of Incarcerated Men in California",
-      "lede": "“Can art change the world?” is the fundamental question at the core of French photographer and street artist JR’s global practice. From a participatory public artwork in protest of Iran’s restrictions on women to a giant collective portrait of more than 1,000 New Yorkers, his work takes on architectonic proportions and emerges on the facades Continue reading “JR’s ‘TEHACHAPI’ Goes Behind-the-Scenes of His Monumental Collective Portrait of…",
-      "source_name": "Colossal",
-      "source_url": "https://www.thisiscolossal.com/2024/05/jr-tehachapi-documentary/",
-      "published_at": "31 May 2024 · 21:39 WIB",
-      "published_iso": "2024-05-31T14:39:06+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 31 May 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.thisiscolossal.com/2024/05/jr-tehachapi-documentary/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/05/tehachapi.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/05/jr-tehachapi-documentary/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/05/tehachapi-1-1536x643.jpeg",
-          "caption": "a still from a documentary in a prison in California showing chainlink cages. a French subtitle translates to \"I spent 14 years in these cages.\"",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/05/jr-tehachapi-documentary/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/05/Screenshot-2024-05-31-at-6.34.12",
-          "caption": "a still from a documentary in a prison in California showing inmates working on installing a large mural of portraits of themselves in the prison yard",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/05/jr-tehachapi-documentary/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-ce8259eccdba31b8",
-      "category": "FEATURE · CREATIVE",
-      "story_type": "feature",
-      "title": "There weren’t any graphic design books that included kids – so Loredana Bontempi made her own",
-      "lede": "“I’d love children to discover a way of experimenting with graphic, artistic and visual activities where they’re part of the project, where their ideas count and actually shape the result.”",
-      "source_name": "It's Nice That",
-      "source_url": "https://www.itsnicethat.com/articles/loredana-bontempi-set-margins-doing-design-with-kids-publication-project-101226",
-      "published_at": "10 Dec 2026 · 16:00 WIB",
-      "published_iso": "2026-12-10T09:00:00+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://m.itsnicethat.com/original_images/Doing_Design_With_Kids_9.jpg?class=w1440",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "It's Nice That (publisher source; original credit at source)",
-          "credit_url": "https://www.itsnicethat.com/articles/loredana-bontempi-set-margins-doing-design-with-kids-publication-project-101226",
-          "kind": "feed"
-        },
-        {
-          "url": "https://m.itsnicethat.com/original_images/23_Minifanzini__Silvia_Carollo_2.jpg?class=w1440",
-          "caption": "Two pages from a book, numbered “188” and “189”, each featuring a grid of four dark green squares. The squares contain various cut-out illustrations, including a butterfly, a chameleon, a yellow plane, and a yellow burst with the word “BANG”.",
-          "credit": "It's Nice That (publisher source; original credit at source)",
-          "credit_url": "https://www.itsnicethat.com/articles/loredana-bontempi-set-margins-doing-design-with-kids-publication-project-101226",
-          "kind": "feed"
-        },
-        {
-          "url": "https://m.itsnicethat.com/original_images/Carlo_and_Loredana_Working_SImone_Dresens_PIcture_by_Eugenio_Pancaldi.jpg?class=w1440",
-          "caption": "Above Loredana Bontempi (Frakas) and Carlo: Doing Design with Kids, published by Set Margins, photography by Eugenio Pancaldi (Copyright © Loredana Bontempi , 2026)",
-          "credit": "It's Nice That (publisher source; original credit at source)",
-          "credit_url": "https://www.itsnicethat.com/articles/loredana-bontempi-set-margins-doing-design-with-kids-publication-project-101226",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-2249730c1b3ee43c",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "US inflation steady at 3.7% - here's what is happening with prices",
-      "lede": "US inflation eased slightly in November due to lower petrol prices.",
+      "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
+      "lede": "Bridal fashion show on wheels seeks to showcase local talent amid years of conflict in eastern Congo.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "10 Dec 2026 · 21:37 WIB",
-      "published_iso": "2026-12-10T14:37:50+00:00",
+      "source_url": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "10 Dec 2026 · 07:28 WIB",
+      "published_iso": "2026-12-10T00:28:17+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bd50/live/e1cf6860-c7cf-11f1-9e10-4dcbd31d4273.jpg",
-          "caption": "Woman fills up her car with fuel at forecourt",
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6ba6/live/57d7a0f0-f3b7-11f1-a20d-45780e565f8f.jpg",
+          "caption": "Women in white bridal gowns in a red show truck wave to onlooking crowds",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bd50/live/e1cf6860-c7cf-11f1-9e10-4dcbd31d4273.jpg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6ba6/live/57d7a0f0-f3b7-11f1-a20d-45780e565f8f.jpg.webp",
+          "caption": "Image caption, Alinda Fashion Academy took locally made wedding gowns onto Goma's streets in a runway show on wheels",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bd50/live/e1cf6860-c7cf-11f1-9e10-4dcbd31d4273.jpg",
-          "caption": "Woman fills up her car with fuel at forecourt",
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6ba6/live/57d7a0f0-f3b7-11f1-a20d-45780e565f8f.jpg",
+          "caption": "Image caption, Alinda Fashion Academy took locally made wedding gowns onto Goma's streets in a runway show on wheels",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-0183b657162984c5",
+      "id": "source-40b1f91c9d8ecbfa",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Politicians approve budget 'to steady ship'",
-      "lede": "The States Assembly votes for the budget but several politicians say it does not go far enough.",
+      "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+      "lede": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/crx271lppyeqo?at_medium=RSS&at_campaign=rss",
-      "published_at": "10 Dec 2026 · 20:11 WIB",
-      "published_iso": "2026-12-10T13:11:28+00:00",
+      "source_url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+      "published_at": "10 Dec 2026 · 20:44 WIB",
+      "published_iso": "2026-12-10T13:44:50+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cba0/live/d531bea0-f489-11f1-a11e-7d1d67700488.jpg",
-          "caption": "A series of Jersey notes on a white background. At the front is a pink £50 notes, with Queen Elizabeth second's picture. Behind is a purple £20, orange £10, blue £5, and green £1 note.",
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8c61/live/6402a670-f4d6-11f1-a177-cdd300155b36.jpg",
+          "caption": "Russia's President Vladimir Putin arrives to hold his annual end-of-year press conference in Moscow on December 10, 2026",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/crx271lppyeqo?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cba0/live/d531bea0-f489-11f1-a11e-7d1d67700488.jpg.webp",
-          "caption": "Image caption, The Council of Ministers has said the budget aims to steady the ship",
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/12a2/live/c96cafc0-f48f-11f1-8195-9b194497d3ab.png.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/crx271lppyeqo?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cba0/live/d531bea0-f489-11f1-a11e-7d1d67700488.jpg",
-          "caption": "Image caption, The Council of Ministers has said the budget aims to steady the ship",
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/12a2/live/c96cafc0-f48f-11f1-8195-9b194497d3ab.png",
+          "caption": "Map showing Russian control of Ukrainian territory in red",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/crx271lppyeqo?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         }
       ]
