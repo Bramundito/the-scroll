@@ -1,10 +1,18 @@
 {
   "date": "2026-12-12",
-  "updated_at": "2026-12-12T03:09:27+07:00",
+  "updated_at": "2026-12-12T05:07:15+07:00",
   "demo": false,
   "feed_based": true,
   "intro": "Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.",
   "seen_urls": [
+    "https://www.dezeen.com/2026/12/11/reefline-underwater-sculpture-habitats-miami-art-week-2026",
+    "https://www.eventmarketer.com/article/recap-exhibit-design-trends-ces-2025",
+    "https://www.antaranews.com/berita/5915247/google-resmi-jadi-mitra-ai-dan-pencarian-tim-nasional-indonesia",
+    "https://www.theguardian.com/wellness/2026/dec/11/how-to-safely-can-food",
+    "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+    "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_campaign=rss&at_medium=RSS",
+    "https://www.antaranews.com/berita/5915107/andi-amran-sulaiman-resmi-jadi-wakil-presiden-ri",
+    "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
     "https://www.eventmarketer.com/article/sundance-2025-experiential",
     "https://www.thisiscolossal.com/2024/04/ernesto-neto-maat",
     "https://www.antaranews.com/berita/5915563/bnpb-575-penyintas-banjir-di-dompu-ntb-dalam-dampingan-petugas",
@@ -456,595 +464,327 @@
   ],
   "stories": [
     {
-      "id": "source-d7e8d7573c68624d",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "Sundance 2025 Experiential: Chase’s Glass Chalet, Acura’s Energy House and More",
-      "lede": "The winds of change are in the air, but the Sundance Film Festival is once again taking place in Park City and Salt Lake City, UT, bringing together the movers and shakers of the filmmaking ecosystem, and a selection of sponsors, for 11 days of storytelling and community engagement. While Sundance 2025 (Jan. 23 to […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/sundance-2025-experiential/",
-      "published_at": "30 Jan 2025 · 21:30 WIB",
-      "published_iso": "2025-01-30T14:30:45+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 30 Jan 2025",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/sundance-2025-experiential/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/01/a-view-from-main-street-at-the-2025-sundance-film-festival-2025-sundance-institute-photo-by-breanna-downs.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/sundance-2025-experiential/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/01/adobe-house-sundance-2025-2.png",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/sundance-2025-experiential/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/01/acura-energy-house-sundance-20252196078294-2.jpg",
-          "caption": "acura sundance 2025 model",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/sundance-2025-experiential/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-9577d327f896f331",
-      "category": "ARCHIVE FEATURE · ART & CULTURE",
-      "story_type": "archive_feature",
-      "title": "In Ernesto Neto’s Largest Installation to Date, the World Is a Crocheted Ship Moving to a Single Rhythm",
-      "lede": "An enormous, cascading installation of crocheted fabric strips stretches across a cavernous gallery in Ernesto Neto’s newest exhibition. At MAAT in Lisbon, the Brazilian artist (previously) presents Nosso Barco Tambor Terra, which translates to “our boat drum Earth,” a solo exhibition encompassing one of the largest suspended sculptures he has ever made. Created with a team Continue reading “In Ernesto Neto’s Largest Installation to Date, the…",
-      "source_name": "Colossal",
-      "source_url": "https://www.thisiscolossal.com/2024/04/ernesto-neto-maat/",
-      "published_at": "23 Apr 2024 · 23:47 WIB",
-      "published_iso": "2024-04-23T16:47:59+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 23 Apr 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.thisiscolossal.com/2024/04/ernesto-neto-maat/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/04/neto-3.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/04/ernesto-neto-maat/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/04/neto-4-1536x1024.jpg",
-          "caption": "Photo by Joana Linda",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/04/ernesto-neto-maat/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/04/neto-8-1536x1024.jpg",
-          "caption": "Photo by Joana Linda",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/04/ernesto-neto-maat/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-85f58e6f7eaa518f",
-      "category": "HOT NEWS · INDONESIA",
-      "story_type": "hot_news",
-      "title": "BNPB: 575 penyintas banjir di Dompu NTB dalam dampingan petugas",
-      "lede": "Badan Nasional Penanggulangan Bencana (BNPB) memastikan sebanyak 575 warga penyintas banjir di Kabupaten Dompu, Nusa ...",
-      "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5915563/bnpb-575-penyintas-banjir-di-dompu-ntb-dalam-dampingan-petugas",
-      "published_at": "11 Dec 2026 · 18:41 WIB",
-      "published_iso": "2026-12-11T11:41:35+00:00",
+      "id": "source-60512de4d6f3e654",
+      "category": "FEATURE · CREATIVE",
+      "story_type": "feature",
+      "title": "Habitats begin to grow on Reefline's sunken sculptures in Miami",
+      "lede": "Miami's underwater sculpture park Reefline has showcased marine-grade concrete pouring for its next underwater installation, a giant whale heart as the project begins to show signs of life. The post Habitats begin to grow on Reefline's sunken sculptures in Miami appeared first on Dezeen .",
+      "source_name": "Dezeen",
+      "source_url": "https://www.dezeen.com/2026/12/11/reefline-underwater-sculpture-habitats-miami-art-week-2026/",
+      "published_at": "12 Dec 2026 · 03:41 WIB",
+      "published_iso": "2026-12-11T20:41:40+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://img.antaranews.com/cache/1200x800/2021/03/01/IMG-20210301-WA0222_copy_1024x683.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5915563/bnpb-575-penyintas-banjir-di-dompu-ntb-dalam-dampingan-petugas",
+          "url": "https://static-2026.dezeen.com/uploads/2026/12/reefline-miami-art-week-2026_dezeen_2364_sq-1-1024x1024.jpg",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "Dezeen",
+          "credit_url": "https://www.dezeen.com/2026/12/11/reefline-underwater-sculpture-habitats-miami-art-week-2026/",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/12/11/IMG_3993.jpeg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5915563/bnpb-575-penyintas-banjir-di-dompu-ntb-dalam-dampingan-petugas",
+          "url": "https://static-2026.dezeen.com/uploads/2026/12/reefline-miami-art-week-2026_dezeen_2364_col_13-1536x1097.jpg",
+          "caption": "Ximena Caminos planted coral on Reefline during Miami art week. Photo by Nola Schoder",
+          "credit": "Dezeen (publisher source; original credit at source)",
+          "credit_url": "https://www.dezeen.com/2026/12/11/reefline-underwater-sculpture-habitats-miami-art-week-2026/",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/12/11/IMG_3993.jpeg",
-          "caption": "Gubernur DKI minta BPBD bersiap hadapi potensi banjir",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5915563/bnpb-575-penyintas-banjir-di-dompu-ntb-dalam-dampingan-petugas",
+          "url": "https://static-2026.dezeen.com/uploads/2026/12/reefline-miami-art-week-2026_dezeen_2364_col_14-1536x1024.jpg",
+          "caption": "Photo by Nola Schoder",
+          "credit": "Dezeen (publisher source; original credit at source)",
+          "credit_url": "https://www.dezeen.com/2026/12/11/reefline-underwater-sculpture-habitats-miami-art-week-2026/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-cff70cbf76a849ce",
+      "id": "source-6c1d1d43a296eecb",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "Sundance 2025: Adobe Expands its Brand House, Keys in on Experience Design",
-      "lede": "Adobe’s signature red square logo adorns a new space this year in Park City, UT, as the brand enters its 14th year as a sponsor of the Sundance Film Festival and its second with a physical space. This year, Adobe, which is presenting sponsor and the official editing platform of the festival, took over 608 […]",
+      "title": "Recap: The Biggest Exhibit Design and Experiential Trends from CES 2025",
+      "lede": "The dust has settled on CES 2025, and if there’s one overarching theme that we walked away with, it’s that static is no more. Dancing installations, holographs, flip signage, movement in architecture, and soundscapes were among moments that caught and kept our attention across the show floor. We saw a new dimension to architecture and […]",
       "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/sundance-2025-adobe-house/",
-      "published_at": "24 Jan 2025 · 03:57 WIB",
-      "published_iso": "2025-01-23T20:57:41+00:00",
+      "source_url": "https://www.eventmarketer.com/article/recap-exhibit-design-trends-ces-2025/",
+      "published_at": "28 Jan 2025 · 00:05 WIB",
+      "published_iso": "2025-01-27T17:05:33+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 24 Jan 2025",
+          "title": "Originally published 28 Jan 2025",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/sundance-2025-adobe-house/"
+              "url": "https://www.eventmarketer.com/article/recap-exhibit-design-trends-ces-2025/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/01/adobe-house-sundance-2025-2.png",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/01/featured-bose-ces-2035-2.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/sundance-2025-adobe-house/",
+          "credit_url": "https://www.eventmarketer.com/article/recap-exhibit-design-trends-ces-2025/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/01/sundance-adobe-2-2025.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/01/bose-2-ces-2025.jpg",
+          "caption": "Bose_2_ CES 2025",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/sundance-2025-adobe-house/",
+          "credit_url": "https://www.eventmarketer.com/article/recap-exhibit-design-trends-ces-2025/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/01/sundance-adobe-5-2025.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/01/bose-3-ces-2025.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/sundance-2025-adobe-house/",
+          "credit_url": "https://www.eventmarketer.com/article/recap-exhibit-design-trends-ces-2025/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-50b07bdad791a9e4",
+      "id": "source-bedecccbcbebe6f7",
+      "category": "HOT NEWS · INDONESIA",
+      "story_type": "hot_news",
+      "title": "Google resmi jadi mitra AI dan pencarian Tim Nasional Indonesia",
+      "lede": "Perusahaan teknologi Google resmi menjalin kemitraan strategis selama tiga tahun dengan PT Garuda Sepak Bola Indonesia ...",
+      "source_name": "ANTARA News",
+      "source_url": "https://www.antaranews.com/berita/5915247/google-resmi-jadi-mitra-ai-dan-pencarian-tim-nasional-indonesia",
+      "published_at": "11 Dec 2026 · 17:05 WIB",
+      "published_iso": "2026-12-11T10:05:11+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://img.antaranews.com/cache/1200x800/2026/12/11/1001025843_1.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5915247/google-resmi-jadi-mitra-ai-dan-pencarian-tim-nasional-indonesia",
+          "kind": "feed"
+        },
+        {
+          "url": "https://img.antaranews.com/cache/270x180/2026/02/27/IMG_0043.jpeg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5915247/google-resmi-jadi-mitra-ai-dan-pencarian-tim-nasional-indonesia",
+          "kind": "feed"
+        },
+        {
+          "url": "https://img.antaranews.com/cache/270x180/2026/02/27/IMG_0043.jpeg",
+          "caption": "Gemini kini bisa jalankan aplikasi dan tugas secara otomatis di Mac",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5915247/google-resmi-jadi-mitra-ai-dan-pencarian-tim-nasional-indonesia",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-af3399d7694c1eb9",
       "category": "FEATURE · CULTURE & DISCOVERY",
       "story_type": "feature",
-      "title": "Archaeologists Discover Evidence of a Massive Elephant Feast From 2.6 Million Years Ago",
-      "lede": "A whale fall is when a whale corpse settles on the ocean floor and becomes an ecosystem unto itself, feeding and housing countless sea creatures for years to come. Researchers recently found a human equivalent dating back 2.6 million years, when an 11.5-ton elephant died in northeastern Ethiopia and was swarmed by our early human […] The post Archaeologists Discover Evidence of a Massive Elephant Feast From 2.6 Million Years Ago appeared first…",
-      "source_name": "VICE",
-      "source_url": "https://www.vice.com/en/article/archaeologists-discover-evidence-of-a-massive-elephant-feast-from-2-6-million-years-ago/",
-      "published_at": "12 Dec 2026 · 02:35 WIB",
-      "published_iso": "2026-12-11T19:35:07+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Archaeologists-Discover-Evidence-of-a-Massive-Elephant-Feast-From-2.6-Million-Years-Ago.jpg?w=1280",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/archaeologists-discover-evidence-of-a-massive-elephant-feast-from-2-6-million-years-ago/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/11/gta-6-the-chamber-e1797013555462.jpg?w=1024",
-          "caption": "Image courtesy of Rockstar Games",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/archaeologists-discover-evidence-of-a-massive-elephant-feast-from-2-6-million-years-ago/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.vice.com/en/article/archaeologists-discover-evidence-of-a-massive-elephant-feast-from-2-6-million-years-ago/1024",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/archaeologists-discover-evidence-of-a-massive-elephant-feast-from-2-6-million-years-ago/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-c7bd67b9172fe447",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "es devlin on drawing 50 people displaced from their homelands for her installation in london",
-      "lede": "before the unveiling of her recent work, the english artist explores congregation in an interview with designboom and how the 50 portraits of displaced people came to life.",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/art/es-devlin-drawing-50-people-displaced-installation-london-congregation-interview-09-28-2024/",
-      "published_at": "28 Sep 2024 · 23:30 WIB",
-      "published_iso": "2024-09-28T16:30:19+00:00",
+      "title": "The horrors of ‘rebel canning’ and how to preserve food safely",
+      "lede": "‘Rebel canners’ insist that even a hamburger can go in a mason jar – but you risk potentially lethal illnesses if you ignore the science behind preserving food Recently, a woman took to Threads to report a kitchen mishap: her canned omelettes had exploded ! Egg, cheese and sausage everywhere. Oh well, it could have happened to anyone – at least, anyone in the “rebel canner” community, a subculture with a “your kitchen, your rules” philosophy.…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/wellness/2026/dec/11/how-to-safely-can-food",
+      "published_at": "12 Dec 2026 · 00:00 WIB",
+      "published_iso": "2026-12-11T17:00:10+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 28 Sep 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "type": "SOCIAL LINKS",
+          "title": "Posts and videos linked by the publisher",
+          "body": "These links were supplied by the publisher. They are discovery leads, not independently verified claims.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
-              "label": "Read original publication",
-              "url": "https://www.designboom.com/art/es-devlin-drawing-50-people-displaced-installation-london-congregation-interview-09-28-2024/"
+              "label": "x.com · open original post",
+              "url": "https://x.com/fadeastride/status/2126846339896201521"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.designboom.com/twitterimages/uploads/2024/09/congregation-es-devlin-london-installation-displaced-people-saint-mary-le-strand-designboom-fb.jpg",
+          "url": "https://i.guim.co.uk/img/media/6a24044b3072f5907c4ef3aecf20cc6e48477c3a/0_0_3000_2400/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=eac0acff115e379a5ad64f01c82a5ffe",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/es-devlin-drawing-50-people-displaced-installation-london-congregation-interview-09-28-2024/",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/wellness/2026/dec/11/how-to-safely-can-food",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2024/09/congregation-es-devlin-london-installation-displaced-people-saint-mary-le-strand-designboom-fb.jpg",
+          "url": "https://i.guim.co.uk/img/media/6a24044b3072f5907c4ef3aecf20cc6e48477c3a/0_0_3000_2400/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=04f4c5c7bd428c771eb0cbd2269c31bc",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/es-devlin-drawing-50-people-displaced-installation-london-congregation-interview-09-28-2024/",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/wellness/2026/dec/11/how-to-safely-can-food",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2024/09/congregation-es-devlin-london-installation-displaced-people-saint-mary-le-strand-designboom-02.jpg",
-          "caption": "all images courtesy of Es Devlin | photo by Daniel Devlin",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/es-devlin-drawing-50-people-displaced-installation-london-congregation-interview-09-28-2024/",
+          "url": "https://i.guim.co.uk/img/media/6a24044b3072f5907c4ef3aecf20cc6e48477c3a/0_0_3000_2400/master/3000.jpg?width=1300&dpr=2&s=none&crop=none",
+          "caption": "Illustration: Rita Liu/The Guardian Illustration: Rita Liu/The Guardian",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/wellness/2026/dec/11/how-to-safely-can-food",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-77f4a49358e2708e",
-      "category": "FEATURE · MUSIC & POP CULTURE",
-      "story_type": "feature",
-      "title": "A new film about Ahadadream, I AM P ★ K I, is out now",
-      "lede": "The 11-minute documentary looks at the formative moments in the DJ-producer's life and music career Continue reading...",
-      "source_name": "Mixmag",
-      "source_url": "https://mixmag.net/read/ahadadream-documentary-film-i-am-p-k-i-news",
-      "published_at": "11 Dec 2026 · 22:12 WIB",
-      "published_iso": "2026-12-11T15:12:00+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/ahadadream-documentary.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=QXdQUC8RKu5CgrdWMBNOcMgZv2WxguS7YVJ66Kkg6Vo",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Mixmag (publisher source; original credit at source)",
-          "credit_url": "https://mixmag.net/read/ahadadream-documentary-film-i-am-p-k-i-news",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-16da76ba0cacd2cd",
+      "id": "source-74795f291eda55ad",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
-      "lede": "Senate takes key step towards passing bill, with final vote expected later today; Trump says Russian president agreed to ‘holiday ceasefire’ in war with Ukraine Sign up for the Breaking News US email A federal appeals court has blocked Donald Trump ’s administration from punishing Democratic senator Mark Kelly over his remarks urging service members to refuse unlawful orders, finding the move probably violated constitutional free speech…",
+      "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+      "lede": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding days. Moore, a Democrat, became the first governor to issue an emergency declaration in response to the attacks, clearing the way for Maryland to rapidly…",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-      "published_at": "12 Dec 2026 · 02:57 WIB",
-      "published_iso": "2026-12-11T19:57:08+00:00",
+      "source_url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+      "published_at": "12 Dec 2026 · 04:17 WIB",
+      "published_iso": "2026-12-11T21:17:05+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=3c4055147e3867839b2cb178a1f92e18",
+          "url": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2f22eca456281d6088b05ae9dcba8100",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+          "credit_url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&s=78ae683e48f009afb94f8403c657968c",
+          "url": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=b12ae757e6790102a1dd85aaaa02f149",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+          "credit_url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "US Capitol building in Washington DC Photograph: Xinhua/Shutterstock US Capitol building in Washington DC Photograph: Xinhua/Shutterstock",
+          "url": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Wes Moore speaks during a press conference at the Maryland state house on 5 August 2025 in Annapolis. Photograph: Jamie Sabau/Getty Images Wes Moore speaks during a press conference at the Maryland state house on 5 August 2025 in Annapolis. Photograph: Jamie Sabau/Getty Images",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+          "credit_url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-862c243b8865fe9e",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "settle movable furniture installation forms temporary public interior in ireland",
-      "lede": "the installation draws on the adaptability of irish vernacular furniture.",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/architecture/settle-movable-furniture-installation-temporary-public-interior-ireland-trestle/",
-      "published_at": "30 Sep 2026 · 09:10 WIB",
-      "published_iso": "2026-09-30T02:10:39+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 30 Sep 2026",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.designboom.com/architecture/settle-movable-furniture-installation-temporary-public-interior-ireland-trestle/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.designboom.com/twitterimages/uploads/2026/09/settle-temporary-installation-trestle-public-interior-gathering-designboom-1200-1-1.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/settle-movable-furniture-installation-temporary-public-interior-ireland-trestle/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/09/settle-temporary-installation-trestle-public-interior-gathering-designboom-1200-1-1.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/settle-movable-furniture-installation-temporary-public-interior-ireland-trestle/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/dbsub/468035/2026-09-24/settle-3-6ab55588e5a97.jpg",
-          "caption": "all images by Willem Pab",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/settle-movable-furniture-installation-temporary-public-interior-ireland-trestle/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-dec067d410a1e6ad",
-      "category": "FEATURE · ART & CULTURE",
-      "story_type": "feature",
-      "title": "‘People think being queer and Iranian is a contradiction’ – but these artists are proving otherwise",
-      "lede": "Acclaimed Australian artists with ties to Iran are exploring the complexity of LGBTQ+ life and identities in a country where same-sex relationships can carry the death penalty Hanging at the entrance to the Heide Museum of Modern Art’s Love Letters exhibition , directly opposite pieces by Louise Bourgeois, Tracey Emin and Edvard Munch, is a group of new works by the Afghan Australian artist Elyas Alavi. These nine paintings and a ribbon of blue…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/artanddesign/2026/dec/12/people-think-being-queer-and-iranian-is-a-contradiction-lgbtq-art-australia-ntwnfb",
-      "published_at": "11 Dec 2026 · 21:00 WIB",
-      "published_iso": "2026-12-11T14:00:07+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/65107e42fa401266d37c0e140ca14243c5f6259e/1080_0_6827_5464/master/6827.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9bdc8ce9bb05fe6df7e5ec717ac7257c",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/artanddesign/2026/dec/12/people-think-being-queer-and-iranian-is-a-contradiction-lgbtq-art-australia-ntwnfb",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/65107e42fa401266d37c0e140ca14243c5f6259e/1080_0_6827_5464/master/6827.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=963db233b61b99d8c31bdaff6bb8a5d3",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/artanddesign/2026/dec/12/people-think-being-queer-and-iranian-is-a-contradiction-lgbtq-art-australia-ntwnfb",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/65107e42fa401266d37c0e140ca14243c5f6259e/1080_0_6827_5464/master/6827.jpg?width=1300&dpr=2&s=none&crop=none",
-          "caption": "‘I feel like I’m becoming more courageous’ … artist Ali Tahayori, who was born in Iran and now lives and works in Sydney. Photograph: Anna Kucera ‘I feel like I’m becoming more courageous’ … artist Ali Tahayori, who was born in Iran and now lives and works in Sydney. Photograph: ",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/artanddesign/2026/dec/12/people-think-being-queer-and-iranian-is-a-contradiction-lgbtq-art-australia-ntwnfb",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-38c1170aa2856977",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "Guest Column: Why Measuring ‘Mutual Value’ is the Only Way Event Organizers Win",
-      "lede": "If you organize events with exhibitors or sponsors, whether it’s a trade show, corporate conference, or consumer festival, you already know the uncomfortable truth: success isn’t judged by a single audience. You’re accountable to three. Attendees. Sponsors. And your own organization.",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/guest-column-emmc-measuring-events-mutual-value/",
-      "published_at": "14 Jan 2026 · 23:24 WIB",
-      "published_iso": "2026-01-14T16:24:35+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 14 Jan 2026",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/guest-column-emmc-measuring-events-mutual-value/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/04/istock-1058909012.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/guest-column-emmc-measuring-events-mutual-value/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/10/event-measurement-stock-event-marketer.jpg",
-          "caption": "event measurement guidance event marketer",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/guest-column-emmc-measuring-events-mutual-value/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/07/istock-1726101203.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/guest-column-emmc-measuring-events-mutual-value/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-6de1e4d8616a8429",
+      "id": "source-c8160527cb047abf",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
-      "lede": "Department store says customer data stolen as intelligence agency boss claims ‘literally hundreds of criminal cyber actors involved’ in attacks across Australia LIVE: Australia cyber-attacks – latest news and updates Get our breaking news email , free app or daily news podcast The prime minister, Anthony Albanese, says he knows people are concerned about this week’s cyber-attacks but the community should be reassured the nation had been…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-      "published_at": "11 Dec 2026 · 20:08 WIB",
-      "published_iso": "2026-12-11T13:08:44+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/b3230cde31f67dbc7ed3417e9f978421a3943658/786_0_7857_6286/master/7857.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=58a10f1c7fb7a6e57bff8952327cb4a7",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/b3230cde31f67dbc7ed3417e9f978421a3943658/786_0_7857_6286/master/7857.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=41a9f8bbd6898dfdef5a86f2afbc96f4",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/b3230cde31f67dbc7ed3417e9f978421a3943658/786_0_7857_6286/master/7857.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "David Jones said hackers had accessed customer information such as names, numbers and addresses. Photograph: Bianca de Marchi/AAP David Jones said hackers had accessed customer information such as names, numbers and addresses. Photograph: Bianca de Marchi/AAP",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-b19c3c9495e45ff5",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
-      "lede": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+      "title": "UK economy stalls in October but overall growth robust",
+      "lede": "The economy failed to grow in October, which was weaker than analysts had expected.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "published_at": "12 Dec 2026 · 01:47 WIB",
-      "published_iso": "2026-12-11T18:47:24+00:00",
+      "source_url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "11 Dec 2026 · 17:07 WIB",
+      "published_iso": "2026-12-11T10:07:51+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
-          "caption": "Aftermath photos showing the severely damaged second bus that was hit in Zaporizhzhia, southern Ukraine. Photo: 11 December 2026",
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/56f5/live/e70b9530-f554-11f1-a177-cdd300155b36.jpg",
+          "caption": "People walk over a bridge in London - stock pic",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg.webp",
-          "caption": "Image caption, Aftermath photos showed a destroyed passenger bus hit in Zaporizhzhia",
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d2ed/live/7ba99530-f531-11f1-805c-df6553c0148b.jpg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
-          "caption": "Image caption, Aftermath photos showed a destroyed passenger bus hit in Zaporizhzhia",
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d2ed/live/7ba99530-f531-11f1-805c-df6553c0148b.jpg",
+          "caption": "People walk over a bridge in London - stock pic",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-63d710cf2c920401",
+      "id": "source-27e8e73c702dd3c6",
       "category": "HOT NEWS · INDONESIA",
       "story_type": "hot_news",
-      "title": "Andi Amran Sulaiman resmi sebagai Wakil Presiden sisa masa jabatan 2024-2029",
-      "lede": "Wakil Presiden Andi Amran Sulaiman mengucapkan sumpah jabatan dalam Sidang Paripurna MPR di Gedung Nusantara, Kompleks ...",
+      "title": "Andi Amran Sulaiman resmi jadi Wakil Presiden RI",
+      "lede": "Andi Amran Sulaiman dilantik sebagai Wakil Presiden Republik Indonesia sisa masa jabatan 2024 - 2029 dalam Sidang ...",
       "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/foto/5915295/andi-amran-sulaiman-resmi-sebagai-wakil-presiden-sisa-masa-jabatan-2024-2029",
-      "published_at": "11 Dec 2026 · 17:23 WIB",
-      "published_iso": "2026-12-11T10:23:38+00:00",
+      "source_url": "https://www.antaranews.com/berita/5915107/andi-amran-sulaiman-resmi-jadi-wakil-presiden-ri",
+      "published_at": "11 Dec 2026 · 16:21 WIB",
+      "published_iso": "2026-12-11T09:21:06+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://img.antaranews.com/cache/1200x800/2026/12/11/Pelantikan-Wapres-Andi-Amran-Sulaiman-111226-RIV-10.jpg",
+          "url": "https://img.antaranews.com/cache/1200x800/2026/12/11/pelantikan-wakil-presiden-andi-amran-sulaiman-2928355_1.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/foto/5915295/andi-amran-sulaiman-resmi-sebagai-wakil-presiden-sisa-masa-jabatan-2024-2029",
+          "credit_url": "https://www.antaranews.com/berita/5915107/andi-amran-sulaiman-resmi-jadi-wakil-presiden-ri",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/12/SANS_DPD-RI-DUKUNG-AMRAN-JADI-WAPRES-KARENA-MEMAHAMI-KEBUTUHAN-DAERAH.jpg.webp",
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/11/IMG_4785.jpeg.webp",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/foto/5915295/andi-amran-sulaiman-resmi-sebagai-wakil-presiden-sisa-masa-jabatan-2024-2029",
+          "credit_url": "https://www.antaranews.com/berita/5915107/andi-amran-sulaiman-resmi-jadi-wakil-presiden-ri",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/12/SANS_DPD-RI-DUKUNG-AMRAN-JADI-WAPRES-KARENA-MEMAHAMI-KEBUTUHAN-DAERAH.jpg",
-          "caption": "DPD RI dukung Amran jadi wapres karena memahami kebutuhan daerah",
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/11/IMG_4785.jpeg",
+          "caption": "Prabowo tegaskan pemerintah perhatikan rakyat dari Aceh hingga Papua",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/foto/5915295/andi-amran-sulaiman-resmi-sebagai-wakil-presiden-sisa-masa-jabatan-2024-2029",
+          "credit_url": "https://www.antaranews.com/berita/5915107/andi-amran-sulaiman-resmi-jadi-wakil-presiden-ri",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-cec9c04107f33087",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
+      "lede": "This blog is now closed Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s department hit by cyber-attack as Woolworths remains offline Albo said that “we are in an active conflict” and that fighting modern threats “is a shared responsibility”. “We are being tested constantly. Whether it be by foreign state actors or organised crime. So the threat is very real. I think the instances that we’ve seen…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+      "published_at": "11 Dec 2026 · 13:16 WIB",
+      "published_iso": "2026-12-11T06:16:00+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/04378f6e2f5179fdacf9e821b29fa83b5a20e882/295_0_2952_2363/master/2952.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=07339f53cee7525d56113708d366706a",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/04378f6e2f5179fdacf9e821b29fa83b5a20e882/295_0_2952_2363/master/2952.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&s=e61933a898d58f4f459ef16e193f6d5d",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/04378f6e2f5179fdacf9e821b29fa83b5a20e882/295_0_2952_2363/master/2952.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "The leader of the opposition Angus Taylor. Photograph: Hilary Wardhaugh/Getty Images The leader of the opposition Angus Taylor. Photograph: Hilary Wardhaugh/Getty Images",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
           "kind": "feed"
         }
       ]
