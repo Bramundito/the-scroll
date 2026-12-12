@@ -1,10 +1,22 @@
 {
-  "date": "2026-12-12",
-  "updated_at": "2026-12-12T05:07:15+07:00",
+  "date": "2026-12-13",
+  "updated_at": "2026-12-13T01:58:34+07:00",
   "demo": false,
   "feed_based": true,
   "intro": "Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.",
   "seen_urls": [
+    "https://www.thisiscolossal.com/2024/03/teamlab-continuous",
+    "https://www.eventmarketer.com/article/5-lessons-in-immersive-storytelling-from-designscene-and-secret-theatre",
+    "https://www.antaranews.com/berita/5917099/myanmar-bentuk-komite-untuk-tindak-lanjuti-putusan-icj-soal-rohingya",
+    "https://www.designboom.com/architecture/equine-clinic-1028arq-operating-theater-horses-ecuador-08-29-2024",
+    "https://www.theguardian.com/wellness/2026/dec/09/how-to-start-sleeping-better-experts",
+    "https://www.eventmarketer.com/article/roundup-10-things-we-loved-in-trade-shows-in-2024",
+    "https://www.eventmarketer.com/article/trade-show-trends-fueling-2026",
+    "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+    "https://thedieline.com/kkako-organic-coffee-roasters-single-origin-packaging",
+    "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_campaign=rss&at_medium=RSS",
+    "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_campaign=rss&at_medium=RSS",
+    "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_campaign=rss&at_medium=RSS",
     "https://www.dezeen.com/2026/12/11/reefline-underwater-sculpture-habitats-miami-art-week-2026",
     "https://www.eventmarketer.com/article/recap-exhibit-design-trends-ces-2025",
     "https://www.antaranews.com/berita/5915247/google-resmi-jadi-mitra-ai-dan-pencarian-tim-nasional-indonesia",
@@ -464,327 +476,535 @@
   ],
   "stories": [
     {
-      "id": "source-60512de4d6f3e654",
-      "category": "FEATURE · CREATIVE",
-      "story_type": "feature",
-      "title": "Habitats begin to grow on Reefline's sunken sculptures in Miami",
-      "lede": "Miami's underwater sculpture park Reefline has showcased marine-grade concrete pouring for its next underwater installation, a giant whale heart as the project begins to show signs of life. The post Habitats begin to grow on Reefline's sunken sculptures in Miami appeared first on Dezeen .",
-      "source_name": "Dezeen",
-      "source_url": "https://www.dezeen.com/2026/12/11/reefline-underwater-sculpture-habitats-miami-art-week-2026/",
-      "published_at": "12 Dec 2026 · 03:41 WIB",
-      "published_iso": "2026-12-11T20:41:40+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://static-2026.dezeen.com/uploads/2026/12/reefline-miami-art-week-2026_dezeen_2364_sq-1-1024x1024.jpg",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "Dezeen",
-          "credit_url": "https://www.dezeen.com/2026/12/11/reefline-underwater-sculpture-habitats-miami-art-week-2026/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://static-2026.dezeen.com/uploads/2026/12/reefline-miami-art-week-2026_dezeen_2364_col_13-1536x1097.jpg",
-          "caption": "Ximena Caminos planted coral on Reefline during Miami art week. Photo by Nola Schoder",
-          "credit": "Dezeen (publisher source; original credit at source)",
-          "credit_url": "https://www.dezeen.com/2026/12/11/reefline-underwater-sculpture-habitats-miami-art-week-2026/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://static-2026.dezeen.com/uploads/2026/12/reefline-miami-art-week-2026_dezeen_2364_col_14-1536x1024.jpg",
-          "caption": "Photo by Nola Schoder",
-          "credit": "Dezeen (publisher source; original credit at source)",
-          "credit_url": "https://www.dezeen.com/2026/12/11/reefline-underwater-sculpture-habitats-miami-art-week-2026/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-6c1d1d43a296eecb",
-      "category": "ARCHIVE FEATURE · CREATIVE",
+      "id": "source-a6d226881ed01feb",
+      "category": "ARCHIVE FEATURE · ART & CULTURE",
       "story_type": "archive_feature",
-      "title": "Recap: The Biggest Exhibit Design and Experiential Trends from CES 2025",
-      "lede": "The dust has settled on CES 2025, and if there’s one overarching theme that we walked away with, it’s that static is no more. Dancing installations, holographs, flip signage, movement in architecture, and soundscapes were among moments that caught and kept our attention across the show floor. We saw a new dimension to architecture and […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/recap-exhibit-design-trends-ces-2025/",
-      "published_at": "28 Jan 2025 · 00:05 WIB",
-      "published_iso": "2025-01-27T17:05:33+00:00",
+      "title": "Dozens of Ovoids Radiate Colorful Light in teamLab’s Newest Interactive Installation",
+      "lede": "Tokyo-based international art collective teamLab (previously) returns with another interactive exhibition titled teamLab: Continuous, this time taking the experience outdoors. Sitting among the hustle and bustle of Hong Kong, “Resonating Life which Continues to Stand” is an abundance of egg-shaped structures covering the wedge of grass that makes Tamar Park. Softly radiating myriad hues into Continue reading “Dozens of Ovoids Radiate Colorful…",
+      "source_name": "Colossal",
+      "source_url": "https://www.thisiscolossal.com/2024/03/teamlab-continuous/",
+      "published_at": "01 Apr 2024 · 03:28 WIB",
+      "published_iso": "2024-03-31T20:28:38+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 28 Jan 2025",
+          "title": "Originally published 01 Apr 2024",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/recap-exhibit-design-trends-ces-2025/"
+              "url": "https://www.thisiscolossal.com/2024/03/teamlab-continuous/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/01/featured-bose-ces-2035-2.jpg",
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/03/teamLab-8.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/recap-exhibit-design-trends-ces-2025/",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2024/03/teamlab-continuous/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/01/bose-2-ces-2025.jpg",
-          "caption": "Bose_2_ CES 2025",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/recap-exhibit-design-trends-ces-2025/",
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/03/teamLab-4-1536x864.jpg",
+          "caption": "“Resonating Life which Continues to Stand.” All images © teamLab, shared with permission",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2024/03/teamlab-continuous/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/01/bose-3-ces-2025.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/recap-exhibit-design-trends-ces-2025/",
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/03/teamLab-2-1536x1024.jpg",
+          "caption": "Glowing orange, pink, and light green ovoid forms. They tower in height compared to the humans standing next to them.",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2024/03/teamlab-continuous/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-bedecccbcbebe6f7",
-      "category": "HOT NEWS · INDONESIA",
-      "story_type": "hot_news",
-      "title": "Google resmi jadi mitra AI dan pencarian Tim Nasional Indonesia",
-      "lede": "Perusahaan teknologi Google resmi menjalin kemitraan strategis selama tiga tahun dengan PT Garuda Sepak Bola Indonesia ...",
-      "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5915247/google-resmi-jadi-mitra-ai-dan-pencarian-tim-nasional-indonesia",
-      "published_at": "11 Dec 2026 · 17:05 WIB",
-      "published_iso": "2026-12-11T10:05:11+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://img.antaranews.com/cache/1200x800/2026/12/11/1001025843_1.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5915247/google-resmi-jadi-mitra-ai-dan-pencarian-tim-nasional-indonesia",
-          "kind": "feed"
-        },
-        {
-          "url": "https://img.antaranews.com/cache/270x180/2026/02/27/IMG_0043.jpeg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5915247/google-resmi-jadi-mitra-ai-dan-pencarian-tim-nasional-indonesia",
-          "kind": "feed"
-        },
-        {
-          "url": "https://img.antaranews.com/cache/270x180/2026/02/27/IMG_0043.jpeg",
-          "caption": "Gemini kini bisa jalankan aplikasi dan tugas secara otomatis di Mac",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5915247/google-resmi-jadi-mitra-ai-dan-pencarian-tim-nasional-indonesia",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-af3399d7694c1eb9",
-      "category": "FEATURE · CULTURE & DISCOVERY",
-      "story_type": "feature",
-      "title": "The horrors of ‘rebel canning’ and how to preserve food safely",
-      "lede": "‘Rebel canners’ insist that even a hamburger can go in a mason jar – but you risk potentially lethal illnesses if you ignore the science behind preserving food Recently, a woman took to Threads to report a kitchen mishap: her canned omelettes had exploded ! Egg, cheese and sausage everywhere. Oh well, it could have happened to anyone – at least, anyone in the “rebel canner” community, a subculture with a “your kitchen, your rules” philosophy.…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/wellness/2026/dec/11/how-to-safely-can-food",
-      "published_at": "12 Dec 2026 · 00:00 WIB",
-      "published_iso": "2026-12-11T17:00:10+00:00",
+      "id": "source-3d603b610965ca0d",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "5 Lessons in Immersive Storytelling from DesignScene and Secret Theatre",
+      "lede": "In 2023, global brand activation agency DesignScene acquired Secret Theatre, led by artistic director Richard Crawford, known for immersive productions like Edward Scissorhands in New York and the internationally acclaimed Hell Hath No Fury, which toured London, Hong Kong, and Singapore. It’s a partnership and evolution for both companies, as the worlds of immersive theatre […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/5-lessons-in-immersive-storytelling-from-designscene-and-secret-theatre/",
+      "published_at": "17 Dec 2024 · 21:53 WIB",
+      "published_iso": "2024-12-17T14:53:32+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
-          "type": "SOCIAL LINKS",
-          "title": "Posts and videos linked by the publisher",
-          "body": "These links were supplied by the publisher. They are discovery leads, not independently verified claims.",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 17 Dec 2024",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
-              "label": "x.com · open original post",
-              "url": "https://x.com/fadeastride/status/2126846339896201521"
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/5-lessons-in-immersive-storytelling-from-designscene-and-secret-theatre/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/6a24044b3072f5907c4ef3aecf20cc6e48477c3a/0_0_3000_2400/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=eac0acff115e379a5ad64f01c82a5ffe",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/12/rokucity-austin-sxsw-2023.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/wellness/2026/dec/11/how-to-safely-can-food",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/5-lessons-in-immersive-storytelling-from-designscene-and-secret-theatre/",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/6a24044b3072f5907c4ef3aecf20cc6e48477c3a/0_0_3000_2400/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=04f4c5c7bd428c771eb0cbd2269c31bc",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/04/istock-merger-people-combining-arrow-1536x1056.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/wellness/2026/dec/11/how-to-safely-can-food",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/5-lessons-in-immersive-storytelling-from-designscene-and-secret-theatre/",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/6a24044b3072f5907c4ef3aecf20cc6e48477c3a/0_0_3000_2400/master/3000.jpg?width=1300&dpr=2&s=none&crop=none",
-          "caption": "Illustration: Rita Liu/The Guardian Illustration: Rita Liu/The Guardian",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/wellness/2026/dec/11/how-to-safely-can-food",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/01/stock-people-merge.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/5-lessons-in-immersive-storytelling-from-designscene-and-secret-theatre/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-74795f291eda55ad",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
-      "lede": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding days. Moore, a Democrat, became the first governor to issue an emergency declaration in response to the attacks, clearing the way for Maryland to rapidly…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
-      "published_at": "12 Dec 2026 · 04:17 WIB",
-      "published_iso": "2026-12-11T21:17:05+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2f22eca456281d6088b05ae9dcba8100",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=b12ae757e6790102a1dd85aaaa02f149",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Wes Moore speaks during a press conference at the Maryland state house on 5 August 2025 in Annapolis. Photograph: Jamie Sabau/Getty Images Wes Moore speaks during a press conference at the Maryland state house on 5 August 2025 in Annapolis. Photograph: Jamie Sabau/Getty Images",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-c8160527cb047abf",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "UK economy stalls in October but overall growth robust",
-      "lede": "The economy failed to grow in October, which was weaker than analysts had expected.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-      "published_at": "11 Dec 2026 · 17:07 WIB",
-      "published_iso": "2026-12-11T10:07:51+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/56f5/live/e70b9530-f554-11f1-a177-cdd300155b36.jpg",
-          "caption": "People walk over a bridge in London - stock pic",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d2ed/live/7ba99530-f531-11f1-805c-df6553c0148b.jpg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d2ed/live/7ba99530-f531-11f1-805c-df6553c0148b.jpg",
-          "caption": "People walk over a bridge in London - stock pic",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-27e8e73c702dd3c6",
+      "id": "source-74e745573a247104",
       "category": "HOT NEWS · INDONESIA",
       "story_type": "hot_news",
-      "title": "Andi Amran Sulaiman resmi jadi Wakil Presiden RI",
-      "lede": "Andi Amran Sulaiman dilantik sebagai Wakil Presiden Republik Indonesia sisa masa jabatan 2024 - 2029 dalam Sidang ...",
+      "title": "Myanmar bentuk komite untuk tindak lanjuti putusan ICJ soal Rohingya",
+      "lede": "Pemerintah Myanmar membentuk komite pengarah beranggotakan 15 orang untuk mengkaji dan melaksanakan putusan penting ...",
       "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5915107/andi-amran-sulaiman-resmi-jadi-wakil-presiden-ri",
-      "published_at": "11 Dec 2026 · 16:21 WIB",
-      "published_iso": "2026-12-11T09:21:06+00:00",
+      "source_url": "https://www.antaranews.com/berita/5917099/myanmar-bentuk-komite-untuk-tindak-lanjuti-putusan-icj-soal-rohingya",
+      "published_at": "12 Dec 2026 · 14:53 WIB",
+      "published_iso": "2026-12-12T07:53:15+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://img.antaranews.com/cache/1200x800/2026/12/11/pelantikan-wakil-presiden-andi-amran-sulaiman-2928355_1.jpg",
+          "url": "https://img.antaranews.com/cache/1200x800/2026/11/21/thumbs_b_c_35a640c1c0b99fdddb743c551455a49a.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5915107/andi-amran-sulaiman-resmi-jadi-wakil-presiden-ri",
+          "credit_url": "https://www.antaranews.com/berita/5917099/myanmar-bentuk-komite-untuk-tindak-lanjuti-putusan-icj-soal-rohingya",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/12/11/IMG_4785.jpeg.webp",
+          "url": "https://img.antaranews.com/cache/270x180/2026/10/13/Ketua-Badan-PBB-untuk-HAM-Volker-Turk.jpg.webp",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5915107/andi-amran-sulaiman-resmi-jadi-wakil-presiden-ri",
+          "credit_url": "https://www.antaranews.com/berita/5917099/myanmar-bentuk-komite-untuk-tindak-lanjuti-putusan-icj-soal-rohingya",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/12/11/IMG_4785.jpeg",
-          "caption": "Prabowo tegaskan pemerintah perhatikan rakyat dari Aceh hingga Papua",
+          "url": "https://img.antaranews.com/cache/270x180/2026/10/13/Ketua-Badan-PBB-untuk-HAM-Volker-Turk.jpg",
+          "caption": "Usai putusan ICJ, PBB desak Myanmar Ttntaskan hak etnis Rohingya",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5915107/andi-amran-sulaiman-resmi-jadi-wakil-presiden-ri",
+          "credit_url": "https://www.antaranews.com/berita/5917099/myanmar-bentuk-komite-untuk-tindak-lanjuti-putusan-icj-soal-rohingya",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-cec9c04107f33087",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
-      "lede": "This blog is now closed Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s department hit by cyber-attack as Woolworths remains offline Albo said that “we are in an active conflict” and that fighting modern threats “is a shared responsibility”. “We are being tested constantly. Whether it be by foreign state actors or organised crime. So the threat is very real. I think the instances that we’ve seen…",
+      "id": "source-33536d626d63b40c",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "equine clinic: 1028arq designs an operating theater for horses in ecuador",
+      "lede": "1028arq’s design is immersive, enhancing the solemnity of the equine surgical process.",
+      "source_name": "Designboom",
+      "source_url": "https://www.designboom.com/architecture/equine-clinic-1028arq-operating-theater-horses-ecuador-08-29-2024/",
+      "published_at": "30 Aug 2024 · 01:35 WIB",
+      "published_iso": "2024-08-29T18:35:20+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 30 Aug 2024",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.designboom.com/architecture/equine-clinic-1028arq-operating-theater-horses-ecuador-08-29-2024/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.designboom.com/twitterimages/uploads/2024/08/equine-clinic-1028arq-ecuador-designboom-1200.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/architecture/equine-clinic-1028arq-operating-theater-horses-ecuador-08-29-2024/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2024/08/equine-clinic-1028arq-ecuador-designboom-1200.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/architecture/equine-clinic-1028arq-operating-theater-horses-ecuador-08-29-2024/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/dbsub/458522/2024-08-28/the-equine-clinic-an-operating-theater-for-horses-5-66cf88c0db79a.jpg",
+          "caption": "all images by Lo Simple",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/architecture/equine-clinic-1028arq-operating-theater-horses-ecuador-08-29-2024/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-30469f23a3362353",
+      "category": "FEATURE · CULTURE & DISCOVERY",
+      "story_type": "feature",
+      "title": "Poor sleep is bad for your health. Here’s how to start sleeping better",
+      "lede": "Experts share how to get a better night’s rest and why sleep is key to maintaining good health and overall wellbeing Tell us: what are the unusual ways you get together with friends? Good sleep, like productive work meetings and well-fitting pants , is a necessity of life that often remains frustratingly elusive. In the US, 50 million to 70 million Americans struggle with sleep disorders, and one in three adults do not regularly get the…",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
-      "published_at": "11 Dec 2026 · 13:16 WIB",
-      "published_iso": "2026-12-11T06:16:00+00:00",
+      "source_url": "https://www.theguardian.com/wellness/2026/dec/09/how-to-start-sleeping-better-experts",
+      "published_at": "10 Dec 2026 · 03:57 WIB",
+      "published_iso": "2026-12-09T20:57:24+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/04378f6e2f5179fdacf9e821b29fa83b5a20e882/295_0_2952_2363/master/2952.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=07339f53cee7525d56113708d366706a",
+          "url": "https://i.guim.co.uk/img/media/24ed5bb6b3bfe913f08c9bb71b9188d32997b27b/0_0_4000_3199/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b716e12e37c3fd95dea353d4c1e5763f",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+          "credit_url": "https://www.theguardian.com/wellness/2026/dec/09/how-to-start-sleeping-better-experts",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/04378f6e2f5179fdacf9e821b29fa83b5a20e882/295_0_2952_2363/master/2952.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&s=e61933a898d58f4f459ef16e193f6d5d",
+          "url": "https://i.guim.co.uk/img/media/24ed5bb6b3bfe913f08c9bb71b9188d32997b27b/0_0_4000_3199/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=bfca46515dbd4b0d19f1517a13e11e00",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+          "credit_url": "https://www.theguardian.com/wellness/2026/dec/09/how-to-start-sleeping-better-experts",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/04378f6e2f5179fdacf9e821b29fa83b5a20e882/295_0_2952_2363/master/2952.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "The leader of the opposition Angus Taylor. Photograph: Hilary Wardhaugh/Getty Images The leader of the opposition Angus Taylor. Photograph: Hilary Wardhaugh/Getty Images",
+          "url": "https://i.guim.co.uk/img/media/24ed5bb6b3bfe913f08c9bb71b9188d32997b27b/0_0_4000_3199/master/4000.jpg?width=1300&dpr=2&s=none&crop=none",
+          "caption": "‘Sleep is essential for maintaining a healthy brain and body,’ says Dr Philip Cheng. Illustration: Carmen Casado/The Guardian ‘Sleep is essential for maintaining a healthy brain and body,’ says Dr Philip Cheng. Illustration: Carmen Casado/The Guardian",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+          "credit_url": "https://www.theguardian.com/wellness/2026/dec/09/how-to-start-sleeping-better-experts",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-25f3f406a51a3554",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "Roundup: 10 Things We Loved in Trade Shows in 2024",
+      "lede": "One of our favorite perks of covering trade shows is exploring what’s happening around the exhibit floor throughout the year, tracking next-level innovation in translating business objectives to immersive storytelling and, frankly, just getting our minds blown. We rolled back the tape and came up with a list of things we loved this year and […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/roundup-10-things-we-loved-in-trade-shows-in-2024/",
+      "published_at": "16 Dec 2024 · 10:35 WIB",
+      "published_iso": "2024-12-16T03:35:37+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 16 Dec 2024",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/roundup-10-things-we-loved-in-trade-shows-in-2024/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/11/money-20-20-2024-data.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/roundup-10-things-we-loved-in-trade-shows-in-2024/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/11/eda-best-sustainability-boehringer-ingelheim-2024.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/roundup-10-things-we-loved-in-trade-shows-in-2024/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/10/hlth-2024-14-1536x1152.jpg",
+          "caption": "hlth usa 2024. _14",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/roundup-10-things-we-loved-in-trade-shows-in-2024/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-e8b9f6be97591878",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "Big, Bold, and Data-Driven: Trade Show Trends Fueling 2026",
+      "lede": "Trade shows and exhibits are heading into 2026 with a new level of ambition—bolder storytelling, smarter tech, and deeper attendee insight. From kinetic LED architecture and themed entrances that double as sponsorship goldmines, to actually personalized experiences, to sustainability strategies with real teeth, the year ahead promises a show floor that’s more immersive, more intentional, […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/trade-show-trends-fueling-2026/",
+      "published_at": "13 Dec 2025 · 01:08 WIB",
+      "published_iso": "2025-12-12T18:08:11+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 13 Dec 2025",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/trade-show-trends-fueling-2026/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/10/grocery-shop-expo-overhead-2025.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/trade-show-trends-fueling-2026/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/11/iaapa-expo-2025-occc-entrance-1-editorial.jpg",
+          "caption": "IAAPA Expo convention center Mattel entrance",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/trade-show-trends-fueling-2026/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/01/ces-sk-entry-2025.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/trade-show-trends-fueling-2026/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-efb2c34d35acadf9",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Belgian government resigns after failure to agree cost-cutting budget",
+      "lede": "Political crisis deepens as Bart De Wever’s five-party coalition fails to reach austerity savings deal The Belgian prime minister, Bart De Wever, has resigned and expressed “profound” disappointment after his five-party coalition government failed to agree a cost-cutting budget after months of negotiations. Despite earlier setting an end-of-year deadline for a deal, the Flemish conservative handed in his government’s resignation to King Philippe…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+      "published_at": "13 Dec 2026 · 01:38 WIB",
+      "published_iso": "2026-12-12T18:38:29+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/cb5e4118b7fcb26a793221cf70d2632005ef2d8d/318_14_2833_2266/master/2833.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=70d25470cbc95d33fe634745c26baf55",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/cb5e4118b7fcb26a793221cf70d2632005ef2d8d/318_14_2833_2266/master/2833.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=c7ccb6c959c69890e0eea7df40982425",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/cb5e4118b7fcb26a793221cf70d2632005ef2d8d/318_14_2833_2266/master/2833.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Bart De Wever is to remain in charge in a caretaker capacity. Photograph: Denis Balibouse/Reuters Bart De Wever is to remain in charge in a caretaker capacity. Photograph: Denis Balibouse/Reuters",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-9378ac1744805ecc",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "Kokako Organic Coffee Roasters Single Origin Packaging",
+      "lede": "Design Dairy’s approach to Kokako Organic Coffee Roasters’ Single Origin Packaging updated the brand’s visual identity while addressing the practical challenges of shelf presence and transit functionality. The incorporation of a unique local bird illustration for each variant, presented in a punchy, block style, not only added a playful touch but also allowed each coffee […]",
+      "source_name": "The Dieline",
+      "source_url": "https://thedieline.com/kkako-organic-coffee-roasters-single-origin-packaging/",
+      "published_at": "20 Dec 2023 · 10:00 WIB",
+      "published_iso": "2023-12-20T03:00:00+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 20 Dec 2023",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://thedieline.com/kkako-organic-coffee-roasters-single-origin-packaging/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2023/11/6d52e63e-c95d-4be7-9cb3-b82a4092092a_DD__Kokako_SO_1.png",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Dieline (publisher source; original credit at source)",
+          "credit_url": "https://thedieline.com/kkako-organic-coffee-roasters-single-origin-packaging/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2023/11/6d52e63e-c95d-4be7-9cb3-b82a4092092a_DD__Kokako_SO_1.png?resize=1536%2C864&quality=65&ssl=1",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Dieline (publisher source; original credit at source)",
+          "credit_url": "https://thedieline.com/kkako-organic-coffee-roasters-single-origin-packaging/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://thedieline.com/kkako-organic-coffee-roasters-single-origin-packaging/zm4xe7s7sn9j",
+          "caption": "Editorial photograph",
+          "credit": "The Dieline (publisher source; original credit at source)",
+          "credit_url": "https://thedieline.com/kkako-organic-coffee-roasters-single-origin-packaging/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-6d216faaa105511a",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "lede": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "published_at": "13 Dec 2026 · 00:15 WIB",
+      "published_iso": "2026-12-12T17:15:24+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
+          "caption": "Belgian Prime Minister Bart De Wever",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
+          "caption": "Belgian Prime Minister Bart De Wever",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-9bec0049a773ab53",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "lede": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "published_at": "13 Dec 2026 · 01:35 WIB",
+      "published_iso": "2026-12-12T18:35:31+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
+          "caption": "The US Capitol building",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
+          "caption": "The US Capitol building",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-414296df0696de1e",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "lede": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+      "published_at": "12 Dec 2026 · 20:56 WIB",
+      "published_iso": "2026-12-12T13:56:31+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg",
+          "caption": "Carles Puigdemont pictured outside the the Catalan regional parliament. He is wearing a navy jacket. People are standing behind him in the background.",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg.webp",
+          "caption": "Image caption, Puigdemont outside the Catalan regional parliament on Saturday, after his return to Spain",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg",
+          "caption": "Image caption, Puigdemont outside the Catalan regional parliament on Saturday, after his return to Spain",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         }
       ]
