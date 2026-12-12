@@ -1,10 +1,19 @@
 {
   "date": "2026-12-13",
-  "updated_at": "2026-12-13T01:58:34+07:00",
+  "updated_at": "2026-12-13T05:07:17+07:00",
   "demo": false,
   "feed_based": true,
   "intro": "Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.",
   "seen_urls": [
+    "https://www.eventmarketer.com/article/cannabis-brand-spherex-skate-parties",
+    "https://www.eventmarketer.com/article/experiential-in-color-mentorship-2025-gerry-rojas-natalie-azcona",
+    "https://www.antaranews.com/berita/5916759/airlangga-ri-perjuangkan-ruang-kebijakan-negara-berkembang-di-g20",
+    "https://www.eventmarketer.com/article/podcast-part-2-paris-canada-olympic-house-mosaic-wasserman",
+    "https://www.vice.com/en/article/charli-xcx-reveals-why-shes-taking-a-break-at-the-height-of-her-career",
+    "https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments",
+    "https://otomotif.antaranews.com/berita/5916483/daftar-5-jenis-kendaraan-yang-tidak-perlu-bayar-pajak-tahunan",
+    "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+    "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight",
     "https://www.thisiscolossal.com/2024/03/teamlab-continuous",
     "https://www.eventmarketer.com/article/5-lessons-in-immersive-storytelling-from-designscene-and-secret-theatre",
     "https://www.antaranews.com/berita/5917099/myanmar-bentuk-komite-untuk-tindak-lanjuti-putusan-icj-soal-rohingya",
@@ -476,535 +485,358 @@
   ],
   "stories": [
     {
-      "id": "source-a6d226881ed01feb",
-      "category": "ARCHIVE FEATURE · ART & CULTURE",
-      "story_type": "archive_feature",
-      "title": "Dozens of Ovoids Radiate Colorful Light in teamLab’s Newest Interactive Installation",
-      "lede": "Tokyo-based international art collective teamLab (previously) returns with another interactive exhibition titled teamLab: Continuous, this time taking the experience outdoors. Sitting among the hustle and bustle of Hong Kong, “Resonating Life which Continues to Stand” is an abundance of egg-shaped structures covering the wedge of grass that makes Tamar Park. Softly radiating myriad hues into Continue reading “Dozens of Ovoids Radiate Colorful…",
-      "source_name": "Colossal",
-      "source_url": "https://www.thisiscolossal.com/2024/03/teamlab-continuous/",
-      "published_at": "01 Apr 2024 · 03:28 WIB",
-      "published_iso": "2024-03-31T20:28:38+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 01 Apr 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.thisiscolossal.com/2024/03/teamlab-continuous/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/03/teamLab-8.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/03/teamlab-continuous/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/03/teamLab-4-1536x864.jpg",
-          "caption": "“Resonating Life which Continues to Stand.” All images © teamLab, shared with permission",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/03/teamlab-continuous/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/03/teamLab-2-1536x1024.jpg",
-          "caption": "Glowing orange, pink, and light green ovoid forms. They tower in height compared to the humans standing next to them.",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/03/teamlab-continuous/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-3d603b610965ca0d",
+      "id": "source-52ec82d4a9257f80",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "5 Lessons in Immersive Storytelling from DesignScene and Secret Theatre",
-      "lede": "In 2023, global brand activation agency DesignScene acquired Secret Theatre, led by artistic director Richard Crawford, known for immersive productions like Edward Scissorhands in New York and the internationally acclaimed Hell Hath No Fury, which toured London, Hong Kong, and Singapore. It’s a partnership and evolution for both companies, as the worlds of immersive theatre […]",
+      "title": "Inside Cannabis Brand Spherex’s Community Skating Event Strategy",
+      "lede": "Cannabis brand Spherex has found a lot of success leaning into activity-based events—a strategy Katie Mattox, vp-marketing, says was “partially intentional, partially by accident.” After hosting a roller-skating party inspired by the release of a Taylor Swift album a few years ago, Spherex discovered that its community enjoyed skating and wanted more. Around the same […]",
       "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/5-lessons-in-immersive-storytelling-from-designscene-and-secret-theatre/",
-      "published_at": "17 Dec 2024 · 21:53 WIB",
-      "published_iso": "2024-12-17T14:53:32+00:00",
+      "source_url": "https://www.eventmarketer.com/article/cannabis-brand-spherex-skate-parties/",
+      "published_at": "19 Dec 2025 · 20:00 WIB",
+      "published_iso": "2025-12-19T13:00:24+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 17 Dec 2024",
+          "title": "Originally published 19 Dec 2025",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/5-lessons-in-immersive-storytelling-from-designscene-and-secret-theatre/"
+              "url": "https://www.eventmarketer.com/article/cannabis-brand-spherex-skate-parties/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/12/rokucity-austin-sxsw-2023.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/12/spherex-halloween-skating-event-1.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/5-lessons-in-immersive-storytelling-from-designscene-and-secret-theatre/",
+          "credit_url": "https://www.eventmarketer.com/article/cannabis-brand-spherex-skate-parties/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/04/istock-merger-people-combining-arrow-1536x1056.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/12/spherex-halloween-skating-event-4-editorial.jpg",
+          "caption": "Spherex skating party in Denver",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/5-lessons-in-immersive-storytelling-from-designscene-and-secret-theatre/",
+          "credit_url": "https://www.eventmarketer.com/article/cannabis-brand-spherex-skate-parties/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/01/stock-people-merge.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/12/spherex-halloween-skating-event-3.jpg",
+          "caption": "Spherex skating party in Denver",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/5-lessons-in-immersive-storytelling-from-designscene-and-secret-theatre/",
+          "credit_url": "https://www.eventmarketer.com/article/cannabis-brand-spherex-skate-parties/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-74e745573a247104",
+      "id": "source-971a6b7d457d6232",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "Experiential in Color Mentorship Q&A: Gerry Rojas and Natalie Azcona",
+      "lede": "In 2025, EM expanded the scope of its Experiential in Color recognition program to include a new mentorship initiative led by a steering committee of industry professionals. We spoke with three mentor/mentee pairs about what the experience has meant to them. Mentor Gerry Rojas and mentee Natalie Azcona know all too well how the events […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/experiential-in-color-mentorship-2025-gerry-rojas-natalie-azcona/",
+      "published_at": "23 Dec 2025 · 22:00 WIB",
+      "published_iso": "2025-12-23T15:00:01+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 23 Dec 2025",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/experiential-in-color-mentorship-2025-gerry-rojas-natalie-azcona/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/12/eic-2025-mentorship-gerry-natalie.png",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/experiential-in-color-mentorship-2025-gerry-rojas-natalie-azcona/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/08/coca-cola-essence-fest-2026-eventmarketer-1-1536x1025.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/experiential-in-color-mentorship-2025-gerry-rojas-natalie-azcona/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/09/edgardcooper-petholidaycalendar-2026-eventmarketer-ball-ball-1.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/experiential-in-color-mentorship-2025-gerry-rojas-natalie-azcona/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-fccbd848308cf037",
       "category": "HOT NEWS · INDONESIA",
       "story_type": "hot_news",
-      "title": "Myanmar bentuk komite untuk tindak lanjuti putusan ICJ soal Rohingya",
-      "lede": "Pemerintah Myanmar membentuk komite pengarah beranggotakan 15 orang untuk mengkaji dan melaksanakan putusan penting ...",
+      "title": "Airlangga: RI perjuangkan ruang kebijakan negara berkembang di G20",
+      "lede": "Menteri Koordinator Bidang Perekonomian Airlangga Hartarto menyampaikan Indonesia memperjuangkan ruang kebijakan yang ...",
       "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5917099/myanmar-bentuk-komite-untuk-tindak-lanjuti-putusan-icj-soal-rohingya",
-      "published_at": "12 Dec 2026 · 14:53 WIB",
-      "published_iso": "2026-12-12T07:53:15+00:00",
+      "source_url": "https://www.antaranews.com/berita/5916759/airlangga-ri-perjuangkan-ruang-kebijakan-negara-berkembang-di-g20",
+      "published_at": "12 Dec 2026 · 11:15 WIB",
+      "published_iso": "2026-12-12T04:15:51+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://img.antaranews.com/cache/1200x800/2026/11/21/thumbs_b_c_35a640c1c0b99fdddb743c551455a49a.jpg",
+          "url": "https://img.antaranews.com/cache/1200x800/2026/12/12/publikasi_1796983422_6b1bca7e20b70.jpeg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5917099/myanmar-bentuk-komite-untuk-tindak-lanjuti-putusan-icj-soal-rohingya",
+          "credit_url": "https://www.antaranews.com/berita/5916759/airlangga-ri-perjuangkan-ruang-kebijakan-negara-berkembang-di-g20",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/10/13/Ketua-Badan-PBB-untuk-HAM-Volker-Turk.jpg.webp",
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/PRESIDEN-BERTOLAK-KE-MIAMI-AS-UNTUK-HADIRI-KTT-G20.jpg.webp",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5917099/myanmar-bentuk-komite-untuk-tindak-lanjuti-putusan-icj-soal-rohingya",
+          "credit_url": "https://www.antaranews.com/berita/5916759/airlangga-ri-perjuangkan-ruang-kebijakan-negara-berkembang-di-g20",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/10/13/Ketua-Badan-PBB-untuk-HAM-Volker-Turk.jpg",
-          "caption": "Usai putusan ICJ, PBB desak Myanmar Ttntaskan hak etnis Rohingya",
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/PRESIDEN-BERTOLAK-KE-MIAMI-AS-UNTUK-HADIRI-KTT-G20.jpg",
+          "caption": "Presiden bertolak ke Miami, AS untuk hadiri KTT G20",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5917099/myanmar-bentuk-komite-untuk-tindak-lanjuti-putusan-icj-soal-rohingya",
+          "credit_url": "https://www.antaranews.com/berita/5916759/airlangga-ri-perjuangkan-ruang-kebijakan-negara-berkembang-di-g20",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-33536d626d63b40c",
+      "id": "source-910002bb0f4300dd",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "equine clinic: 1028arq designs an operating theater for horses in ecuador",
-      "lede": "1028arq’s design is immersive, enhancing the solemnity of the equine surgical process.",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/architecture/equine-clinic-1028arq-operating-theater-horses-ecuador-08-29-2024/",
-      "published_at": "30 Aug 2024 · 01:35 WIB",
-      "published_iso": "2024-08-29T18:35:20+00:00",
+      "title": "Podcast: Inside Canada Olympic House and Air Canada’s Paris 2024 Campaign, with Mosaic and Wasserman",
+      "lede": "The Event Peeps Podcast returns with part two of our look back on one of the year’s biggest events, the Paris 2024 Olympic and Paralympic Games. In this episode, we’re going inside Canada Olympic House, one of 30-plus hospitality houses organized by National Olympic Committees that popped up in the city to support athletes, their […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/podcast-part-2-paris-canada-olympic-house-mosaic-wasserman/",
+      "published_at": "21 Dec 2024 · 04:55 WIB",
+      "published_iso": "2024-12-20T21:55:57+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 30 Aug 2024",
+          "title": "Originally published 21 Dec 2024",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.designboom.com/architecture/equine-clinic-1028arq-operating-theater-horses-ecuador-08-29-2024/"
+              "url": "https://www.eventmarketer.com/article/podcast-part-2-paris-canada-olympic-house-mosaic-wasserman/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.designboom.com/twitterimages/uploads/2024/08/equine-clinic-1028arq-ecuador-designboom-1200.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/12/event-peeps-page-paris-olympics-part2.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/equine-clinic-1028arq-operating-theater-horses-ecuador-08-29-2024/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2024/08/equine-clinic-1028arq-ecuador-designboom-1200.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/equine-clinic-1028arq-operating-theater-horses-ecuador-08-29-2024/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/dbsub/458522/2024-08-28/the-equine-clinic-an-operating-theater-for-horses-5-66cf88c0db79a.jpg",
-          "caption": "all images by Lo Simple",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/equine-clinic-1028arq-operating-theater-horses-ecuador-08-29-2024/",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/podcast-part-2-paris-canada-olympic-house-mosaic-wasserman/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-30469f23a3362353",
+      "id": "source-0706612e41ba7d6c",
       "category": "FEATURE · CULTURE & DISCOVERY",
       "story_type": "feature",
-      "title": "Poor sleep is bad for your health. Here’s how to start sleeping better",
-      "lede": "Experts share how to get a better night’s rest and why sleep is key to maintaining good health and overall wellbeing Tell us: what are the unusual ways you get together with friends? Good sleep, like productive work meetings and well-fitting pants , is a necessity of life that often remains frustratingly elusive. In the US, 50 million to 70 million Americans struggle with sleep disorders, and one in three adults do not regularly get the…",
+      "title": "Charli XCX Reveals Why She’s Taking a Break at the Height of Her Career",
+      "lede": "Charli XCX revealed in an essay that she planned on taking a break from her own music career to collaborate with others instead. The post Charli XCX Reveals Why She’s Taking a Break at the Height of Her Career appeared first on VICE .",
+      "source_name": "VICE",
+      "source_url": "https://www.vice.com/en/article/charli-xcx-reveals-why-shes-taking-a-break-at-the-height-of-her-career/",
+      "published_at": "13 Dec 2026 · 02:04 WIB",
+      "published_iso": "2026-12-12T19:04:03+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Why-One-of-The-Hottest-Pop-Stars-Today-is-Actually-Taking-a-Break-From-Their-Career.jpg?w=1200",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/charli-xcx-reveals-why-shes-taking-a-break-at-the-height-of-her-career/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/New-Data-Suggests-Christian-Music-is-Being-Dominated-by-AI-Generated-Artists.jpg",
+          "caption": "(Photo by wwing/Getty Images)",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/charli-xcx-reveals-why-shes-taking-a-break-at-the-height-of-her-career/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Why-Being-Too-Independent-Could-Be-Ruining-Your-Chances-of-Finding-Love.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/charli-xcx-reveals-why-shes-taking-a-break-at-the-height-of-her-career/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-14297c91c8d9a480",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "£90bn of water firms’ debts could be reclassified as UK government’s",
+      "lede": "Move would remove reason for avoiding full-blown nationalisation of sector in England and Wales, say campaigners The UK’s statistics agency is considering whether to reclassify more than £90bn-worth of liabilities owed by English and Welsh water companies as public debt, even before Andy Burnham announces his plans for the sector. In a little-noticed announcement about its “forward work plan”, published in October, the Office for National…",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/wellness/2026/dec/09/how-to-start-sleeping-better-experts",
-      "published_at": "10 Dec 2026 · 03:57 WIB",
-      "published_iso": "2026-12-09T20:57:24+00:00",
+      "source_url": "https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments",
+      "published_at": "12 Dec 2026 · 20:30 WIB",
+      "published_iso": "2026-12-12T13:30:47+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/24ed5bb6b3bfe913f08c9bb71b9188d32997b27b/0_0_4000_3199/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b716e12e37c3fd95dea353d4c1e5763f",
+          "url": "https://i.guim.co.uk/img/media/bcb42e80498ce4584408c4ca5cef1b858895e86a/259_0_4529_3624/master/4529.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=16f2d3ba7904985aba43232518fd328a",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/wellness/2026/dec/09/how-to-start-sleeping-better-experts",
+          "credit_url": "https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/24ed5bb6b3bfe913f08c9bb71b9188d32997b27b/0_0_4000_3199/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=bfca46515dbd4b0d19f1517a13e11e00",
+          "url": "https://i.guim.co.uk/img/media/bcb42e80498ce4584408c4ca5cef1b858895e86a/259_0_4529_3624/master/4529.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=216a433fe3664252de653c397f0c012a",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/wellness/2026/dec/09/how-to-start-sleeping-better-experts",
+          "credit_url": "https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/24ed5bb6b3bfe913f08c9bb71b9188d32997b27b/0_0_4000_3199/master/4000.jpg?width=1300&dpr=2&s=none&crop=none",
-          "caption": "‘Sleep is essential for maintaining a healthy brain and body,’ says Dr Philip Cheng. Illustration: Carmen Casado/The Guardian ‘Sleep is essential for maintaining a healthy brain and body,’ says Dr Philip Cheng. Illustration: Carmen Casado/The Guardian",
+          "url": "https://i.guim.co.uk/img/media/bcb42e80498ce4584408c4ca5cef1b858895e86a/259_0_4529_3624/master/4529.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Protesters gather in central London in November to show their opposition to a bailout of Thames Water. Photograph: Aaron Chown/PA Protesters gather in central London in November to show their opposition to a bailout of Thames Water. Photograph: Aaron Chown/PA",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/wellness/2026/dec/09/how-to-start-sleeping-better-experts",
+          "credit_url": "https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-25f3f406a51a3554",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "Roundup: 10 Things We Loved in Trade Shows in 2024",
-      "lede": "One of our favorite perks of covering trade shows is exploring what’s happening around the exhibit floor throughout the year, tracking next-level innovation in translating business objectives to immersive storytelling and, frankly, just getting our minds blown. We rolled back the tape and came up with a list of things we loved this year and […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/roundup-10-things-we-loved-in-trade-shows-in-2024/",
-      "published_at": "16 Dec 2024 · 10:35 WIB",
-      "published_iso": "2024-12-16T03:35:37+00:00",
+      "id": "source-0b56c8a1c1d77ba4",
+      "category": "HOT NEWS · INDONESIA",
+      "story_type": "hot_news",
+      "title": "Daftar 5 jenis kendaraan yang tidak perlu bayar pajak tahunan",
+      "lede": "Pemilik kendaraan bermotor di Indonesia umumnya memiliki kewajiban membayar Pajak Kendaraan Bermotor (PKB) setiap ...",
+      "source_name": "ANTARA News",
+      "source_url": "https://otomotif.antaranews.com/berita/5916483/daftar-5-jenis-kendaraan-yang-tidak-perlu-bayar-pajak-tahunan",
+      "published_at": "12 Dec 2026 · 06:11 WIB",
+      "published_iso": "2026-12-11T23:11:05+00:00",
       "feed_preview": true,
       "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 16 Dec 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/roundup-10-things-we-loved-in-trade-shows-in-2024/"
-            }
-          ]
-        }
-      ],
+      "cards": [],
       "images": [
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/11/money-20-20-2024-data.jpg",
+          "url": "https://cdn.antaranews.com/cache/1200x800/2026/12/06/1001435518.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/roundup-10-things-we-loved-in-trade-shows-in-2024/",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://otomotif.antaranews.com/berita/5916483/daftar-5-jenis-kendaraan-yang-tidak-perlu-bayar-pajak-tahunan",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/11/eda-best-sustainability-boehringer-ingelheim-2024.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/roundup-10-things-we-loved-in-trade-shows-in-2024/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/10/hlth-2024-14-1536x1152.jpg",
-          "caption": "hlth usa 2024. _14",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/roundup-10-things-we-loved-in-trade-shows-in-2024/",
+          "url": "https://img.antaranews.com/cache/800x533/2026/12/06/1001435518.jpg",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "ANTARA News",
+          "credit_url": "https://otomotif.antaranews.com/berita/5916483/daftar-5-jenis-kendaraan-yang-tidak-perlu-bayar-pajak-tahunan",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-e8b9f6be97591878",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "Big, Bold, and Data-Driven: Trade Show Trends Fueling 2026",
-      "lede": "Trade shows and exhibits are heading into 2026 with a new level of ambition—bolder storytelling, smarter tech, and deeper attendee insight. From kinetic LED architecture and themed entrances that double as sponsorship goldmines, to actually personalized experiences, to sustainability strategies with real teeth, the year ahead promises a show floor that’s more immersive, more intentional, […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/trade-show-trends-fueling-2026/",
-      "published_at": "13 Dec 2025 · 01:08 WIB",
-      "published_iso": "2025-12-12T18:08:11+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 13 Dec 2025",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/trade-show-trends-fueling-2026/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/10/grocery-shop-expo-overhead-2025.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/trade-show-trends-fueling-2026/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/11/iaapa-expo-2025-occc-entrance-1-editorial.jpg",
-          "caption": "IAAPA Expo convention center Mattel entrance",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/trade-show-trends-fueling-2026/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/01/ces-sk-entry-2025.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/trade-show-trends-fueling-2026/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-efb2c34d35acadf9",
+      "id": "source-d8a3a0920638b32c",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Belgian government resigns after failure to agree cost-cutting budget",
-      "lede": "Political crisis deepens as Bart De Wever’s five-party coalition fails to reach austerity savings deal The Belgian prime minister, Bart De Wever, has resigned and expressed “profound” disappointment after his five-party coalition government failed to agree a cost-cutting budget after months of negotiations. Despite earlier setting an end-of-year deadline for a deal, the Flemish conservative handed in his government’s resignation to King Philippe…",
+      "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+      "lede": "Former national basketball team player and married couple among those killed in series of strikes Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team player and a married couple, according to local and medical sources. The strikes came on Gadi Eisenkot’s first full day as Israel’s prime minister after the Knesset voted 58 to 50 to approve a new government led by Israel’s former military chief, who has…",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
-      "published_at": "13 Dec 2026 · 01:38 WIB",
-      "published_iso": "2026-12-12T18:38:29+00:00",
+      "source_url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+      "published_at": "12 Dec 2026 · 18:50 WIB",
+      "published_iso": "2026-12-12T11:50:21+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/cb5e4118b7fcb26a793221cf70d2632005ef2d8d/318_14_2833_2266/master/2833.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=70d25470cbc95d33fe634745c26baf55",
+          "url": "https://i.guim.co.uk/img/media/23a377b80976bafd587f1fd75fa2e4443f9a9834/39_0_3752_3000/master/3752.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fb9b90929b5ae9544b3643c6d9f6d5f4",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/cb5e4118b7fcb26a793221cf70d2632005ef2d8d/318_14_2833_2266/master/2833.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=c7ccb6c959c69890e0eea7df40982425",
+          "url": "https://i.guim.co.uk/img/media/23a377b80976bafd587f1fd75fa2e4443f9a9834/39_0_3752_3000/master/3752.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=a62d96a66727c92ef26d754ab67c0cec",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/cb5e4118b7fcb26a793221cf70d2632005ef2d8d/318_14_2833_2266/master/2833.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Bart De Wever is to remain in charge in a caretaker capacity. Photograph: Denis Balibouse/Reuters Bart De Wever is to remain in charge in a caretaker capacity. Photograph: Denis Balibouse/Reuters",
+          "url": "https://i.guim.co.uk/img/media/23a377b80976bafd587f1fd75fa2e4443f9a9834/39_0_3752_3000/master/3752.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Rescue workers transport three wounded Palestinians to Nasser medical complex after an Israeli drone strike on a tent in al-Mawasi, west of Khan Younis. Photograph: Tariq Mohammad/APAImages/Shutterstock Rescue workers transport three wounded Palestinians to Nasser medical complex",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-9378ac1744805ecc",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "Kokako Organic Coffee Roasters Single Origin Packaging",
-      "lede": "Design Dairy’s approach to Kokako Organic Coffee Roasters’ Single Origin Packaging updated the brand’s visual identity while addressing the practical challenges of shelf presence and transit functionality. The incorporation of a unique local bird illustration for each variant, presented in a punchy, block style, not only added a playful touch but also allowed each coffee […]",
-      "source_name": "The Dieline",
-      "source_url": "https://thedieline.com/kkako-organic-coffee-roasters-single-origin-packaging/",
-      "published_at": "20 Dec 2023 · 10:00 WIB",
-      "published_iso": "2023-12-20T03:00:00+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 20 Dec 2023",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://thedieline.com/kkako-organic-coffee-roasters-single-origin-packaging/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2023/11/6d52e63e-c95d-4be7-9cb3-b82a4092092a_DD__Kokako_SO_1.png",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Dieline (publisher source; original credit at source)",
-          "credit_url": "https://thedieline.com/kkako-organic-coffee-roasters-single-origin-packaging/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2023/11/6d52e63e-c95d-4be7-9cb3-b82a4092092a_DD__Kokako_SO_1.png?resize=1536%2C864&quality=65&ssl=1",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Dieline (publisher source; original credit at source)",
-          "credit_url": "https://thedieline.com/kkako-organic-coffee-roasters-single-origin-packaging/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://thedieline.com/kkako-organic-coffee-roasters-single-origin-packaging/zm4xe7s7sn9j",
-          "caption": "Editorial photograph",
-          "credit": "The Dieline (publisher source; original credit at source)",
-          "credit_url": "https://thedieline.com/kkako-organic-coffee-roasters-single-origin-packaging/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-6d216faaa105511a",
+      "id": "source-a4f83b47ef6fc2b1",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Belgium's prime minister resigns after failed budget negotiations",
-      "lede": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-      "published_at": "13 Dec 2026 · 00:15 WIB",
-      "published_iso": "2026-12-12T17:15:24+00:00",
+      "title": "Netanyahu’s fall may bring short-term relief to the Palestinians but the occupation has no end in sight",
+      "lede": "Eisenkot promises meaningful change as prime minister but is unlikely to roll back the wave of illegal settlements The ousting of Benjamin Netanyahu’s far-right government is likely to bring some immediate relief for Palestinians enduring the most intense Israeli violence, whether from militias in the occupied West Bank or through the siege and military strikes in Gaza. The change of government offers little hope for political progress on ending…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight",
+      "published_at": "12 Dec 2026 · 13:00 WIB",
+      "published_iso": "2026-12-12T06:00:30+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
-          "caption": "Belgian Prime Minister Bart De Wever",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg.webp",
+          "url": "https://i.guim.co.uk/img/media/82822400dee1acdfe46798131caf40a30cb6d22e/324_0_1666_1333/master/1666.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5cfd8e636b108a8615f0029c542dd43d",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
-          "caption": "Belgian Prime Minister Bart De Wever",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-9bec0049a773ab53",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Senate passes funding bill to avert US government shutdown",
-      "lede": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-      "published_at": "13 Dec 2026 · 01:35 WIB",
-      "published_iso": "2026-12-12T18:35:31+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
-          "caption": "The US Capitol building",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg.webp",
+          "url": "https://i.guim.co.uk/img/media/82822400dee1acdfe46798131caf40a30cb6d22e/324_0_1666_1333/master/1666.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=f103c3d3ecf656a863cc4a298f01ea37",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
-          "caption": "The US Capitol building",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-414296df0696de1e",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-      "lede": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-      "published_at": "12 Dec 2026 · 20:56 WIB",
-      "published_iso": "2026-12-12T13:56:31+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg",
-          "caption": "Carles Puigdemont pictured outside the the Catalan regional parliament. He is wearing a navy jacket. People are standing behind him in the background.",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg.webp",
-          "caption": "Image caption, Puigdemont outside the Catalan regional parliament on Saturday, after his return to Spain",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg",
-          "caption": "Image caption, Puigdemont outside the Catalan regional parliament on Saturday, after his return to Spain",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+          "url": "https://i.guim.co.uk/img/media/82822400dee1acdfe46798131caf40a30cb6d22e/324_0_1666_1333/master/1666.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Gadi Eisenkot visits the Western Wall in Jerusalem to mark his swearing-in as prime minister on Friday. Photograph: Arnon Busani/The Western Wall Heritage Foundation/AP Gadi Eisenkot visits the Western Wall in Jerusalem to mark his swearing-in as prime minister on Friday. Photogr",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight",
           "kind": "feed"
         }
       ]
