@@ -1,10 +1,25 @@
 {
-  "date": "2026-12-13",
-  "updated_at": "2026-12-13T05:07:17+07:00",
+  "date": "2026-12-14",
+  "updated_at": "2026-12-14T01:31:24+07:00",
   "demo": false,
   "feed_based": true,
   "intro": "Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.",
   "seen_urls": [
+    "https://www.thisiscolossal.com/2024/02/join-or-die-documentary",
+    "https://www.eventmarketer.com/event/2024-experience-design-awards",
+    "https://www.antaranews.com/berita/5918527/32-rt-di-jakarta-terendam-banjir-ketinggian-air-capai-90-cm",
+    "https://www.eventmarketer.com/article/the-movement-metric-a-new-kpi-for-experiential-marketers",
+    "https://www.vice.com/en/article/the-surprising-reason-waiting-in-long-lines-might-be-bad-for-your-health",
+    "https://thedieline.com/oras-new-look-packs-a-gut-punch-of-clean-design",
+    "https://ussfeed.com/exclusive-interview-aldila-karina-seribet-apa-ngundang-artis-konser-ke-indonesia/editorial",
+    "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
+    "https://www.theguardian.com/commentisfree/2026/dec/13/desktop-art-whitney-exhibit",
+    "https://www.vice.com/en/article/ready-to-feel-old-relive-the-peak-of-twee-with-this-sweet-zooey-deschanel-and-joseph-gordon-levitt-duet",
+    "https://www.eventmarketer.com/article/7-future-proof-experiential-trends",
+    "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+    "https://www.vice.com/en/article/infinity-nikki-drama-continues-as-developer-retcons-games-intro-story-section",
+    "https://www.antaranews.com/berita/5918579/tim-dvi-identifikasi-korban-helikopter-jatuh-di-rs-dustira-cimahi",
+    "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_campaign=rss&at_medium=RSS",
     "https://www.eventmarketer.com/article/cannabis-brand-spherex-skate-parties",
     "https://www.eventmarketer.com/article/experiential-in-color-mentorship-2025-gerry-rojas-natalie-azcona",
     "https://www.antaranews.com/berita/5916759/airlangga-ri-perjuangkan-ruang-kebijakan-negara-berkembang-di-g20",
@@ -485,358 +500,669 @@
   ],
   "stories": [
     {
-      "id": "source-52ec82d4a9257f80",
-      "category": "ARCHIVE FEATURE · CREATIVE",
+      "id": "source-bbb4795e211396ab",
+      "category": "ARCHIVE FEATURE · ART & CULTURE",
       "story_type": "archive_feature",
-      "title": "Inside Cannabis Brand Spherex’s Community Skating Event Strategy",
-      "lede": "Cannabis brand Spherex has found a lot of success leaning into activity-based events—a strategy Katie Mattox, vp-marketing, says was “partially intentional, partially by accident.” After hosting a roller-skating party inspired by the release of a Taylor Swift album a few years ago, Spherex discovered that its community enjoyed skating and wanted more. Around the same […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/cannabis-brand-spherex-skate-parties/",
-      "published_at": "19 Dec 2025 · 20:00 WIB",
-      "published_iso": "2025-12-19T13:00:24+00:00",
+      "title": "A Forthcoming Documentary Examines How Civic Life in America Is a Matter of ‘Join or Die’",
+      "lede": "“This is Bob. Bob is a big fan of clubs,” the narrator opens in the trailer for the forthcoming documentary Join or Die. “And this is a film about why you should join one and how Bob discovered that the fate of America depends on it.” Bob, or Robert D. Putnam, is an acclaimed political Continue reading “A Forthcoming Documentary Examines How Civic Life in America Is a Matter of ‘Join or Die’”",
+      "source_name": "Colossal",
+      "source_url": "https://www.thisiscolossal.com/2024/02/join-or-die-documentary/",
+      "published_at": "23 Feb 2024 · 00:01 WIB",
+      "published_iso": "2024-02-22T17:01:13+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 19 Dec 2025",
+          "title": "Originally published 23 Feb 2024",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/cannabis-brand-spherex-skate-parties/"
+              "url": "https://www.thisiscolossal.com/2024/02/join-or-die-documentary/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/12/spherex-halloween-skating-event-1.jpg",
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/02/join-or-die-2.jpeg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/cannabis-brand-spherex-skate-parties/",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2024/02/join-or-die-documentary/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/12/spherex-halloween-skating-event-4-editorial.jpg",
-          "caption": "Spherex skating party in Denver",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/cannabis-brand-spherex-skate-parties/",
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/02/join-or-die-4-1536x830.jpeg",
+          "caption": "A still from the trailer for the documentary 'Join or Die' featuring Robert Putnam with the text \"This is Bob.\" on top.",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2024/02/join-or-die-documentary/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/12/spherex-halloween-skating-event-3.jpg",
-          "caption": "Spherex skating party in Denver",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/cannabis-brand-spherex-skate-parties/",
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/02/join-or-die-3-1536x833.jpeg",
+          "caption": "A still from the trailer for the documentary 'Join or Die' featuring old footage of people playing cards.",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2024/02/join-or-die-documentary/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-971a6b7d457d6232",
+      "id": "source-4fe9203255355c12",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "Experiential in Color Mentorship Q&A: Gerry Rojas and Natalie Azcona",
-      "lede": "In 2025, EM expanded the scope of its Experiential in Color recognition program to include a new mentorship initiative led by a steering committee of industry professionals. We spoke with three mentor/mentee pairs about what the experience has meant to them. Mentor Gerry Rojas and mentee Natalie Azcona know all too well how the events […]",
+      "title": "Full Coverage: The 2024 Experience Design Awards",
+      "lede": "The editors of Event Marketer have unveiled the winners of the 2024 Experience Design Awards, an annual recognition of outstanding event design, innovative builds, interactive tech, and environmental creativity across a wide variety of consumer-targeted and business-to-business event formats.",
       "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/experiential-in-color-mentorship-2025-gerry-rojas-natalie-azcona/",
-      "published_at": "23 Dec 2025 · 22:00 WIB",
-      "published_iso": "2025-12-23T15:00:01+00:00",
+      "source_url": "https://www.eventmarketer.com/event/2024-experience-design-awards/",
+      "published_at": "20 Nov 2024 · 02:00 WIB",
+      "published_iso": "2024-11-19T19:00:32+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 23 Dec 2025",
+          "title": "Originally published 20 Nov 2024",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/experiential-in-color-mentorship-2025-gerry-rojas-natalie-azcona/"
+              "url": "https://www.eventmarketer.com/event/2024-experience-design-awards/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/12/eic-2025-mentorship-gerry-natalie.png",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/06/edalogo-1024x273.png",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/experiential-in-color-mentorship-2025-gerry-rojas-natalie-azcona/",
+          "credit_url": "https://www.eventmarketer.com/event/2024-experience-design-awards/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/08/coca-cola-essence-fest-2026-eventmarketer-1-1536x1025.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/experiential-in-color-mentorship-2025-gerry-rojas-natalie-azcona/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/09/edgardcooper-petholidaycalendar-2026-eventmarketer-ball-ball-1.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/experiential-in-color-mentorship-2025-gerry-rojas-natalie-azcona/",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/11/eda-best-virtual-livestream-visa-2024-1.jpg",
+          "caption": "Featured image from the original publisher; see original article for context and credits.",
+          "credit": "Event Marketer (publisher source; see original credit)",
+          "credit_url": "https://www.eventmarketer.com/event/2024-experience-design-awards/eda-best-virtual-livestream-visa-2024-2/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-fccbd848308cf037",
+      "id": "source-0611fb04111d565d",
       "category": "HOT NEWS · INDONESIA",
       "story_type": "hot_news",
-      "title": "Airlangga: RI perjuangkan ruang kebijakan negara berkembang di G20",
-      "lede": "Menteri Koordinator Bidang Perekonomian Airlangga Hartarto menyampaikan Indonesia memperjuangkan ruang kebijakan yang ...",
+      "title": "32 RT di Jakarta terendam banjir, ketinggian air capai 90 cm",
+      "lede": "Badan Penanggulangan Bencana Daerah (BPBD) DKI Jakarta mencatat 32 RT dan dua ruas jalan yang masih terendam banjir ...",
       "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5916759/airlangga-ri-perjuangkan-ruang-kebijakan-negara-berkembang-di-g20",
-      "published_at": "12 Dec 2026 · 11:15 WIB",
-      "published_iso": "2026-12-12T04:15:51+00:00",
+      "source_url": "https://www.antaranews.com/berita/5918527/32-rt-di-jakarta-terendam-banjir-ketinggian-air-capai-90-cm",
+      "published_at": "13 Dec 2026 · 19:38 WIB",
+      "published_iso": "2026-12-13T12:38:04+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://img.antaranews.com/cache/1200x800/2026/12/12/publikasi_1796983422_6b1bca7e20b70.jpeg",
+          "url": "https://img.antaranews.com/cache/1200x800/2026/12/13/1001201745.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5916759/airlangga-ri-perjuangkan-ruang-kebijakan-negara-berkembang-di-g20",
+          "credit_url": "https://www.antaranews.com/berita/5918527/32-rt-di-jakarta-terendam-banjir-ketinggian-air-capai-90-cm",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/12/PRESIDEN-BERTOLAK-KE-MIAMI-AS-UNTUK-HADIRI-KTT-G20.jpg.webp",
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/11/IMG_3993.jpeg.webp",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5916759/airlangga-ri-perjuangkan-ruang-kebijakan-negara-berkembang-di-g20",
+          "credit_url": "https://www.antaranews.com/berita/5918527/32-rt-di-jakarta-terendam-banjir-ketinggian-air-capai-90-cm",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/12/PRESIDEN-BERTOLAK-KE-MIAMI-AS-UNTUK-HADIRI-KTT-G20.jpg",
-          "caption": "Presiden bertolak ke Miami, AS untuk hadiri KTT G20",
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/11/IMG_3993.jpeg",
+          "caption": "Gubernur DKI minta BPBD bersiap hadapi potensi banjir",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5916759/airlangga-ri-perjuangkan-ruang-kebijakan-negara-berkembang-di-g20",
+          "credit_url": "https://www.antaranews.com/berita/5918527/32-rt-di-jakarta-terendam-banjir-ketinggian-air-capai-90-cm",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-910002bb0f4300dd",
+      "id": "source-f6305ca377c2f86b",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "Podcast: Inside Canada Olympic House and Air Canada’s Paris 2024 Campaign, with Mosaic and Wasserman",
-      "lede": "The Event Peeps Podcast returns with part two of our look back on one of the year’s biggest events, the Paris 2024 Olympic and Paralympic Games. In this episode, we’re going inside Canada Olympic House, one of 30-plus hospitality houses organized by National Olympic Committees that popped up in the city to support athletes, their […]",
+      "title": "The Movement Metric: A New KPI for Experiential Marketers",
+      "lede": "Movement is becoming the most valuable form of audience interaction and the next big measurement opportunity for event marketers. This guide introduces The Movement Metric, a simple but powerful KPI that transforms human movement into energy, data, participation, and purpose. Discover why physical action is emerging as the new driver of memory, engagement, and emotional […]",
       "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/podcast-part-2-paris-canada-olympic-house-mosaic-wasserman/",
-      "published_at": "21 Dec 2024 · 04:55 WIB",
-      "published_iso": "2024-12-20T21:55:57+00:00",
+      "source_url": "https://www.eventmarketer.com/article/the-movement-metric-a-new-kpi-for-experiential-marketers/",
+      "published_at": "19 Nov 2024 · 03:57 WIB",
+      "published_iso": "2024-11-18T20:57:02+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 21 Dec 2024",
+          "title": "Originally published 19 Nov 2024",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/podcast-part-2-paris-canada-olympic-house-mosaic-wasserman/"
+              "url": "https://www.eventmarketer.com/article/the-movement-metric-a-new-kpi-for-experiential-marketers/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/12/event-peeps-page-paris-olympics-part2.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/11/the-movement-metric-a-new-kpi-for-experiential-marketers-front-page-212x300.png",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/podcast-part-2-paris-canada-olympic-house-mosaic-wasserman/",
+          "credit_url": "https://www.eventmarketer.com/article/the-movement-metric-a-new-kpi-for-experiential-marketers/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/06/48806-ems-sponsor-content-pinnacle-600x200-wlogo-1536x512.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/the-movement-metric-a-new-kpi-for-experiential-marketers/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/06/12-1-1536x864.png",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/the-movement-metric-a-new-kpi-for-experiential-marketers/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-0706612e41ba7d6c",
+      "id": "source-ea7b2699c89ead3b",
       "category": "FEATURE · CULTURE & DISCOVERY",
       "story_type": "feature",
-      "title": "Charli XCX Reveals Why She’s Taking a Break at the Height of Her Career",
-      "lede": "Charli XCX revealed in an essay that she planned on taking a break from her own music career to collaborate with others instead. The post Charli XCX Reveals Why She’s Taking a Break at the Height of Her Career appeared first on VICE .",
+      "title": "The Surprising Reason Waiting in Long Lines Might Be Bad for Your Health",
+      "lede": "People in the overlap in the Venn diagram of hypochondriacs and folks who wait in hellaciously long lines for trendy food or Instagram experiences are about to get their days ruined: a team of researchers publishing their findings in PLOS One has found that one of the best places to get sick is in an […] The post The Surprising Reason Waiting in Long Lines Might Be Bad for Your Health appeared first on VICE .",
       "source_name": "VICE",
-      "source_url": "https://www.vice.com/en/article/charli-xcx-reveals-why-shes-taking-a-break-at-the-height-of-her-career/",
-      "published_at": "13 Dec 2026 · 02:04 WIB",
-      "published_iso": "2026-12-12T19:04:03+00:00",
+      "source_url": "https://www.vice.com/en/article/the-surprising-reason-waiting-in-long-lines-might-be-bad-for-your-health/",
+      "published_at": "13 Dec 2026 · 22:43 WIB",
+      "published_iso": "2026-12-13T15:43:44+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Why-One-of-The-Hottest-Pop-Stars-Today-is-Actually-Taking-a-Break-From-Their-Career.jpg?w=1200",
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/The-Surprising-Reason-Waiting-in-Long-Lines-Might-Be-Bad-for-Your-Health.jpg?w=1280",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/charli-xcx-reveals-why-shes-taking-a-break-at-the-height-of-her-career/",
+          "credit_url": "https://www.vice.com/en/article/the-surprising-reason-waiting-in-long-lines-might-be-bad-for-your-health/",
           "kind": "feed"
         },
         {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/New-Data-Suggests-Christian-Music-is-Being-Dominated-by-AI-Generated-Artists.jpg",
-          "caption": "(Photo by wwing/Getty Images)",
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/A-1300-Year-Old-Viking-Dress-Preserved-by-Its-Own-Jewelry.jpg",
+          "caption": "A 1,300-Year-Old Viking Dress Preserved by Its Own Jewelry",
           "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/charli-xcx-reveals-why-shes-taking-a-break-at-the-height-of-her-career/",
+          "credit_url": "https://www.vice.com/en/article/the-surprising-reason-waiting-in-long-lines-might-be-bad-for-your-health/",
           "kind": "feed"
         },
         {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Why-Being-Too-Independent-Could-Be-Ruining-Your-Chances-of-Finding-Love.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Teen-Girl-Swallows-Her-Phone-After-Mom-Catches-Her-Talking-to-Her-Boyfriend.jpg",
+          "caption": "Teen Girl Swallows Her Phone After Mom Catches Her Talking to Her Boyfriend",
           "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/charli-xcx-reveals-why-shes-taking-a-break-at-the-height-of-her-career/",
+          "credit_url": "https://www.vice.com/en/article/the-surprising-reason-waiting-in-long-lines-might-be-bad-for-your-health/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-14297c91c8d9a480",
+      "id": "source-013bba7f031146b8",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "Ora’s New Look Packs a Gut-Punch of Clean Design",
+      "lede": "Ora’s rebrand, designed by ROMAN KLIS, leans into a deep cobalt palette. The typography pairs a soft, looping “ora” wordmark with sharper, serif product names, creating a hierarchy that’s easy to scan.",
+      "source_name": "The Dieline",
+      "source_url": "https://thedieline.com/oras-new-look-packs-a-gut-punch-of-clean-design/",
+      "published_at": "19 Nov 2025 · 20:48 WIB",
+      "published_iso": "2025-11-19T13:48:58+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 19 Nov 2025",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://thedieline.com/oras-new-look-packs-a-gut-punch-of-clean-design/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2025/11/Ora-group-image-scaled.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Dieline (publisher source; original credit at source)",
+          "credit_url": "https://thedieline.com/oras-new-look-packs-a-gut-punch-of-clean-design/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2025/11/Ora-group-image-scaled.jpg?resize=1024%2C606&quality=70&ssl=1",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Dieline (publisher source; original credit at source)",
+          "credit_url": "https://thedieline.com/oras-new-look-packs-a-gut-punch-of-clean-design/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2025/11/Frame-129.png?resize=1024%2C1024&quality=65&ssl=1",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Dieline (publisher source; original credit at source)",
+          "credit_url": "https://thedieline.com/oras-new-look-packs-a-gut-punch-of-clean-design/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-ba85f32e2e8d7e14",
+      "category": "ARCHIVE FEATURE · ART & CULTURE",
+      "story_type": "archive_feature",
+      "title": "Exclusive Interview Aldila Karina: Seribet Apa Ngundang Artis Konser ke Indonesia?",
+      "lede": "Penyataan Jokowi Soal Konser Taylor Swift Beberapa hari lalu, Presiden Indonesia Joko Widodo sempat menyinggung keruwetan perizinan di Indonesia dalam menyelenggarakan event. Dia bilang kalau perizinan yang ruwet ini bikin Indonesia jadi ketinggalan ngadain konser penyanyi Taylor Swift. Nggak hanya Taylor, ruwetnya perizinan ini juga bikin band Coldplay cuma menyelenggarakan konsernya selama satu hari pada […]",
+      "source_name": "USS Feed",
+      "source_url": "https://ussfeed.com/exclusive-interview-aldila-karina-seribet-apa-ngundang-artis-konser-ke-indonesia/editorial/",
+      "published_at": "29 Jun 2024 · 10:00 WIB",
+      "published_iso": "2024-06-29T03:00:52+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 29 Jun 2024",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://ussfeed.com/exclusive-interview-aldila-karina-seribet-apa-ngundang-artis-konser-ke-indonesia/editorial/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://gambar.sgp1.digitaloceanspaces.com/wp-content/uploads/2024/06/28165144/Untitled-design-97.png",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "USS Feed (publisher source; original credit at source)",
+          "credit_url": "https://ussfeed.com/exclusive-interview-aldila-karina-seribet-apa-ngundang-artis-konser-ke-indonesia/editorial/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://gambar.sgp1.digitaloceanspaces.com/wp-content/uploads/2026/11/12160823/Penjualan-Tiket-Regular-Phase-2-Pokemon-RUN-30-Indonesia-Masih-Dibuka-1536x1086.png",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "USS Feed (publisher source; original credit at source)",
+          "credit_url": "https://ussfeed.com/exclusive-interview-aldila-karina-seribet-apa-ngundang-artis-konser-ke-indonesia/editorial/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://gambar.sgp1.digitaloceanspaces.com/wp-content/uploads/2026/09/24161952/Pokemon-Press-Conference_Future-Plans-for-Indonesia-2026-2027_KV-1536x1055.png",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "USS Feed (publisher source; original credit at source)",
+          "credit_url": "https://ussfeed.com/exclusive-interview-aldila-karina-seribet-apa-ngundang-artis-konser-ke-indonesia/editorial/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-ca39f70fd22f555d",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "£90bn of water firms’ debts could be reclassified as UK government’s",
-      "lede": "Move would remove reason for avoiding full-blown nationalisation of sector in England and Wales, say campaigners The UK’s statistics agency is considering whether to reclassify more than £90bn-worth of liabilities owed by English and Welsh water companies as public debt, even before Andy Burnham announces his plans for the sector. In a little-noticed announcement about its “forward work plan”, published in October, the Office for National…",
+      "title": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest",
+      "lede": "Police in Tel Aviv injured as group attack journalists and threaten Palestinian-Israeli politician Thousands of Israelis joined a violent, racist protest against their new government on Saturday night, shouting “death to Arabs” and threatening an elected Knesset member. They injured police, attacked journalists and vandalised cars driven by Palestinian citizens of Israel. Benjamin Netanyahu, who was replaced as prime minister late on Thursday,…",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments",
-      "published_at": "12 Dec 2026 · 20:30 WIB",
-      "published_iso": "2026-12-12T13:30:47+00:00",
+      "source_url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
+      "published_at": "13 Dec 2026 · 22:54 WIB",
+      "published_iso": "2026-12-13T15:54:54+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/bcb42e80498ce4584408c4ca5cef1b858895e86a/259_0_4529_3624/master/4529.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=16f2d3ba7904985aba43232518fd328a",
+          "url": "https://i.guim.co.uk/img/media/f2bc2bffc8ab3d5bce8aa9b62dd9b5b440b437bf/520_0_5200_4160/master/5200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e5fd56b61ca797d28398c987f745fbc8",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/bcb42e80498ce4584408c4ca5cef1b858895e86a/259_0_4529_3624/master/4529.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=216a433fe3664252de653c397f0c012a",
+          "url": "https://i.guim.co.uk/img/media/f2bc2bffc8ab3d5bce8aa9b62dd9b5b440b437bf/520_0_5200_4160/master/5200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=e0838dcf69093b30fbddc8a0539c63e3",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/bcb42e80498ce4584408c4ca5cef1b858895e86a/259_0_4529_3624/master/4529.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Protesters gather in central London in November to show their opposition to a bailout of Thames Water. Photograph: Aaron Chown/PA Protesters gather in central London in November to show their opposition to a bailout of Thames Water. Photograph: Aaron Chown/PA",
+          "url": "https://i.guim.co.uk/img/media/f2bc2bffc8ab3d5bce8aa9b62dd9b5b440b437bf/520_0_5200_4160/master/5200.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Violence erupted on Saturday at the protest against Israel’s new government and prime minister, Gadi Eisenkot, in Tel Aviv. Photograph: Maya Levin/AP Violence erupted on Saturday at the protest against Israel’s new government and prime minister, Gadi Eisenkot, in Tel Aviv. Photog",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-0b56c8a1c1d77ba4",
+      "id": "source-7a0f6be809f709ae",
+      "category": "FEATURE · ART & CULTURE",
+      "story_type": "feature",
+      "title": "Browser tabs, old folders, stray icons: computer desktops have become art | Dave Schilling",
+      "lede": "An exhibit at the Whitney explores the history of internet art. Its truest form is right on your laptop Is my computer art? If you ask the curators of New York’s Whitney Museum, they might say yes. Their new exhibit, artport: A History of Internet Art , is a comprehensive retrospective of the aesthetic impact of digital sludge on the world. The Whitney has been cataloguing the artistic output of the internet since 2001, and this new event…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/commentisfree/2026/dec/13/desktop-art-whitney-exhibit",
+      "published_at": "13 Dec 2026 · 19:00 WIB",
+      "published_iso": "2026-12-13T12:00:03+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/04514d1f1a27d7cf674a76a5485397996a352c2e/1_0_2999_2400/master/2999.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=317fedff38be91c58e685677d514ff4c",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/commentisfree/2026/dec/13/desktop-art-whitney-exhibit",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/04514d1f1a27d7cf674a76a5485397996a352c2e/1_0_2999_2400/master/2999.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&s=42adc8d290c40fc6f56c33dab73da8b0",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/commentisfree/2026/dec/13/desktop-art-whitney-exhibit",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/04514d1f1a27d7cf674a76a5485397996a352c2e/1_0_2999_2400/master/2999.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "‘It’s a piercing, unvarnished look at my mess, an external expression of my undisciplined mind.’ Illustration: Fortunate Joaquin/The Guardian ‘It’s a piercing, unvarnished look at my mess, an external expression of my undisciplined mind.’ Illustration: Fortunate Joaquin/The Guard",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/commentisfree/2026/dec/13/desktop-art-whitney-exhibit",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-e8441ec2c0d95b96",
+      "category": "ARCHIVE FEATURE · CULTURE & DISCOVERY",
+      "story_type": "archive_feature",
+      "title": "Ready to Feel Old? Relive the Peak of Twee With This Sweet Zooey Deschanel and Joseph Gordon-Levitt Duet",
+      "lede": "Zooey Deschanel is often known for her quirky personality, her bangs and big blue eyes, and for her notable role on New Girl, where her character Jess was basically indistinguishable from her real-life identity. However, 2008 was a crucial year for the manic pixie dream girl community, because that’s when (500) Days of Summer came […]",
+      "source_name": "VICE",
+      "source_url": "https://www.vice.com/en/article/ready-to-feel-old-relive-the-peak-of-twee-with-this-sweet-zooey-deschanel-and-joseph-gordon-levitt-duet/",
+      "published_at": "30 Apr 2026 · 22:00 WIB",
+      "published_iso": "2026-04-30T15:00:00+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 30 Apr 2026",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.vice.com/en/article/ready-to-feel-old-relive-the-peak-of-twee-with-this-sweet-zooey-deschanel-and-joseph-gordon-levitt-duet/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/02/Zooey-Deschanel.jpg?w=1200",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/ready-to-feel-old-relive-the-peak-of-twee-with-this-sweet-zooey-deschanel-and-joseph-gordon-levitt-duet/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://img.youtube.com/vi/aSq1cez_flQ/maxresdefault.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/ready-to-feel-old-relive-the-peak-of-twee-with-this-sweet-zooey-deschanel-and-joseph-gordon-levitt-duet/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://img.youtube.com/vi/aSq1cez_flQ/hqdefault.jpg",
+          "caption": "Play",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/ready-to-feel-old-relive-the-peak-of-twee-with-this-sweet-zooey-deschanel-and-joseph-gordon-levitt-duet/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-e14799b94cdd82b1",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "7 Future-Proof Experiential Trends",
+      "lede": "AI-generated content is everywhere. Making real, in-person moments more valuable than ever. Audiences now crave experiences that feel authentic, participatory, and impossible to replicate online. This quick guide breaks down seven emerging trends reshaping experiential marketing, from new forms of participation to purpose-driven impact and physical innovation. You’ll learn what’s changing, why it matters, and […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/7-future-proof-experiential-trends/",
+      "published_at": "19 Nov 2024 · 03:45 WIB",
+      "published_iso": "2024-11-18T20:45:26+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 19 Nov 2024",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/7-future-proof-experiential-trends/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/11/7-future-proof-experiential-trends-front-page-212x300.png",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/7-future-proof-experiential-trends/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/06/48806-ems-sponsor-content-pinnacle-600x200-wlogo-1536x512.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/7-future-proof-experiential-trends/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/06/12-1-1536x864.png",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/7-future-proof-experiential-trends/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-0f6c368eaa0ae320",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened",
+      "lede": "Three days of mourning declared after fatal blast at explosives factory near Belgrade injured more than 1,700 Some 240 people remain hospitalised, said Zlatibor Lončar, Serbia’s outgoing health minister. Amid streets and yards filled with debris, buildings and homes stand with windows blown out and roof tiles torn off, resembling an area hit by an earthquake or conflict. Continue reading...",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+      "published_at": "13 Dec 2026 · 22:59 WIB",
+      "published_iso": "2026-12-13T15:59:39+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/c9846e2d49630040d09a0210d26fc3c43727ba0c/232_0_3703_2962/master/3703.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=fd4f8a3163b6c9193c81a4265cc01370",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/c9846e2d49630040d09a0210d26fc3c43727ba0c/232_0_3703_2962/master/3703.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&s=5db5df06dd25d85dfbdb8fd38a7a594f",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/c9846e2d49630040d09a0210d26fc3c43727ba0c/232_0_3703_2962/master/3703.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "The aftermath of the blast at the Prva Iskra explosives factory in Barič, 30 kilometres southwest of Belgrade. Photograph: Marko Ljutica/AFP/Getty Images The aftermath of the blast at the Prva Iskra explosives factory in Barič, 30 kilometres southwest of Belgrade. Photograph: Mar",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-d226e5dc56218266",
+      "category": "ARCHIVE FEATURE · CULTURE & DISCOVERY",
+      "story_type": "archive_feature",
+      "title": "‘Infinity Nikki’ Drama Continues As Developer Retcons Game’s Intro Story Section",
+      "lede": "The launch of Infinity Nikki on Steam has continued to spark controversy within the gacha community, after its developer allegedly changed the game’s story. According to furious players, Infold has “retconned” the RPG’s opening tutorial story section in the latest update. INfold Games Retcons Main story with “Sea of Stars” Another day, another Infinity Nikki […]",
+      "source_name": "VICE",
+      "source_url": "https://www.vice.com/en/article/infinity-nikki-drama-continues-as-developer-retcons-games-intro-story-section/",
+      "published_at": "01 May 2025 · 01:35 WIB",
+      "published_iso": "2025-04-30T18:35:27+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 01 May 2025",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.vice.com/en/article/infinity-nikki-drama-continues-as-developer-retcons-games-intro-story-section/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2025/04/Infinity-Nikki-Drama-Continues-As-Developer-Retcons-Games-Intro-Story-Section.jpg?resize=2000,1028",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/infinity-nikki-drama-continues-as-developer-retcons-games-intro-story-section/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.vice.com/en/article/infinity-nikki-drama-continues-as-developer-retcons-games-intro-story-section/789",
+          "caption": "Screenshot: Infold Games",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/infinity-nikki-drama-continues-as-developer-retcons-games-intro-story-section/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/A-1300-Year-Old-Viking-Dress-Preserved-by-Its-Own-Jewelry.jpg",
+          "caption": "A 1,300-Year-Old Viking Dress Preserved by Its Own Jewelry",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/infinity-nikki-drama-continues-as-developer-retcons-games-intro-story-section/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-c7f84fd8c2ae7edf",
       "category": "HOT NEWS · INDONESIA",
       "story_type": "hot_news",
-      "title": "Daftar 5 jenis kendaraan yang tidak perlu bayar pajak tahunan",
-      "lede": "Pemilik kendaraan bermotor di Indonesia umumnya memiliki kewajiban membayar Pajak Kendaraan Bermotor (PKB) setiap ...",
+      "title": "Tim DVI identifikasi korban helikopter jatuh di RS Dustira Cimahi",
+      "lede": "Tim Disaster Victim Identification (DVI) Polda Jawa Barat melakukan identifikasi terhadap korban kecelakaan helikopter ...",
       "source_name": "ANTARA News",
-      "source_url": "https://otomotif.antaranews.com/berita/5916483/daftar-5-jenis-kendaraan-yang-tidak-perlu-bayar-pajak-tahunan",
-      "published_at": "12 Dec 2026 · 06:11 WIB",
-      "published_iso": "2026-12-11T23:11:05+00:00",
+      "source_url": "https://www.antaranews.com/berita/5918579/tim-dvi-identifikasi-korban-helikopter-jatuh-di-rs-dustira-cimahi",
+      "published_at": "13 Dec 2026 · 20:27 WIB",
+      "published_iso": "2026-12-13T13:27:26+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://cdn.antaranews.com/cache/1200x800/2026/12/06/1001435518.jpg",
+          "url": "https://img.antaranews.com/cache/1200x800/2026/12/13/666313.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://otomotif.antaranews.com/berita/5916483/daftar-5-jenis-kendaraan-yang-tidak-perlu-bayar-pajak-tahunan",
+          "credit_url": "https://www.antaranews.com/berita/5918579/tim-dvi-identifikasi-korban-helikopter-jatuh-di-rs-dustira-cimahi",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/800x533/2026/12/06/1001435518.jpg",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "ANTARA News",
-          "credit_url": "https://otomotif.antaranews.com/berita/5916483/daftar-5-jenis-kendaraan-yang-tidak-perlu-bayar-pajak-tahunan",
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/13/IMG_5592.jpeg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5918579/tim-dvi-identifikasi-korban-helikopter-jatuh-di-rs-dustira-cimahi",
+          "kind": "feed"
+        },
+        {
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/13/IMG_5592.jpeg",
+          "caption": "Panglima TNI tinjau jenazah korban kecelakaan helikopter di Cimahi",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5918579/tim-dvi-identifikasi-korban-helikopter-jatuh-di-rs-dustira-cimahi",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-d8a3a0920638b32c",
+      "id": "source-03da1b3f6e3ffd52",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
-      "lede": "Former national basketball team player and married couple among those killed in series of strikes Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team player and a married couple, according to local and medical sources. The strikes came on Gadi Eisenkot’s first full day as Israel’s prime minister after the Knesset voted 58 to 50 to approve a new government led by Israel’s former military chief, who has…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
-      "published_at": "12 Dec 2026 · 18:50 WIB",
-      "published_iso": "2026-12-12T11:50:21+00:00",
+      "title": "Palace warning over Andrew bankers' North Korea links",
+      "lede": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+      "published_at": "13 Dec 2026 · 13:01 WIB",
+      "published_iso": "2026-12-13T06:01:25+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/23a377b80976bafd587f1fd75fa2e4443f9a9834/39_0_3752_3000/master/3752.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fb9b90929b5ae9544b3643c6d9f6d5f4",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ccd8/live/a0aaed90-f53e-11f1-a177-cdd300155b36.jpg",
+          "caption": "David Rowland and Andrew Mountbatten-Windsor pictured at Ladies' Day, Royal Ascot, 2006, dressed in formal morning wear, including black top hats and light-coloured ties, stand in the foreground at a horse racing event. Behind them, spectators in suits, dresses and large hats fil",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/23a377b80976bafd587f1fd75fa2e4443f9a9834/39_0_3752_3000/master/3752.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=a62d96a66727c92ef26d754ab67c0cec",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ccd8/live/a0aaed90-f53e-11f1-a177-cdd300155b36.jpg.webp",
+          "caption": "Image caption, David Rowland and the then-Prince Andrew at Royal Ascot, 2006",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/23a377b80976bafd587f1fd75fa2e4443f9a9834/39_0_3752_3000/master/3752.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Rescue workers transport three wounded Palestinians to Nasser medical complex after an Israeli drone strike on a tent in al-Mawasi, west of Khan Younis. Photograph: Tariq Mohammad/APAImages/Shutterstock Rescue workers transport three wounded Palestinians to Nasser medical complex",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-a4f83b47ef6fc2b1",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Netanyahu’s fall may bring short-term relief to the Palestinians but the occupation has no end in sight",
-      "lede": "Eisenkot promises meaningful change as prime minister but is unlikely to roll back the wave of illegal settlements The ousting of Benjamin Netanyahu’s far-right government is likely to bring some immediate relief for Palestinians enduring the most intense Israeli violence, whether from militias in the occupied West Bank or through the siege and military strikes in Gaza. The change of government offers little hope for political progress on ending…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight",
-      "published_at": "12 Dec 2026 · 13:00 WIB",
-      "published_iso": "2026-12-12T06:00:30+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/82822400dee1acdfe46798131caf40a30cb6d22e/324_0_1666_1333/master/1666.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5cfd8e636b108a8615f0029c542dd43d",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/82822400dee1acdfe46798131caf40a30cb6d22e/324_0_1666_1333/master/1666.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=f103c3d3ecf656a863cc4a298f01ea37",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/82822400dee1acdfe46798131caf40a30cb6d22e/324_0_1666_1333/master/1666.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Gadi Eisenkot visits the Western Wall in Jerusalem to mark his swearing-in as prime minister on Friday. Photograph: Arnon Busani/The Western Wall Heritage Foundation/AP Gadi Eisenkot visits the Western Wall in Jerusalem to mark his swearing-in as prime minister on Friday. Photogr",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight",
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ccd8/live/a0aaed90-f53e-11f1-a177-cdd300155b36.jpg",
+          "caption": "Image caption, David Rowland and the then-Prince Andrew at Royal Ascot, 2006",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         }
       ]
