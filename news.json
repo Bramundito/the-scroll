@@ -1,10 +1,19 @@
 {
   "date": "2026-12-15",
-  "updated_at": "2026-12-15T03:04:15+07:00",
+  "updated_at": "2026-12-15T05:07:25+07:00",
   "demo": false,
   "feed_based": true,
   "intro": "Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.",
   "seen_urls": [
+    "https://www.designboom.com/art/noema-craft-prize-exhibition-evolving-language-greek-craft-athens",
+    "https://www.eventmarketer.com/article/bloom-flavor-innovation-universe-at-nacs-2026",
+    "https://www.antaranews.com/berita/5920659/ruu-pemerintahan-aceh-atur-dana-otsus-naik-jadi-225-persen-mulai-2028",
+    "https://www.eventmarketer.com/article/3-things-to-know-about-experiential-ces-2027",
+    "https://www.eventmarketer.com/article/hot-property-night-market",
+    "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
+    "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_campaign=rss&at_medium=RSS",
+    "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+    "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_campaign=rss&at_medium=RSS",
     "https://www.designboom.com/art/ouchhh-ai-data-painting-ripple-effect-xrp-ledger-apex-conference-amsterdam-06-29-2024",
     "https://thedieline.com/voice-gives-corretto-nero-a-shot-of-italian-espresso-ingenuity",
     "https://www.antaranews.com/berita/5920295/bnpb-aceh-riau-jabar-jatim-berstatus-siaga-bencana-jelang-nataru",
@@ -524,845 +533,394 @@
   ],
   "stories": [
     {
-      "id": "source-7a61208683f85eaf",
+      "id": "source-f4c2bdeda17654b3",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "OUCHHH’s AI data painting creates a ‘ripple’ at XRP ledger apex conference in amsterdam",
-      "lede": "converging technology and art, the installation was created through a collaborative process between human and real-time machine learning of data sets.",
+      "title": "nóema exhibition examines the evolving language of greek craft beyond tradition in athens",
+      "lede": "the inaugural show awards kostas lambridis while bringing together 15 finalists who use ceramics, textiles, sculpture, and biomaterials to rethink inherited techniques.",
       "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/art/ouchhh-ai-data-painting-ripple-effect-xrp-ledger-apex-conference-amsterdam-06-29-2024/",
-      "published_at": "29 Jun 2024 · 17:45 WIB",
-      "published_iso": "2024-06-29T10:45:52+00:00",
+      "source_url": "https://www.designboom.com/art/noema-craft-prize-exhibition-evolving-language-greek-craft-athens/",
+      "published_at": "01 Jul 2026 · 04:00 WIB",
+      "published_iso": "2026-06-30T21:00:08+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 29 Jun 2024",
+          "title": "Originally published 01 Jul 2026",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.designboom.com/art/ouchhh-ai-data-painting-ripple-effect-xrp-ledger-apex-conference-amsterdam-06-29-2024/"
+              "url": "https://www.designboom.com/art/noema-craft-prize-exhibition-evolving-language-greek-craft-athens/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.designboom.com/twitterimages/uploads/2024/06/ouchhh-ai-data-painting-ripple-effect-xrp-ledger-apex-conference-amsterdam-designboom-1200.jpg",
+          "url": "https://www.designboom.com/twitterimages/uploads/2026/06/noema-craft-prize-athens-contemporary-makers-greek-craft-designboom-1200.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/ouchhh-ai-data-painting-ripple-effect-xrp-ledger-apex-conference-amsterdam-06-29-2024/",
+          "credit_url": "https://www.designboom.com/art/noema-craft-prize-exhibition-evolving-language-greek-craft-athens/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2024/06/ouchhh-ai-data-painting-ripple-effect-xrp-ledger-apex-conference-amsterdam-designboom-1200.jpg",
+          "url": "https://www.designboom.com/wp-content/uploads/2026/06/noema-craft-prize-athens-contemporary-makers-greek-craft-designboom-1200.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/ouchhh-ai-data-painting-ripple-effect-xrp-ledger-apex-conference-amsterdam-06-29-2024/",
+          "credit_url": "https://www.designboom.com/art/noema-craft-prize-exhibition-evolving-language-greek-craft-athens/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2024/06/ouchhh-ai-data-painting-ripple-effect-xrp-ledger-apex-conference-amsterdam-designboom-2.jpg",
-          "caption": "all images and videos by Katie Lister",
+          "url": "https://www.designboom.com/wp-content/uploads/2026/06/noema-craft-prize-athens-contemporary-makers-greek-craft-designboom-04.jpg",
+          "caption": "all images by Stathis Mamalakis",
           "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/ouchhh-ai-data-painting-ripple-effect-xrp-ledger-apex-conference-amsterdam-06-29-2024/",
+          "credit_url": "https://www.designboom.com/art/noema-craft-prize-exhibition-evolving-language-greek-craft-athens/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-851b1a259b8cd69e",
+      "id": "source-f5a841c3f7fda31e",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "Voice Gives Corretto Nero a Shot of Italian Espresso Ingenuity",
-      "lede": "Designed by Voice for the Make a Mark packaging innovation initiative, Corretto Nero reimagines Italian coffee liqueur with a sculptural bottle inspired by the classic moka pot. Faceted black glass, embossed silver typography and an octagonal closure bring Italian espresso culture and vintage industrial design together in a striking premium spirits packaging concept.",
-      "source_name": "The Dieline",
-      "source_url": "https://thedieline.com/voice-gives-corretto-nero-a-shot-of-italian-espresso-ingenuity/",
-      "published_at": "28 Oct 2026 · 19:19 WIB",
-      "published_iso": "2026-10-28T12:19:36+00:00",
+      "title": "Bloom Takes Us Inside its Flavor Innovation ‘Universe’ at NACS 2026",
+      "lede": "From a Shirley Temple lounge to a lineup of nostalgic, dessert-inspired energy drinks, Bloom Nutrition brought its consumer-facing experiential playbook to the convenience-store trade show floor at NACS 2026. “Everything we do at Bloom is building a world, whether online, in person, at trade shows,” says Erica Tam, senior vice president of brand at Bloom […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/bloom-flavor-innovation-universe-at-nacs-2026/",
+      "published_at": "19 Oct 2026 · 23:36 WIB",
+      "published_iso": "2026-10-19T16:36:12+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 28 Oct 2026",
+          "title": "Originally published 19 Oct 2026",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://thedieline.com/voice-gives-corretto-nero-a-shot-of-italian-espresso-ingenuity/"
+              "url": "https://www.eventmarketer.com/article/bloom-flavor-innovation-universe-at-nacs-2026/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://thedieline.com/wp-content/uploads/2026/10/1_Corretto_Hero_1920x1080-67e5294203296cced470ea29340038dc-scaled-1.jpg",
-          "caption": "Featured image from the original publisher; see original article for context and credits.",
-          "credit": "The Dieline (publisher source; see original credit)",
-          "credit_url": "https://thedieline.com/voice-gives-corretto-nero-a-shot-of-italian-espresso-ingenuity/1_corretto_hero_1920x1080-67e5294203296cced470ea29340038dc-scaled/",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/10/bloom-drink-event-marketer-nacs-2026-featured.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/bloom-flavor-innovation-universe-at-nacs-2026/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/10/bloom-drink-event-marketer-nacs-2026-flavor.jpg",
+          "caption": "(Photo credit: Bloom/Joseph Johnson)",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/bloom-flavor-innovation-universe-at-nacs-2026/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/10/bloom-drink-event-marketer-nacs-2026-signage.jpg",
+          "caption": "(Photo credit: Bloom/Joseph Johnson)",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/bloom-flavor-innovation-universe-at-nacs-2026/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-f622a0366d2a46c9",
+      "id": "source-5fc34fc76354c78a",
       "category": "HOT NEWS · INDONESIA",
       "story_type": "hot_news",
-      "title": "BNPB: Aceh, Riau, Jabar, Jatim berstatus siaga bencana jelang Nataru",
-      "lede": "Badan Nasional Penanggulangan Bencana (BNPB) mengungkapkan sebanyak empat provinsi telah menetapkan status siaga ...",
+      "title": "RUU Pemerintahan Aceh atur dana otsus naik jadi 2,25 persen mulai 2028",
+      "lede": "Rancangan Undang-Undang (RUU) tentang Pemerintahan Aceh mengatur kenaikan alokasi dana otonomi khusus (otsus) Aceh ...",
       "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5920295/bnpb-aceh-riau-jabar-jatim-berstatus-siaga-bencana-jelang-nataru",
-      "published_at": "14 Dec 2026 · 19:17 WIB",
-      "published_iso": "2026-12-14T12:17:57+00:00",
+      "source_url": "https://www.antaranews.com/berita/5920659/ruu-pemerintahan-aceh-atur-dana-otsus-naik-jadi-225-persen-mulai-2028",
+      "published_at": "14 Dec 2026 · 21:23 WIB",
+      "published_iso": "2026-12-14T14:23:34+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://img.antaranews.com/cache/1200x800/2026/12/14/IMG-20261214-WA0045_1.jpg",
+          "url": "https://img.antaranews.com/cache/1200x800/2026/12/14/raker-pengambilan-keputusan-ruu-tentang-pemerintahan-aceh-2930371.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5920295/bnpb-aceh-riau-jabar-jatim-berstatus-siaga-bencana-jelang-nataru",
+          "credit_url": "https://www.antaranews.com/berita/5920659/ruu-pemerintahan-aceh-atur-dana-otsus-naik-jadi-225-persen-mulai-2028",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/12/11/WhatsApp-Image-2026-12-11-at-01.40.24.jpeg.webp",
+          "url": "https://img.antaranews.com/cache/270x180/2026/11/23/53067cc2-5046-4dc6-afbc-481b37dda138.jpeg.webp",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5920295/bnpb-aceh-riau-jabar-jatim-berstatus-siaga-bencana-jelang-nataru",
+          "credit_url": "https://www.antaranews.com/berita/5920659/ruu-pemerintahan-aceh-atur-dana-otsus-naik-jadi-225-persen-mulai-2028",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/12/11/WhatsApp-Image-2026-12-11-at-01.40.24.jpeg",
-          "caption": "Pemkab Aceh Besar susun rencana kontingensi perkuat siap siaga bencana",
+          "url": "https://img.antaranews.com/cache/270x180/2026/11/23/53067cc2-5046-4dc6-afbc-481b37dda138.jpeg",
+          "caption": "DPR pantau perkembangan kecelakaan helikopter TNI di Ciwidey",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5920295/bnpb-aceh-riau-jabar-jatim-berstatus-siaga-bencana-jelang-nataru",
+          "credit_url": "https://www.antaranews.com/berita/5920659/ruu-pemerintahan-aceh-atur-dana-otsus-naik-jadi-225-persen-mulai-2028",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-77fd758d494ef0d7",
+      "id": "source-b609a9c516d4a2ab",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "diagonal timber wall installation becomes furniture, shelter, and landscape frame in spain",
-      "lede": "un obradoiro emerges from a hands-on design-build workshop led by erazo pugliese with first-year architecture students at cesuga.",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/architecture/diagonal-timber-wall-installation-furniture-shelter-landscape-frame-spain-a-coruna-cesuga-erazo-pugliese/",
-      "published_at": "30 Jun 2026 · 20:00 WIB",
-      "published_iso": "2026-06-30T13:00:00+00:00",
+      "title": "3 Things to Know About Experiential at CES 2027",
+      "lede": "We’re just under three months away from the 60th year of the Consumer Electronics Show, and already a few big announcements are signaling how brands are rethinking where and how they engage audiences. What was once a show defined by long-held convention center booths is now a citywide experience with traditional exhibiting brands leaning into […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/3-things-to-know-about-experiential-ces-2027/",
+      "published_at": "23 Oct 2026 · 21:30 WIB",
+      "published_iso": "2026-10-23T14:30:35+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 30 Jun 2026",
+          "title": "Originally published 23 Oct 2026",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.designboom.com/architecture/diagonal-timber-wall-installation-furniture-shelter-landscape-frame-spain-a-coruna-cesuga-erazo-pugliese/"
+              "url": "https://www.eventmarketer.com/article/3-things-to-know-about-experiential-ces-2027/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.designboom.com/twitterimages/uploads/2026/06/un-obradoiro-hands-on-design-build-workshop-wood-fabric-cesuga-erazo-pugliese-a-coruna-spain-designboom-1200.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/01/ces-2026-afeela-design.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/diagonal-timber-wall-installation-furniture-shelter-landscape-frame-spain-a-coruna-cesuga-erazo-pugliese/",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/3-things-to-know-about-experiential-ces-2027/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/06/un-obradoiro-hands-on-design-build-workshop-wood-fabric-cesuga-erazo-pugliese-a-coruna-spain-designboom-1200.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/08/coca-cola-essence-fest-2026-eventmarketer-1-1536x1025.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/diagonal-timber-wall-installation-furniture-shelter-landscape-frame-spain-a-coruna-cesuga-erazo-pugliese/",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/3-things-to-know-about-experiential-ces-2027/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/dbsub/380655/2026-06-29/un-obradoiro-2-6a4266d13c5ba.jpg",
-          "caption": "all images by Erazo Pugliese",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/diagonal-timber-wall-installation-furniture-shelter-landscape-frame-spain-a-coruna-cesuga-erazo-pugliese/",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/09/edgardcooper-petholidaycalendar-2026-eventmarketer-ball-ball-1.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/3-things-to-know-about-experiential-ces-2027/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-e6a4abfab62740a5",
-      "category": "FEATURE · CULTURE & DISCOVERY",
-      "story_type": "feature",
-      "title": "‘It’s jingoistic butt rock’: why has this AI slop Viking video won over the internet?",
-      "lede": "Racking up millions of views, the schmaltzy One Day, Little Viking recreates Norse stereotypes in order to celebrate a ‘hypermasculine’ white identity Susan Sontag once wrote that “real art has the capacity to make us nervous.” By that definition, One Day, Little Viking may be the definitive work of our time. The AI-generated music video, in which a Norseman sings to his son about his future as a fearless warrior, is certainly unsettling. Knut,…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/technology/2026/dec/13/one-day-little-viking-ai-video",
-      "published_at": "13 Dec 2026 · 20:00 WIB",
-      "published_iso": "2026-12-13T13:00:06+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d26678901c8602757afc8b30666adc5e",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/technology/2026/dec/13/one-day-little-viking-ai-video",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=102030005fa96318aa8c3b56072a20d0",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/technology/2026/dec/13/one-day-little-viking-ai-video",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=1300&dpr=2&s=none&crop=none",
-          "caption": "A still from the video for One Day, Little Viking by Iron Peak. Computer-generated: Iron Peak via YouTube A still from the video for One Day, Little Viking by Iron Peak. Computer-generated: Iron Peak via YouTube",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/technology/2026/dec/13/one-day-little-viking-ai-video",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-3fbf1130357ec541",
+      "id": "source-8648fb9739869543",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "open week of WDC 2026 reimagines the design festival as a regional platform",
-      "lede": "held from 5 to 14 June, the ten-day festival transformed more than 150 venues into a distributed platform for design.",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/design/world-design-capital-2026-open-week-regional-design-look-behind-the-scenes/",
-      "published_at": "29 Jun 2026 · 16:30 WIB",
-      "published_iso": "2026-06-29T09:30:08+00:00",
+      "title": "Hot Property: Eight Ways to Activate a Night Market",
+      "lede": "Night markets originated in China over 1,000 years ago, but they’re far from ancient history. The open-air evening bazaars have been cropping up across the U.S. for more than a decade, and in the last year have officially been woven into the zeitgeist—and the experiential marketing industry. From partnering with major properties like 626 Night […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/hot-property-night-market/",
+      "published_at": "31 Oct 2024 · 02:30 WIB",
+      "published_iso": "2024-10-30T19:30:34+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 29 Jun 2026",
+          "title": "Originally published 31 Oct 2024",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.designboom.com/design/world-design-capital-2026-open-week-regional-design-look-behind-the-scenes/"
+              "url": "https://www.eventmarketer.com/article/hot-property-night-market/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.designboom.com/twitterimages/uploads/2026/06/world-design-capital-2026-open-week-regional-design-look-behind-the-scenes01-818x544.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/10/mamas-night-market-march-2024-9.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/design/world-design-capital-2026-open-week-regional-design-look-behind-the-scenes/",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/hot-property-night-market/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/06/world-design-capital-2026-open-week-regional-design-look-behind-the-scenes01-1536x1022.jpg",
-          "caption": "darmstadt’s mathildenhöhe was part of the open week celebrations | image by Sinah Osner",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/design/world-design-capital-2026-open-week-regional-design-look-behind-the-scenes/",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/10/mamas-night-market-march-2024-10.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/hot-property-night-market/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/06/world-design-capital-2026-open-week-regional-design-look-behind-the-scenes10-1536x1024.jpg",
-          "caption": "the festival celebrated a look behind the scenes of regional designers, studios, and artisans | image courtesy of Kira Bernauer & Maurice Riegler",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/design/world-design-capital-2026-open-week-regional-design-look-behind-the-scenes/",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/10/mamas-night-market-march-2024-8.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/hot-property-night-market/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-8e848948424d2564",
-      "category": "FEATURE · MUSIC & POP CULTURE",
-      "story_type": "feature",
-      "title": "We speak to Gabriels, the creatives behind the soundtrack to this year’s must-see documentary You Can See Everything",
-      "lede": "Gabriels’ Ari Balouzian and Ryan Hope share the story behind their new EP, enthusiasm for gear and their sublime soundtracks…",
-      "source_name": "MusicRadar",
-      "source_url": "https://www.musicradar.com/artists/gabriels-ari-balouzian-and-ryan-hope-on-scoring-must-see-documentary-you-can-see-everything-i-dont-think-id-be-able-to-explore-those-emotions-or-feelings-in-a-vacuum",
-      "published_at": "14 Dec 2026 · 21:06 WIB",
-      "published_iso": "2026-12-14T14:06:17+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "SOCIAL LINKS",
-          "title": "Posts and videos linked by the publisher",
-          "body": "These links were supplied by the publisher. They are discovery leads, not independently verified claims.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "youtu.be · open original post",
-              "url": "https://youtu.be/0ed46_rpHjc?si=IidH_dk4tYXpGRdt"
-            },
-            {
-              "label": "youtu.be · open original post",
-              "url": "https://youtu.be/yZzybcebpO4?si=50CWt0b1u3H3YW71"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://cdn.mos.cms.futurecdn.net/M9rs6useQhSnaNotKQQtbh-1920-80.png",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "MusicRadar",
-          "credit_url": "https://www.musicradar.com/artists/gabriels-ari-balouzian-and-ryan-hope-on-scoring-must-see-documentary-you-can-see-everything-i-dont-think-id-be-able-to-explore-those-emotions-or-feelings-in-a-vacuum",
-          "kind": "feed"
-        },
-        {
-          "url": "https://cdn.mos.cms.futurecdn.net/JhUZhzF8uKQJMzxLuzNnXD-1920-80.png",
-          "caption": "Ari Balouzian: “I’ll make really serious music that ends up in a comedic place or soundtracks an absurdly dark moment - I really love the contrasts” (Image credit: Mariano Regidor/Redferns/Getty Images)",
-          "credit": "MusicRadar (publisher source; original credit at source)",
-          "credit_url": "https://www.musicradar.com/artists/gabriels-ari-balouzian-and-ryan-hope-on-scoring-must-see-documentary-you-can-see-everything-i-dont-think-id-be-able-to-explore-those-emotions-or-feelings-in-a-vacuum",
-          "kind": "feed"
-        },
-        {
-          "url": "https://cdn.mos.cms.futurecdn.net/UFGk5As7VpiJGBTDoVN7pK-1920-80.png",
-          "caption": "The original Gabriels line-up with Jacob Lusk (Image credit: Theo Wargo/Getty Images for Elton John AIDS Foundation)",
-          "credit": "MusicRadar (publisher source; original credit at source)",
-          "credit_url": "https://www.musicradar.com/artists/gabriels-ari-balouzian-and-ryan-hope-on-scoring-must-see-documentary-you-can-see-everything-i-dont-think-id-be-able-to-explore-those-emotions-or-feelings-in-a-vacuum",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-d5bf3c95c75b4286",
+      "id": "source-0646b92207dd20a6",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "lede": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "title": "‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war",
+      "lede": "Australian prime minister also welcomes Christmas ceasefire announcement but says ‘we want this to be permanent’ Get our breaking news email , free app or daily news podcast Anthony Albanese has joined a chorus of G20 leaders demanding Vladimir Putin “end his war”, isolating the absent Russian leader further, as another piecemeal ceasefire was secured. The US president, Donald Trump, announced an additional Christmas ceasefire in the conflict…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
+      "published_at": "15 Dec 2026 · 04:23 WIB",
+      "published_iso": "2026-12-14T21:23:43+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/4d2c03cfa5d0f5bb06de68f3d6776ced5df7abf6/1689_32_6329_5063/master/6329.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=cc3c76bc9c6bc4fb983f509f647fb77b",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/4d2c03cfa5d0f5bb06de68f3d6776ced5df7abf6/1689_32_6329_5063/master/6329.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=9f51921be37fc411fd5b91b2e5cb76d6",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/4d2c03cfa5d0f5bb06de68f3d6776ced5df7abf6/1689_32_6329_5063/master/6329.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Anthony Albanese and the Canadian prime minister, Mark Carney, at the G20 leaders’ summit. The Australian prime minister says Vladimir Putin must end Russia’s war against Ukraine. Photograph: Lukas Coch/AAP Anthony Albanese and the Canadian prime minister, Mark Carney, at the G20",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-983ce9a1f6a83ae2",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
+      "lede": "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-      "published_at": "14 Dec 2026 · 22:03 WIB",
-      "published_iso": "2026-12-14T15:03:43+00:00",
+      "source_url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
+      "published_at": "15 Dec 2026 · 00:53 WIB",
+      "published_iso": "2026-12-14T17:53:53+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
-          "caption": "Emergency workers carry a person swaddled in a pink blanket on a stretcher, stepping over rubble.",
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a884/live/ecb310f0-f679-11f1-8195-9b194497d3ab.png",
+          "caption": "Zambian President Hakainde Hichilema stands over a crowd of his waving supporters, whose backs are turned to the camera. He points at them during a rally in Lusaka on 11 August 2026.",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/624/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg.webp",
-          "caption": "Image caption, Hundreds of personnel have been dispatched for rescue operations",
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a884/live/ecb310f0-f679-11f1-8195-9b194497d3ab.png.webp",
+          "caption": "Image caption, Hakainde Hichilema was re-elected in August for a second presidential term",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/624/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
-          "caption": "Image caption, Hundreds of personnel have been dispatched for rescue operations",
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a884/live/ecb310f0-f679-11f1-8195-9b194497d3ab.png",
+          "caption": "Image caption, Hakainde Hichilema was re-elected in August for a second presidential term",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-c4463b582815e10d",
-      "category": "ARCHIVE FEATURE · ART & CULTURE",
-      "story_type": "archive_feature",
-      "title": "Ana María Hernando’s Tulle Installations Burst with Spring Color in Madison Square Park",
-      "lede": "Like fiery sunbursts radiating above the landscape, Ana María Hernando’s new installation in Madison Square Park adds a bright, summery buoyancy to the drab winter environment. Titled “To Let the Sky Know / Dejar que el cielo sepa,” the public work comprises 15 fluffy bunches of tulle atop steel posts, appearing to float like colorful Continue reading “Ana María Hernando’s Tulle Installations Burst with Spring Color in Madison Square Park”",
-      "source_name": "Colossal",
-      "source_url": "https://www.thisiscolossal.com/2024/01/tulle-installation-ana-maria-hernando/",
-      "published_at": "26 Jan 2024 · 04:34 WIB",
-      "published_iso": "2024-01-25T21:34:00+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 26 Jan 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.thisiscolossal.com/2024/01/tulle-installation-ana-maria-hernando/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/01/hernando-5.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/01/tulle-installation-ana-maria-hernando/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/01/hernando-1-1536x1024.jpg",
-          "caption": "“To Let the Sky Know/Dejar que el cielo sepa” (2024), tulle, wood, steel, fifteen parts, up to 12 x 10 feet each.",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/01/tulle-installation-ana-maria-hernando/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/01/hernando-6-1536x1025.jpg",
-          "caption": "“To Let the Sky Know/Dejar que el cielo sepa” (2024), tulle, wood, steel, fifteen parts, up to 12 x 10 feet each",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/01/tulle-installation-ana-maria-hernando/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-a5e7cb34ee2c13e5",
-      "category": "FEATURE · CULTURE & DISCOVERY",
-      "story_type": "feature",
-      "title": "How Late ‘Six Million Dollar Man’ Actor Lee Majors Inspired One of 50 Cent’s Biggest Music Videos",
-      "lede": "This past weekend, the world lost a legend in actor Lee Majors. While he was notable for a lot more in TV and film than in music, the late Hollywood star did have one big series—The Six Million Dollar Man—that inspired one of 50 Cent’s biggest music videos. As pointed out by All Hip-Hop, 50 […] The post How Late ‘Six Million Dollar Man’ Actor Lee Majors Inspired One of 50 Cent’s Biggest Music Videos appeared first on VICE .",
-      "source_name": "VICE",
-      "source_url": "https://www.vice.com/en/article/how-late-six-million-dollar-man-actor-lee-majors-inspired-one-of-50-cents-biggest-music-videos/",
-      "published_at": "15 Dec 2026 · 02:21 WIB",
-      "published_iso": "2026-12-14T19:21:31+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/10/50-Cent-Takes-Feud-With-Rick-Ross-to-New-Low-After-Rappers-Son-Reports-Gun-Attack.jpg?w=1200",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/how-late-six-million-dollar-man-actor-lee-majors-inspired-one-of-50-cents-biggest-music-videos/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://img.youtube.com/vi/5qm8PH4xAss/maxresdefault.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/how-late-six-million-dollar-man-actor-lee-majors-inspired-one-of-50-cents-biggest-music-videos/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://img.youtube.com/vi/5qm8PH4xAss/hqdefault.jpg",
-          "caption": "Play",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/how-late-six-million-dollar-man-actor-lee-majors-inspired-one-of-50-cents-biggest-music-videos/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-e59ec6503a38d64a",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "Event Tech Industry Forecasters: Q&A with Interactive Entertainment Group",
-      "lede": "TOP TECH TRENDS YOU’RE BETTING ON FOR 2025 Looking ahead to 2025, three main trends are reshaping the event landscape: mixed reality, gamification, and robotics. • Mixed reality is emerging as a game-changer for engaging tech-savvy attendees. By blending the physical and digital worlds, it allows guests to stay present in their environment while experiencing […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/event-tech-forecasters-qa-interactive-entertainment-group/",
-      "published_at": "28 Oct 2024 · 22:11 WIB",
-      "published_iso": "2024-10-28T15:11:34+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 28 Oct 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/event-tech-forecasters-qa-interactive-entertainment-group/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/10/stock-technology-digital.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/event-tech-forecasters-qa-interactive-entertainment-group/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/10/gregg-dukofsky-interactive-ent-1536x1229.jpg",
-          "caption": "Gregg Dukofsky, Interactive Entertainment Group",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/event-tech-forecasters-qa-interactive-entertainment-group/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/11/runners-eventmarketer-gpg-legs.png",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/event-tech-forecasters-qa-interactive-entertainment-group/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-fb148b00d319467a",
-      "category": "FEATURE · CREATIVE",
-      "story_type": "feature",
-      "title": "Review of the Year 2026: Top 25 Graphic Design",
-      "lede": "Film and TV title sequences, football typefaces and regional design all proved popular in the field of graphic design this year.",
-      "source_name": "It's Nice That",
-      "source_url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-graphic-design-141226",
-      "published_at": "14 Dec 2026 · 17:00 WIB",
-      "published_iso": "2026-12-14T10:00:00+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://m.itsnicethat.com/original_images/meta_images-02.png?class=w1440",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "It's Nice That (publisher source; original credit at source)",
-          "credit_url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-graphic-design-141226",
-          "kind": "feed"
-        },
-        {
-          "url": "https://m.itsnicethat.com/original_images/Arsenal_Rocastle_4x5_001.png?class=w1440",
-          "caption": "The word “Arsenal” is written in a white, gothic-style typeface against a solid red background. A small white illustration of a cannon sits centred below the text.",
-          "credit": "It's Nice That (publisher source; original credit at source)",
-          "credit_url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-graphic-design-141226",
-          "kind": "feed"
-        },
-        {
-          "url": "https://m.itsnicethat.com/original_images/00-05Cover-04.jpg?class=w1440",
-          "caption": "A purple crocus flower grows out of the shattered screen of a black smartphone. The image is a magazine cover for “The New York Times Magazine” dated “April 5, 2026”. A headline at the bottom reads “How the generation raised on smartphones is imagining life without them.”",
-          "credit": "It's Nice That (publisher source; original credit at source)",
-          "credit_url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-graphic-design-141226",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-6b954fedf1e3b116",
+      "id": "source-05f9e05a14afbd37",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
-      "lede": "Dozens trapped under rubble after 5.4-magnitude quake in Gansu province A strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at least 62 people and trapping dozens more under rubble in freezing temperatures. Footage from the state broadcaster CCTV showed rescue workers searching through collapsed buildings in snowy weather in mountainous rural areas of Gansu province. Continue reading...",
+      "title": "G20 live updates: Trump says ‘it takes two to tango’ on ending Russia-Ukraine war as Zelenskyy thanks Kyiv’s allies",
+      "lede": "Asked about Andy Burnham’s earlier comments that only Vladimir Putin could end the war, Trump broke with the US’s allies, stating: ‘It takes two to tango’ European leaders at G20 summit confront Vladimir Putin over Ukraine The G20 summit is being hosted at the Trump National Doral resort, one of the president’s golf courses, in Florida. Perhaps one of the more striking aspects of the choice of location is the fact that it is home to a garish…",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-      "published_at": "14 Dec 2026 · 19:09 WIB",
-      "published_iso": "2026-12-14T12:09:25+00:00",
+      "source_url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+      "published_at": "15 Dec 2026 · 04:54 WIB",
+      "published_iso": "2026-12-14T21:54:38+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/7951109da59b77ba75442dcd6118339669eba673/383_0_3600_2880/master/3600.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b9365a591b5b7392de742e1237cf70ab",
+          "url": "https://i.guim.co.uk/img/media/d7192286ba976ec90c7a70c8a1fea03fb415eb61/463_0_4188_3350/master/4188.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=f69c0305d7a4c3883c8681edcc7ef0a7",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+          "credit_url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/7951109da59b77ba75442dcd6118339669eba673/383_0_3600_2880/master/3600.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=88c1ee5112271d1a42214944f228edbf",
+          "url": "https://i.guim.co.uk/img/media/d7192286ba976ec90c7a70c8a1fea03fb415eb61/463_0_4188_3350/master/4188.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&s=9e4e264c852cc62485cd797ebb0068e6",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+          "credit_url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/7951109da59b77ba75442dcd6118339669eba673/0_0_4320_2880/master/4320.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Rescuers transfer an injured person in Baiyin City, Gansu province. Photograph: Xinhua/Shutterstock Rescuers transfer an injured person in Baiyin City, Gansu province. Photograph: Xinhua/Shutterstock",
+          "url": "https://i.guim.co.uk/img/media/d7192286ba976ec90c7a70c8a1fea03fb415eb61/463_0_4188_3350/master/4188.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "President Donald Trump speaks during the G20 summit in Doral, Florida. Photograph: Julia Demaree Nikhinson/AP President Donald Trump speaks during the G20 summit in Doral, Florida. Photograph: Julia Demaree Nikhinson/AP",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+          "credit_url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-83eaef93a0b840fe",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "Experiential Marketing Trend of the Week: Aperitivo Culture",
-      "lede": "The essence of aperitivo culture is wending its way into sampling experiences, offering attendees a slice of the beloved Italian social ritual of gathering for light, pre-dinner drinks and bites, and unhurried conversation, within vibrant branded settings. And a host of consumer behaviors and appetites is feeding the trend, from the rising popularity of early-evening […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-aperitivo-culture/",
-      "published_at": "26 Oct 2026 · 19:00 WIB",
-      "published_iso": "2026-10-26T12:00:30+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 26 Oct 2026",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-aperitivo-culture/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/04/aperol-day-club-x-ariana-madix-coachella-2026-eventmarketer.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-aperitivo-culture/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/05/peroni-fresco-popup-2026-eventmarketer-14.jpg",
-          "caption": "Photo credit: James Robinson",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-aperitivo-culture/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/12/heineken-hut-new-zealand-2026-credit-db-breweries-copy.png",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-aperitivo-culture/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-020f6ef9ae224298",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "Women in Events Industry Forecasters: Q&A with BeEvents",
-      "lede": "EXPLAIN WHAT YOU DO. I deliver business solutions in the form of events. BeEvents is a full-service experiential agency. Acting as an extension of your team, we guide you through event strategy and creative design to flawless production. Our proven process delivers measurable impact and aligns with your goals. Our client roster includes Fortune 500 […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/wie-2024-qa-beevents/",
-      "published_at": "28 Oct 2024 · 22:10 WIB",
-      "published_iso": "2024-10-28T15:10:39+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 28 Oct 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/wie-2024-qa-beevents/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/10/istock-business-women.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/wie-2024-qa-beevents/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/10/beevents-caroline.png",
-          "caption": "Caroline Correia, BeEvents",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/wie-2024-qa-beevents/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/11/runners-eventmarketer-gpg-legs.png",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/wie-2024-qa-beevents/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-7c644aa72310db15",
-      "category": "ARCHIVE FEATURE · ART & CULTURE",
-      "story_type": "archive_feature",
-      "title": "Unmute Gaza Calls for Communities Worldwide to Uplift the Voices of Palestinian Photojournalists",
-      "lede": "Dozens of artists have joined the worldwide street art movement known as Unmute Gaza, which is harnessing creativity and community to call attention to Israel’s ongoing war. Supporting photojournalists, the campaign aims to shed necessary light on the devastation unfolding each day. Quite a few artists involved have previously been featured on Colossal, including Eron, Faith Continue reading “Unmute Gaza Calls for Communities Worldwide to Uplift…",
-      "source_name": "Colossal",
-      "source_url": "https://www.thisiscolossal.com/2024/01/unmute-gaza/",
-      "published_at": "25 Jan 2024 · 01:47 WIB",
-      "published_iso": "2024-01-24T18:47:32+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 25 Jan 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.thisiscolossal.com/2024/01/unmute-gaza/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/01/unmute.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/01/unmute-gaza/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/01/Philadelphia-Faith_47_Mahmoud-Bassam_photobylunapark-9-1536x1024.jpg",
-          "caption": "A bus stop in Philadelphia. Photo by Luna Park . All images © Unmute Gaza, shared with permission",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/01/unmute-gaza/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/01/20b_Alba_Fabre_Belal_Khaled_October_23_2023_A3.jpg",
-          "caption": "Artwork by Alba Fabre",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/01/unmute-gaza/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-0e6b2e528c9b979b",
+      "id": "source-a8d378de80771b34",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Scores killed as earthquake strikes mountainous Chinese region",
-      "lede": "Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.",
+      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+      "lede": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
-      "published_at": "14 Dec 2026 · 16:19 WIB",
-      "published_iso": "2026-12-14T09:19:52+00:00",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "15 Dec 2026 · 02:35 WIB",
+      "published_iso": "2026-12-14T19:35:45+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6a29/live/79e31c20-f799-11f1-a11e-7d1d67700488.jpg",
-          "caption": "Split screen image with Laura Bicker (r) and rescue teams in the snow (r)",
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg",
+          "caption": "Russian President Vladimir Putin addresses the G20 summit on 14 December 2026",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a29/live/79e31c20-f799-11f1-a11e-7d1d67700488.jpg",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "BBC News",
-          "credit_url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-64b35681532d973f",
-      "category": "ARCHIVE FEATURE · ART & CULTURE",
-      "story_type": "archive_feature",
-      "title": "‘Visible Mending’ Weaves Tales of Emotional Repair, One Stitch at a Time",
-      "lede": "“I think people, they need something that’s for them, just to concentrate on,” says the voiceover in the opening scene of the short documentary “Visible Mending,” published recently as part of the Op-Docs series from The New York Times. Another adds, “There’s something about, you know, when your life is sort of falling apart, you Continue reading “‘Visible Mending’ Weaves Tales of Emotional Repair, One Stitch at a Time”",
-      "source_name": "Colossal",
-      "source_url": "https://www.thisiscolossal.com/2024/01/visible-mending/",
-      "published_at": "25 Jan 2024 · 20:12 WIB",
-      "published_iso": "2024-01-25T13:12:26+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 25 Jan 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.thisiscolossal.com/2024/01/visible-mending/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/01/VM_png_9-1536x810.jpeg",
-          "caption": "a beige sweater is repaired haphazardly with pink string",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/01/visible-mending/",
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0679/live/5e82c740-f7e0-11f1-82c2-513f66e982ef.jpg.webp",
+          "caption": "Image caption, G20 leaders pose for a 'family' photo",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/01/VM_png_14-1536x808.jpeg",
-          "caption": "a knitted bear knits with sweaters floating nearby",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2024/01/visible-mending/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-ed63824337b1679c",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Israel’s new government approves inquiry into 7 October 2023 attacks",
-      "lede": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny Israel’s new government has approved a state commission of inquiry into the Hamas-led attacks of 7 October 2023, meeting a longstanding demand of survivors and the bereaved that Benjamin Netanyahu fiercely resisted. Launching an independent inquiry into the deadliest day in Israel’s history was a key campaign promise of the prime minister, Gadi Eisenkot,…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
-      "published_at": "14 Dec 2026 · 21:07 WIB",
-      "published_iso": "2026-12-14T14:07:45+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/a1dd1c62b01a60c270beccd6f6cdec933b0a2264/753_1087_5053_4044/master/5053.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fbd2462e4425f8f9b228bdb8d86207d9",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/a1dd1c62b01a60c270beccd6f6cdec933b0a2264/753_1087_5053_4044/master/5053.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=75245d4d7aee915a2ea30297c622a4a5",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/a1dd1c62b01a60c270beccd6f6cdec933b0a2264/169_0_6481_5187/master/6481.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "A memorial to victims of the 7 October 2023 attacks. Netanyahu had fiercely resisted demands for an independent investigation. Photograph: Ohad Zwigenberg/AP A memorial to victims of the 7 October 2023 attacks. Netanyahu had fiercely resisted demands for an independent investigat",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0679/live/5e82c740-f7e0-11f1-82c2-513f66e982ef.jpg",
+          "caption": "Image caption, G20 leaders pose for a 'family' photo",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         }
       ]
