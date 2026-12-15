@@ -1,10 +1,23 @@
 {
-  "date": "2026-12-15",
-  "updated_at": "2026-12-15T05:07:25+07:00",
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16T00:03:11+07:00",
   "demo": false,
   "feed_based": true,
   "intro": "Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.",
   "seen_urls": [
+    "https://www.thisiscolossal.com/2023/12/emmanuelle-moreaux-100-colors-serpenti",
+    "https://www.theguardian.com/artanddesign/gallery/2026/dec/15/northern-uproar-ian-macdonald-images-of-daily-life-in-pictures",
+    "https://www.antaranews.com/berita/5922380/daftar-umk-jawa-tengah-2027-kota-semarang-tertinggi-rp4-juta",
+    "https://www.musicradar.com/music-tech/baby-audios-ba-connect-lets-you-design-the-synth-of-your-dreams-with-51-modules-and-a-blank-canvas-and-its-free-for-a-limited-time",
+    "https://www.vice.com/en/article/theres-another-massive-sinkhole-in-new-jersey-heres-why",
+    "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-curated-marketplaces",
+    "https://www.eventmarketer.com/article/our-top-5-experiential-trends-from-dreamforce-2026",
+    "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+    "https://www.vice.com/en/article/minesweeper-variant-dragonsweeper-is-a-free-roguelike-im-hopelessly-addicted-to-and-endlessly-fascinated-by",
+    "https://www.antaranews.com/berita/5922539/cuaca-ekstrem-2614-kk-di-tangerang-terdampak-banjir",
+    "https://www.vice.com/en/article/how-are-people-modding-gta-6-ps5-xbox",
+    "https://www.antaranews.com/berita/5922395/daftar-umk-kalimantan-tengah-2027-barito-utara-tertinggi",
+    "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_campaign=rss&at_medium=RSS",
     "https://www.designboom.com/art/noema-craft-prize-exhibition-evolving-language-greek-craft-athens",
     "https://www.eventmarketer.com/article/bloom-flavor-innovation-universe-at-nacs-2026",
     "https://www.antaranews.com/berita/5920659/ruu-pemerintahan-aceh-atur-dana-otsus-naik-jadi-225-persen-mulai-2028",
@@ -533,394 +546,572 @@
   ],
   "stories": [
     {
-      "id": "source-f4c2bdeda17654b3",
-      "category": "ARCHIVE FEATURE · CREATIVE",
+      "id": "source-4a9749da991587bb",
+      "category": "ARCHIVE FEATURE · ART & CULTURE",
       "story_type": "archive_feature",
-      "title": "nóema exhibition examines the evolving language of greek craft beyond tradition in athens",
-      "lede": "the inaugural show awards kostas lambridis while bringing together 15 finalists who use ceramics, textiles, sculpture, and biomaterials to rethink inherited techniques.",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/art/noema-craft-prize-exhibition-evolving-language-greek-craft-athens/",
-      "published_at": "01 Jul 2026 · 04:00 WIB",
-      "published_iso": "2026-06-30T21:00:08+00:00",
+      "title": "More than 300,000 Roman Numerals Extend into Eternity in Emmanuelle Moureaux’s Vibrant Installation",
+      "lede": "French architect and artist Emmanuelle Moureaux unveiled a vibrant, seemingly infinite room in Tokyo to celebrate the 75th anniversary of Bulgari’s iconic coiled jewelry designs. The 50th work in the artist’s 100 colors series (previously), “SERPENTI” reflects timelessness and eternity through elaborate repetition and eternity through elaborate repetition, gradient hues, and a mirrors that transform a single corridor Continue reading “More than…",
+      "source_name": "Colossal",
+      "source_url": "https://www.thisiscolossal.com/2023/12/emmanuelle-moreaux-100-colors-serpenti/",
+      "published_at": "27 Dec 2023 · 22:00 WIB",
+      "published_iso": "2023-12-27T15:00:35+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 01 Jul 2026",
+          "title": "Originally published 27 Dec 2023",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.designboom.com/art/noema-craft-prize-exhibition-evolving-language-greek-craft-athens/"
+              "url": "https://www.thisiscolossal.com/2023/12/emmanuelle-moreaux-100-colors-serpenti/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.designboom.com/twitterimages/uploads/2026/06/noema-craft-prize-athens-contemporary-makers-greek-craft-designboom-1200.jpg",
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2023/12/1_emmanuelle_moureaux_100_colors_50.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/noema-craft-prize-exhibition-evolving-language-greek-craft-athens/",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2023/12/emmanuelle-moreaux-100-colors-serpenti/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/06/noema-craft-prize-athens-contemporary-makers-greek-craft-designboom-1200.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/noema-craft-prize-exhibition-evolving-language-greek-craft-athens/",
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2023/12/7_emmanuelle_moureaux_100_colors_50-1365x2048.jpg",
+          "caption": "A figure walks through a large-scale installation made from thousands of brightly colored Roman numerals in a corridor that gradually changes color.l",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2023/12/emmanuelle-moreaux-100-colors-serpenti/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/06/noema-craft-prize-athens-contemporary-makers-greek-craft-designboom-04.jpg",
-          "caption": "all images by Stathis Mamalakis",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/noema-craft-prize-exhibition-evolving-language-greek-craft-athens/",
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2023/12/6_emmanuelle_moureaux_100_colors_50-1536x1024.jpg",
+          "caption": "A rainbow-like gradient of Roman numerals installed in a corridor. The colors change from purple to blue to green to orange to pink.",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2023/12/emmanuelle-moreaux-100-colors-serpenti/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-f5a841c3f7fda31e",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "Bloom Takes Us Inside its Flavor Innovation ‘Universe’ at NACS 2026",
-      "lede": "From a Shirley Temple lounge to a lineup of nostalgic, dessert-inspired energy drinks, Bloom Nutrition brought its consumer-facing experiential playbook to the convenience-store trade show floor at NACS 2026. “Everything we do at Bloom is building a world, whether online, in person, at trade shows,” says Erica Tam, senior vice president of brand at Bloom […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/bloom-flavor-innovation-universe-at-nacs-2026/",
-      "published_at": "19 Oct 2026 · 23:36 WIB",
-      "published_iso": "2026-10-19T16:36:12+00:00",
+      "id": "source-99998cbe34f209a2",
+      "category": "FEATURE · ART & CULTURE",
+      "story_type": "feature",
+      "title": "Northern uproar! Ian Macdonald’s dazzling images of daily life – in pictures",
+      "lede": "Martin Parr called him ‘the quiet man of British documentary photography’, but his images of social change in the north-east of England came across loud and clear Continue reading...",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/15/northern-uproar-ian-macdonald-images-of-daily-life-in-pictures",
+      "published_at": "15 Dec 2026 · 14:00 WIB",
+      "published_iso": "2026-12-15T07:00:15+00:00",
       "feed_preview": true,
       "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 19 Oct 2026",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/bloom-flavor-innovation-universe-at-nacs-2026/"
-            }
-          ]
-        }
-      ],
+      "cards": [],
       "images": [
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/10/bloom-drink-event-marketer-nacs-2026-featured.jpg",
+          "url": "https://i.guim.co.uk/img/media/057c78af71a621f403649631942946863b480dd2/250_7_3934_3147/master/3934.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ebe621a083e18e247b76e3e95d4cf626",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/bloom-flavor-innovation-universe-at-nacs-2026/",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/15/northern-uproar-ian-macdonald-images-of-daily-life-in-pictures",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/10/bloom-drink-event-marketer-nacs-2026-flavor.jpg",
-          "caption": "(Photo credit: Bloom/Joseph Johnson)",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/bloom-flavor-innovation-universe-at-nacs-2026/",
+          "url": "https://i.guim.co.uk/img/media/057c78af71a621f403649631942946863b480dd2/250_7_3934_3147/master/3934.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=2fec8b50e93b86f206dd9f5cd9af5f9d",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/15/northern-uproar-ian-macdonald-images-of-daily-life-in-pictures",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/10/bloom-drink-event-marketer-nacs-2026-signage.jpg",
-          "caption": "(Photo credit: Bloom/Joseph Johnson)",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/bloom-flavor-innovation-universe-at-nacs-2026/",
+          "url": "https://i.guim.co.uk/img/media/c2cd0195bc239a814739ebae1ceefb4d2aa5a03f/0_13_3486_4342/master/3486.jpg?width=1020&dpr=2&s=none&crop=none",
+          "caption": "‘Choose Life’ beside the old Junction pub, South Bank, c1985 North by North East is a comprehensive survey of renowned photographer Ian Macdonald, described by Martin Parr as: ‘The quiet man of British photography.’ The book draws from a number of his established projects and unv",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/15/northern-uproar-ian-macdonald-images-of-daily-life-in-pictures",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-5fc34fc76354c78a",
+      "id": "source-3ca5c77b01f3cebf",
       "category": "HOT NEWS · INDONESIA",
       "story_type": "hot_news",
-      "title": "RUU Pemerintahan Aceh atur dana otsus naik jadi 2,25 persen mulai 2028",
-      "lede": "Rancangan Undang-Undang (RUU) tentang Pemerintahan Aceh mengatur kenaikan alokasi dana otonomi khusus (otsus) Aceh ...",
+      "title": "Daftar UMK Jawa Tengah 2027: Kota Semarang tertinggi Rp4 juta",
+      "lede": "Pemerintah Provinsi Jawa Tengah resmi menetapkan besaran Upah Minimum Kabupaten/Kota (UMK) 2027 untuk 32 ...",
       "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5920659/ruu-pemerintahan-aceh-atur-dana-otsus-naik-jadi-225-persen-mulai-2028",
-      "published_at": "14 Dec 2026 · 21:23 WIB",
-      "published_iso": "2026-12-14T14:23:34+00:00",
+      "source_url": "https://www.antaranews.com/berita/5922380/daftar-umk-jawa-tengah-2027-kota-semarang-tertinggi-rp4-juta",
+      "published_at": "15 Dec 2026 · 18:11 WIB",
+      "published_iso": "2026-12-15T11:11:06+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://img.antaranews.com/cache/1200x800/2026/12/14/raker-pengambilan-keputusan-ruu-tentang-pemerintahan-aceh-2930371.jpg",
+          "url": "https://cdn.antaranews.com/cache/1200x800/2026/12/14/penyaluran-bsu-tunai-wilayah-semarang-dan-demak-2929855.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5920659/ruu-pemerintahan-aceh-atur-dana-otsus-naik-jadi-225-persen-mulai-2028",
+          "credit_url": "https://www.antaranews.com/berita/5922380/daftar-umk-jawa-tengah-2027-kota-semarang-tertinggi-rp4-juta",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/11/23/53067cc2-5046-4dc6-afbc-481b37dda138.jpeg.webp",
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/11/25/1002389046.jpg.webp",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5920659/ruu-pemerintahan-aceh-atur-dana-otsus-naik-jadi-225-persen-mulai-2028",
+          "credit_url": "https://www.antaranews.com/berita/5922380/daftar-umk-jawa-tengah-2027-kota-semarang-tertinggi-rp4-juta",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/11/23/53067cc2-5046-4dc6-afbc-481b37dda138.jpeg",
-          "caption": "DPR pantau perkembangan kecelakaan helikopter TNI di Ciwidey",
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/11/25/1002389046.jpg",
+          "caption": "Apindo Jateng sebut kenaikan UMP 2027 beratkan pengusaha",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5920659/ruu-pemerintahan-aceh-atur-dana-otsus-naik-jadi-225-persen-mulai-2028",
+          "credit_url": "https://www.antaranews.com/berita/5922380/daftar-umk-jawa-tengah-2027-kota-semarang-tertinggi-rp4-juta",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-b609a9c516d4a2ab",
-      "category": "ARCHIVE FEATURE · CREATIVE",
+      "id": "source-6a0f9daf3279b559",
+      "category": "FEATURE · MUSIC & POP CULTURE",
+      "story_type": "feature",
+      "title": "Baby Audio’s BA-Connect lets you design the “synth of your dreams” with “51 modules and a blank canvas” – and it's free for a limited time",
+      "lede": "Pitched as an antidote to cookie-cutter, AI-powered music-making, this \"open-world\" music creation platform is the \"biggest launch\" in Baby Audio's seven-year history",
+      "source_name": "MusicRadar",
+      "source_url": "https://www.musicradar.com/music-tech/baby-audios-ba-connect-lets-you-design-the-synth-of-your-dreams-with-51-modules-and-a-blank-canvas-and-its-free-for-a-limited-time",
+      "published_at": "15 Dec 2026 · 21:52 WIB",
+      "published_iso": "2026-12-15T14:52:31+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/Yv3ehsf6aLRuiAqpGGxsiU-1920-80.png",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "MusicRadar",
+          "credit_url": "https://www.musicradar.com/music-tech/baby-audios-ba-connect-lets-you-design-the-synth-of-your-dreams-with-51-modules-and-a-blank-canvas-and-its-free-for-a-limited-time",
+          "kind": "feed"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/n6utHXmG3XsejyKMsVKZjU-1920-80.png",
+          "caption": "(Image credit: Baby Audio)",
+          "credit": "MusicRadar (publisher source; original credit at source)",
+          "credit_url": "https://www.musicradar.com/music-tech/baby-audios-ba-connect-lets-you-design-the-synth-of-your-dreams-with-51-modules-and-a-blank-canvas-and-its-free-for-a-limited-time",
+          "kind": "feed"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/aazsKnpSfrr6DCr6EPZ4TB-1920-80.png",
+          "caption": "(Image credit: Baby Audio)",
+          "credit": "MusicRadar (publisher source; original credit at source)",
+          "credit_url": "https://www.musicradar.com/music-tech/baby-audios-ba-connect-lets-you-design-the-synth-of-your-dreams-with-51-modules-and-a-blank-canvas-and-its-free-for-a-limited-time",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-4b405ea4d2539965",
+      "category": "ARCHIVE FEATURE · CULTURE & DISCOVERY",
       "story_type": "archive_feature",
-      "title": "3 Things to Know About Experiential at CES 2027",
-      "lede": "We’re just under three months away from the 60th year of the Consumer Electronics Show, and already a few big announcements are signaling how brands are rethinking where and how they engage audiences. What was once a show defined by long-held convention center booths is now a citywide experience with traditional exhibiting brands leaning into […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/3-things-to-know-about-experiential-ces-2027/",
-      "published_at": "23 Oct 2026 · 21:30 WIB",
-      "published_iso": "2026-10-23T14:30:35+00:00",
+      "title": "There’s Another Massive Sinkhole in New Jersey—Here’s Why",
+      "lede": "Workers have found a “significant void” under the eastbound lanes of I-80 in Wharton, Morris County, according to the New Jersey Department of Transportation. NJDOT crews discovered the void when they were investigating a separate road depression. However, this larger void will require an even “more extensive and lengthy repair.” “While NJDOT crews were working […]",
+      "source_name": "VICE",
+      "source_url": "https://www.vice.com/en/article/theres-another-massive-sinkhole-in-new-jersey-heres-why/",
+      "published_at": "01 Mar 2025 · 02:36 WIB",
+      "published_iso": "2025-02-28T19:36:31+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 23 Oct 2026",
+          "title": "Originally published 01 Mar 2025",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/3-things-to-know-about-experiential-ces-2027/"
+              "url": "https://www.vice.com/en/article/theres-another-massive-sinkhole-in-new-jersey-heres-why/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/01/ces-2026-afeela-design.jpg",
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2025/02/another-significant-void-found-under-i-80-in-new-jersey.jpg?w=1200",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/3-things-to-know-about-experiential-ces-2027/",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/theres-another-massive-sinkhole-in-new-jersey-heres-why/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/08/coca-cola-essence-fest-2026-eventmarketer-1-1536x1025.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/3-things-to-know-about-experiential-ces-2027/",
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Dave-Keuning.jpg",
+          "caption": "Photo by Gary Miller/Getty Images",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/theres-another-massive-sinkhole-in-new-jersey-heres-why/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/09/edgardcooper-petholidaycalendar-2026-eventmarketer-ball-ball-1.jpg",
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/In-1997-Pepsi-Gave-Away-a-Real-Life-‘Simpsons-House.-Heres-What-Happened-to-It.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/3-things-to-know-about-experiential-ces-2027/",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/theres-another-massive-sinkhole-in-new-jersey-heres-why/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-8648fb9739869543",
+      "id": "source-f09f5870e780df8f",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "Hot Property: Eight Ways to Activate a Night Market",
-      "lede": "Night markets originated in China over 1,000 years ago, but they’re far from ancient history. The open-air evening bazaars have been cropping up across the U.S. for more than a decade, and in the last year have officially been woven into the zeitgeist—and the experiential marketing industry. From partnering with major properties like 626 Night […]",
+      "title": "Experiential Marketing Trend of the Week: Curated Marketplaces",
+      "lede": "Events today are destinations, where learning, connection and commerce converge. And while shoppable event experiences aren’t anything new, we’ve got our eyes on how these spaces are serving as storytelling engines. Let’s take a look at the ways event marketers are curating a little retail therapy across the industry. Most recently, FX promoted its new […]",
       "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/hot-property-night-market/",
-      "published_at": "31 Oct 2024 · 02:30 WIB",
-      "published_iso": "2024-10-30T19:30:34+00:00",
+      "source_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-curated-marketplaces/",
+      "published_at": "21 Sep 2026 · 19:00 WIB",
+      "published_iso": "2026-09-21T12:00:48+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 31 Oct 2024",
+          "title": "Originally published 21 Sep 2026",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/hot-property-night-market/"
+              "url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-curated-marketplaces/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/10/mamas-night-market-march-2024-9.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/09/fx-snowfall-neighborhood-sessions-2026-eventmarketer-12.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/hot-property-night-market/",
+          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-curated-marketplaces/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/10/mamas-night-market-march-2024-10.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/12/heineken-hut-new-zealand-2026-credit-db-breweries-copy.png",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/hot-property-night-market/",
+          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-curated-marketplaces/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/10/mamas-night-market-march-2024-8.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/11/the-simplest-spa-2026-simply-eventmarketer-3.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/hot-property-night-market/",
+          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-curated-marketplaces/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-0646b92207dd20a6",
+      "id": "source-f352f1386f6a587c",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "Our Top 5 Experiential Trends from Dreamforce 2026",
+      "lede": "The park rangers are gone, and so is the canoe. Dreamforce 2026, Salesforce’s annual flagship user conference in San Francisco, still had the camp vibe, but felt more like a reunion before a space launch. On the ground at Dreampark, we discovered how AI innovation is inspiring an evolution in the storied event’s theming.",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/our-top-5-experiential-trends-from-dreamforce-2026/",
+      "published_at": "22 Sep 2026 · 00:00 WIB",
+      "published_iso": "2026-09-21T17:00:22+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 22 Sep 2026",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/our-top-5-experiential-trends-from-dreamforce-2026/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/09/dreamforce-2026-entrance-arch-event-marketer-editorial.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/our-top-5-experiential-trends-from-dreamforce-2026/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/09/dreamforce-2026-branding-editorial-event-marketer.jpg",
+          "caption": "Photo: Anna Huddleston/Event Marketer",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/our-top-5-experiential-trends-from-dreamforce-2026/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/09/dreamforce-2026-listening-stage-editorial-event-marketer.jpg",
+          "caption": "Photo: Anna Huddleston/Event Marketer",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/our-top-5-experiential-trends-from-dreamforce-2026/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-8cf7a84e34bd3544",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war",
-      "lede": "Australian prime minister also welcomes Christmas ceasefire announcement but says ‘we want this to be permanent’ Get our breaking news email , free app or daily news podcast Anthony Albanese has joined a chorus of G20 leaders demanding Vladimir Putin “end his war”, isolating the absent Russian leader further, as another piecemeal ceasefire was secured. The US president, Donald Trump, announced an additional Christmas ceasefire in the conflict…",
+      "title": "Trump insists both Zelenskyy and Putin must ‘work out’ end to Ukraine war after fellow G20 leaders rebuke Russian president – live",
+      "lede": "US president speaks at ceremony for trade and transportation corridor linking countries including Uzbekistan and Armenia to Europe Trump faces criticism for hosting G20 at his own resorts European leaders at G20 summit confront Vladimir Putin over Ukraine Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia . Asked to…",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
-      "published_at": "15 Dec 2026 · 04:23 WIB",
-      "published_iso": "2026-12-14T21:23:43+00:00",
+      "source_url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+      "published_at": "15 Dec 2026 · 23:47 WIB",
+      "published_iso": "2026-12-15T16:47:50+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/4d2c03cfa5d0f5bb06de68f3d6776ced5df7abf6/1689_32_6329_5063/master/6329.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=cc3c76bc9c6bc4fb983f509f647fb77b",
+          "url": "https://i.guim.co.uk/img/media/d7199cd14524f397b6394450d7c75f0259153380/537_0_2763_2211/master/2763.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=63b4fe8d5582b4bff0bd4b84326550ad",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
+          "credit_url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/4d2c03cfa5d0f5bb06de68f3d6776ced5df7abf6/1689_32_6329_5063/master/6329.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=9f51921be37fc411fd5b91b2e5cb76d6",
+          "url": "https://i.guim.co.uk/img/media/d7199cd14524f397b6394450d7c75f0259153380/537_0_2763_2211/master/2763.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&s=dc6150ab42601a056556961cb2eafb85",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
+          "credit_url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/4d2c03cfa5d0f5bb06de68f3d6776ced5df7abf6/1689_32_6329_5063/master/6329.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Anthony Albanese and the Canadian prime minister, Mark Carney, at the G20 leaders’ summit. The Australian prime minister says Vladimir Putin must end Russia’s war against Ukraine. Photograph: Lukas Coch/AAP Anthony Albanese and the Canadian prime minister, Mark Carney, at the G20",
+          "url": "https://i.guim.co.uk/img/media/def471b85166bb57a1ad0aba8673145cf046f490/0_821_7858_4420/7858.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Morning plenary session during G20 leaders' summit – watch live",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
+          "credit_url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-983ce9a1f6a83ae2",
+      "id": "source-88d56d506f59729e",
+      "category": "ARCHIVE FEATURE · CULTURE & DISCOVERY",
+      "story_type": "archive_feature",
+      "title": "‘Minesweeper’ Variant, ‘Dragonsweeper,’ Is a Free Roguelike I’m Hopelessly Addicted to and Endlessly Fascinated By",
+      "lede": "Confession: I only understood how to play Minesweeper over the last week because of a puzzle in a video game. For years, I decided that I hated Minesweeper. It was one of those free web browser games you found as a kid, kept losing, and wrote it off for years afterward. I thought it was […]",
+      "source_name": "VICE",
+      "source_url": "https://www.vice.com/en/article/minesweeper-variant-dragonsweeper-is-a-free-roguelike-im-hopelessly-addicted-to-and-endlessly-fascinated-by/",
+      "published_at": "01 Mar 2025 · 03:53 WIB",
+      "published_iso": "2025-02-28T20:53:14+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 01 Mar 2025",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.vice.com/en/article/minesweeper-variant-dragonsweeper-is-a-free-roguelike-im-hopelessly-addicted-to-and-endlessly-fascinated-by/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2025/02/‘Dragonsweeper-Is-a-‘Minesweeper-Variant-Im-Hopelessly-Addicted-to-and-Endlessly-Fascinated-By.jpg?resize=2000,1028",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/minesweeper-variant-dragonsweeper-is-a-free-roguelike-im-hopelessly-addicted-to-and-endlessly-fascinated-by/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.vice.com/en/article/minesweeper-variant-dragonsweeper-is-a-free-roguelike-im-hopelessly-addicted-to-and-endlessly-fascinated-by/789",
+          "caption": "Screenshot: itch.io/Daniel Benmergui",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/minesweeper-variant-dragonsweeper-is-a-free-roguelike-im-hopelessly-addicted-to-and-endlessly-fascinated-by/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Dave-Keuning.jpg",
+          "caption": "Photo by Gary Miller/Getty Images",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/minesweeper-variant-dragonsweeper-is-a-free-roguelike-im-hopelessly-addicted-to-and-endlessly-fascinated-by/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-9dc03ba802bb409e",
+      "category": "HOT NEWS · INDONESIA",
+      "story_type": "hot_news",
+      "title": "Cuaca ekstrem, 2.614 KK di Tangerang terdampak banjir",
+      "lede": "Badan Penanggulangan Bencana Daerah (BPBD) Kabupaten Tangerang, Banten, mencatat ada 2.614 Kepala Keluarga (KK) pada ...",
+      "source_name": "ANTARA News",
+      "source_url": "https://www.antaranews.com/berita/5922539/cuaca-ekstrem-2614-kk-di-tangerang-terdampak-banjir",
+      "published_at": "15 Dec 2026 · 19:18 WIB",
+      "published_iso": "2026-12-15T12:18:30+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://img.antaranews.com/cache/1200x800/2026/12/15/1000642655.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5922539/cuaca-ekstrem-2614-kk-di-tangerang-terdampak-banjir",
+          "kind": "feed"
+        },
+        {
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/15/Banjir-rendam-permukiman-warga-di-Tangerang-151226-pma-6A.jpg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5922539/cuaca-ekstrem-2614-kk-di-tangerang-terdampak-banjir",
+          "kind": "feed"
+        },
+        {
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/15/Banjir-rendam-permukiman-warga-di-Tangerang-151226-pma-6A.jpg",
+          "caption": "Anggota DPR minta pemda audit-perketat izin imbas banjir di Tangerang",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5922539/cuaca-ekstrem-2614-kk-di-tangerang-terdampak-banjir",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-40756e1b3f8259e1",
+      "category": "FEATURE · CULTURE & DISCOVERY",
+      "story_type": "feature",
+      "title": "How Are People Modding GTA 6? PS5 and Xbox Mods Explained",
+      "lede": "Despite Grand Theft Auto VI still being exclusive to consoles, players have already discovered a way to modify Rockstar Games’ latest release. From changing Lucia’s appearance to playing as entirely different characters, how are people modding GTA 6 without a PC version of the game? Note: Rockstar Games and PlayStation have not officially supported save […] The post How Are People Modding GTA 6? PS5 and Xbox Mods Explained appeared first on VICE…",
+      "source_name": "VICE",
+      "source_url": "https://www.vice.com/en/article/how-are-people-modding-gta-6-ps5-xbox/",
+      "published_at": "15 Dec 2026 · 22:34 WIB",
+      "published_iso": "2026-12-15T15:34:47+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "SOCIAL LINKS",
+          "title": "Posts and videos linked by the publisher",
+          "body": "These links were supplied by the publisher. They are discovery leads, not independently verified claims.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "x.com · open original post",
+              "url": "https://x.com/TheCanadianGTR/status/2131770569666560075"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/gta-6-mod-mandy-playable.jpg?w=150&h=150&crop=1",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "VICE",
+          "credit_url": "https://www.vice.com/en/article/how-are-people-modding-gta-6-ps5-xbox/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/gta-6-mods-save-garage.jpg",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "VICE",
+          "credit_url": "https://www.vice.com/en/article/how-are-people-modding-gta-6-ps5-xbox/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/gta-6-mods-mandy.jpg",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "VICE",
+          "credit_url": "https://www.vice.com/en/article/how-are-people-modding-gta-6-ps5-xbox/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-f0a5eb194294fa6a",
+      "category": "HOT NEWS · INDONESIA",
+      "story_type": "hot_news",
+      "title": "Daftar UMK Kalimantan Tengah 2027, Barito Utara tertinggi",
+      "lede": "Pemerintah Provinsi Kalimantan Tengah telah menetapkan besaran Upah Minimum Kabupaten/Kota (UMK) 2027 untuk seluruh ...",
+      "source_name": "ANTARA News",
+      "source_url": "https://www.antaranews.com/berita/5922395/daftar-umk-kalimantan-tengah-2027-barito-utara-tertinggi",
+      "published_at": "15 Dec 2026 · 18:14 WIB",
+      "published_iso": "2026-12-15T11:14:29+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://img.antaranews.com/cache/1200x800/2026/11/23/Dewan-Pengupahan-Kapuas-UMK-Kapuas-2027-UMK-Kapuas-Kabupaten-Kapuas-Kalimantan-Tengah-Kalteng.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5922395/daftar-umk-kalimantan-tengah-2027-barito-utara-tertinggi",
+          "kind": "feed"
+        },
+        {
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/SANS_BARESKRIM-LIMPAHKAN-279-WNA-TERSANGKA-JUDOL-KE-KEJARI-JAKBAR.jpg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5922395/daftar-umk-kalimantan-tengah-2027-barito-utara-tertinggi",
+          "kind": "feed"
+        },
+        {
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/SANS_BARESKRIM-LIMPAHKAN-279-WNA-TERSANGKA-JUDOL-KE-KEJARI-JAKBAR.jpg",
+          "caption": "Bareskrim limpahkan 279 WNA tersangka judol ke Kejari Jakbar",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5922395/daftar-umk-kalimantan-tengah-2027-barito-utara-tertinggi",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-eaa59613200b90a2",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
-      "lede": "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "lede": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
-      "published_at": "15 Dec 2026 · 00:53 WIB",
-      "published_iso": "2026-12-14T17:53:53+00:00",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "published_at": "15 Dec 2026 · 22:28 WIB",
+      "published_iso": "2026-12-15T15:28:02+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a884/live/ecb310f0-f679-11f1-8195-9b194497d3ab.png",
-          "caption": "Zambian President Hakainde Hichilema stands over a crowd of his waving supporters, whose backs are turned to the camera. He points at them during a rally in Lusaka on 11 August 2026.",
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d612/live/3f78d8a0-f8a6-11f1-a11e-7d1d67700488.jpg",
+          "caption": "A man wrapped is in a Ukrainian flag and and a woman stands next to him smiling at an outdoor location at night time",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a884/live/ecb310f0-f679-11f1-8195-9b194497d3ab.png.webp",
-          "caption": "Image caption, Hakainde Hichilema was re-elected in August for a second presidential term",
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d612/live/3f78d8a0-f8a6-11f1-a11e-7d1d67700488.jpg.webp",
+          "caption": "Image caption, Five hundred people on each side were exchanged on the first day of the swap",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a884/live/ecb310f0-f679-11f1-8195-9b194497d3ab.png",
-          "caption": "Image caption, Hakainde Hichilema was re-elected in August for a second presidential term",
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d612/live/3f78d8a0-f8a6-11f1-a11e-7d1d67700488.jpg",
+          "caption": "Image caption, Five hundred people on each side were exchanged on the first day of the swap",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-05f9e05a14afbd37",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "G20 live updates: Trump says ‘it takes two to tango’ on ending Russia-Ukraine war as Zelenskyy thanks Kyiv’s allies",
-      "lede": "Asked about Andy Burnham’s earlier comments that only Vladimir Putin could end the war, Trump broke with the US’s allies, stating: ‘It takes two to tango’ European leaders at G20 summit confront Vladimir Putin over Ukraine The G20 summit is being hosted at the Trump National Doral resort, one of the president’s golf courses, in Florida. Perhaps one of the more striking aspects of the choice of location is the fact that it is home to a garish…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
-      "published_at": "15 Dec 2026 · 04:54 WIB",
-      "published_iso": "2026-12-14T21:54:38+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/d7192286ba976ec90c7a70c8a1fea03fb415eb61/463_0_4188_3350/master/4188.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=f69c0305d7a4c3883c8681edcc7ef0a7",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/d7192286ba976ec90c7a70c8a1fea03fb415eb61/463_0_4188_3350/master/4188.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&s=9e4e264c852cc62485cd797ebb0068e6",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/d7192286ba976ec90c7a70c8a1fea03fb415eb61/463_0_4188_3350/master/4188.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "President Donald Trump speaks during the G20 summit in Doral, Florida. Photograph: Julia Demaree Nikhinson/AP President Donald Trump speaks during the G20 summit in Doral, Florida. Photograph: Julia Demaree Nikhinson/AP",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-a8d378de80771b34",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-      "lede": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-      "published_at": "15 Dec 2026 · 02:35 WIB",
-      "published_iso": "2026-12-14T19:35:45+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg",
-          "caption": "Russian President Vladimir Putin addresses the G20 summit on 14 December 2026",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0679/live/5e82c740-f7e0-11f1-82c2-513f66e982ef.jpg.webp",
-          "caption": "Image caption, G20 leaders pose for a 'family' photo",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0679/live/5e82c740-f7e0-11f1-82c2-513f66e982ef.jpg",
-          "caption": "Image caption, G20 leaders pose for a 'family' photo",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         }
       ]
