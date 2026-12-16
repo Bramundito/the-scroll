@@ -1,10 +1,28 @@
 {
-  "date": "2026-12-16",
-  "updated_at": "2026-12-16T05:07:16+07:00",
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17T05:07:18+07:00",
   "demo": false,
   "feed_based": true,
   "intro": "Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.",
   "seen_urls": [
+    "https://www.designboom.com/design/nuova-group-multisensory-installation-milan-bistro-american-home-1971-time-travel-04-29-2024",
+    "https://whiteboardjournal.com/ideas/natori-satoshi-i-wasnt-really-thinking-of-looking-at-mental-illness-from-the-outside-i-wanted-to-go-inside-the-brain-of-somebody-that-has-the-condition-and-try-to-express-all-the-things-that-are",
+    "https://www.antaranews.com/berita/5923451/daftar-ump-umk-jabodetabek-2027-bekasi-tertinggi",
+    "https://www.designboom.com/architecture/shigeru-ban-retrospective-france-centre-pompidou-metz-building-better-world",
+    "https://www.vice.com/en/article/henry-rollins-explains-why-hes-fine-with-fans-bootlegging-his-music-but-not-his-merchandise",
+    "https://www.designboom.com/art/numen-for-use-strange-spaces-sculpted-tape-tensioned-nets-installations",
+    "https://www.eventmarketer.com/article/nat-geo-hexadome-installation-d23",
+    "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_campaign=rss&at_medium=RSS",
+    "https://www.eventmarketer.com/article/inside-alaska-airlines-festival-sponsorships-4-tips-for-takeoff",
+    "https://www.theguardian.com/lifeandstyle/video/2026/dec/14/richard-coles-on-coming-out-at-16-the-communards-and-finding-god",
+    "https://www.eventmarketer.com/article/school-buses-tour-vehicle-experiential-marketing",
+    "https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada",
+    "https://www.antaranews.com/berita/5923421/daftar-umk-sulawesi-utara-2027-ini-rincian-tiap-daerah",
+    "https://www.creativeboom.com/news/founding-partners-launch",
+    "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_campaign=rss&at_medium=RSS",
+    "https://www.creativeboom.com/news/spark-2027-learn-from-the-creatives-behind-eurovision-twitch-and-red-bull-symphonic-in-barcelona",
+    "https://www.antaranews.com/berita/5923406/daftar-umk-banten-2027-cilegon-tertinggi-capai-rp59-juta",
+    "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
     "https://www.thisiscolossal.com/2026/12/zim-zou-christmas-village-loop-porsche-paper-sculpture",
     "https://www.designboom.com/technology/kodak-retro-film-slide-keychain-photos-color-e-ink-location-tracker-reto",
     "https://www.antaranews.com/berita/5922386/daftar-umk-jawa-timur-2027-surabaya-tertinggi-capai-rp56-juta",
@@ -556,364 +574,750 @@
   ],
   "stories": [
     {
-      "id": "source-5e9b998003e2059b",
+      "id": "source-d2852247ae043e84",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "nuova’s multisensory installation transforms milanese bistro into american home from 1971",
+      "lede": "a concierge invites guests to step into the sala where a theatrical performance and spatial intervention transports them to 1971.",
+      "source_name": "Designboom",
+      "source_url": "https://www.designboom.com/design/nuova-group-multisensory-installation-milan-bistro-american-home-1971-time-travel-04-29-2024/",
+      "published_at": "29 Apr 2024 · 17:50 WIB",
+      "published_iso": "2024-04-29T10:50:39+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 29 Apr 2024",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.designboom.com/design/nuova-group-multisensory-installation-milan-bistro-american-home-1971-time-travel-04-29-2024/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.designboom.com/twitterimages/uploads/2024/04/time-travel-1971-nuova-designboom-1200.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/design/nuova-group-multisensory-installation-milan-bistro-american-home-1971-time-travel-04-29-2024/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2024/04/time-travel-1971-nuova-designboom-1200.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/design/nuova-group-multisensory-installation-milan-bistro-american-home-1971-time-travel-04-29-2024/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/dbsub/457684/2024-04-26/nuova-demonstrates-time-travel-is-possible-1-662c0f5e7c4c9.jpg",
+          "caption": "all images courtesy of NUOVA Group",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/design/nuova-group-multisensory-installation-milan-bistro-american-home-1971-time-travel-04-29-2024/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-d1f3ab1a032e4f2e",
       "category": "FEATURE · ART & CULTURE",
       "story_type": "feature",
-      "title": "Zim&Zou Illuminate a Snowy Christmas Village Made Entirely of Paper",
-      "lede": "Designed for a stop-motion animation for social media, the neighborhood's handmade character is a refreshing nod to real craftsmanship. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article Zim&Zou Illuminate a Snowy Christmas Village Made Entirely of Paper appeared first on Colossal .",
-      "source_name": "Colossal",
-      "source_url": "https://www.thisiscolossal.com/2026/12/zim-zou-christmas-village-loop-porsche-paper-sculpture/",
-      "published_at": "16 Dec 2026 · 02:00 WIB",
-      "published_iso": "2026-12-15T19:00:00+00:00",
+      "title": "Natori Satoshi: I wasn’t really thinking of looking at mental illness from the outside. I wanted to go inside the brain of somebody that has the condition, and try to express all the things that are going inside the head for the audience to be immersed in that.",
+      "lede": "During Tokyo International Film Festival 2026. we sat down with Natori Satoshi to talk about his award-winning feature directorial debut, Chihiro | Akemi, and to explore his first foray into the feature-length world. The post Natori Satoshi: I wasn’t really thinking of looking at mental illness from the outside. I wanted to go inside the brain of somebody that has the condition, and try to express all the things that are going inside the head…",
+      "source_name": "Whiteboard Journal",
+      "source_url": "https://whiteboardjournal.com/ideas/natori-satoshi-i-wasnt-really-thinking-of-looking-at-mental-illness-from-the-outside-i-wanted-to-go-inside-the-brain-of-somebody-that-has-the-condition-and-try-to-express-all-the-things-that-are/",
+      "published_at": "16 Dec 2026 · 18:51 WIB",
+      "published_iso": "2026-12-16T11:51:18+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/zimzou-3.jpg",
-          "caption": "Zim&Zou Illuminate a Snowy Christmas Village Made Entirely of Paper",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/12/zim-zou-christmas-village-loop-porsche-paper-sculpture/",
+          "url": "https://whiteboardjournal.com/wp-content/uploads/2026/12/DJI_20261030185246_0282_D-scaled.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Whiteboard Journal (publisher source; original credit at source)",
+          "credit_url": "https://whiteboardjournal.com/ideas/natori-satoshi-i-wasnt-really-thinking-of-looking-at-mental-illness-from-the-outside-i-wanted-to-go-inside-the-brain-of-somebody-that-has-the-condition-and-try-to-express-all-the-things-that-are/",
           "kind": "feed"
         },
         {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/zimzou-1-1536x1067.jpg",
-          "caption": "A detail of a handmade paper Christmas village.",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/12/zim-zou-christmas-village-loop-porsche-paper-sculpture/",
+          "url": "https://whiteboardjournal.com/wp-content/uploads/2026/12/DJI_20261030185246_0282_D-748x499.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Whiteboard Journal (publisher source; original credit at source)",
+          "credit_url": "https://whiteboardjournal.com/ideas/natori-satoshi-i-wasnt-really-thinking-of-looking-at-mental-illness-from-the-outside-i-wanted-to-go-inside-the-brain-of-somebody-that-has-the-condition-and-try-to-express-all-the-things-that-are/",
           "kind": "feed"
         },
         {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/zimzou-6-1536x1024.jpg",
-          "caption": "A detail of a handmade paper Christmas village, illuminated in the dark.",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/12/zim-zou-christmas-village-loop-porsche-paper-sculpture/",
+          "url": "https://whiteboardjournal.com/wp-content/uploads/2026/12/N_2_0663-1536x1024.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Whiteboard Journal (publisher source; original credit at source)",
+          "credit_url": "https://whiteboardjournal.com/ideas/natori-satoshi-i-wasnt-really-thinking-of-looking-at-mental-illness-from-the-outside-i-wanted-to-go-inside-the-brain-of-somebody-that-has-the-condition-and-try-to-express-all-the-things-that-are/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-0e4b003b1b96d33b",
-      "category": "FEATURE · CREATIVE",
-      "story_type": "feature",
-      "title": "kodak’s retro film slide keychain displays photos in color E Ink and doubles as a location tracker",
-      "lede": "kodak's SlideTag revisits the 1935 kodachrome slide mount with a miniature color E Ink display and built-in location tracking. The post kodak’s retro film slide keychain displays photos in color E Ink and doubles as a location tracker appeared first on designboom | architecture & design magazine .",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/technology/kodak-retro-film-slide-keychain-photos-color-e-ink-location-tracker-reto/",
-      "published_at": "16 Dec 2026 · 04:35 WIB",
-      "published_iso": "2026-12-15T21:35:22+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/12/kodak-slidetag-e-ink-keychain-designboom-700-500x400-22b08q85r463.jpg",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "Designboom",
-          "credit_url": "https://www.designboom.com/technology/kodak-retro-film-slide-keychain-photos-color-e-ink-location-tracker-reto/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/12/kodak-slidetag-e-ink-keychain-designboom-01.jpg",
-          "caption": "Kodak’s SlideTag revisits the 1935 Kodachrome slide mount | images courtesy Kodak / RETO Production",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/technology/kodak-retro-film-slide-keychain-photos-color-e-ink-location-tracker-reto/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/12/kodak-slidetag-e-ink-keychain-designboom-02.jpg",
-          "caption": "a 1.54-inch color E Ink display takes the place of photographic film",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/technology/kodak-retro-film-slide-keychain-photos-color-e-ink-location-tracker-reto/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-ff2270ccbd98b97a",
+      "id": "source-cf4ec44a772e2e56",
       "category": "HOT NEWS · INDONESIA",
       "story_type": "hot_news",
-      "title": "Daftar UMK Jawa Timur 2027, Surabaya tertinggi capai Rp5,6 juta",
-      "lede": "Pemerintah Provinsi Jawa Timur telah menetapkan besaran Upah Minimum Kabupaten/Kota (UMK) 2027 untuk 38 kabupaten/kota. ...",
+      "title": "Daftar UMP & UMK Jabodetabek 2027, Bekasi tertinggi",
+      "lede": "Pemerintah telah menetapkan besaran Upah Minimum Provinsi (UMP) dan Upah Minimum Kabupaten/Kota (UMK) 2027 di sejumlah ...",
       "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5922386/daftar-umk-jawa-timur-2027-surabaya-tertinggi-capai-rp56-juta",
-      "published_at": "15 Dec 2026 · 18:12 WIB",
-      "published_iso": "2026-12-15T11:12:31+00:00",
+      "source_url": "https://www.antaranews.com/berita/5923451/daftar-ump-umk-jabodetabek-2027-bekasi-tertinggi",
+      "published_at": "16 Dec 2026 · 12:35 WIB",
+      "published_iso": "2026-12-16T05:35:17+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://img.antaranews.com/cache/1200x800/2026/11/17/1004534107.jpg",
+          "url": "https://img.antaranews.com/cache/1200x800/2025/01/08/Devisa.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5922386/daftar-umk-jawa-timur-2027-surabaya-tertinggi-capai-rp56-juta",
+          "credit_url": "https://www.antaranews.com/berita/5923451/daftar-ump-umk-jabodetabek-2027-bekasi-tertinggi",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/11/27/unjuk-rasa-buruh-di-surabaya-2914575.jpg.webp",
+          "url": "https://img.antaranews.com/cache/270x180/2025/01/23/uangr.jpg.webp",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5922386/daftar-umk-jawa-timur-2027-surabaya-tertinggi-capai-rp56-juta",
+          "credit_url": "https://www.antaranews.com/berita/5923451/daftar-ump-umk-jabodetabek-2027-bekasi-tertinggi",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/11/27/unjuk-rasa-buruh-di-surabaya-2914575.jpg",
-          "caption": "Angka upah dan wajah pembangunan",
+          "url": "https://img.antaranews.com/cache/270x180/2025/01/23/uangr.jpg",
+          "caption": "Daftar UMK Bali 2027, Badung tertinggi Rp4,9 juta",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5922386/daftar-umk-jawa-timur-2027-surabaya-tertinggi-capai-rp56-juta",
+          "credit_url": "https://www.antaranews.com/berita/5923451/daftar-ump-umk-jabodetabek-2027-bekasi-tertinggi",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-041d1ebc0d7b20e3",
+      "id": "source-739069e8c0a00858",
+      "category": "FEATURE · CREATIVE",
+      "story_type": "feature",
+      "title": "inside shigeru ban’s self-designed retrospective at his own museum in france",
+      "lede": "shigeru ban returns to centre pompidou-metz with a self-designed retrospective framed by a monumental colonnade of cardboard tubes. The post inside shigeru ban’s self-designed retrospective at his own museum in france appeared first on designboom | architecture & design magazine .",
+      "source_name": "Designboom",
+      "source_url": "https://www.designboom.com/architecture/shigeru-ban-retrospective-france-centre-pompidou-metz-building-better-world/",
+      "published_at": "17 Dec 2026 · 04:35 WIB",
+      "published_iso": "2026-12-16T21:35:20+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/shigeru-ban-building-better-world-centre-pompidou-metz-exhibition-designboom-700-500x400-22b08q85r420.jpg",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "Designboom",
+          "credit_url": "https://www.designboom.com/architecture/shigeru-ban-retrospective-france-centre-pompidou-metz-building-better-world/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/shigeru-ban-building-better-world-centre-pompidou-metz-exhibition-designboom-01.jpg",
+          "caption": "image © Shigeru Ban Architects Europe & Jean de Gastines Architectes, avec Philip Gumuchdjian pour la conception du projet lauréat du concours / Euro-Métropole de Metz / Centre Pompidou-Metz / Photo : © Roland Halbe",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/architecture/shigeru-ban-retrospective-france-centre-pompidou-metz-building-better-world/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/shigeru-ban-building-better-world-centre-pompidou-metz-exhibition-designboom-02.jpg",
+          "caption": "Shigeru Ban et Jean de Gastines, Centre Pompidou-Metz, France, Metz, 2010. Maquettes d’architecture | image © Shigeru Ban Architects / Photo : © Centre Pompidou-Metz / Marc Domage / 2026 / Exposition Shigeru Ban. Bâtir un monde meilleur",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/architecture/shigeru-ban-retrospective-france-centre-pompidou-metz-building-better-world/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-7446cd58055ccbd4",
       "category": "FEATURE · CULTURE & DISCOVERY",
       "story_type": "feature",
-      "title": "As a new mother, walking has provided me with calm, connection and community | Letter",
-      "lede": "Rachel Rees responds to an article on how walking has become trendy among young people I thoroughly enjoyed reading Matthew Cantor’s article on walking as a “hot new trend” ( A ‘movement’ or just movement? Gen Z rebrand walking as a hot new trend, 7 December ). Walking has featured prominently in many chapters of my life: climbing Wainwrights with my grandma as a child, exploring new cities in my early 20s and a way to remain connected with the…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/lifeandstyle/2026/dec/15/as-a-new-mother-walking-has-provided-me-with-calm-connection-and-community",
-      "published_at": "16 Dec 2026 · 00:33 WIB",
-      "published_iso": "2026-12-15T17:33:10+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/d803fc74f282bf588153ed5d6db2399da9c8aeca/480_0_4800_3840/master/4800.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=97e1947deb47bcf1c5fae9b812194a22",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/lifeandstyle/2026/dec/15/as-a-new-mother-walking-has-provided-me-with-calm-connection-and-community",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/d803fc74f282bf588153ed5d6db2399da9c8aeca/480_0_4800_3840/master/4800.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=3f7bbcf9d3b7341b5d37881500bc2408",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/lifeandstyle/2026/dec/15/as-a-new-mother-walking-has-provided-me-with-calm-connection-and-community",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/d803fc74f282bf588153ed5d6db2399da9c8aeca/480_0_4800_3840/master/4800.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "‘The discipline of a daily walk, however brief, is a hopeful one.’ Photograph: Murdo MacLeod/the Guardian ‘The discipline of a daily walk, however brief, is a hopeful one.’ Photograph: Murdo MacLeod/the Guardian",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/lifeandstyle/2026/dec/15/as-a-new-mother-walking-has-provided-me-with-calm-connection-and-community",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-9a91cac4e909e775",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
-      "lede": "White House publishes declaration after photo of Marco Rubio and JD Vance with Russian foreign minister Sergei Lavrov sparks criticisms The White House has published a 3,000-word declaration from the G20 leaders summit which made no mention of Ukraine, or Russia’s ongoing invasion of the country – hours after Marco Rubio and JD Vance were pictured bantering with the Russian foreign minister Sergei Lavrov. Donald Trump scrambled to get the summit…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
-      "published_at": "16 Dec 2026 · 04:00 WIB",
-      "published_iso": "2026-12-15T21:00:08+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/cb6cab3ddabc95e1c14d26023bf7429eb60503f2/0_242_1171_936/master/1171.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=330c7d0f279d5e5b823c2fd4eac47555",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/cb6cab3ddabc95e1c14d26023bf7429eb60503f2/0_242_1171_936/master/1171.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=1e597baff599b653114af5ea255f4a43",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/cb6cab3ddabc95e1c14d26023bf7429eb60503f2/0_242_1171_936/master/1171.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Russian foreign minister Sergei Lavrov speaks with US secretary of state Marco Rubio and US vice-president JD Vance during a dinner on the first day of the G20 summit, at Mar-a-Lago in Palm Beach, Florida, on 14 December 2026. Photograph: Maria Zakharova/Telegram/Reuters Russian ",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-e27b6f0c029edf5b",
-      "category": "FEATURE · CULTURE & DISCOVERY",
-      "story_type": "feature",
-      "title": "Motörhead Frontman’s Ashes Are Getting an Unusual New Permanent Home",
-      "lede": "The ashes of late Motörhead frontman Lemmy Kilmister are getting a new home that would be very unusual for anyone but him. Rather than sitting in an urn on a loved one’s mantel, some of the rock legend’s ashes will be permanently held at an Australian bar. Guitar Player reports that some of Ian “Lemmy” […] The post Motörhead Frontman’s Ashes Are Getting an Unusual New Permanent Home appeared first on VICE .",
+      "title": "Henry Rollins Explains Why He’s Fine With Fans Bootlegging His Music but Not His Merchandise",
+      "lede": "Bootlegged records have been around for quite a long time now, and they’re often cherished collector’s items for music fans. Oftentimes, there are bootlegs of either live performances, previously unreleased material, or a combination of both, which excites fans. On the contrary, artists don’t receive money for these, so the process isn’t exactly legal or […] The post Henry Rollins Explains Why He’s Fine With Fans Bootlegging His Music but Not…",
       "source_name": "VICE",
-      "source_url": "https://www.vice.com/en/article/motorhead-frontmans-ashes-are-getting-an-unusual-new-permanent-home/",
-      "published_at": "16 Dec 2026 · 01:26 WIB",
-      "published_iso": "2026-12-15T18:26:32+00:00",
+      "source_url": "https://www.vice.com/en/article/henry-rollins-explains-why-hes-fine-with-fans-bootlegging-his-music-but-not-his-merchandise/",
+      "published_at": "17 Dec 2026 · 03:58 WIB",
+      "published_iso": "2026-12-16T20:58:09+00:00",
       "feed_preview": true,
       "sections": [],
-      "cards": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "SOCIAL LINKS",
+          "title": "Posts and videos linked by the publisher",
+          "body": "These links were supplied by the publisher. They are discovery leads, not independently verified claims.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "www.youtube.com · open original post",
+              "url": "https://www.youtube.com/watch?v=5ZZi_N__wFo"
+            }
+          ]
+        }
+      ],
       "images": [
         {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/GettyImages-489721198.jpg?resize=2000,1261",
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Web_Photo_Editor-2026-12-16T140039.989.jpg?w=1200",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/motorhead-frontmans-ashes-are-getting-an-unusual-new-permanent-home/",
+          "credit_url": "https://www.vice.com/en/article/henry-rollins-explains-why-hes-fine-with-fans-bootlegging-his-music-but-not-his-merchandise/",
           "kind": "feed"
         },
         {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/GettyImages-2237643150-e1797361089936.jpg?w=1024",
-          "caption": "Photo by Amy E. Price/Getty Images",
+          "url": "https://www.vice.com/en/article/henry-rollins-explains-why-hes-fine-with-fans-bootlegging-his-music-but-not-his-merchandise/1152",
+          "caption": "Maha Haq for VICE",
           "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/motorhead-frontmans-ashes-are-getting-an-unusual-new-permanent-home/",
+          "credit_url": "https://www.vice.com/en/article/henry-rollins-explains-why-hes-fine-with-fans-bootlegging-his-music-but-not-his-merchandise/",
           "kind": "feed"
         },
         {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Web_Photo_Editor-2026-12-15T125519.674.jpg",
-          "caption": "Photo by Matt Winkelmeyer/Getty Images",
+          "url": "https://www.vice.com/en/article/henry-rollins-explains-why-hes-fine-with-fans-bootlegging-his-music-but-not-his-merchandise/768",
+          "caption": "Screenshot: Blizzard Entertainment",
           "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/motorhead-frontmans-ashes-are-getting-an-unusual-new-permanent-home/",
+          "credit_url": "https://www.vice.com/en/article/henry-rollins-explains-why-hes-fine-with-fans-bootlegging-his-music-but-not-his-merchandise/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-8ca6e10c42a2c2c3",
+      "id": "source-9d33f7ffbca0a260",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "stepping inside numen / for use’s ethereal spaces sculpted from tape and tensioned nets",
+      "lede": "the international collective’s immersive installations become responsive, body-driven spatial systems in motion.",
+      "source_name": "Designboom",
+      "source_url": "https://www.designboom.com/art/numen-for-use-strange-spaces-sculpted-tape-tensioned-nets-installations/",
+      "published_at": "30 Apr 2026 · 09:00 WIB",
+      "published_iso": "2026-04-30T02:00:44+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 30 Apr 2026",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.designboom.com/art/numen-for-use-strange-spaces-sculpted-tape-tensioned-nets-installations/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.designboom.com/twitterimages/uploads/2026/04/numen-for-use-dreams-motion-designboom-FB.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/numen-for-use-strange-spaces-sculpted-tape-tensioned-nets-installations/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/04/numen-for-use-dreams-motion-designboom-FB.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/numen-for-use-strange-spaces-sculpted-tape-tensioned-nets-installations/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/04/numen-for-use-dreams-motion-designboom-01.jpg",
+          "caption": "Tape Chatham, The Historic Dockyard, United Kingdom, 2023. image © Thierry Bal and Numen / For Use",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/numen-for-use-strange-spaces-sculpted-tape-tensioned-nets-installations/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-c5146ad647d2a236",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "Nat Geo’s Cinematic ‘Hexadome’ Installation Inspires Repeat Visits at D23",
+      "lede": "National Geographic has captured many natural wonders of the world and shared them through its breadth of content, and at Disney’s D23 superfan event in Anaheim, CA, attendees got a chance to plant themselves in the middle of it all at the “Hexadome.” To remind fans that Nat Geo offers a diverse collection of content […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/nat-geo-hexadome-installation-d23/",
+      "published_at": "29 Aug 2024 · 20:27 WIB",
+      "published_iso": "2024-08-29T13:27:32+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 29 Aug 2024",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/nat-geo-hexadome-installation-d23/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/08/lc-d23hexadome0809-6credit-little-cinema-for-nat-geo.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/nat-geo-hexadome-installation-d23/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/08/lc-d23hexadome0809-2credit-little-cinema-for-nat-geo.jpg",
+          "caption": "d23 nat geo Hexadome 0809-2@Credit Little Cinema for Nat Geo",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/nat-geo-hexadome-installation-d23/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/08/lc-d23hexadome0809-1credit-little-cinema-for-nat-geo.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/nat-geo-hexadome-installation-d23/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-3697f02af45fd86e",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "New Israeli foreign minister promises to crack down on settler violence",
-      "lede": "Yair Lapid hopes to rebuild EU relations even as new government backs settlement expansion across occupied Palestine Israel’s new foreign minister promised to crack down on militant Israeli extremists as he sought to rebuild relations with the EU, even as the new government continues to back settlement expansion across occupied Palestine. Yair Lapid, who took up his post as Israel’s foreign minister last week, was speaking alongside the EU’s…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
-      "published_at": "16 Dec 2026 · 03:31 WIB",
-      "published_iso": "2026-12-15T20:31:46+00:00",
+      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+      "lede": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+      "published_at": "16 Dec 2026 · 14:38 WIB",
+      "published_iso": "2026-12-16T07:38:40+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/34fdc38faadcdb230eca12430237eff955281981/330_0_5006_4005/master/5006.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=39037303e7cda5ee47d11f0b4212d675",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a9eb/live/3a143ab0-f920-11f1-82c0-4df17a7fd7e0.jpg",
+          "caption": "Paul Kagame in a blue jacket and black-rimmed glasses",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/34fdc38faadcdb230eca12430237eff955281981/330_0_5006_4005/master/5006.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=7a765aa63379f0d05452b50768d08400",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
+          "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a9eb/live/3a143ab0-f920-11f1-82c0-4df17a7fd7e0.jpg.webp",
+          "caption": "Image caption, Kagame said the sanctioned minister had not done anything wrong",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/34fdc38faadcdb230eca12430237eff955281981/330_0_5006_4005/master/5006.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Kaja Kallas and Yair Lapid shake hands after their meeting in Jerusalem on Tuesday. Photograph: Ohad Zwigenberg/AP Kaja Kallas and Yair Lapid shake hands after their meeting in Jerusalem on Tuesday. Photograph: Ohad Zwigenberg/AP",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
+          "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a9eb/live/3a143ab0-f920-11f1-82c0-4df17a7fd7e0.jpg",
+          "caption": "Image caption, Kagame said the sanctioned minister had not done anything wrong",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-0a6f115665021abb",
+      "id": "source-effb9a86a6874703",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "Inside Alaska Airlines’ Festival Sponsorships: 4 Tips for Takeoff",
+      "lede": "As Alaska Airlines continues its evolution from a regional to a global carrier, and settles into its merger with Hawaiian Airlines, its experiential marketing strategy is gaining altitude.",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/inside-alaska-airlines-festival-sponsorships-4-tips-for-takeoff/",
+      "published_at": "20 Aug 2026 · 03:26 WIB",
+      "published_iso": "2026-08-19T20:26:07+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 20 Aug 2026",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/inside-alaska-airlines-festival-sponsorships-4-tips-for-takeoff/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/08/alaska-airlines-coachella-2026-eventmarketer-5-1.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/inside-alaska-airlines-festival-sponsorships-4-tips-for-takeoff/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/08/alaska-airlines-coachella-2026-eventmarketer-3-1.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/inside-alaska-airlines-festival-sponsorships-4-tips-for-takeoff/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/08/alaska-airlines-coachella-2026-eventmarketer-10.jpg",
+          "caption": "Alaska Airlines festival sponsorships Coachella 2026_eventmarketer_10",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/inside-alaska-airlines-festival-sponsorships-4-tips-for-takeoff/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-2a7d97cf1a66231a",
+      "category": "FEATURE · CULTURE & DISCOVERY",
+      "story_type": "feature",
+      "title": "Richard Coles on coming out at 16, The Communards and finding God",
+      "lede": "This week on Comfort Eating, Siobhán McSweeney is joined by the broadcaster and writer the Rev Richard Coles for a cup of sweet assam tea and a rather unusual snack of cheddar and salted peanuts. Before becoming one of Britain’s best-known vicars, Richard was a member of the Communards alongside Jimmy Somerville. The band scored a No 1 and became part of London’s vibrant music scene. He tells Siobhán about coming out at 16 and leaving school to…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/lifeandstyle/video/2026/dec/14/richard-coles-on-coming-out-at-16-the-communards-and-finding-god",
+      "published_at": "16 Dec 2026 · 19:00 WIB",
+      "published_iso": "2026-12-16T12:00:38+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/d41a5a6a9a091f7888bedc8fdd988201d0c501e4/477_0_2700_2160/master/2700.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4cafd257d30a50211f640e63a66be275",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/lifeandstyle/video/2026/dec/14/richard-coles-on-coming-out-at-16-the-communards-and-finding-god",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/d41a5a6a9a091f7888bedc8fdd988201d0c501e4/477_0_2700_2160/master/2700.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=b2384633d664345eb80de346321f015b",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/lifeandstyle/video/2026/dec/14/richard-coles-on-coming-out-at-16-the-communards-and-finding-god",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/d0c90729863d26af4ba86bf3b7d5a32b561cbf45/0_0_1920_1080/1920.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/lifeandstyle/video/2026/dec/14/richard-coles-on-coming-out-at-16-the-communards-and-finding-god",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-4bdb0191d2226f21",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "It’s the Summer of School Buses: Insights and Tips Around This Trending Tour Vehicle",
+      "lede": "School buses are among the experiential marketing industry’s earliest rides. In fact, a quick flip back in our archives to 2002 will reveal a Peeps tour housed in a school bus, one of many longer haul programs to emerge in that era as event budgets increased and the concept of the event campaign grew along […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/school-buses-tour-vehicle-experiential-marketing/",
+      "published_at": "30 Aug 2024 · 02:37 WIB",
+      "published_iso": "2024-08-29T19:37:17+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 30 Aug 2024",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/school-buses-tour-vehicle-experiential-marketing/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/08/bus-tour-2024-ikea-01-full-footprint.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/school-buses-tour-vehicle-experiential-marketing/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/03/olivia-rodrigo-guts-bus-tour-2024-bus-interior-design.jpg",
+          "caption": "olivia rodrigo school bus guts experiential marketing tour_interior",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/school-buses-tour-vehicle-experiential-marketing/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/08/2024-shcoolbus-ikea-01-bus-interior-1-1536x1056.jpg",
+          "caption": "2024 school bus experiential marketing IKEA-01_Bus-Interior-1",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/school-buses-tour-vehicle-experiential-marketing/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-0f5f12b5b3601719",
+      "category": "FEATURE · GAMING & TECH",
+      "story_type": "feature",
+      "title": "More than 160 Blackbird Interactive workers unionize with CWA Canada",
+      "lede": "More than 160 workers at Hardspace: Shipbreaker developer Blackbird Interactive have unionized with CWA Canada. Read more",
+      "source_name": "GamesIndustry.biz",
+      "source_url": "https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada",
+      "published_at": "17 Dec 2026 · 00:37 WIB",
+      "published_iso": "2026-12-16T17:37:10+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://assetsio.gnwcdn.com/blackbird.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "GamesIndustry.biz (publisher source; original credit at source)",
+          "credit_url": "https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada",
+          "kind": "feed"
+        },
+        {
+          "url": "https://assetsio.gnwcdn.com/blackbird.jpg?width=690&quality=85&format=jpg&auto=webp",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "GamesIndustry.biz",
+          "credit_url": "https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-88ddb321ff0211d3",
+      "category": "HOT NEWS · INDONESIA",
+      "story_type": "hot_news",
+      "title": "Daftar UMK Sulawesi Utara 2027, ini rincian tiap daerah",
+      "lede": "Pemerintah Provinsi Sulawesi Utara telah menetapkan Upah Minimum Provinsi (UMP) 2027 sebesar Rp4.323.465 per bulan. ...",
+      "source_name": "ANTARA News",
+      "source_url": "https://www.antaranews.com/berita/5923421/daftar-umk-sulawesi-utara-2027-ini-rincian-tiap-daerah",
+      "published_at": "16 Dec 2026 · 12:07 WIB",
+      "published_iso": "2026-12-16T05:07:13+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://img.antaranews.com/cache/1200x800/2025/02/12/1000345700.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5923421/daftar-umk-sulawesi-utara-2027-ini-rincian-tiap-daerah",
+          "kind": "feed"
+        },
+        {
+          "url": "https://img.antaranews.com/cache/270x180/2025/01/23/uangr.jpg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5923421/daftar-umk-sulawesi-utara-2027-ini-rincian-tiap-daerah",
+          "kind": "feed"
+        },
+        {
+          "url": "https://img.antaranews.com/cache/270x180/2025/01/23/uangr.jpg",
+          "caption": "Daftar UMK Bali 2027, Badung tertinggi Rp4,9 juta",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5923421/daftar-umk-sulawesi-utara-2027-ini-rincian-tiap-daerah",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-121db74660840d1c",
+      "category": "FEATURE · CREATIVE",
+      "story_type": "feature",
+      "title": "Say hello to the founding partners backing independent journalism",
+      "lede": "Some of the industry’s finest agencies and studios have joined Creative Boom as founding partners. It’s all part of our drive to do even more for the creative community. Here’s what it all means. Twel...",
+      "source_name": "Creative Boom",
+      "source_url": "https://www.creativeboom.com/news/founding-partners-launch/",
+      "published_at": "16 Dec 2026 · 22:00 WIB",
+      "published_iso": "2026-12-16T15:00:00+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://media.creativeboom.com/0ba399e7-c377-48ae-81ab-e4d8c99a21b7/conversions/42b725bedff66568aa412efcf476ce4af0394bf3-medium.webp",
+          "caption": "Some of the Art&Graft team",
+          "credit": "Creative Boom (publisher source; original credit at source)",
+          "credit_url": "https://www.creativeboom.com/news/founding-partners-launch/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://media.creativeboom.com/2fb0c95e-2753-4d1e-9e5a-ea632767ebd7/conversions/b0f5dcc46d7e577d5a4c3b54735671435fdec61b-medium.webp",
+          "caption": "Wildish & Co.'s crew",
+          "credit": "Creative Boom (publisher source; original credit at source)",
+          "credit_url": "https://www.creativeboom.com/news/founding-partners-launch/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://media.creativeboom.com/e3a68c64-b28c-4d6d-9d71-f9bd18886204/conversions/9772aab7789c997ba26b53d96c76eefd911a4eed-medium.webp",
+          "caption": "The team at Mother Design",
+          "credit": "Creative Boom (publisher source; original credit at source)",
+          "credit_url": "https://www.creativeboom.com/news/founding-partners-launch/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-1b8a287ddd4a7add",
       "category": "FEATURE · SCIENCE & DISCOVERY",
       "story_type": "feature",
-      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-      "lede": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-      "published_at": "16 Dec 2026 · 01:00 WIB",
-      "published_iso": "2026-12-15T18:00:31+00:00",
+      "title": "Galaxy discovery casts light on how stars form",
+      "lede": "Researchers say the discovery means we can view gas with evidence of the universe's first explosions.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
+      "published_at": "16 Dec 2026 · 23:10 WIB",
+      "published_iso": "2026-12-16T16:10:04+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Ars Technica (publisher source; original credit at source)",
-          "credit_url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d948/live/5f4d0f40-f958-11f1-b36e-f5b06db2f034.jpg",
+          "caption": "An artist’s illustration showing the newly discovered galaxy, UMP-DLA-1, positioned in front of a distant quasar",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://cdn.arstechnica.net/wp-content/uploads/2025/02/AV4.jpg",
-          "caption": "Photo of Ryan Whitwam",
-          "credit": "Ars Technica (publisher source; original credit at source)",
-          "credit_url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d948/live/5f4d0f40-f958-11f1-b36e-f5b06db2f034.jpg.webp",
+          "caption": "Image caption, Researchers at the University of Durham are part of a team which is looking at the discovery of a unique new galaxy",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d948/live/5f4d0f40-f958-11f1-b36e-f5b06db2f034.jpg",
+          "caption": "Image caption, Researchers at the University of Durham are part of a team which is looking at the discovery of a unique new galaxy",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-9a15bc0e568490de",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Belgium confirms raids on houses linked to DR Congo president",
-      "lede": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
-      "published_at": "15 Dec 2026 · 23:49 WIB",
-      "published_iso": "2026-12-15T16:49:17+00:00",
+      "id": "source-fccdc1c9c6a2f100",
+      "category": "FEATURE · CREATIVE",
+      "story_type": "feature",
+      "title": "Spark 2027: learn from the people behind Eurovision, Twitch and Red Bull Symphonic in Barcelona",
+      "lede": "It’s the international event where film, gaming, music and design swap their best ideas. And Creative Boom readers can get in for free! A lighting designer, a wildlife filmmaker, an orchestra conducto...",
+      "source_name": "Creative Boom",
+      "source_url": "https://www.creativeboom.com/news/spark-2027-learn-from-the-creatives-behind-eurovision-twitch-and-red-bull-symphonic-in-barcelona/",
+      "published_at": "16 Dec 2026 · 15:00 WIB",
+      "published_iso": "2026-12-16T08:00:00+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fd7a/live/8323bca0-f89c-11f1-bf9a-b5a2f62eb40e.jpg",
-          "caption": "A close-up shot of Félix Tshisekedi. He is looking at the camera and pointing. He is wearing glasses and a blue suit and tie. His head and face are both shaved.",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+          "url": "https://media.creativeboom.com/224c1369-b05f-47d7-818d-16d7e90df9b8/conversions/3c0929d05ad1511cf024e65a0129fe08cd4f2bf3-medium.webp",
+          "caption": "Spark's immersive pavilion at the expo features purple and pink lighting, grey seating pods, greenery and visitors networking across the expansive booth",
+          "credit": "Creative Boom (publisher source; original credit at source)",
+          "credit_url": "https://www.creativeboom.com/news/spark-2027-learn-from-the-creatives-behind-eurovision-twitch-and-red-bull-symphonic-in-barcelona/",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fd7a/live/8323bca0-f89c-11f1-bf9a-b5a2f62eb40e.jpg.webp",
-          "caption": "Image caption, Félix Tshisekedi was not personally implicated in the complaint",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+          "url": "https://media.creativeboom.com/30c7a44a-9173-4817-be60-5c948b2f0ca3/conversions/5bf576ef9409692efc3dda913b3fc48827978321-medium.webp",
+          "caption": "Man in black suit speaking on stage at Spark conference with Samsung branding and blue curtains behind him, audience seated in foreground",
+          "credit": "Creative Boom (publisher source; original credit at source)",
+          "credit_url": "https://www.creativeboom.com/news/spark-2027-learn-from-the-creatives-behind-eurovision-twitch-and-red-bull-symphonic-in-barcelona/",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fd7a/live/8323bca0-f89c-11f1-bf9a-b5a2f62eb40e.jpg",
-          "caption": "Image caption, Félix Tshisekedi was not personally implicated in the complaint",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+          "url": "https://media.creativeboom.com/b6677725-1740-4d50-b6bb-42c93dc3dc58/conversions/e8f7caa516fae1e12bb1621bb639caaef0d280cc-medium.webp",
+          "caption": "Control room displaying multiple screens showing live event production with presenters and graphics during a broadcast or streaming event",
+          "credit": "Creative Boom (publisher source; original credit at source)",
+          "credit_url": "https://www.creativeboom.com/news/spark-2027-learn-from-the-creatives-behind-eurovision-twitch-and-red-bull-symphonic-in-barcelona/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-95cb0212cee97e75",
-      "category": "HOT NEWS · WORLD",
+      "id": "source-7ede58be0adf39ec",
+      "category": "HOT NEWS · INDONESIA",
       "story_type": "hot_news",
-      "title": "UK electric vehicle sales target to be cut by government",
-      "lede": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "15 Dec 2026 · 20:31 WIB",
-      "published_iso": "2026-12-15T13:31:51+00:00",
+      "title": "Daftar UMK Banten 2027, Cilegon tertinggi capai Rp5,9 juta",
+      "lede": "Pemerintah Provinsi Banten resmi menetapkan besaran Upah Minimum Kabupaten/Kota (UMK) 2027 untuk delapan kabupaten dan ...",
+      "source_name": "ANTARA News",
+      "source_url": "https://www.antaranews.com/berita/5923406/daftar-umk-banten-2027-cilegon-tertinggi-capai-rp59-juta",
+      "published_at": "16 Dec 2026 · 12:00 WIB",
+      "published_iso": "2026-12-16T05:00:36+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0b5c/live/2ebef1e0-18bc-11f1-97ba-493bedc7637b.png",
-          "caption": "A person in a pink jumper holding a charging cable to the side of a silver car.",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0b5c/live/2ebef1e0-18bc-11f1-97ba-493bedc7637b.png.webp",
+          "url": "https://img.antaranews.com/cache/1200x800/2025/08/06/InShot_20250806_142232038.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5923406/daftar-umk-banten-2027-cilegon-tertinggi-capai-rp59-juta",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0b5c/live/2ebef1e0-18bc-11f1-97ba-493bedc7637b.png",
-          "caption": "A person in a pink jumper holding a charging cable to the side of a silver car.",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/01/um-1.jpg.jpeg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5923406/daftar-umk-banten-2027-cilegon-tertinggi-capai-rp59-juta",
+          "kind": "feed"
+        },
+        {
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/01/um-1.jpg.jpeg",
+          "caption": "Disnakertrans Banten minta semua pihak patuhi ketetapan UMK 2027",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5923406/daftar-umk-banten-2027-cilegon-tertinggi-capai-rp59-juta",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-8a03f86168ca3cc7",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
+      "lede": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’ Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trump ’s administration to throw out an $83.3m jury verdict ⁠against him for defaming New York-based writer E Jean Carroll in 2019 when he denied her rape allegation and…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+      "published_at": "17 Dec 2026 · 04:51 WIB",
+      "published_iso": "2026-12-16T21:51:57+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/6ee289839dfd3bda7df1b0b79caf47cee9fdf00a/711_0_5419_4334/master/5419.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=316200cdef0f2e0b03ddf3d88464dea5",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/6ee289839dfd3bda7df1b0b79caf47cee9fdf00a/711_0_5419_4334/master/5419.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&s=8e7345eb61fd8be9172f11b9df2d6ba8",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/6ee289839dfd3bda7df1b0b79caf47cee9fdf00a/711_0_5419_4334/master/5419.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "President Donald Trump shakes hands with Jamie Dimon, CEO of JPMorgan Chase, in July. Photograph: Saul Loeb/AFP/Getty Images President Donald Trump shakes hands with Jamie Dimon, CEO of JPMorgan Chase, in July. Photograph: Saul Loeb/AFP/Getty Images",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
           "kind": "feed"
         }
       ]
