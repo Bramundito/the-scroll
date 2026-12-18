@@ -1,10 +1,23 @@
 {
-  "date": "2026-12-18",
-  "updated_at": "2026-12-18T05:07:22+07:00",
+  "date": "2026-12-19",
+  "updated_at": "2026-12-19T05:07:21+07:00",
   "demo": false,
   "feed_based": true,
   "intro": "Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.",
   "seen_urls": [
+    "https://www.designboom.com/art/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw",
+    "https://campaignbriefasia.com/2026/12/18/govt-vccp-explores-how-what-we-build-shapes-who-we-become-in-new-campaign-for-bca",
+    "https://www.antaranews.com/berita/5928080/getaran-banjir-lahar-gunung-semeru-terekam-3-jam-lebih",
+    "https://campaignbriefasia.com/2026/12/18/juice-crafts-the-sound-of-a-world-on-the-brink-in-new-cinematic-trailer-for-the-witcher-4",
+    "https://www.vice.com/en/article/young-thug-has-a-very-simple-reason-for-why-he-thinks-jay-z-is-better-than-nas",
+    "https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use",
+    "https://www.eventmarketer.com/article/2024-fab-50-steelhead-productions-case-study",
+    "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+    "https://www.eventmarketer.com/article/2024-it-list-mosaic-case-study",
+    "https://www.eventmarketer.com/article/2024-fab-50-inside-object-construction",
+    "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_campaign=rss&at_medium=RSS",
+    "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
+    "https://www.antaranews.com/berita/5926781/rupiah-menguat-didorong-optimisme-terhadap-saham-terkait-ai",
     "https://www.eventmarketer.com/article/field-report-hennessy-made-for-more-tour",
     "https://www.designboom.com/architecture/wooden-shingles-uv-lab-ouroboros-undulating-public-installation-estonia-03-29-2024",
     "https://www.antaranews.com/berita/5923445/daftar-umk-kalimantan-barat-2027-ketapang-tertinggi-rp38-juta",
@@ -591,728 +604,520 @@
   ],
   "stories": [
     {
-      "id": "source-1df4956c804a3946",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "Field Report: Our Visit to a Surprise Hennessy Sensory Pop-up in Orlando",
-      "lede": "You couldn’t miss it. A bright red, branded shipping container with its doors and walls propped open to reveal several interactive sampling stations surprised passersby when it popped up in the usually quiet parking lot at The Loop’s ABC Fine Wine & Spirits store in Orlando on July 11. It was Hennessy’s Made for More […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/field-report-hennessy-made-for-more-tour/",
-      "published_at": "19 Jul 2024 · 00:36 WIB",
-      "published_iso": "2024-07-18T17:36:34+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 19 Jul 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/field-report-hennessy-made-for-more-tour/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/07/hennessy-tour-2024-full-footprint-1.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/field-report-hennessy-made-for-more-tour/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/07/hennessy-tour-2024-bas.jpg",
-          "caption": "Red-clad brand ambassadors guided attendees through the sensory experience.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/field-report-hennessy-made-for-more-tour/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/07/hennessy-tour-2024-attendees.jpg",
-          "caption": "Hennessy Tour 2024_attendees",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/field-report-hennessy-made-for-more-tour/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-7724d6921fde1ff3",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "wooden shingles compose uv lab’s undulating snake-like public installation in estonia",
-      "lede": "uv lab unveils ouroboros, an innovative fusion of art and sustainability at the vijlandi tuled visual arts festival.",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/architecture/wooden-shingles-uv-lab-ouroboros-undulating-public-installation-estonia-03-29-2024/",
-      "published_at": "29 Mar 2024 · 14:45 WIB",
-      "published_iso": "2024-03-29T07:45:06+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 29 Mar 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.designboom.com/architecture/wooden-shingles-uv-lab-ouroboros-undulating-public-installation-estonia-03-29-2024/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.designboom.com/twitterimages/uploads/2024/03/ouroboros-public-art-installation-uv-lab-esttonia-designboom-1200-1.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/wooden-shingles-uv-lab-ouroboros-undulating-public-installation-estonia-03-29-2024/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2024/03/ouroboros-public-art-installation-uv-lab-esttonia-designboom-1200-1.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/wooden-shingles-uv-lab-ouroboros-undulating-public-installation-estonia-03-29-2024/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/dbsub/457338/2024-03-25/ouroboros-as-public-art-4-6601915217156.jpg",
-          "caption": "all images courtesy of UV Lab",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/wooden-shingles-uv-lab-ouroboros-undulating-public-installation-estonia-03-29-2024/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-cb07f9cca1529791",
-      "category": "HOT NEWS · INDONESIA",
-      "story_type": "hot_news",
-      "title": "Daftar UMK Kalimantan Barat 2027, Ketapang tertinggi Rp3,8 juta",
-      "lede": "Pemerintah Provinsi Kalimantan Barat telah menetapkan besaran Upah Minimum Kabupaten/Kota (UMK) 2027 untuk 14 ...",
-      "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5923445/daftar-umk-kalimantan-barat-2027-ketapang-tertinggi-rp38-juta",
-      "published_at": "16 Dec 2026 · 12:28 WIB",
-      "published_iso": "2026-12-16T05:28:51+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://img.antaranews.com/cache/1200x800/2024/07/04/IMG_20240704_132000.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5923445/daftar-umk-kalimantan-barat-2027-ketapang-tertinggi-rp38-juta",
-          "kind": "feed"
-        },
-        {
-          "url": "https://img.antaranews.com/cache/270x180/2026/06/01/bendera-Polandia.jpg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5923445/daftar-umk-kalimantan-barat-2027-ketapang-tertinggi-rp38-juta",
-          "kind": "feed"
-        },
-        {
-          "url": "https://img.antaranews.com/cache/270x180/2026/06/01/bendera-Polandia.jpg",
-          "caption": "Menteri Polandia sebut Zelenskyy berpeluang kehilangan dukungan publik",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5923445/daftar-umk-kalimantan-barat-2027-ketapang-tertinggi-rp38-juta",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-764a7359ade8a21d",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "What’s Trending in Trade Show Exhibit Design in 2024",
-      "lede": "As we reach the midpoint of 2024, exhibit design is evolving fast, driven by new tech and shifting attendee expectations. From the ripple effects of Las Vegas’ Sphere to the integration of AI-powered engagements, this year’s trade show floors are showcasing a blend of captivating immersive experiences, creative use of technology, and sustainable practices that […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/whats-trending-in-trade-show-exhibit-design-in-2024/",
-      "published_at": "22 Jul 2024 · 09:24 WIB",
-      "published_iso": "2024-07-22T02:24:29+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 22 Jul 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/whats-trending-in-trade-show-exhibit-design-in-2024/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/03/pxl-20240228-191720483-1.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/whats-trending-in-trade-show-exhibit-design-in-2024/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/03/pxl-20240314-190733385-1536x1226.jpg",
-          "caption": "Natural Products Expo West Lundberg",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/whats-trending-in-trade-show-exhibit-design-in-2024/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/12/aws-reinvent-2026-eventmarketer-hero-copy.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/whats-trending-in-trade-show-exhibit-design-in-2024/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-7e5261d4861b6732",
+      "id": "source-bd4e0c420de8b0a9",
       "category": "FEATURE · CREATIVE",
       "story_type": "feature",
-      "title": "Karyn Olivier creates staircase installation with banned books in Philadelphia",
-      "lede": "Karyn Olivier used thousands of books to create the Sit With It interactive staircase installation in the Free Library of Philadelphia lobby, highlighting the importance of free expression. The post Karyn Olivier creates staircase installation with banned books in Philadelphia appeared first on Dezeen .",
-      "source_name": "Dezeen",
-      "source_url": "https://www.dezeen.com/2026/12/17/karyn-olivier-banned-book-staircase-philadelphia/",
-      "published_at": "17 Dec 2026 · 22:00 WIB",
-      "published_iso": "2026-12-17T15:00:00+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://static-2026.dezeen.com/uploads/2026/12/karyn-olivier-sit-with-it-philadelphia-library_dezeen_2364_sq-1024x1024.jpg",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "Dezeen",
-          "credit_url": "https://www.dezeen.com/2026/12/17/karyn-olivier-banned-book-staircase-philadelphia/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://static-2026.dezeen.com/uploads/2026/12/karyn-olivier-sit-with-it-philadelphia-library_dezeen_2364_col_9-1536x1025.jpg",
-          "caption": "Karyn Olivier Sit With It Installation Philadelphia",
-          "credit": "Dezeen (publisher source; original credit at source)",
-          "credit_url": "https://www.dezeen.com/2026/12/17/karyn-olivier-banned-book-staircase-philadelphia/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://static-2026.dezeen.com/uploads/2026/12/karyn-olivier-sit-with-it-philadelphia-library_dezeen_2364_col_11-1536x1025.jpg",
-          "caption": "Karyn Olivier Sit With It Installation Philadelphia",
-          "credit": "Dezeen (publisher source; original credit at source)",
-          "credit_url": "https://www.dezeen.com/2026/12/17/karyn-olivier-banned-book-staircase-philadelphia/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-2f9c7e3cdc817922",
-      "category": "FEATURE · ART & CULTURE",
-      "story_type": "feature",
-      "title": "Guadalupe Maravilla Transforms a New York Cathedral into a Glowing Sanctuary for Healing",
-      "lede": "In Synod Hall at the Cathedral of St. John the Divine, an illuminated installation sprawls across the Gothic church, the largest in North America. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article Guadalupe Maravilla Transforms a New York Cathedral into a Glowing Sanctuary for Healing appeared first on Colossal .",
-      "source_name": "Colossal",
-      "source_url": "https://www.thisiscolossal.com/2026/12/guadalupe-maravilla-consejos-de-las-estrellas/",
-      "published_at": "18 Dec 2026 · 03:09 WIB",
-      "published_iso": "2026-12-17T20:09:10+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/maravilla-2.jpg",
-          "caption": "Guadalupe Maravilla Transforms a New York Cathedral into a Glowing Sanctuary for Healing",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/12/guadalupe-maravilla-consejos-de-las-estrellas/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/maravilla-1-1536x1024.jpg",
-          "caption": "a glowing installation with metal sculpture, suspended fiber works, gongs, and more",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/12/guadalupe-maravilla-consejos-de-las-estrellas/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/maravilla-17-1536x1024.jpg",
-          "caption": "an installation view with suspended textile works",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/12/guadalupe-maravilla-consejos-de-las-estrellas/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-b3dce8c908e8192a",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "lede": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-      "published_at": "17 Dec 2026 · 22:55 WIB",
-      "published_iso": "2026-12-17T15:55:52+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3a5b/live/4d625130-fa2c-11f1-857b-116d6e26972c.jpg",
-          "caption": "File photo showing the Israeli settlement of Emek Dotan (Dotan Valley), as seen from the Palestinian village of Arraba, in the north of the occupied West Bank (1 September 2026)",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3dee/live/77209530-fa14-11f1-b462-6bbda1ac84cb.jpg.webp",
-          "caption": "Image caption, The Israeli government advanced plans for 30 homes in the new settlement of Emek Dotan (file photo)",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3dee/live/77209530-fa14-11f1-b462-6bbda1ac84cb.jpg",
-          "caption": "Image caption, The Israeli government advanced plans for 30 homes in the new settlement of Emek Dotan (file photo)",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-3b66e74be7b25a0f",
-      "category": "FEATURE · CREATIVE",
-      "story_type": "feature",
-      "title": "Barcelona Pavilion transformed into ghostly glass labyrinth in installation by Ciro Najle and Josep Ferrando",
-      "lede": "Architects Ciro Najle and Josep Ferrando have installed 343 panels of laminated glass inside the iconic Barcelona Pavilion by Ludwig Mies van der Rohe and Lilly Reich, turning it into an iridescent maze. The post Barcelona Pavilion transformed into ghostly glass labyrinth in installation by Ciro Najle and Josep Ferrando appeared first on Dezeen .",
-      "source_name": "Dezeen",
-      "source_url": "https://www.dezeen.com/2026/12/17/barcelona-pavilion-labyrinth-ciro-najle-josep-ferrando/",
-      "published_at": "17 Dec 2026 · 18:30 WIB",
-      "published_iso": "2026-12-17T11:30:00+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://static-2026.dezeen.com/uploads/2026/12/pavilion-labyrinth-barcelona_dezeen_2364_sq_0-1024x1024.jpg",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "Dezeen",
-          "credit_url": "https://www.dezeen.com/2026/12/17/barcelona-pavilion-labyrinth-ciro-najle-josep-ferrando/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://static-2026.dezeen.com/uploads/2026/12/pavilion-labyrinth-barcelona_dezeen_2364_col_8-1536x1152.jpg",
-          "caption": "Barcelona Pavilion installation",
-          "credit": "Dezeen (publisher source; original credit at source)",
-          "credit_url": "https://www.dezeen.com/2026/12/17/barcelona-pavilion-labyrinth-ciro-najle-josep-ferrando/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://static-2026.dezeen.com/uploads/2026/12/pavilion-labyrinth-barcelona_dezeen_2364_col_0-1536x1152.jpg",
-          "caption": "Pavilion-Labyrinth glass maze installation by Ciro Najle and Josep Ferrando in the Barcelona Pavilion",
-          "credit": "Dezeen (publisher source; original credit at source)",
-          "credit_url": "https://www.dezeen.com/2026/12/17/barcelona-pavilion-labyrinth-ciro-najle-josep-ferrando/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-c3de554c26822f2f",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "(this is) air book explores ecological and civic themes behind nic brunsdon’s NGV installation",
-      "lede": "drawings and working materials provide insight into the technical realisation of the project, while writing teases out the ideas with which it intersects.",
+      "title": "at zeitz MOCAA, six artists reflect on the past and future of african cinema",
+      "lede": "six artists come together at zeitz MOCAA in cape town for 'turning towards the sun', an exhibition exploring african cinema, cultural memory and the importance of creating spaces for pan-african collaboration. The post at zeitz MOCAA, six artists reflect on the past and future of african cinema appeared first on designboom .",
       "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/architecture/this-is-air-book-ecological-civic-nic-brunsdon-ngv-installation-03-30-2024/",
-      "published_at": "01 Apr 2024 · 00:01 WIB",
-      "published_iso": "2024-03-31T17:01:17+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 01 Apr 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.designboom.com/architecture/this-is-air-book-ecological-civic-nic-brunsdon-ngv-installation-03-30-2024/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.designboom.com/twitterimages/uploads/2024/03/this-is-air-nic-brunsdon-mess-books-designboom-1200.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/this-is-air-book-ecological-civic-nic-brunsdon-ngv-installation-03-30-2024/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2024/03/this-is-air-nic-brunsdon-mess-books-designboom-1200.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/this-is-air-book-ecological-civic-nic-brunsdon-ngv-installation-03-30-2024/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2024/03/this-is-air-nic-brunsdon-mess-books-designboom-1.jpg",
-          "caption": "all images © Nic Brunsdon and Mess Books",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/this-is-air-book-ecological-civic-nic-brunsdon-ngv-installation-03-30-2024/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-03c6693ec739479b",
-      "category": "FEATURE · CREATIVE",
-      "story_type": "feature",
-      "title": "blown glass, beadwork, and embroidery reimagine basketball culture in jorge mañes rubio’s exhibition",
-      "lede": "the artist transforms familiar objects associated with performance and competition into new forms that evoke imagination and possibility. The post blown glass, beadwork, and embroidery reimagine basketball culture in jorge mañes rubio’s exhibition appeared first on designboom | architecture & design magazine .",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/art/blown-glass-beadwork-embroidery-basketball-culture-jorge-manes-rubio-exhibition-heat-check/",
-      "published_at": "17 Dec 2026 · 09:35 WIB",
-      "published_iso": "2026-12-17T02:35:27+00:00",
+      "source_url": "https://www.designboom.com/art/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw/",
+      "published_at": "18 Dec 2026 · 17:25 WIB",
+      "published_iso": "2026-12-18T10:25:34+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/12/Heat-Check-Jorge-Manes-Rubio-basketball-glassmaking-beadwork-embroidery-blown-glass-designboom-700-500x400-22b08q85r035.jpg",
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw-designboom-700-500x400-22b08q85r512.jpg",
           "caption": "Publisher-supplied feed image; see the source for its original context.",
           "credit": "Designboom",
-          "credit_url": "https://www.designboom.com/art/blown-glass-beadwork-embroidery-basketball-culture-jorge-manes-rubio-exhibition-heat-check/",
+          "credit_url": "https://www.designboom.com/art/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/dbsub/156567/2026-12-01/the-spectacle-of-basketball-and-glass-collide-in-jorge-manes-rubio-new-exhibition-heat-check-1-6b0f1f2365c51.JPG",
-          "caption": "all images courtesy of Jorge Mañes Rubio and National Glass Museum",
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw-designboom-03.jpg",
+          "caption": "African Film & Media Arts Collective (AFMAC) exhibition “Turning Towards the Sun” at Zeitz MOCAA, Cape Town, 2026. Exhibition view. Robin Coste Lewis, “Altarpiece”, 2026. Photo: Dillon Marsh. Courtesy of Zeitz MOCAA.",
           "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/blown-glass-beadwork-embroidery-basketball-culture-jorge-manes-rubio-exhibition-heat-check/",
+          "credit_url": "https://www.designboom.com/art/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/dbsub/156567/2026-12-01/the-spectacle-of-basketball-and-glass-collide-in-jorge-manes-rubio-new-exhibition-heat-check-2-6b0f1f2365cde.JPG",
-          "caption": "installation view of Heat Check at the National Glass Museum",
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw-designboom-06.jpg",
+          "caption": "African Film & Media Arts Collective (AFMAC) exhibition “Turning Towards the Sun” at Zeitz MOCAA, Cape Town, 2026. Exhibition view. The Otolith Group, “The Second Side of the World“, 2026. Photo: Dillon Marsh. Courtesy of Zeitz MOCAA",
           "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/blown-glass-beadwork-embroidery-basketball-culture-jorge-manes-rubio-exhibition-heat-check/",
+          "credit_url": "https://www.designboom.com/art/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-0f0eb1532d2c25e5",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
-      "lede": "Package includes ban on Russian athletes at sporting events on EU soil and sanctions additional 115 entities and individuals Ukraine’s Zelenskyy also just posted a short readout from his talks with EU leaders this morning. On his Telegram , he welcomed the “important” decision to open the remaining negotiation clusters. Continue reading...",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
-      "published_at": "17 Dec 2026 · 21:54 WIB",
-      "published_iso": "2026-12-17T14:54:44+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/812358bceb9c7d3da137ef9b770cdda82b48d45d/429_0_3601_2882/master/3601.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=7e2a56383e8ac5941b01baf7823e91e8",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/812358bceb9c7d3da137ef9b770cdda82b48d45d/429_0_3601_2882/master/3601.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&s=a5ecafa85d926255a40c5de7440d384a",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/812358bceb9c7d3da137ef9b770cdda82b48d45d/429_0_3601_2882/master/3601.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Volodymyr Zelenskyy (centre), meets António Costa and Ursula von der Leyen. Photograph: Olivier Hoslet/EPA Volodymyr Zelenskyy (centre), meets António Costa and Ursula von der Leyen. Photograph: Olivier Hoslet/EPA",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-928fb622256fa453",
-      "category": "ARCHIVE FEATURE · ART & CULTURE",
-      "story_type": "archive_feature",
-      "title": "Sony PHK 900 Karyawan PlayStation, Studio di London Ditutup?",
-      "lede": "Karyawan divisi PlayStation terdampak Sony Interactive Entertaiment baru saja mengumumkan pemutusan hubungan kerja (PHK) bagi karyawan di divisi PlayStation. Tidak tanggung-tanggung, ada sekitar 9000 orang yang harus kehilangan pekerjaanya. KPPU: Jumlah Pinjol Mahasiswa Hampir Capai Rp450 M 8% dari total karyawan di Sony Adapun jumlah 9000 karyawan itu berkisar 8% dari total keseluruhan karyawan Sony. […]",
-      "source_name": "USS Feed",
-      "source_url": "https://ussfeed.com/sony-phk-900-karyawan-playstation-studio-di-london-ditutup/technology/",
-      "published_at": "28 Feb 2024 · 11:31 WIB",
-      "published_iso": "2024-02-28T04:31:11+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 28 Feb 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://ussfeed.com/sony-phk-900-karyawan-playstation-studio-di-london-ditutup/technology/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://gambar.sgp1.digitaloceanspaces.com/wp-content/uploads/2024/02/28113018/mahtab-mashuq-2eVNoI2omxE-unsplash-scaled.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "USS Feed (publisher source; original credit at source)",
-          "credit_url": "https://ussfeed.com/sony-phk-900-karyawan-playstation-studio-di-london-ditutup/technology/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://gambar.sgp1.digitaloceanspaces.com/wp-content/uploads/2026/11/12160823/Penjualan-Tiket-Regular-Phase-2-Pokemon-RUN-30-Indonesia-Masih-Dibuka-1536x1086.png",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "USS Feed (publisher source; original credit at source)",
-          "credit_url": "https://ussfeed.com/sony-phk-900-karyawan-playstation-studio-di-london-ditutup/technology/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://gambar.sgp1.digitaloceanspaces.com/wp-content/uploads/2026/09/24161952/Pokemon-Press-Conference_Future-Plans-for-Indonesia-2026-2027_KV-1536x1055.png",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "USS Feed (publisher source; original credit at source)",
-          "credit_url": "https://ussfeed.com/sony-phk-900-karyawan-playstation-studio-di-london-ditutup/technology/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-1c5fa79949338f38",
-      "category": "ARCHIVE FEATURE · ART & CULTURE",
-      "story_type": "archive_feature",
-      "title": "Menparekraf Sebut “Taylor Swift” Bisa Dongkrak Pariwisata Indonesia",
-      "lede": "Sandiaga Uno singgung fenomena “Swiftonomics.” Dalam wawancara bersama Bloomberg, Menteri Pariwisata dan Ekonomi Kreatif (Menparekraf) Sandiaga Uno mengatakan bahwa Indonesia memerlukan “Swiftonomics” untuk menaikkan industri pariwisata. Swiftonomics sendiri merupakan sebuah fenomena di mana penyanyi Taylor Swift mampu “membawa” ratusan juta dolar Amerika Serikat untuk pariwisata, pajak, dan usaha lain ke tempat ia menyelenggarakan konser. “Kita…",
-      "source_name": "USS Feed",
-      "source_url": "https://ussfeed.com/menparekraf-sebut-taylor-swift-bisa-dongkrak-pariwisata-indonesia/editorial/",
-      "published_at": "29 Feb 2024 · 15:16 WIB",
-      "published_iso": "2024-02-29T08:16:45+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 29 Feb 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://ussfeed.com/menparekraf-sebut-taylor-swift-bisa-dongkrak-pariwisata-indonesia/editorial/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://gambar.sgp1.digitaloceanspaces.com/wp-content/uploads/2024/02/29150347/Untitled-design-32.png",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "USS Feed (publisher source; original credit at source)",
-          "credit_url": "https://ussfeed.com/menparekraf-sebut-taylor-swift-bisa-dongkrak-pariwisata-indonesia/editorial/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://gambar.sgp1.digitaloceanspaces.com/wp-content/uploads/2026/11/12160823/Penjualan-Tiket-Regular-Phase-2-Pokemon-RUN-30-Indonesia-Masih-Dibuka-1536x1086.png",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "USS Feed (publisher source; original credit at source)",
-          "credit_url": "https://ussfeed.com/menparekraf-sebut-taylor-swift-bisa-dongkrak-pariwisata-indonesia/editorial/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://gambar.sgp1.digitaloceanspaces.com/wp-content/uploads/2026/09/24161952/Pokemon-Press-Conference_Future-Plans-for-Indonesia-2026-2027_KV-1536x1055.png",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "USS Feed (publisher source; original credit at source)",
-          "credit_url": "https://ussfeed.com/menparekraf-sebut-taylor-swift-bisa-dongkrak-pariwisata-indonesia/editorial/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-a2635688c9d36b92",
+      "id": "source-0724eae5a9b11997",
       "category": "FEATURE · CREATIVE",
       "story_type": "feature",
-      "title": "Director Kiran Koshy explores male loneliness through dark comedy in new short film",
-      "lede": "Director Kiran Koshy has ventured beyond commercial filmmaking with a darkly comedic short film exploring male lonelines...",
+      "title": "GOVT VCCP explores how what we build shapes who we become in new campaign for BCA",
+      "lede": "Beyond shaping Singapore’s skyline, professionals in the Built Environment (BE) sector help shape the way we live,...",
       "source_name": "Campaign Brief Asia",
-      "source_url": "https://campaignbriefasia.com/2026/12/17/director-kiran-koshy-explores-male-loneliness-through-dark-comedy-in-new-short-film/",
-      "published_at": "17 Dec 2026 · 09:38 WIB",
-      "published_iso": "2026-12-17T02:38:44+00:00",
+      "source_url": "https://campaignbriefasia.com/2026/12/18/govt-vccp-explores-how-what-we-build-shapes-who-we-become-in-new-campaign-for-bca/",
+      "published_at": "18 Dec 2026 · 08:54 WIB",
+      "published_iso": "2026-12-18T01:54:15+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2026/12/Kumar-Kumar_ShortFilm1-1024x576.jpg",
+          "url": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2026/12/Building-and-Construction-Authority-x-We-are-what-we-build1-1024x576.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Campaign Brief Asia (publisher source; original credit at source)",
-          "credit_url": "https://campaignbriefasia.com/2026/12/17/director-kiran-koshy-explores-male-loneliness-through-dark-comedy-in-new-short-film/",
+          "credit_url": "https://campaignbriefasia.com/2026/12/18/govt-vccp-explores-how-what-we-build-shapes-who-we-become-in-new-campaign-for-bca/",
           "kind": "feed"
         },
         {
-          "url": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2026/12/Kumar-Kumar_ShortFilm4-1024x576.jpg",
+          "url": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2026/12/Building-and-Construction-Authority-x-We-are-what-we-build3-1024x576.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Campaign Brief Asia (publisher source; original credit at source)",
-          "credit_url": "https://campaignbriefasia.com/2026/12/17/director-kiran-koshy-explores-male-loneliness-through-dark-comedy-in-new-short-film/",
+          "credit_url": "https://campaignbriefasia.com/2026/12/18/govt-vccp-explores-how-what-we-build-shapes-who-we-become-in-new-campaign-for-bca/",
           "kind": "feed"
         },
         {
-          "url": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2026/12/Kumar-Kumar_ShortFilm3-1024x576.jpg",
+          "url": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2026/12/Building-and-Construction-Authority-x-We-are-what-we-build4-1024x487.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Campaign Brief Asia (publisher source; original credit at source)",
-          "credit_url": "https://campaignbriefasia.com/2026/12/17/director-kiran-koshy-explores-male-loneliness-through-dark-comedy-in-new-short-film/",
+          "credit_url": "https://campaignbriefasia.com/2026/12/18/govt-vccp-explores-how-what-we-build-shapes-who-we-become-in-new-campaign-for-bca/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-d4902641281918cb",
-      "category": "HOT NEWS · WORLD",
+      "id": "source-75c3254e98aa75bf",
+      "category": "HOT NEWS · INDONESIA",
       "story_type": "hot_news",
-      "title": "One Nation candidate donated $400,000 to his own Victorian election campaign but failed to win a seat",
-      "lede": "Exclusive: Transparency experts say Allan Doensen’s payments expose ‘massive loophole’ in state donation laws, which place no cap on candidates’ contributions to their own campaigns Victorian election results: map and seat counts Get our daily political email , free app or daily news podcast A One Nation candidate donated $400,000 to his own Victorian election campaign but failed to win a seat, according to public disclosures. Transparency…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/australia-news/2026/dec/18/one-nation-allan-doensen-donation-victorian-election-campaign-ntwnfb",
-      "published_at": "17 Dec 2026 · 21:00 WIB",
-      "published_iso": "2026-12-17T14:00:40+00:00",
+      "title": "Getaran banjir lahar Gunung Semeru terekam 3 jam lebih",
+      "lede": "Getaran banjir lahar hujan Gunung Semeru terekam 3 jam lebih karena hujan deras mengguyur gunung yang memiliki ...",
+      "source_name": "ANTARA News",
+      "source_url": "https://www.antaranews.com/berita/5928080/getaran-banjir-lahar-gunung-semeru-terekam-3-jam-lebih",
+      "published_at": "18 Dec 2026 · 21:15 WIB",
+      "published_iso": "2026-12-18T14:15:43+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/3b350a0456707101e4981ee1e1815b9d31444adc/821_1_2939_2351/master/2939.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7edbfb8b87669e93f249fc586e7facac",
+          "url": "https://cdn.antaranews.com/cache/1200x800/2026/12/18/IMG-20261218-WA0151.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/australia-news/2026/dec/18/one-nation-allan-doensen-donation-victorian-election-campaign-ntwnfb",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5928080/getaran-banjir-lahar-gunung-semeru-terekam-3-jam-lebih",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/3b350a0456707101e4981ee1e1815b9d31444adc/821_1_2939_2351/master/2939.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=a09c58344e123a65dcdb0d1dd9363327",
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/11/02/WhatsApp-Image-2026-11-02-at-07.51.21.jpeg.webp",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/australia-news/2026/dec/18/one-nation-allan-doensen-donation-victorian-election-campaign-ntwnfb",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5928080/getaran-banjir-lahar-gunung-semeru-terekam-3-jam-lebih",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/3b350a0456707101e4981ee1e1815b9d31444adc/821_1_2939_2351/master/2939.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Political donations in Victoria are capped to reduce the influence of money in politics, but there is no limit on the amount candidates can donate to their own campaigns. Photograph: Michael Currie/SOPA Images/Shutterstock Political donations in Victoria are capped to reduce the ",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/australia-news/2026/dec/18/one-nation-allan-doensen-donation-victorian-election-campaign-ntwnfb",
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/11/02/WhatsApp-Image-2026-11-02-at-07.51.21.jpeg",
+          "caption": "Getaran banjir lahar Semeru terekam selama enam jam",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5928080/getaran-banjir-lahar-gunung-semeru-terekam-3-jam-lebih",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-385c6dab726d30ff",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "On the Road to SDCC, Mountain Dew Opens a Dystopian Desert Motel for ‘Borderlands’",
-      "lede": "What’s the perfect backdrop to recreate a post-apocalyptic landscape? Albuquerque, NM, and its desert climate fit the bill for a takeover of the local Monterey Motel that was transformed into “The Mountain Dew Borderlands Motel,” straight out of the new film, debuting Aug. 9. Mountain Dew partnered with Lionsgate and Regal Cinemas on the dystopian […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/road-to-sdcc-mountain-dew-borderlands-motel/",
-      "published_at": "26 Jul 2024 · 03:40 WIB",
-      "published_iso": "2024-07-25T20:40:40+00:00",
+      "id": "source-9fbb44d74784bab7",
+      "category": "FEATURE · CREATIVE",
+      "story_type": "feature",
+      "title": "Juice crafts the sound of a ‘World on the Brink’ in new cinematic trailer for The Witcher 4",
+      "lede": "Juice, a full-service visual effects, design and audio powerhouse, delivered sound design and final mix for CD PROJEKT R...",
+      "source_name": "Campaign Brief Asia",
+      "source_url": "https://campaignbriefasia.com/2026/12/18/juice-crafts-the-sound-of-a-world-on-the-brink-in-new-cinematic-trailer-for-the-witcher-4/",
+      "published_at": "18 Dec 2026 · 08:36 WIB",
+      "published_iso": "2026-12-18T01:36:04+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2026/12/THE-WITCHER_4_thumbnail-copy-1024x573.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Campaign Brief Asia (publisher source; original credit at source)",
+          "credit_url": "https://campaignbriefasia.com/2026/12/18/juice-crafts-the-sound-of-a-world-on-the-brink-in-new-cinematic-trailer-for-the-witcher-4/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-18-at-9.17.44-am-copy-1024x575.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Campaign Brief Asia (publisher source; original credit at source)",
+          "credit_url": "https://campaignbriefasia.com/2026/12/18/juice-crafts-the-sound-of-a-world-on-the-brink-in-new-cinematic-trailer-for-the-witcher-4/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-18-at-9.18.36-am-copy-1024x574.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Campaign Brief Asia (publisher source; original credit at source)",
+          "credit_url": "https://campaignbriefasia.com/2026/12/18/juice-crafts-the-sound-of-a-world-on-the-brink-in-new-cinematic-trailer-for-the-witcher-4/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-e8bd52567d60855c",
+      "category": "FEATURE · CULTURE & DISCOVERY",
+      "story_type": "feature",
+      "title": "Young Thug Has a Very Simple Reason for Why He Thinks Jay-Z is Better Than Nas",
+      "lede": "Young Thug argues his case in the great 'Jay-Z vs Nas' debate, making a strong, unexpected point in Hov's defense. The post Young Thug Has a Very Simple Reason for Why He Thinks Jay-Z is Better Than Nas appeared first on VICE .",
+      "source_name": "VICE",
+      "source_url": "https://www.vice.com/en/article/young-thug-has-a-very-simple-reason-for-why-he-thinks-jay-z-is-better-than-nas/",
+      "published_at": "19 Dec 2026 · 01:14 WIB",
+      "published_iso": "2026-12-18T18:14:15+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 26 Jul 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "type": "SOCIAL LINKS",
+          "title": "Posts and videos linked by the publisher",
+          "body": "These links were supplied by the publisher. They are discovery leads, not independently verified claims.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/road-to-sdcc-mountain-dew-borderlands-motel/"
+              "label": "youtu.be · open original post",
+              "url": "https://youtu.be/wRYkrZJ5rYY?si=GGRUc1DvQmqy_wh-"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/07/dew-x-borderlands-sdcc-2024-entrance.jpg",
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Young-Thug-Has-a-Very-Simple-Reason-for-Why-He-Thinks-Jay-Z-is-Better-Than-Nas.jpg?w=1200",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/road-to-sdcc-mountain-dew-borderlands-motel/",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/young-thug-has-a-very-simple-reason-for-why-he-thinks-jay-z-is-better-than-nas/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/07/dew-x-borderlands-sdcc-2024-crowds.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/road-to-sdcc-mountain-dew-borderlands-motel/",
+          "url": "https://www.vice.com/en/article/young-thug-has-a-very-simple-reason-for-why-he-thinks-jay-z-is-better-than-nas/1152",
+          "caption": "Getty",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/young-thug-has-a-very-simple-reason-for-why-he-thinks-jay-z-is-better-than-nas/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/07/dew-x-borderlands-sdcc-2024-oasis.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/road-to-sdcc-mountain-dew-borderlands-motel/",
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2024/11/my-bloody-valentine-announce-first-concert-7-years-e1761148895532.jpg?w=1024",
+          "caption": "Photo by Steve Eichner/Getty Images",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/young-thug-has-a-very-simple-reason-for-why-he-thinks-jay-z-is-better-than-nas/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-210dd0589f762169",
+      "id": "source-236382822c196845",
+      "category": "FEATURE · GAMING & TECH",
+      "story_type": "feature",
+      "title": "Paradox Interactive reportedly makes generative AI \"a company direction, not a personal choice\" with new policy mandating its use",
+      "lede": "Paradox Interactive has reportedly made generative AI \"a company direction, not a personal choice\" with a new policy mandating its use among employees. Read more",
+      "source_name": "GamesIndustry.biz",
+      "source_url": "https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use",
+      "published_at": "18 Dec 2026 · 18:22 WIB",
+      "published_iso": "2026-12-18T11:22:30+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": []
+    },
+    {
+      "id": "source-b9e916f900b4f276",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "2024 Fab 50: Steelhead Productions Case Study",
+      "lede": "CAMPAIGN: Affinitiv’s Tech Triumph CLIENT: Affinitiv FABRICATOR: Steelhead Productions The Challenge – The Desire to Standout Affinitiv, a leader in automotive industry marketing and software solutions, teamed up with Steelhead Productions to transform their exhibit at the National Automobile Dealers Association (NADA) Show. Determined to make a standout impression at the upcoming 2022 NADA Show, […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/2024-fab-50-steelhead-productions-case-study/",
+      "published_at": "28 Jun 2024 · 20:30 WIB",
+      "published_iso": "2024-06-28T13:30:24+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 28 Jun 2024",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/2024-fab-50-steelhead-productions-case-study/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/06/stock-builders-fab-50-architects.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/2024-fab-50-steelhead-productions-case-study/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/06/steelhead-ribbon.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/2024-fab-50-steelhead-productions-case-study/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/06/steelhead-affinitiv.jpeg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/2024-fab-50-steelhead-productions-case-study/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-b5636027d9afb1a8",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Staff and customers relieved budget retailer Poundland saved",
-      "lede": "The discount retailer has been bought in a last-minute deal that will save 10,500 jobs after it collapsed into administration last month, putting thousands of staff at risk.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/videos/cq2d99j3e5lxo?at_medium=RSS&at_campaign=rss",
-      "published_at": "17 Dec 2026 · 20:35 WIB",
-      "published_iso": "2026-12-17T13:35:42+00:00",
+      "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+      "lede": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit. The National Weather Service issued 10 severe thunderstorm warnings and 11 tornado warnings across Florida on Monday, mainly affecting central and northern parts of the state,…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+      "published_at": "18 Dec 2026 · 18:17 WIB",
+      "published_iso": "2026-12-18T11:17:06+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c52a/live/97add1f0-fa1e-11f1-83aa-1be806eb3ef7.jpg",
-          "caption": "Poundland staff members hugging, one woman smiling",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/videos/cq2d99j3e5lxo?at_medium=RSS&at_campaign=rss",
+          "url": "https://i.guim.co.uk/img/media/9f39ce876a0dd3687b5a081926d01acd201bb57b/32_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7213d6781054b9f8ad20d1da7e58d823",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52a/live/97add1f0-fa1e-11f1-83aa-1be806eb3ef7.jpg",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "BBC News",
-          "credit_url": "https://www.bbc.co.uk/news/videos/cq2d99j3e5lxo?at_medium=RSS&at_campaign=rss",
+          "url": "https://i.guim.co.uk/img/media/9f39ce876a0dd3687b5a081926d01acd201bb57b/32_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=30173276e61489b7bf3d59fd71eb9d9b",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/9f39ce876a0dd3687b5a081926d01acd201bb57b/32_0_5000_4000/master/5000.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "A father and daughter use a kayak to paddle around the flooded streets near their home in Hollywood, Florida. Photograph: Joe Raedle/Getty A father and daughter use a kayak to paddle around the flooded streets near their home in Hollywood, Florida. Photograph: Joe Raedle/Getty",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-d7d52ea056fa69f5",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "2024 It List: Mosaic Case Study",
+      "lede": "CAMPAIGN: ESPN Bet Tip Off CLIENT: ESPN Bet AGENCY: Mosaic North America ESPN Bet Launches Big in North Carolina The Challenge With gambling being legalized in North Carolina, ESPN Bet wanted to make a splash, announce their presence and launch the app in a way befitting the Worldwide Leader in Sports. The Hard Part? We […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/2024-it-list-mosaic-case-study/",
+      "published_at": "28 Jun 2024 · 20:30 WIB",
+      "published_iso": "2024-06-28T13:30:53+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 28 Jun 2024",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/2024-it-list-mosaic-case-study/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/06/stock-agency-team-work-puzzle.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/2024-it-list-mosaic-case-study/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/06/mosaicjc100375.jpeg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/2024-it-list-mosaic-case-study/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/06/mosaic-jc203359.jpeg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/2024-it-list-mosaic-case-study/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-774e491d982d5fa1",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "2024 Fab 50: Inside Object Construction",
+      "lede": "INNOVATE. ACTIVATE. FABRICATE ALL CAPABILITIES IN HOUSE CARPENTRY | METAL FAB | 5-AXIS 3-AXIS CNC FOAM SCULPTURE | GRAPHICS | FABRICS VACUUM FORMING | PROJECT MANAGEMENT LED LIGHTING | SCENIC PAINT | 3D PRINTING EXPERIENTIAL MARKETING| TRADE SHOWS | RETAIL & HOSPITALITY | EVENTS ENTERTAINMENT | MUSEUMS | BRAND ACTIVATIONS | PREMIERES | CORPORATE CONTACT […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/2024-fab-50-inside-object-construction/",
+      "published_at": "28 Jun 2024 · 20:30 WIB",
+      "published_iso": "2024-06-28T13:30:08+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 28 Jun 2024",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/2024-fab-50-inside-object-construction/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/06/stock-builders-fab-50-architects.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/2024-fab-50-inside-object-construction/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/06/object-1.png",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/2024-fab-50-inside-object-construction/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/06/object-armani.png",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/2024-fab-50-inside-object-construction/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-12396c3d4019e89f",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "lede": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "18 Dec 2026 · 15:12 WIB",
+      "published_iso": "2026-12-18T08:12:12+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3981/live/a2b240c0-fa98-11f1-b982-b1a5039789b5.jpg",
+          "caption": "A woman in a supermarket managing diaper products in Aira city, Kagoshima Prefecture.",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3981/live/a2b240c0-fa98-11f1-b982-b1a5039789b5.jpg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3981/live/a2b240c0-fa98-11f1-b982-b1a5039789b5.jpg",
+          "caption": "A woman in a supermarket managing diaper products in Aira city, Kagoshima Prefecture.",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-e5a6deb84fd91da3",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
+      "lede": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense. Months later, a measles outbreak killed 83 people in the Pacific…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
+      "published_at": "19 Dec 2026 · 00:58 WIB",
+      "published_iso": "2026-12-18T17:58:54+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/7f4521033b6c41ad7c41f64b9938c367b81c8f36/499_0_5001_4000/master/5001.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=27fffe18fc1f0ffb75171a1e83f64bc6",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/7f4521033b6c41ad7c41f64b9938c367b81c8f36/499_0_5001_4000/master/5001.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=7f4e5cef86cb03cdf63ff63046f8f3b4",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/7f4521033b6c41ad7c41f64b9938c367b81c8f36/0_0_6000_4000/master/6000.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Robert F Kennedy Jr arrives to testify before the Senate finance committee in Washington DC on 4 September 2025. Photograph: Win McNamee/Getty Images Robert F Kennedy Jr arrives to testify before the Senate finance committee in Washington DC on 4 September 2025. Photograph: Win M",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-9c4ee0543aca32f9",
+      "category": "HOT NEWS · INDONESIA",
+      "story_type": "hot_news",
+      "title": "Rupiah menguat didorong optimisme terhadap saham terkait AI",
+      "lede": "Nilai tukar rupiah terhadap dolar AS pada pembukaan perdagangan Jumat, bergerak menguat 17 poin atau 0,09 persen ...",
+      "source_name": "ANTARA News",
+      "source_url": "https://www.antaranews.com/berita/5926781/rupiah-menguat-didorong-optimisme-terhadap-saham-terkait-ai",
+      "published_at": "18 Dec 2026 · 10:47 WIB",
+      "published_iso": "2026-12-18T03:47:57+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://img.antaranews.com/cache/1200x800/2026/07/01/jumlah-peredaran-uang-pada-mei-2026-2815165.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5926781/rupiah-menguat-didorong-optimisme-terhadap-saham-terkait-ai",
+          "kind": "feed"
+        },
+        {
+          "url": "https://img.antaranews.com/cache/270x180/2026/11/26/tekanan-terhadap-nilai-tukar-rupiah-2915379.jpg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5926781/rupiah-menguat-didorong-optimisme-terhadap-saham-terkait-ai",
+          "kind": "feed"
+        },
+        {
+          "url": "https://img.antaranews.com/cache/270x180/2026/11/26/tekanan-terhadap-nilai-tukar-rupiah-2915379.jpg",
+          "caption": "Rupiah menguat ke Rp18.413 dipengaruhi pelemahan indeks dolar AS",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5926781/rupiah-menguat-didorong-optimisme-terhadap-saham-terkait-ai",
           "kind": "feed"
         }
       ]
