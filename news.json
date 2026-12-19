@@ -1,10 +1,18 @@
 {
-  "date": "2026-12-19",
-  "updated_at": "2026-12-19T05:07:21+07:00",
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20T05:07:19+07:00",
   "demo": false,
   "feed_based": true,
   "intro": "Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.",
   "seen_urls": [
+    "https://www.eventmarketer.com/article/coachella-quests-gamified-scavenger-hunts",
+    "https://www.eventmarketer.com/article/kid-friendly-hollywood-style-premiere-disney-bluey",
+    "https://www.antaranews.com/berita/5928749/jepang-imbau-kewaspadaan-pasca-gempa-magnitudo-74-guncang-hokkaido",
+    "https://www.vice.com/en/article/rescue-workers-issue-public-warning-after-removing-metal-ring-from-mans-penis",
+    "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_campaign=rss&at_medium=RSS",
+    "https://www.antaranews.com/video/5928686/padang-pariaman-tetapkan-status-tanggap-darurat-banjir-dan-longsor",
+    "https://www.antaranews.com/berita/5928515/kbri-tokyo-pastikan-seluruh-wni-aman-usai-gempa-72-m-di-hokkaido",
+    "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
     "https://www.designboom.com/art/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw",
     "https://campaignbriefasia.com/2026/12/18/govt-vccp-explores-how-what-we-build-shapes-who-we-become-in-new-campaign-for-bca",
     "https://www.antaranews.com/berita/5928080/getaran-banjir-lahar-gunung-semeru-terekam-3-jam-lebih",
@@ -604,520 +612,327 @@
   ],
   "stories": [
     {
-      "id": "source-bd4e0c420de8b0a9",
-      "category": "FEATURE · CREATIVE",
-      "story_type": "feature",
-      "title": "at zeitz MOCAA, six artists reflect on the past and future of african cinema",
-      "lede": "six artists come together at zeitz MOCAA in cape town for 'turning towards the sun', an exhibition exploring african cinema, cultural memory and the importance of creating spaces for pan-african collaboration. The post at zeitz MOCAA, six artists reflect on the past and future of african cinema appeared first on designboom .",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/art/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw/",
-      "published_at": "18 Dec 2026 · 17:25 WIB",
-      "published_iso": "2026-12-18T10:25:34+00:00",
+      "id": "source-f7ffd32c9765486f",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "Coachella Quests: Inside the Festival’s Gamified Scavenger Hunts",
+      "lede": "Organizers of the Coachella Valley Music and Arts Festival are consistently on the hunt for fresh ways to keep fans on-site and engaged in everything the event has to offer, from the performances to the partner activations to the f&b.",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/coachella-quests-gamified-scavenger-hunts/",
+      "published_at": "24 May 2024 · 04:03 WIB",
+      "published_iso": "2024-05-23T21:03:33+00:00",
       "feed_preview": true,
       "sections": [],
-      "cards": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 24 May 2024",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/coachella-quests-gamified-scavenger-hunts/"
+            }
+          ]
+        }
+      ],
       "images": [
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/12/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw-designboom-700-500x400-22b08q85r512.jpg",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "Designboom",
-          "credit_url": "https://www.designboom.com/art/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw/",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/05/coachella-quests-2024-guy-scanning-code.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/coachella-quests-gamified-scavenger-hunts/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/12/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw-designboom-03.jpg",
-          "caption": "African Film & Media Arts Collective (AFMAC) exhibition “Turning Towards the Sun” at Zeitz MOCAA, Cape Town, 2026. Exhibition view. Robin Coste Lewis, “Altarpiece”, 2026. Photo: Dillon Marsh. Courtesy of Zeitz MOCAA.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw/",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/05/coachella-quests-2024-merch-prize.jpg",
+          "caption": "Quest players could unlock access to rewards like surprise merch boxes and access to VIP lounges.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/coachella-quests-gamified-scavenger-hunts/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/12/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw-designboom-06.jpg",
-          "caption": "African Film & Media Arts Collective (AFMAC) exhibition “Turning Towards the Sun” at Zeitz MOCAA, Cape Town, 2026. Exhibition view. The Otolith Group, “The Second Side of the World“, 2026. Photo: Dillon Marsh. Courtesy of Zeitz MOCAA",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw/",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/12/disney-avengers-doomsday-2026-eventmarketer-1-copy.jpg",
+          "caption": "Avengers: Doomsday premiere",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/coachella-quests-gamified-scavenger-hunts/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-0724eae5a9b11997",
-      "category": "FEATURE · CREATIVE",
-      "story_type": "feature",
-      "title": "GOVT VCCP explores how what we build shapes who we become in new campaign for BCA",
-      "lede": "Beyond shaping Singapore’s skyline, professionals in the Built Environment (BE) sector help shape the way we live,...",
-      "source_name": "Campaign Brief Asia",
-      "source_url": "https://campaignbriefasia.com/2026/12/18/govt-vccp-explores-how-what-we-build-shapes-who-we-become-in-new-campaign-for-bca/",
-      "published_at": "18 Dec 2026 · 08:54 WIB",
-      "published_iso": "2026-12-18T01:54:15+00:00",
+      "id": "source-ed8c82b463f6a8e4",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "How to Create a Kid-friendly ‘Hollywood’-style Premiere, Disney’s ‘Bluey’ Way",
+      "lede": "Beloved family animation series “Bluey” episodes are about seven minutes long, so when Disney Branded Television released season three’s 28-minute special on Disney+ called “The Sign”—about the energetic Blue Heeler puppy character’s home going up for sale and a family wedding—the brand hosted an event worthy of a Hollywood premiere.",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/kid-friendly-hollywood-style-premiere-disney-bluey/",
+      "published_at": "30 May 2024 · 23:12 WIB",
+      "published_iso": "2024-05-30T16:12:43+00:00",
       "feed_preview": true,
       "sections": [],
-      "cards": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 30 May 2024",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/kid-friendly-hollywood-style-premiere-disney-bluey/"
+            }
+          ]
+        }
+      ],
       "images": [
         {
-          "url": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2026/12/Building-and-Construction-Authority-x-We-are-what-we-build1-1024x576.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/05/disney-branded-tv-bluey-premiere-2024-dancing.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Campaign Brief Asia (publisher source; original credit at source)",
-          "credit_url": "https://campaignbriefasia.com/2026/12/18/govt-vccp-explores-how-what-we-build-shapes-who-we-become-in-new-campaign-for-bca/",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/kid-friendly-hollywood-style-premiere-disney-bluey/",
           "kind": "feed"
         },
         {
-          "url": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2026/12/Building-and-Construction-Authority-x-We-are-what-we-build3-1024x576.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Campaign Brief Asia (publisher source; original credit at source)",
-          "credit_url": "https://campaignbriefasia.com/2026/12/18/govt-vccp-explores-how-what-we-build-shapes-who-we-become-in-new-campaign-for-bca/",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/05/disney-branded-tv-bluey-premiere-2024-the-tree.jpg",
+          "caption": "The footprint included a 16-foot-tall replica of the Heeler’s family tree.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/kid-friendly-hollywood-style-premiere-disney-bluey/",
           "kind": "feed"
         },
         {
-          "url": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2026/12/Building-and-Construction-Authority-x-We-are-what-we-build4-1024x487.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/05/disney-branded-tv-bluey-premiere-2024-footprint.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Campaign Brief Asia (publisher source; original credit at source)",
-          "credit_url": "https://campaignbriefasia.com/2026/12/18/govt-vccp-explores-how-what-we-build-shapes-who-we-become-in-new-campaign-for-bca/",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/kid-friendly-hollywood-style-premiere-disney-bluey/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-75c3254e98aa75bf",
+      "id": "source-606795f1fe0dcc30",
       "category": "HOT NEWS · INDONESIA",
       "story_type": "hot_news",
-      "title": "Getaran banjir lahar Gunung Semeru terekam 3 jam lebih",
-      "lede": "Getaran banjir lahar hujan Gunung Semeru terekam 3 jam lebih karena hujan deras mengguyur gunung yang memiliki ...",
+      "title": "Jepang imbau kewaspadaan pasca gempa magnitudo 7,4 guncang Hokkaido",
+      "lede": "Badan Meteorologi Jepang (JMA) mengatakan gempa bumi dengan magnitudo awal 7,4 mengguncang wilayah lepas pantai ...",
       "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5928080/getaran-banjir-lahar-gunung-semeru-terekam-3-jam-lebih",
-      "published_at": "18 Dec 2026 · 21:15 WIB",
-      "published_iso": "2026-12-18T14:15:43+00:00",
+      "source_url": "https://www.antaranews.com/berita/5928749/jepang-imbau-kewaspadaan-pasca-gempa-magnitudo-74-guncang-hokkaido",
+      "published_at": "19 Dec 2026 · 14:57 WIB",
+      "published_iso": "2026-12-19T07:57:44+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://cdn.antaranews.com/cache/1200x800/2026/12/18/IMG-20261218-WA0151.jpg",
+          "url": "https://img.antaranews.com/cache/1200x800/2026/12/19/261219-JMA.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5928080/getaran-banjir-lahar-gunung-semeru-terekam-3-jam-lebih",
+          "credit_url": "https://www.antaranews.com/berita/5928749/jepang-imbau-kewaspadaan-pasca-gempa-magnitudo-74-guncang-hokkaido",
           "kind": "feed"
         },
         {
-          "url": "https://cdn.antaranews.com/cache/270x180/2026/11/02/WhatsApp-Image-2026-11-02-at-07.51.21.jpeg.webp",
+          "url": "https://img.antaranews.com/cache/270x180/2026/10/01/29d433e2-def4-4c99-98ec-22d49a75808d.png.webp",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5928080/getaran-banjir-lahar-gunung-semeru-terekam-3-jam-lebih",
+          "credit_url": "https://www.antaranews.com/berita/5928749/jepang-imbau-kewaspadaan-pasca-gempa-magnitudo-74-guncang-hokkaido",
           "kind": "feed"
         },
         {
-          "url": "https://cdn.antaranews.com/cache/270x180/2026/11/02/WhatsApp-Image-2026-11-02-at-07.51.21.jpeg",
-          "caption": "Getaran banjir lahar Semeru terekam selama enam jam",
+          "url": "https://img.antaranews.com/cache/270x180/2026/10/01/29d433e2-def4-4c99-98ec-22d49a75808d.png",
+          "caption": "China protes keras pernyataan dokumen keamanan Jepang",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5928080/getaran-banjir-lahar-gunung-semeru-terekam-3-jam-lebih",
+          "credit_url": "https://www.antaranews.com/berita/5928749/jepang-imbau-kewaspadaan-pasca-gempa-magnitudo-74-guncang-hokkaido",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-9fbb44d74784bab7",
-      "category": "FEATURE · CREATIVE",
-      "story_type": "feature",
-      "title": "Juice crafts the sound of a ‘World on the Brink’ in new cinematic trailer for The Witcher 4",
-      "lede": "Juice, a full-service visual effects, design and audio powerhouse, delivered sound design and final mix for CD PROJEKT R...",
-      "source_name": "Campaign Brief Asia",
-      "source_url": "https://campaignbriefasia.com/2026/12/18/juice-crafts-the-sound-of-a-world-on-the-brink-in-new-cinematic-trailer-for-the-witcher-4/",
-      "published_at": "18 Dec 2026 · 08:36 WIB",
-      "published_iso": "2026-12-18T01:36:04+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2026/12/THE-WITCHER_4_thumbnail-copy-1024x573.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Campaign Brief Asia (publisher source; original credit at source)",
-          "credit_url": "https://campaignbriefasia.com/2026/12/18/juice-crafts-the-sound-of-a-world-on-the-brink-in-new-cinematic-trailer-for-the-witcher-4/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-18-at-9.17.44-am-copy-1024x575.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Campaign Brief Asia (publisher source; original credit at source)",
-          "credit_url": "https://campaignbriefasia.com/2026/12/18/juice-crafts-the-sound-of-a-world-on-the-brink-in-new-cinematic-trailer-for-the-witcher-4/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-18-at-9.18.36-am-copy-1024x574.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Campaign Brief Asia (publisher source; original credit at source)",
-          "credit_url": "https://campaignbriefasia.com/2026/12/18/juice-crafts-the-sound-of-a-world-on-the-brink-in-new-cinematic-trailer-for-the-witcher-4/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-e8bd52567d60855c",
+      "id": "source-8f6ced101e451a68",
       "category": "FEATURE · CULTURE & DISCOVERY",
       "story_type": "feature",
-      "title": "Young Thug Has a Very Simple Reason for Why He Thinks Jay-Z is Better Than Nas",
-      "lede": "Young Thug argues his case in the great 'Jay-Z vs Nas' debate, making a strong, unexpected point in Hov's defense. The post Young Thug Has a Very Simple Reason for Why He Thinks Jay-Z is Better Than Nas appeared first on VICE .",
+      "title": "Rescue Workers Issue Public Warning After Removing Metal Ring From Man’s Penis",
+      "lede": "As reported by The Thaiger, on December 17, rescue workers in Thailand were called upon to perform an unusual task… They were entrusted with the delicate operation of cutting a metal bearing ring from the base of a 56-year-old’s penis. Oh, how very awkward. Especially since freeing the man’s penis took more than an hour… […] The post Rescue Workers Issue Public Warning After Removing Metal Ring From Man’s Penis appeared first on VICE .",
       "source_name": "VICE",
-      "source_url": "https://www.vice.com/en/article/young-thug-has-a-very-simple-reason-for-why-he-thinks-jay-z-is-better-than-nas/",
-      "published_at": "19 Dec 2026 · 01:14 WIB",
-      "published_iso": "2026-12-18T18:14:15+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "SOCIAL LINKS",
-          "title": "Posts and videos linked by the publisher",
-          "body": "These links were supplied by the publisher. They are discovery leads, not independently verified claims.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "youtu.be · open original post",
-              "url": "https://youtu.be/wRYkrZJ5rYY?si=GGRUc1DvQmqy_wh-"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Young-Thug-Has-a-Very-Simple-Reason-for-Why-He-Thinks-Jay-Z-is-Better-Than-Nas.jpg?w=1200",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/young-thug-has-a-very-simple-reason-for-why-he-thinks-jay-z-is-better-than-nas/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.vice.com/en/article/young-thug-has-a-very-simple-reason-for-why-he-thinks-jay-z-is-better-than-nas/1152",
-          "caption": "Getty",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/young-thug-has-a-very-simple-reason-for-why-he-thinks-jay-z-is-better-than-nas/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2024/11/my-bloody-valentine-announce-first-concert-7-years-e1761148895532.jpg?w=1024",
-          "caption": "Photo by Steve Eichner/Getty Images",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/young-thug-has-a-very-simple-reason-for-why-he-thinks-jay-z-is-better-than-nas/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-236382822c196845",
-      "category": "FEATURE · GAMING & TECH",
-      "story_type": "feature",
-      "title": "Paradox Interactive reportedly makes generative AI \"a company direction, not a personal choice\" with new policy mandating its use",
-      "lede": "Paradox Interactive has reportedly made generative AI \"a company direction, not a personal choice\" with a new policy mandating its use among employees. Read more",
-      "source_name": "GamesIndustry.biz",
-      "source_url": "https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use",
-      "published_at": "18 Dec 2026 · 18:22 WIB",
-      "published_iso": "2026-12-18T11:22:30+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": []
-    },
-    {
-      "id": "source-b9e916f900b4f276",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "2024 Fab 50: Steelhead Productions Case Study",
-      "lede": "CAMPAIGN: Affinitiv’s Tech Triumph CLIENT: Affinitiv FABRICATOR: Steelhead Productions The Challenge – The Desire to Standout Affinitiv, a leader in automotive industry marketing and software solutions, teamed up with Steelhead Productions to transform their exhibit at the National Automobile Dealers Association (NADA) Show. Determined to make a standout impression at the upcoming 2022 NADA Show, […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/2024-fab-50-steelhead-productions-case-study/",
-      "published_at": "28 Jun 2024 · 20:30 WIB",
-      "published_iso": "2024-06-28T13:30:24+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 28 Jun 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/2024-fab-50-steelhead-productions-case-study/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/06/stock-builders-fab-50-architects.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/2024-fab-50-steelhead-productions-case-study/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/06/steelhead-ribbon.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/2024-fab-50-steelhead-productions-case-study/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/06/steelhead-affinitiv.jpeg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/2024-fab-50-steelhead-productions-case-study/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-b5636027d9afb1a8",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-      "lede": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit. The National Weather Service issued 10 severe thunderstorm warnings and 11 tornado warnings across Florida on Monday, mainly affecting central and northern parts of the state,…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-      "published_at": "18 Dec 2026 · 18:17 WIB",
-      "published_iso": "2026-12-18T11:17:06+00:00",
+      "source_url": "https://www.vice.com/en/article/rescue-workers-issue-public-warning-after-removing-metal-ring-from-mans-penis/",
+      "published_at": "20 Dec 2026 · 03:10 WIB",
+      "published_iso": "2026-12-19T20:10:44+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/9f39ce876a0dd3687b5a081926d01acd201bb57b/32_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7213d6781054b9f8ad20d1da7e58d823",
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Rescue-Workers-Issue-Public-Warning-After-Removing-Metal-Ring-From-Mans-Penis.jpg?w=1280",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/rescue-workers-issue-public-warning-after-removing-metal-ring-from-mans-penis/",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/9f39ce876a0dd3687b5a081926d01acd201bb57b/32_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=30173276e61489b7bf3d59fd71eb9d9b",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/All-40-GTA-6-Illegal-Operations-Locations-and-Gangs.jpg",
+          "caption": "Screenshot: Brent Koepp",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/rescue-workers-issue-public-warning-after-removing-metal-ring-from-mans-penis/",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/9f39ce876a0dd3687b5a081926d01acd201bb57b/32_0_5000_4000/master/5000.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "A father and daughter use a kayak to paddle around the flooded streets near their home in Hollywood, Florida. Photograph: Joe Raedle/Getty A father and daughter use a kayak to paddle around the flooded streets near their home in Hollywood, Florida. Photograph: Joe Raedle/Getty",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Everything-We-Know-About-Michael-Phillips-the-Man-With-the-Worlds-Smallest-Penis.jpg",
+          "caption": "YouTube: TMZ",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/rescue-workers-issue-public-warning-after-removing-metal-ring-from-mans-penis/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-d7d52ea056fa69f5",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "2024 It List: Mosaic Case Study",
-      "lede": "CAMPAIGN: ESPN Bet Tip Off CLIENT: ESPN Bet AGENCY: Mosaic North America ESPN Bet Launches Big in North Carolina The Challenge With gambling being legalized in North Carolina, ESPN Bet wanted to make a splash, announce their presence and launch the app in a way befitting the Worldwide Leader in Sports. The Hard Part? We […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/2024-it-list-mosaic-case-study/",
-      "published_at": "28 Jun 2024 · 20:30 WIB",
-      "published_iso": "2024-06-28T13:30:53+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 28 Jun 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/2024-it-list-mosaic-case-study/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/06/stock-agency-team-work-puzzle.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/2024-it-list-mosaic-case-study/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/06/mosaicjc100375.jpeg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/2024-it-list-mosaic-case-study/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/06/mosaic-jc203359.jpeg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/2024-it-list-mosaic-case-study/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-774e491d982d5fa1",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "2024 Fab 50: Inside Object Construction",
-      "lede": "INNOVATE. ACTIVATE. FABRICATE ALL CAPABILITIES IN HOUSE CARPENTRY | METAL FAB | 5-AXIS 3-AXIS CNC FOAM SCULPTURE | GRAPHICS | FABRICS VACUUM FORMING | PROJECT MANAGEMENT LED LIGHTING | SCENIC PAINT | 3D PRINTING EXPERIENTIAL MARKETING| TRADE SHOWS | RETAIL & HOSPITALITY | EVENTS ENTERTAINMENT | MUSEUMS | BRAND ACTIVATIONS | PREMIERES | CORPORATE CONTACT […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/2024-fab-50-inside-object-construction/",
-      "published_at": "28 Jun 2024 · 20:30 WIB",
-      "published_iso": "2024-06-28T13:30:08+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 28 Jun 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/2024-fab-50-inside-object-construction/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/06/stock-builders-fab-50-architects.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/2024-fab-50-inside-object-construction/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/06/object-1.png",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/2024-fab-50-inside-object-construction/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/06/object-armani.png",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/2024-fab-50-inside-object-construction/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-12396c3d4019e89f",
+      "id": "source-1f60325b1fa78e85",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "lede": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "lede": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "18 Dec 2026 · 15:12 WIB",
-      "published_iso": "2026-12-18T08:12:12+00:00",
+      "source_url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "published_at": "19 Dec 2026 · 11:47 WIB",
+      "published_iso": "2026-12-19T04:47:47+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3981/live/a2b240c0-fa98-11f1-b982-b1a5039789b5.jpg",
-          "caption": "A woman in a supermarket managing diaper products in Aira city, Kagoshima Prefecture.",
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9e4d/live/5a9eb7f0-fb51-11f1-99a4-bff8334eb232.jpg",
+          "caption": "A small tropical island fringed by green trees and white sandy beaches, surrounded by blue waters",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3981/live/a2b240c0-fa98-11f1-b982-b1a5039789b5.jpg.webp",
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9e4d/live/5a9eb7f0-fb51-11f1-99a4-bff8334eb232.jpg.webp",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3981/live/a2b240c0-fa98-11f1-b982-b1a5039789b5.jpg",
-          "caption": "A woman in a supermarket managing diaper products in Aira city, Kagoshima Prefecture.",
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9e4d/live/5a9eb7f0-fb51-11f1-99a4-bff8334eb232.jpg",
+          "caption": "A small tropical island fringed by green trees and white sandy beaches, surrounded by blue waters",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-e5a6deb84fd91da3",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
-      "lede": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense. Months later, a measles outbreak killed 83 people in the Pacific…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
-      "published_at": "19 Dec 2026 · 00:58 WIB",
-      "published_iso": "2026-12-18T17:58:54+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/7f4521033b6c41ad7c41f64b9938c367b81c8f36/499_0_5001_4000/master/5001.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=27fffe18fc1f0ffb75171a1e83f64bc6",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/7f4521033b6c41ad7c41f64b9938c367b81c8f36/499_0_5001_4000/master/5001.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=7f4e5cef86cb03cdf63ff63046f8f3b4",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/7f4521033b6c41ad7c41f64b9938c367b81c8f36/0_0_6000_4000/master/6000.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Robert F Kennedy Jr arrives to testify before the Senate finance committee in Washington DC on 4 September 2025. Photograph: Win McNamee/Getty Images Robert F Kennedy Jr arrives to testify before the Senate finance committee in Washington DC on 4 September 2025. Photograph: Win M",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-9c4ee0543aca32f9",
+      "id": "source-ab5583b2f7016b8c",
       "category": "HOT NEWS · INDONESIA",
       "story_type": "hot_news",
-      "title": "Rupiah menguat didorong optimisme terhadap saham terkait AI",
-      "lede": "Nilai tukar rupiah terhadap dolar AS pada pembukaan perdagangan Jumat, bergerak menguat 17 poin atau 0,09 persen ...",
+      "title": "Padang Pariaman tetapkan status tanggap darurat banjir dan longsor",
+      "lede": "ANTARA - Cuaca ekstrem yang mengguyur Sumatera Barat sejak Kamis lalu merendam 17 nagari di Kabupaten Padang Pariaman ...",
       "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5926781/rupiah-menguat-didorong-optimisme-terhadap-saham-terkait-ai",
-      "published_at": "18 Dec 2026 · 10:47 WIB",
-      "published_iso": "2026-12-18T03:47:57+00:00",
+      "source_url": "https://www.antaranews.com/video/5928686/padang-pariaman-tetapkan-status-tanggap-darurat-banjir-dan-longsor",
+      "published_at": "19 Dec 2026 · 14:03 WIB",
+      "published_iso": "2026-12-19T07:03:06+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://img.antaranews.com/cache/1200x800/2026/07/01/jumlah-peredaran-uang-pada-mei-2026-2815165.jpg",
+          "url": "https://video.antaranews.com/preview/2026/12/full/PADANG-PARIAMAN-TETAPKAN-STATUS-TANGGAP-DARURAT-BANJIR-DAN-LONGSOR.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5926781/rupiah-menguat-didorong-optimisme-terhadap-saham-terkait-ai",
+          "credit_url": "https://www.antaranews.com/video/5928686/padang-pariaman-tetapkan-status-tanggap-darurat-banjir-dan-longsor",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/11/26/tekanan-terhadap-nilai-tukar-rupiah-2915379.jpg.webp",
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/TANGANI-BANJIR-ENAM-DAERAH-PEMPROV-SUMBAR-PASTIKAN-DUKUNGAN-PENUH.jpg.webp",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5926781/rupiah-menguat-didorong-optimisme-terhadap-saham-terkait-ai",
+          "credit_url": "https://www.antaranews.com/video/5928686/padang-pariaman-tetapkan-status-tanggap-darurat-banjir-dan-longsor",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/11/26/tekanan-terhadap-nilai-tukar-rupiah-2915379.jpg",
-          "caption": "Rupiah menguat ke Rp18.413 dipengaruhi pelemahan indeks dolar AS",
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/TANGANI-BANJIR-ENAM-DAERAH-PEMPROV-SUMBAR-PASTIKAN-DUKUNGAN-PENUH.jpg",
+          "caption": "Tangani banjir enam daerah, Pemprov Sumbar pastikan dukungan penuh",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5926781/rupiah-menguat-didorong-optimisme-terhadap-saham-terkait-ai",
+          "credit_url": "https://www.antaranews.com/video/5928686/padang-pariaman-tetapkan-status-tanggap-darurat-banjir-dan-longsor",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-645108dafd39bdb6",
+      "category": "HOT NEWS · INDONESIA",
+      "story_type": "hot_news",
+      "title": "KBRI Tokyo pastikan seluruh WNI aman usai gempa 7,2 M di Hokkaido",
+      "lede": "Kedutaan Besar Republik Indonesia (KBRI) Tokyo memastikan bahwa seluruh Warga Negara Indonesia (WNI) dalam kondisi aman ...",
+      "source_name": "ANTARA News",
+      "source_url": "https://www.antaranews.com/berita/5928515/kbri-tokyo-pastikan-seluruh-wni-aman-usai-gempa-72-m-di-hokkaido",
+      "published_at": "19 Dec 2026 · 10:40 WIB",
+      "published_iso": "2026-12-19T03:40:24+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://cdn.antaranews.com/cache/1200x800/2026/12/19/14421.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5928515/kbri-tokyo-pastikan-seluruh-wni-aman-usai-gempa-72-m-di-hokkaido",
+          "kind": "feed"
+        },
+        {
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/01/23/WhatsApp-Image-2026-01-23-at-3.13.34-PM_1.jpeg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5928515/kbri-tokyo-pastikan-seluruh-wni-aman-usai-gempa-72-m-di-hokkaido",
+          "kind": "feed"
+        },
+        {
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/01/23/WhatsApp-Image-2026-01-23-at-3.13.34-PM_1.jpeg",
+          "caption": "Di Jepang, kitalah \"bule\"-nya",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5928515/kbri-tokyo-pastikan-seluruh-wni-aman-usai-gempa-72-m-di-hokkaido",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-d453f1556a6807ba",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "lede": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un. During a meeting at his Mar-a-Lago estate with…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "published_at": "19 Dec 2026 · 08:17 WIB",
+      "published_iso": "2026-12-19T01:17:07+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b39c160d039281fddbf68b21983c6ecc",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=618cf0bbb41cdb0a03bf9253b6725b7c",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "The US president, Donald Trump, speaks as president of South Korea Lee, Jae Myung, arrives for a bilateral meeting at Mar-a-Lago on Friday. Photograph: Joe Raedle/Getty Images The US president, Donald Trump, speaks as president of South Korea Lee, Jae Myung, arrives for a bilater",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
           "kind": "feed"
         }
       ]
