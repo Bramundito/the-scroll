@@ -1,10 +1,15 @@
 {
-  "date": "2026-12-20",
-  "updated_at": "2026-12-20T05:07:19+07:00",
+  "date": "2026-12-21",
+  "updated_at": "2026-12-21T05:07:19+07:00",
   "demo": false,
   "feed_based": true,
   "intro": "Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.",
   "seen_urls": [
+    "https://www.antaranews.com/berita/5929649/pramono-curah-hujan-tinggi-sebabkan-jakarta-banjir-tapi-surut-dalam-empat-jam",
+    "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+    "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+    "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+    "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_campaign=rss&at_medium=RSS",
     "https://www.eventmarketer.com/article/coachella-quests-gamified-scavenger-hunts",
     "https://www.eventmarketer.com/article/kid-friendly-hollywood-style-premiere-disney-bluey",
     "https://www.antaranews.com/berita/5928749/jepang-imbau-kewaspadaan-pasca-gempa-magnitudo-74-guncang-hokkaido",
@@ -612,327 +617,179 @@
   ],
   "stories": [
     {
-      "id": "source-f7ffd32c9765486f",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "Coachella Quests: Inside the Festival’s Gamified Scavenger Hunts",
-      "lede": "Organizers of the Coachella Valley Music and Arts Festival are consistently on the hunt for fresh ways to keep fans on-site and engaged in everything the event has to offer, from the performances to the partner activations to the f&b.",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/coachella-quests-gamified-scavenger-hunts/",
-      "published_at": "24 May 2024 · 04:03 WIB",
-      "published_iso": "2024-05-23T21:03:33+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 24 May 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/coachella-quests-gamified-scavenger-hunts/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/05/coachella-quests-2024-guy-scanning-code.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/coachella-quests-gamified-scavenger-hunts/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/05/coachella-quests-2024-merch-prize.jpg",
-          "caption": "Quest players could unlock access to rewards like surprise merch boxes and access to VIP lounges.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/coachella-quests-gamified-scavenger-hunts/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/12/disney-avengers-doomsday-2026-eventmarketer-1-copy.jpg",
-          "caption": "Avengers: Doomsday premiere",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/coachella-quests-gamified-scavenger-hunts/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-ed8c82b463f6a8e4",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "How to Create a Kid-friendly ‘Hollywood’-style Premiere, Disney’s ‘Bluey’ Way",
-      "lede": "Beloved family animation series “Bluey” episodes are about seven minutes long, so when Disney Branded Television released season three’s 28-minute special on Disney+ called “The Sign”—about the energetic Blue Heeler puppy character’s home going up for sale and a family wedding—the brand hosted an event worthy of a Hollywood premiere.",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/kid-friendly-hollywood-style-premiere-disney-bluey/",
-      "published_at": "30 May 2024 · 23:12 WIB",
-      "published_iso": "2024-05-30T16:12:43+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 30 May 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/kid-friendly-hollywood-style-premiere-disney-bluey/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/05/disney-branded-tv-bluey-premiere-2024-dancing.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/kid-friendly-hollywood-style-premiere-disney-bluey/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/05/disney-branded-tv-bluey-premiere-2024-the-tree.jpg",
-          "caption": "The footprint included a 16-foot-tall replica of the Heeler’s family tree.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/kid-friendly-hollywood-style-premiere-disney-bluey/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/05/disney-branded-tv-bluey-premiere-2024-footprint.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/kid-friendly-hollywood-style-premiere-disney-bluey/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-606795f1fe0dcc30",
+      "id": "source-3f044d5a4627a29e",
       "category": "HOT NEWS · INDONESIA",
       "story_type": "hot_news",
-      "title": "Jepang imbau kewaspadaan pasca gempa magnitudo 7,4 guncang Hokkaido",
-      "lede": "Badan Meteorologi Jepang (JMA) mengatakan gempa bumi dengan magnitudo awal 7,4 mengguncang wilayah lepas pantai ...",
+      "title": "Pramono: curah hujan tinggi sebabkan Jakarta banjir, tapi surut dalam empat jam",
+      "lede": "Gubernur DKI Jakarta, Pramono Anung menyebut curah hujan di Jakarta pada Sabtu (19/12) mencapai 190 mm atau kategori ...",
       "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5928749/jepang-imbau-kewaspadaan-pasca-gempa-magnitudo-74-guncang-hokkaido",
-      "published_at": "19 Dec 2026 · 14:57 WIB",
-      "published_iso": "2026-12-19T07:57:44+00:00",
+      "source_url": "https://www.antaranews.com/berita/5929649/pramono-curah-hujan-tinggi-sebabkan-jakarta-banjir-tapi-surut-dalam-empat-jam",
+      "published_at": "20 Dec 2026 · 15:08 WIB",
+      "published_iso": "2026-12-20T08:08:03+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://img.antaranews.com/cache/1200x800/2026/12/19/261219-JMA.jpg",
+          "url": "https://img.antaranews.com/cache/1200x800/2026/12/20/IMG_4414a.jpeg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5928749/jepang-imbau-kewaspadaan-pasca-gempa-magnitudo-74-guncang-hokkaido",
+          "credit_url": "https://www.antaranews.com/berita/5929649/pramono-curah-hujan-tinggi-sebabkan-jakarta-banjir-tapi-surut-dalam-empat-jam",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/10/01/29d433e2-def4-4c99-98ec-22d49a75808d.png.webp",
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/19/banjir-akibat-hujan-deras-di-jakarta-2933360.jpg.webp",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5928749/jepang-imbau-kewaspadaan-pasca-gempa-magnitudo-74-guncang-hokkaido",
+          "credit_url": "https://www.antaranews.com/berita/5929649/pramono-curah-hujan-tinggi-sebabkan-jakarta-banjir-tapi-surut-dalam-empat-jam",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/10/01/29d433e2-def4-4c99-98ec-22d49a75808d.png",
-          "caption": "China protes keras pernyataan dokumen keamanan Jepang",
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/19/banjir-akibat-hujan-deras-di-jakarta-2933360.jpg",
+          "caption": "Empat RT di Jaktim tergenang air imbas curah hujan tinggi",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5928749/jepang-imbau-kewaspadaan-pasca-gempa-magnitudo-74-guncang-hokkaido",
+          "credit_url": "https://www.antaranews.com/berita/5929649/pramono-curah-hujan-tinggi-sebabkan-jakarta-banjir-tapi-surut-dalam-empat-jam",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-8f6ced101e451a68",
-      "category": "FEATURE · CULTURE & DISCOVERY",
-      "story_type": "feature",
-      "title": "Rescue Workers Issue Public Warning After Removing Metal Ring From Man’s Penis",
-      "lede": "As reported by The Thaiger, on December 17, rescue workers in Thailand were called upon to perform an unusual task… They were entrusted with the delicate operation of cutting a metal bearing ring from the base of a 56-year-old’s penis. Oh, how very awkward. Especially since freeing the man’s penis took more than an hour… […] The post Rescue Workers Issue Public Warning After Removing Metal Ring From Man’s Penis appeared first on VICE .",
-      "source_name": "VICE",
-      "source_url": "https://www.vice.com/en/article/rescue-workers-issue-public-warning-after-removing-metal-ring-from-mans-penis/",
-      "published_at": "20 Dec 2026 · 03:10 WIB",
-      "published_iso": "2026-12-19T20:10:44+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Rescue-Workers-Issue-Public-Warning-After-Removing-Metal-Ring-From-Mans-Penis.jpg?w=1280",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/rescue-workers-issue-public-warning-after-removing-metal-ring-from-mans-penis/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/All-40-GTA-6-Illegal-Operations-Locations-and-Gangs.jpg",
-          "caption": "Screenshot: Brent Koepp",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/rescue-workers-issue-public-warning-after-removing-metal-ring-from-mans-penis/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Everything-We-Know-About-Michael-Phillips-the-Man-With-the-Worlds-Smallest-Penis.jpg",
-          "caption": "YouTube: TMZ",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/rescue-workers-issue-public-warning-after-removing-metal-ring-from-mans-penis/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-1f60325b1fa78e85",
+      "id": "source-e0459914fad7c13c",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-      "lede": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-      "published_at": "19 Dec 2026 · 11:47 WIB",
-      "published_iso": "2026-12-19T04:47:47+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9e4d/live/5a9eb7f0-fb51-11f1-99a4-bff8334eb232.jpg",
-          "caption": "A small tropical island fringed by green trees and white sandy beaches, surrounded by blue waters",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9e4d/live/5a9eb7f0-fb51-11f1-99a4-bff8334eb232.jpg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9e4d/live/5a9eb7f0-fb51-11f1-99a4-bff8334eb232.jpg",
-          "caption": "A small tropical island fringed by green trees and white sandy beaches, surrounded by blue waters",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-ab5583b2f7016b8c",
-      "category": "HOT NEWS · INDONESIA",
-      "story_type": "hot_news",
-      "title": "Padang Pariaman tetapkan status tanggap darurat banjir dan longsor",
-      "lede": "ANTARA - Cuaca ekstrem yang mengguyur Sumatera Barat sejak Kamis lalu merendam 17 nagari di Kabupaten Padang Pariaman ...",
-      "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/video/5928686/padang-pariaman-tetapkan-status-tanggap-darurat-banjir-dan-longsor",
-      "published_at": "19 Dec 2026 · 14:03 WIB",
-      "published_iso": "2026-12-19T07:03:06+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://video.antaranews.com/preview/2026/12/full/PADANG-PARIAMAN-TETAPKAN-STATUS-TANGGAP-DARURAT-BANJIR-DAN-LONGSOR.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/video/5928686/padang-pariaman-tetapkan-status-tanggap-darurat-banjir-dan-longsor",
-          "kind": "feed"
-        },
-        {
-          "url": "https://img.antaranews.com/cache/270x180/2026/12/TANGANI-BANJIR-ENAM-DAERAH-PEMPROV-SUMBAR-PASTIKAN-DUKUNGAN-PENUH.jpg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/video/5928686/padang-pariaman-tetapkan-status-tanggap-darurat-banjir-dan-longsor",
-          "kind": "feed"
-        },
-        {
-          "url": "https://img.antaranews.com/cache/270x180/2026/12/TANGANI-BANJIR-ENAM-DAERAH-PEMPROV-SUMBAR-PASTIKAN-DUKUNGAN-PENUH.jpg",
-          "caption": "Tangani banjir enam daerah, Pemprov Sumbar pastikan dukungan penuh",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/video/5928686/padang-pariaman-tetapkan-status-tanggap-darurat-banjir-dan-longsor",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-645108dafd39bdb6",
-      "category": "HOT NEWS · INDONESIA",
-      "story_type": "hot_news",
-      "title": "KBRI Tokyo pastikan seluruh WNI aman usai gempa 7,2 M di Hokkaido",
-      "lede": "Kedutaan Besar Republik Indonesia (KBRI) Tokyo memastikan bahwa seluruh Warga Negara Indonesia (WNI) dalam kondisi aman ...",
-      "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5928515/kbri-tokyo-pastikan-seluruh-wni-aman-usai-gempa-72-m-di-hokkaido",
-      "published_at": "19 Dec 2026 · 10:40 WIB",
-      "published_iso": "2026-12-19T03:40:24+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://cdn.antaranews.com/cache/1200x800/2026/12/19/14421.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5928515/kbri-tokyo-pastikan-seluruh-wni-aman-usai-gempa-72-m-di-hokkaido",
-          "kind": "feed"
-        },
-        {
-          "url": "https://cdn.antaranews.com/cache/270x180/2026/01/23/WhatsApp-Image-2026-01-23-at-3.13.34-PM_1.jpeg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5928515/kbri-tokyo-pastikan-seluruh-wni-aman-usai-gempa-72-m-di-hokkaido",
-          "kind": "feed"
-        },
-        {
-          "url": "https://cdn.antaranews.com/cache/270x180/2026/01/23/WhatsApp-Image-2026-01-23-at-3.13.34-PM_1.jpeg",
-          "caption": "Di Jepang, kitalah \"bule\"-nya",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5928515/kbri-tokyo-pastikan-seluruh-wni-aman-usai-gempa-72-m-di-hokkaido",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-d453f1556a6807ba",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-      "lede": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un. During a meeting at his Mar-a-Lago estate with…",
+      "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
+      "lede": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers. Police responded by deploying water cannon, mounted officers and stun grenades to break up and dispel rioters. Ibrahim Amash: The resident of Jisr az-Zarqa said his armed attackers beat him, shouted racist slogans and extensively damaged…",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-      "published_at": "19 Dec 2026 · 08:17 WIB",
-      "published_iso": "2026-12-19T01:17:07+00:00",
+      "source_url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+      "published_at": "20 Dec 2026 · 22:52 WIB",
+      "published_iso": "2026-12-20T15:52:00+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b39c160d039281fddbf68b21983c6ecc",
+          "url": "https://i.guim.co.uk/img/media/fb1692c1fedc4ae4b626a6b466f224ff30f64ba8/371_0_4299_3440/master/4299.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=1112e04762a8845f0f8c8a0b44bb932d",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+          "credit_url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=618cf0bbb41cdb0a03bf9253b6725b7c",
+          "url": "https://i.guim.co.uk/img/media/fb1692c1fedc4ae4b626a6b466f224ff30f64ba8/371_0_4299_3440/master/4299.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&s=c5adde8e91fffd9551d3515f45236816",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+          "credit_url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "The US president, Donald Trump, speaks as president of South Korea Lee, Jae Myung, arrives for a bilateral meeting at Mar-a-Lago on Friday. Photograph: Joe Raedle/Getty Images The US president, Donald Trump, speaks as president of South Korea Lee, Jae Myung, arrives for a bilater",
+          "url": "https://i.guim.co.uk/img/media/fb1692c1fedc4ae4b626a6b466f224ff30f64ba8/371_0_4299_3440/master/4299.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Demonstrators face police during an anti-government protest in Tel Aviv on Saturday evening. Photograph: Jack Guez/AFP/Getty Images Demonstrators face police during an anti-government protest in Tel Aviv on Saturday evening. Photograph: Jack Guez/AFP/Getty Images",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+          "credit_url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-2fe98a4e7e338022",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Trump claims US report on election fraud and foreign interference submitted",
+      "lede": "Trump says report ‘will be declassified at ​the ​appropriate ⁠time’ without giving further ⁠details Donald Trump said ⁠on Sunday that ⁠a ​report on election fraud ⁠and foreign election interference had ⁠been submitted ​in ‌a ‌timely manner. “It is ‌both comprehensive and highly accurate and, it is also, at ‌this moment, temporarily classified, ​but will be declassified at the appropriate ⁠time,” the president ​added in ​a ​Truth Social post,…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+      "published_at": "20 Dec 2026 · 23:10 WIB",
+      "published_iso": "2026-12-20T16:10:12+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/7d6653e7f62633b4b580f73a9916cd4de5d79a0c/369_0_6139_4912/master/6139.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4db05ad5128016fcb1a69aed56a6fa97",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/7d6653e7f62633b4b580f73a9916cd4de5d79a0c/369_0_6139_4912/master/6139.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=a03ba215603a9c41a90c698aae4e03cd",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/7d6653e7f62633b4b580f73a9916cd4de5d79a0c/369_0_6139_4912/master/6139.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "A large screen displays a stern portrait of Trump at the America Business Forum at Kaseya Center in Miami, on 17 December 2026. Photograph: Lucas Duarte/JNA/ZUMA Press Wire/Shutterstock A large screen displays a stern portrait of Trump at the America Business Forum at Kaseya Cent",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-5a67859e8aca3bd9",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
+      "lede": "Gadi Eisenkot calls for calm as Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Twenty-nine Israeli police officers were wounded and rioters were arrested on Saturday, as protests by supporters of former prime minister Benjamin Netanyahu in Tel Aviv against his newly elected replacement Gadi Eisenkot turned violent. Earlier, Netanyahu had told his supporters he would fight against his rival’s new government “in the…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+      "published_at": "20 Dec 2026 · 05:46 WIB",
+      "published_iso": "2026-12-19T22:46:48+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/7ebe000a103d851e117f11bafb33395908c0ea1d/819_0_4167_3335/master/4167.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=60f78b9dba376474991eb87194d163c3",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/7ebe000a103d851e117f11bafb33395908c0ea1d/819_0_4167_3335/master/4167.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=1564a73106aa452b3897292e5a26b94e",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/7ebe000a103d851e117f11bafb33395908c0ea1d/819_0_4167_3335/master/4167.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Mounted police amid demonstrators as Israeli rightwing supporters in Tel Aviv protest against the new government. Photograph: Ronen Zvulun/Reuters Mounted police amid demonstrators as Israeli rightwing supporters in Tel Aviv protest against the new government. Photograph: Ronen Z",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-340fab213e5be5bd",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "lede": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "published_at": "20 Dec 2026 · 23:23 WIB",
+      "published_iso": "2026-12-20T16:23:27+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a9c1/live/af438ed0-fc8b-11f1-83aa-1be806eb3ef7.jpg",
+          "caption": "Split-screen showing correspondent Hugo Bachega on the streets on the left, and supporters holding flags on the right",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9c1/live/af438ed0-fc8b-11f1-83aa-1be806eb3ef7.jpg",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "BBC News",
+          "credit_url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         }
       ]
