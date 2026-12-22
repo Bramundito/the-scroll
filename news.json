@@ -1,10 +1,19 @@
 {
-  "date": "2026-12-22",
-  "updated_at": "2026-12-22T05:07:30+07:00",
+  "date": "2026-12-23",
+  "updated_at": "2026-12-23T05:07:20+07:00",
   "demo": false,
   "feed_based": true,
   "intro": "Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.",
   "seen_urls": [
+    "https://www.musicradar.com/artists/best-of-2026-those-first-two-days-we-got-along-like-brothers-but-then-after-we-did-the-album-thing-it-was-like-this-isnt-happening-how-the-gift-of-a-divisive-rolling-stones-album-scuppered-the-chance-of-a-collaboration-between-nile-rodgers-and-john-mayer-clone",
+    "https://mixmag.net/read/investigation-launched-after-chainsmokers-hit-by-drone-during-festival-set-india-news",
+    "https://otomotif.antaranews.com/berita/5932178/panduan-menghadapi-banjir-bagi-pengguna-kendaraan-listrik",
+    "https://www.dezeen.com/2026/12/22/aau-anastas-walking-light-palestine-design-doha",
+    "https://www.eventmarketer.com/article/industry-perspectives-can-touch-this-five-questions-about-next-gen-demos",
+    "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+    "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_campaign=rss&at_medium=RSS",
+    "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_campaign=rss&at_medium=RSS",
+    "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
     "https://campaignbriefasia.com/2026/12/21/hakuhodo-first-challenges-drivers-perception-of-speed-in-new-road-safety-campaign-for-toyota-motor-thailand",
     "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
     "https://www.antaranews.com/foto/5930681/banjir-dan-longsor-meluas-limapuluh-kota-tetapkan-status-tanggap-darurat",
@@ -627,379 +636,343 @@
   ],
   "stories": [
     {
-      "id": "source-cd3ef4be1489130c",
-      "category": "FEATURE · CREATIVE",
+      "id": "source-58ada8aa0fa94762",
+      "category": "FEATURE · MUSIC & POP CULTURE",
       "story_type": "feature",
-      "title": "Hakuhodo First challenges drivers’ perception of speed in new road safety campaign for Toyota",
-      "lede": "Hakuhodo First, in collaboration with Toyota Motor Thailand, launched a speed-reduction campaign film under the “T...",
-      "source_name": "Campaign Brief Asia",
-      "source_url": "https://campaignbriefasia.com/2026/12/21/hakuhodo-first-challenges-drivers-perception-of-speed-in-new-road-safety-campaign-for-toyota-motor-thailand/",
-      "published_at": "21 Dec 2026 · 10:10 WIB",
-      "published_iso": "2026-12-21T03:10:37+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2026/12/Toyota-Motor-Thailand-x-TOYOTA-Road-Safety1-1024x576.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Campaign Brief Asia (publisher source; original credit at source)",
-          "credit_url": "https://campaignbriefasia.com/2026/12/21/hakuhodo-first-challenges-drivers-perception-of-speed-in-new-road-safety-campaign-for-toyota-motor-thailand/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2026/12/Toyota-Motor-Thailand-x-TOYOTA-Road-Safety2-1024x576.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Campaign Brief Asia (publisher source; original credit at source)",
-          "credit_url": "https://campaignbriefasia.com/2026/12/21/hakuhodo-first-challenges-drivers-perception-of-speed-in-new-road-safety-campaign-for-toyota-motor-thailand/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2026/12/Toyota-Motor-Thailand-x-TOYOTA-Road-Safety3-1024x576.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Campaign Brief Asia (publisher source; original credit at source)",
-          "credit_url": "https://campaignbriefasia.com/2026/12/21/hakuhodo-first-challenges-drivers-perception-of-speed-in-new-road-safety-campaign-for-toyota-motor-thailand/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-775543c2211471f7",
-      "category": "FEATURE · GAMING & TECH",
-      "story_type": "feature",
-      "title": "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story",
-      "lede": "Void Interactive has formed a new publishing label, expanding beyond its self-published tactical FPS Ready or Not to publish games developed by external studios, including original IP. Read more",
-      "source_name": "GamesIndustry.biz",
-      "source_url": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
-      "published_at": "21 Dec 2026 · 17:10 WIB",
-      "published_iso": "2026-12-21T10:10:40+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://assetsio.gnwcdn.com/void-share.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "GamesIndustry.biz (publisher source; original credit at source)",
-          "credit_url": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
-          "kind": "feed"
-        },
-        {
-          "url": "https://assetsio.gnwcdn.com/void-share.jpg?width=690&quality=85&format=jpg&auto=webp",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "GamesIndustry.biz",
-          "credit_url": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-10c2951ce2c00d42",
-      "category": "HOT NEWS · INDONESIA",
-      "story_type": "hot_news",
-      "title": "Banjir dan longsor meluas, Limapuluh Kota tetapkan status tanggap darurat",
-      "lede": "Tim SAR dari Federasi Arung Jeram Indonesia (Faji) Payakumbuh mengevakuasi warga yang terdampak banjir di Nagari Taram, ...",
-      "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/foto/5930681/banjir-dan-longsor-meluas-limapuluh-kota-tetapkan-status-tanggap-darurat",
-      "published_at": "21 Dec 2026 · 14:46 WIB",
-      "published_iso": "2026-12-21T07:46:43+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://img.antaranews.com/cache/1200x800/2026/12/21/Banjir-di-Limapuluh-kota-211226-Ief-6-1.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/foto/5930681/banjir-dan-longsor-meluas-limapuluh-kota-tetapkan-status-tanggap-darurat",
-          "kind": "feed"
-        },
-        {
-          "url": "https://img.antaranews.com/cache/270x180/2026/12/BPBD-SUMBAR-CATAT-9.765-KK-TERDAMPAK-BANJIR-DAN-LONGSOR.jpg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/foto/5930681/banjir-dan-longsor-meluas-limapuluh-kota-tetapkan-status-tanggap-darurat",
-          "kind": "feed"
-        },
-        {
-          "url": "https://img.antaranews.com/cache/270x180/2026/12/BPBD-SUMBAR-CATAT-9.765-KK-TERDAMPAK-BANJIR-DAN-LONGSOR.jpg",
-          "caption": "BPBD Sumbar catat 9.765 KK terdampak banjir dan longsor",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/foto/5930681/banjir-dan-longsor-meluas-limapuluh-kota-tetapkan-status-tanggap-darurat",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-007d384e0c25fdbe",
-      "category": "FEATURE · ART & CULTURE",
-      "story_type": "feature",
-      "title": "A Prism-Like Pavilion by Poh Sin Studio Bathes Visitors in Color",
-      "lede": "\"First Light\" is an immersive structure made of steel and iridescent acrylic panels. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article A Prism-Like Pavilion by Poh Sin Studio Bathes Visitors in Color appeared first on Colossal .",
-      "source_name": "Colossal",
-      "source_url": "https://www.thisiscolossal.com/2026/12/poh-sin-studio-first-light-public-art-installation/",
-      "published_at": "22 Dec 2026 · 03:00 WIB",
-      "published_iso": "2026-12-21T20:00:00+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/poh-sin-5.jpg",
-          "caption": "A Prism-Like Pavilion by Poh Sin Studio Bathes Visitors in Color",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/12/poh-sin-studio-first-light-public-art-installation/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/poh-sin-7-1365x2048.jpg",
-          "caption": "An architectural pavilion made of curved pieces of iridescent acrylic.",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/12/poh-sin-studio-first-light-public-art-installation/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/poh-sin-1-1365x2048.jpg",
-          "caption": "An elevated detail of an architectural pavilion made of curved pieces of iridescent acrylic.",
-          "credit": "Colossal (publisher source; original credit at source)",
-          "credit_url": "https://www.thisiscolossal.com/2026/12/poh-sin-studio-first-light-public-art-installation/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-84d1d42d10adb910",
-      "category": "ARCHIVE FEATURE · CULTURE & DISCOVERY",
-      "story_type": "archive_feature",
-      "title": "Inside J’ouvert, the Wild Pre-Dawn Celebration That Launches Caribbean Carnival",
-      "lede": "Labor Day in Brooklyn means the West Indian Day Parade, the annual Caribbean carnival celebration full of music, dancing, and colorful body paint or powder. But none of that happens without J’ouvert first. J’ouvert—French for daybreak—is a street event that occurs in the early hours of the morning before the sun rises. Seven years ago, […]",
-      "source_name": "VICE",
-      "source_url": "https://www.vice.com/en/article/brooklyn-jouvert-carnival-documentary/",
-      "published_at": "31 Aug 2024 · 01:56 WIB",
-      "published_iso": "2024-08-30T18:56:20+00:00",
+      "title": "How the gift of a divisive Rolling Stones album scuppered the chance of a collaboration between Nile Rodgers and John Mayer",
+      "lede": "Rodgers believes that the 1967 record in question is \"the most underrated rock and roll album of all time”",
+      "source_name": "MusicRadar",
+      "source_url": "https://www.musicradar.com/artists/best-of-2026-those-first-two-days-we-got-along-like-brothers-but-then-after-we-did-the-album-thing-it-was-like-this-isnt-happening-how-the-gift-of-a-divisive-rolling-stones-album-scuppered-the-chance-of-a-collaboration-between-nile-rodgers-and-john-mayer-clone",
+      "published_at": "22 Dec 2026 · 23:00 WIB",
+      "published_iso": "2026-12-22T16:00:00+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 31 Aug 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "type": "SOCIAL LINKS",
+          "title": "Posts and videos linked by the publisher",
+          "body": "These links were supplied by the publisher. They are discovery leads, not independently verified claims.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
-              "label": "Read original publication",
-              "url": "https://www.vice.com/en/article/brooklyn-jouvert-carnival-documentary/"
+              "label": "www.youtube.com · open original post",
+              "url": "https://www.youtube.com/watch?v=Ar48yzjn1PE"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2024/08/5a6a510af1cdb36a4139573a.jpg?resize=2000,1125",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/brooklyn-jouvert-carnival-documentary/",
+          "url": "https://cdn.mos.cms.futurecdn.net/CQqoCn9u8S8MYAVgDKAyTC-1920-80.jpg",
+          "caption": "Nile Rodgers and John Mayer",
+          "credit": "MusicRadar (publisher source; original credit at source)",
+          "credit_url": "https://www.musicradar.com/artists/best-of-2026-those-first-two-days-we-got-along-like-brothers-but-then-after-we-did-the-album-thing-it-was-like-this-isnt-happening-how-the-gift-of-a-divisive-rolling-stones-album-scuppered-the-chance-of-a-collaboration-between-nile-rodgers-and-john-mayer-clone",
           "kind": "feed"
         },
         {
-          "url": "https://img.youtube.com/vi/bM7WCYzaclM/maxresdefault.jpg",
+          "url": "https://cdn.mos.cms.futurecdn.net/CQqoCn9u8S8MYAVgDKAyTC-1200-80.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/brooklyn-jouvert-carnival-documentary/",
+          "credit": "MusicRadar (publisher source; original credit at source)",
+          "credit_url": "https://www.musicradar.com/artists/best-of-2026-those-first-two-days-we-got-along-like-brothers-but-then-after-we-did-the-album-thing-it-was-like-this-isnt-happening-how-the-gift-of-a-divisive-rolling-stones-album-scuppered-the-chance-of-a-collaboration-between-nile-rodgers-and-john-mayer-clone",
           "kind": "feed"
         },
         {
-          "url": "https://img.youtube.com/vi/bM7WCYzaclM/hqdefault.jpg",
-          "caption": "Play",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/brooklyn-jouvert-carnival-documentary/",
+          "url": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:420,cw:1080,ch:1080,q:80,w:1080/CQqoCn9u8S8MYAVgDKAyTC.jpg",
+          "caption": "Nile Rodgers and John Mayer",
+          "credit": "MusicRadar (publisher source; original credit at source)",
+          "credit_url": "https://www.musicradar.com/artists/best-of-2026-those-first-two-days-we-got-along-like-brothers-but-then-after-we-did-the-album-thing-it-was-like-this-isnt-happening-how-the-gift-of-a-divisive-rolling-stones-album-scuppered-the-chance-of-a-collaboration-between-nile-rodgers-and-john-mayer-clone",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-2b56eb88858f6e76",
+      "id": "source-8fa47b63950e88de",
       "category": "FEATURE · MUSIC & POP CULTURE",
       "story_type": "feature",
-      "title": "\"It’s not free. Grow a brain”: Vinnie Vincent lashes out at fans querying an album of demos for $250",
-      "lede": "It's the ex-Kiss man's latest unusual album release strategy...",
-      "source_name": "MusicRadar",
-      "source_url": "https://www.musicradar.com/artists/guitarists/if-you-want-my-music-its-gonna-cost-you-period-its-not-free-grow-a-brain-vinnie-vincent-lashes-out-at-fans-querying-an-album-of-demos-for-usd250",
-      "published_at": "21 Dec 2026 · 19:14 WIB",
-      "published_iso": "2026-12-21T12:14:19+00:00",
+      "title": "Investigation launched after The Chainsmokers hit by drone during festival set",
+      "lede": "Indian Sneaker Festival has apologised for the unusual incident, saying that the drone was “unauthorised” Continue reading...",
+      "source_name": "Mixmag",
+      "source_url": "https://mixmag.net/read/investigation-launched-after-chainsmokers-hit-by-drone-during-festival-set-india-news",
+      "published_at": "22 Dec 2026 · 18:00 WIB",
+      "published_iso": "2026-12-22T11:00:00+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://cdn.mos.cms.futurecdn.net/MYEsLuJboucYVmCCxon5ME-836-80.jpg",
-          "caption": "Vinnie Vincent in KISS make-up, 1984",
-          "credit": "MusicRadar (publisher source; original credit at source)",
-          "credit_url": "https://www.musicradar.com/artists/guitarists/if-you-want-my-music-its-gonna-cost-you-period-its-not-free-grow-a-brain-vinnie-vincent-lashes-out-at-fans-querying-an-album-of-demos-for-usd250",
-          "kind": "feed"
-        },
-        {
-          "url": "https://cdn.mos.cms.futurecdn.net/MYEsLuJboucYVmCCxon5ME-1200-80.jpg",
+          "url": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/drone-chainsmokers.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=TwRsCBV3-ioLuOZEbfxGMPqH1_BEjmny7hO9rlLbq_s",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "MusicRadar (publisher source; original credit at source)",
-          "credit_url": "https://www.musicradar.com/artists/guitarists/if-you-want-my-music-its-gonna-cost-you-period-its-not-free-grow-a-brain-vinnie-vincent-lashes-out-at-fans-querying-an-album-of-demos-for-usd250",
-          "kind": "feed"
-        },
-        {
-          "url": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:182,cw:471,ch:471,q:80,w:471/MYEsLuJboucYVmCCxon5ME.jpg",
-          "caption": "Vinnie Vincent in KISS make-up, 1984",
-          "credit": "MusicRadar (publisher source; original credit at source)",
-          "credit_url": "https://www.musicradar.com/artists/guitarists/if-you-want-my-music-its-gonna-cost-you-period-its-not-free-grow-a-brain-vinnie-vincent-lashes-out-at-fans-querying-an-album-of-demos-for-usd250",
+          "credit": "Mixmag (publisher source; original credit at source)",
+          "credit_url": "https://mixmag.net/read/investigation-launched-after-chainsmokers-hit-by-drone-during-festival-set-india-news",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-771ffd4d1fe324da",
-      "category": "HOT NEWS · WORLD",
+      "id": "source-d7e6e47e369bc499",
+      "category": "HOT NEWS · INDONESIA",
       "story_type": "hot_news",
-      "title": "We're optimistic about the new Spanish government",
-      "lede": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-      "published_at": "21 Dec 2026 · 07:27 WIB",
-      "published_iso": "2026-12-21T00:27:51+00:00",
+      "title": "Panduan menghadapi banjir bagi pengguna kendaraan listrik",
+      "lede": "Curah hujan tinggi yang mengguyur sejumlah wilayah Indonesia pada pertengahan hingga akhir Desember 2026 ini turut ...",
+      "source_name": "ANTARA News",
+      "source_url": "https://otomotif.antaranews.com/berita/5932178/panduan-menghadapi-banjir-bagi-pengguna-kendaraan-listrik",
+      "published_at": "22 Dec 2026 · 10:36 WIB",
+      "published_iso": "2026-12-22T03:36:47+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9627/live/b3e943c0-fa07-11f1-9bd3-41cc38a77406.jpg",
-          "caption": "Francisca Sanabria and Francisco Giménez stand behind the counter at their café in Madrid",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+          "url": "https://cdn.antaranews.com/cache/1200x800/2026/01/22/Genangan-Air-Di-Cawang-220126-fah-1.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://otomotif.antaranews.com/berita/5932178/panduan-menghadapi-banjir-bagi-pengguna-kendaraan-listrik",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9627/live/b3e943c0-fa07-11f1-9bd3-41cc38a77406.jpg.webp",
-          "caption": "Image caption, Francisca Sanabria and Francisco Giménez hope the new government will make it easier to run a business",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9627/live/b3e943c0-fa07-11f1-9bd3-41cc38a77406.jpg",
-          "caption": "Image caption, Francisca Sanabria and Francisco Giménez hope the new government will make it easier to run a business",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+          "url": "https://img.antaranews.com/cache/800x533/2026/01/22/Genangan-Air-Di-Cawang-220126-fah-1.jpg",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "ANTARA News",
+          "credit_url": "https://otomotif.antaranews.com/berita/5932178/panduan-menghadapi-banjir-bagi-pengguna-kendaraan-listrik",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-5c6f0a11877c0542",
+      "id": "source-b07e5e12be56b91a",
+      "category": "FEATURE · CREATIVE",
+      "story_type": "feature",
+      "title": "AAU Anastas explores the walking trails of Palestine at Design Doha",
+      "lede": "Palestinian architecture practice AAU Anastas has explored the hiking trails of its region with Walking Light, part of the Arab Design Now exhibition at Design Doha. The post AAU Anastas explores the walking trails of Palestine at Design Doha appeared first on Dezeen .",
+      "source_name": "Dezeen",
+      "source_url": "https://www.dezeen.com/2026/12/22/aau-anastas-walking-light-palestine-design-doha/",
+      "published_at": "22 Dec 2026 · 18:00 WIB",
+      "published_iso": "2026-12-22T11:00:00+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://static-2026.dezeen.com/uploads/2026/12/walking-light-aau-anastas-design-doha_dezeen_2364_sq-1024x1024.jpg",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "Dezeen",
+          "credit_url": "https://www.dezeen.com/2026/12/22/aau-anastas-walking-light-palestine-design-doha/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://static-2026.dezeen.com/uploads/2026/12/walking-light-aau-anastas-design-doha_dezeen_2364_col_19-1365x2048.jpg",
+          "caption": "Photo of a light aluminium chair presented on a plinth with a display showing a walking map in the Walking Light project",
+          "credit": "Dezeen (publisher source; original credit at source)",
+          "credit_url": "https://www.dezeen.com/2026/12/22/aau-anastas-walking-light-palestine-design-doha/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://static-2026.dezeen.com/uploads/2026/12/walking-light-aau-anastas-design-doha_dezeen_2364_col_9-1365x2048.jpg",
+          "caption": "Close-up photo of a plastic-capped metal chair foot on a display in Walking Light by AAU Anastas",
+          "credit": "Dezeen (publisher source; original credit at source)",
+          "credit_url": "https://www.dezeen.com/2026/12/22/aau-anastas-walking-light-palestine-design-doha/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-ba29a38cc8866d95",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "Industry Perspectives: Can Touch This—Five Questions About Next-Gen Demos",
+      "lede": "Trade show attendees want to make the most of in-person learning with hands-on demos and activities, something that they can’t get from pre-recorded video demos and online learning materials, according to a Freeman Trends Report Q1 2024. In addition to experiential learning, attendees value learning from experts most. How does this translate to demos on […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/industry-perspectives-can-touch-this-five-questions-about-next-gen-demos/",
+      "published_at": "24 Feb 2024 · 01:43 WIB",
+      "published_iso": "2024-02-23T18:43:03+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 24 Feb 2024",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/industry-perspectives-can-touch-this-five-questions-about-next-gen-demos/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/02/demo-mimaki-edta-2024.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/industry-perspectives-can-touch-this-five-questions-about-next-gen-demos/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/02/unknown.jpeg",
+          "caption": "A photo booth in the Hisense exhibit at CES 2024 transformed attendee photos into shareable works of art.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/industry-perspectives-can-touch-this-five-questions-about-next-gen-demos/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/01/amd-ces-2026-keynote-editorial-space-scene.jpg",
+          "caption": "amd-ces-2026-ai-driven keynote-editorial-space-scene",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/industry-perspectives-can-touch-this-five-questions-about-next-gen-demos/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-b3a6388e89d6cddd",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
-      "lede": "Yair Golan says ‘elected officials are under attack’ after violent far-right protests and incitement by opposition politicians Israel has increased protection for the security minister, Yair Golan, after a week of violent far-right protests and incitement by opposition politicians prompted warnings that Benjamin Netanyahu is attempting a violent insurrection in an attempt to return to power. Crowds thousands strong have blocked roads, hunted…",
+      "title": "Trump set to meet Israel’s new prime minister Gadi Eisenkot at Mar-a-Lago – US politics live",
+      "lede": "Eisenkot has said that Iran will be the main topic in his sit-down with the president, slated for 5pm ET. Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which Trump hosted at his Doral resort in Florida, violated the emoluments clause of the US Constitution, Punchbowl News reports . “This month, you decided…",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
-      "published_at": "21 Dec 2026 · 23:50 WIB",
-      "published_iso": "2026-12-21T16:50:44+00:00",
+      "source_url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+      "published_at": "23 Dec 2026 · 04:45 WIB",
+      "published_iso": "2026-12-22T21:45:39+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/a1f6c827853870c61a59851fb29bd107c2c66f34/1440_0_7200_5760/master/7200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=490b9f051db6222b044684a796a5bd76",
+          "url": "https://i.guim.co.uk/img/media/0aa0bf03ec75ab6c1ec07bfb8b1a9a17717b8534/171_0_1705_1365/master/1705.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=09f94dac840b1940635492c0fc507111",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
+          "credit_url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/a1f6c827853870c61a59851fb29bd107c2c66f34/1440_0_7200_5760/master/7200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=770214b3eb78e36aeddb5675bf5a26e6",
+          "url": "https://i.guim.co.uk/img/media/0aa0bf03ec75ab6c1ec07bfb8b1a9a17717b8534/171_0_1705_1365/master/1705.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&s=19ca8b8f0cc777203b40333931dfbec6",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
+          "credit_url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/a1f6c827853870c61a59851fb29bd107c2c66f34/1440_0_7200_5760/master/7200.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Rightwing demonstrators block a highway during a protest against Gadi Eisenkot's government in Tel Aviv on Saturday. Photograph: Ohad Zwigenberg/AP Rightwing demonstrators block a highway during a protest against Gadi Eisenkot's government in Tel Aviv on Saturday. Photograph: Oha",
+          "url": "https://i.guim.co.uk/img/media/0aa0bf03ec75ab6c1ec07bfb8b1a9a17717b8534/171_0_1705_1365/master/1705.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Gadi Eisenkot, Israel’s newly elected prime minister, arrives in West Palm Beach, Florida, on 22 December 22, 2026, ahead of his first meeting with Donald Trump. Photograph: Israeli Prime Minister/APAImages/Shutterstock Gadi Eisenkot, Israel’s newly elected prime minister, arrive",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
+          "credit_url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-ae6326a2ffaf8d4f",
+      "id": "source-27682e83e69c55a5",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
-      "lede": "Jean-Noël Barrot makes symbolic crossing to criticise Israeli controls on aid shipments amid cold weather in Gaza A 38-day-old girl in Gaza has died of hypothermia, the fourth baby killed by cold in the territory this winter, as France’s foreign minister made a symbolic entry to Gaza to highlight the lack of diplomatic and media access. The baby girl, named Eilaf Shallouf, died as a result of severe cold after being admitted to al-Rantisi…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
-      "published_at": "21 Dec 2026 · 21:31 WIB",
-      "published_iso": "2026-12-21T14:31:15+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/810b2a9d5e8862ab2a05c5e2fa0fc7a5ed6fa891/965_0_4827_3861/master/4827.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=274d09052dc75589e4e0c9fd30013402",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/810b2a9d5e8862ab2a05c5e2fa0fc7a5ed6fa891/965_0_4827_3861/master/4827.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=0981f6253d682c6b209ffbe275636604",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/810b2a9d5e8862ab2a05c5e2fa0fc7a5ed6fa891/965_0_4827_3861/master/4827.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "France’s Jean-Noël Barrot secured the entry into Gaza of seven lorries carrying tents for displaced families. Photograph: Jack Guez/AFP/Getty Images France’s Jean-Noël Barrot secured the entry into Gaza of seven lorries carrying tents for displaced families. Photograph: Jack Guez",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-f501d636b258877f",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
-      "lede": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "lede": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
-      "published_at": "21 Dec 2026 · 19:47 WIB",
-      "published_iso": "2026-12-21T12:47:35+00:00",
+      "source_url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "published_at": "23 Dec 2026 · 04:32 WIB",
+      "published_iso": "2026-12-22T21:32:03+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1b4a/live/4f769350-fd2e-11f1-bbf3-2f61110603a9.jpg",
-          "caption": "Firefighters from Quito, with their backs to the camera, look at the damage caused by flooding and landslides in San Vicente, Manabi province, Ecuador. What appears like a road in front of them is covering in mud and water. In the background, a digger can be seen removing some of",
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg",
+          "caption": "Christmas tree covered with anti-drone netting to protect it from drone attacks in Zaporizhzhia on December 20, 2026, amid the Russian invasion of Ukraine",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1b4a/live/4f769350-fd2e-11f1-bbf3-2f61110603a9.jpg.webp",
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg.webp",
+          "caption": "Image caption, Attacks on the city of Zaporizhzhia have increased, and the city's Christmas tree has been covered in anti-drone netting",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
+          "caption": "Image caption, Attacks on the city of Zaporizhzhia have increased, and the city's Christmas tree has been covered in anti-drone netting",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-e3d6e0beb83bca24",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Houthis and Yemen government trade blame after strike kills 17",
+      "lede": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "23 Dec 2026 · 00:11 WIB",
+      "published_iso": "2026-12-22T17:11:51+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg",
+          "caption": "A girl sits in a kneeling position on bare soil. She has a patterned green robe, a darker cover on her back and grey headgear and is looking down at what appears to be a white and yellow bag. Blurred in the distance, are the outlines of single-storey structures. It is a sunny day",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg.webp",
+          "caption": "Image caption, A number of children's bodies have been shown on Houthi-run television",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg",
+          "caption": "Image caption, A number of children's bodies have been shown on Houthi-run television",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-bedba2014f427893",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
+      "lede": "Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people Britain is poised to block Argentina’s bid to join a Pacific trade deal potentially worth billions to its economy in response to the “economic warfare” being waged on the Falkland Islands. The use of a British veto over Argentina’s application is being considered by ministers as they seek to force president…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
+      "published_at": "22 Dec 2026 · 22:00 WIB",
+      "published_iso": "2026-12-22T15:00:06+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/07b088f3f86725989c5b84b97b47b2078557c75c/368_0_7285_5829/master/7285.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ab941867fe6f55c801212b42933dd518",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1b4a/live/4f769350-fd2e-11f1-bbf3-2f61110603a9.jpg",
-          "caption": "Firefighters from Quito, with their backs to the camera, look at the damage caused by flooding and landslides in San Vicente, Manabi province, Ecuador. What appears like a road in front of them is covering in mud and water. In the background, a digger can be seen removing some of",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+          "url": "https://i.guim.co.uk/img/media/07b088f3f86725989c5b84b97b47b2078557c75c/368_0_7285_5829/master/7285.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=6affbd41abe5ad305b3c9e7182362da7",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/07b088f3f86725989c5b84b97b47b2078557c75c/368_0_7285_5829/master/7285.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Port Stanley, Falkland Islands. President Milei of Argentina has tabled legislation that targets suppliers, shareholders and investors in the islands’ wider economy including its fishing industry. Photograph: Dan Kitwood/Getty Images Port Stanley, Falkland Islands. President Mile",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
           "kind": "feed"
         }
       ]
