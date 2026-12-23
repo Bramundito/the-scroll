@@ -25,15 +25,15 @@ Other files are optional development references, not needed by GitHub Pages:
 
 ## Updating stories
 
-To change the edition, replace **only** `news.json` with a new JSON file matching the same format. Keep the filename exactly `news.json`, no `(1)` or `.txt` suffix. GitHub Pages will redeploy when you commit manual changes to `main`. An AI generator and a 9 AM schedule are **not configured yet**.
+To change the edition, replace **only** `news.json` with a new JSON file matching the same format. Keep the filename exactly `news.json`, no `(1)` or `.txt` suffix. GitHub Pages will redeploy when you commit manual changes to `main`.
 
 ## Important notes
 
-- The existing 2026-11-23 edition is marked as a reused/demo edition. Its validator checks file structure **not factual accuracy**, image availability, licensing, or source truth. Do an editorial review before treating it as verified news.
+- The validator checks file structure and HTTPS link formatting. Factual accuracy, image availability, licensing, and source quality require separate review. Do an editorial review before treating it as verified news.
 - Images are external URLs and can break, be blocked by their host, or have reuse restrictions. The reader provides labeled visual fallbacks.
 - Your repository and the GitHub Pages website are public. Never put private API keys or credentials into any of these files.
 - GitHub Pages serves HTML, CSS, JS and JSON but **does not run `server.mjs`**. `npm start` is only for local preview, not for website hosting.
 
-### Automatic daily publishing (v1)
+### Editorial policy and daily publishing
 
-See `generate-news.mjs` and `.github/workflows/daily-scroll.yml`. Create an OpenAI API key, store it as `OPENAI_API_KEY` in **GitHub repository Settings → Secrets and variables → Actions**, then change **Settings → Pages → Source** to **GitHub Actions**. In Actions, run THE SCROLL — Daily Edition with `deploy-only` first, then `generate`. The scheduled workflow starts at 08:00 WIB, targeting readiness by 09:00; GitHub schedule timing is not guaranteed. Automated story generation is not human fact-checking; the current generator checks that lead links were in the model’s actual web search sources, and fails without replacing old content if too few stories pass. It does not yet license or retrieve photographs; it leaves story `images` arrays empty and the UI shows clearly labeled editorial illustrations. API charges are separate from ChatGPT.
+[EDITORIAL_POLICY.md](EDITORIAL_POLICY.md) holds the editorial standards and editable settings. The scheduled GitHub Actions workflow runs the free Python publisher-feed collector. See [the upgrade guide](EDITORIAL_UPGRADE.md) for local testing, the current schedule, and deployment and rollback steps. The optional manual OpenAI generator uses the same policy and requires separate API billing.
