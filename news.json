@@ -1,10 +1,18 @@
 {
-  "date": "2026-12-23",
-  "updated_at": "2026-12-23T05:07:20+07:00",
+  "date": "2026-12-24",
+  "updated_at": "2026-12-24T05:07:19+07:00",
   "demo": false,
   "feed_based": true,
   "intro": "Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.",
   "seen_urls": [
+    "https://www.eventmarketer.com/article/the-brief-coachella-ticket-woes-ruffles-ridgeline-josh-wine",
+    "https://www.eventmarketer.com/article/reddit-ces-2024-key-to-context",
+    "https://www.antaranews.com/berita/5931971/cara-cek-penerima-banpres-umkm-2026-pakai-nik-bantuan-rp3-juta",
+    "https://www.eventmarketer.com/article/seedlip-oasis-non-alcoholic-spirits-movement",
+    "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
+    "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
+    "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_campaign=rss&at_medium=RSS",
+    "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
     "https://www.musicradar.com/artists/best-of-2026-those-first-two-days-we-got-along-like-brothers-but-then-after-we-did-the-album-thing-it-was-like-this-isnt-happening-how-the-gift-of-a-divisive-rolling-stones-album-scuppered-the-chance-of-a-collaboration-between-nile-rodgers-and-john-mayer-clone",
     "https://mixmag.net/read/investigation-launched-after-chainsmokers-hit-by-drone-during-festival-set-india-news",
     "https://otomotif.antaranews.com/berita/5932178/panduan-menghadapi-banjir-bagi-pengguna-kendaraan-listrik",
@@ -636,343 +644,342 @@
   ],
   "stories": [
     {
-      "id": "source-58ada8aa0fa94762",
-      "category": "FEATURE · MUSIC & POP CULTURE",
-      "story_type": "feature",
-      "title": "How the gift of a divisive Rolling Stones album scuppered the chance of a collaboration between Nile Rodgers and John Mayer",
-      "lede": "Rodgers believes that the 1967 record in question is \"the most underrated rock and roll album of all time”",
-      "source_name": "MusicRadar",
-      "source_url": "https://www.musicradar.com/artists/best-of-2026-those-first-two-days-we-got-along-like-brothers-but-then-after-we-did-the-album-thing-it-was-like-this-isnt-happening-how-the-gift-of-a-divisive-rolling-stones-album-scuppered-the-chance-of-a-collaboration-between-nile-rodgers-and-john-mayer-clone",
-      "published_at": "22 Dec 2026 · 23:00 WIB",
-      "published_iso": "2026-12-22T16:00:00+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "SOCIAL LINKS",
-          "title": "Posts and videos linked by the publisher",
-          "body": "These links were supplied by the publisher. They are discovery leads, not independently verified claims.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "www.youtube.com · open original post",
-              "url": "https://www.youtube.com/watch?v=Ar48yzjn1PE"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://cdn.mos.cms.futurecdn.net/CQqoCn9u8S8MYAVgDKAyTC-1920-80.jpg",
-          "caption": "Nile Rodgers and John Mayer",
-          "credit": "MusicRadar (publisher source; original credit at source)",
-          "credit_url": "https://www.musicradar.com/artists/best-of-2026-those-first-two-days-we-got-along-like-brothers-but-then-after-we-did-the-album-thing-it-was-like-this-isnt-happening-how-the-gift-of-a-divisive-rolling-stones-album-scuppered-the-chance-of-a-collaboration-between-nile-rodgers-and-john-mayer-clone",
-          "kind": "feed"
-        },
-        {
-          "url": "https://cdn.mos.cms.futurecdn.net/CQqoCn9u8S8MYAVgDKAyTC-1200-80.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "MusicRadar (publisher source; original credit at source)",
-          "credit_url": "https://www.musicradar.com/artists/best-of-2026-those-first-two-days-we-got-along-like-brothers-but-then-after-we-did-the-album-thing-it-was-like-this-isnt-happening-how-the-gift-of-a-divisive-rolling-stones-album-scuppered-the-chance-of-a-collaboration-between-nile-rodgers-and-john-mayer-clone",
-          "kind": "feed"
-        },
-        {
-          "url": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:420,cw:1080,ch:1080,q:80,w:1080/CQqoCn9u8S8MYAVgDKAyTC.jpg",
-          "caption": "Nile Rodgers and John Mayer",
-          "credit": "MusicRadar (publisher source; original credit at source)",
-          "credit_url": "https://www.musicradar.com/artists/best-of-2026-those-first-two-days-we-got-along-like-brothers-but-then-after-we-did-the-album-thing-it-was-like-this-isnt-happening-how-the-gift-of-a-divisive-rolling-stones-album-scuppered-the-chance-of-a-collaboration-between-nile-rodgers-and-john-mayer-clone",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-8fa47b63950e88de",
-      "category": "FEATURE · MUSIC & POP CULTURE",
-      "story_type": "feature",
-      "title": "Investigation launched after The Chainsmokers hit by drone during festival set",
-      "lede": "Indian Sneaker Festival has apologised for the unusual incident, saying that the drone was “unauthorised” Continue reading...",
-      "source_name": "Mixmag",
-      "source_url": "https://mixmag.net/read/investigation-launched-after-chainsmokers-hit-by-drone-during-festival-set-india-news",
-      "published_at": "22 Dec 2026 · 18:00 WIB",
-      "published_iso": "2026-12-22T11:00:00+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/drone-chainsmokers.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=TwRsCBV3-ioLuOZEbfxGMPqH1_BEjmny7hO9rlLbq_s",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Mixmag (publisher source; original credit at source)",
-          "credit_url": "https://mixmag.net/read/investigation-launched-after-chainsmokers-hit-by-drone-during-festival-set-india-news",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-d7e6e47e369bc499",
-      "category": "HOT NEWS · INDONESIA",
-      "story_type": "hot_news",
-      "title": "Panduan menghadapi banjir bagi pengguna kendaraan listrik",
-      "lede": "Curah hujan tinggi yang mengguyur sejumlah wilayah Indonesia pada pertengahan hingga akhir Desember 2026 ini turut ...",
-      "source_name": "ANTARA News",
-      "source_url": "https://otomotif.antaranews.com/berita/5932178/panduan-menghadapi-banjir-bagi-pengguna-kendaraan-listrik",
-      "published_at": "22 Dec 2026 · 10:36 WIB",
-      "published_iso": "2026-12-22T03:36:47+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://cdn.antaranews.com/cache/1200x800/2026/01/22/Genangan-Air-Di-Cawang-220126-fah-1.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://otomotif.antaranews.com/berita/5932178/panduan-menghadapi-banjir-bagi-pengguna-kendaraan-listrik",
-          "kind": "feed"
-        },
-        {
-          "url": "https://img.antaranews.com/cache/800x533/2026/01/22/Genangan-Air-Di-Cawang-220126-fah-1.jpg",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "ANTARA News",
-          "credit_url": "https://otomotif.antaranews.com/berita/5932178/panduan-menghadapi-banjir-bagi-pengguna-kendaraan-listrik",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-b07e5e12be56b91a",
-      "category": "FEATURE · CREATIVE",
-      "story_type": "feature",
-      "title": "AAU Anastas explores the walking trails of Palestine at Design Doha",
-      "lede": "Palestinian architecture practice AAU Anastas has explored the hiking trails of its region with Walking Light, part of the Arab Design Now exhibition at Design Doha. The post AAU Anastas explores the walking trails of Palestine at Design Doha appeared first on Dezeen .",
-      "source_name": "Dezeen",
-      "source_url": "https://www.dezeen.com/2026/12/22/aau-anastas-walking-light-palestine-design-doha/",
-      "published_at": "22 Dec 2026 · 18:00 WIB",
-      "published_iso": "2026-12-22T11:00:00+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://static-2026.dezeen.com/uploads/2026/12/walking-light-aau-anastas-design-doha_dezeen_2364_sq-1024x1024.jpg",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "Dezeen",
-          "credit_url": "https://www.dezeen.com/2026/12/22/aau-anastas-walking-light-palestine-design-doha/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://static-2026.dezeen.com/uploads/2026/12/walking-light-aau-anastas-design-doha_dezeen_2364_col_19-1365x2048.jpg",
-          "caption": "Photo of a light aluminium chair presented on a plinth with a display showing a walking map in the Walking Light project",
-          "credit": "Dezeen (publisher source; original credit at source)",
-          "credit_url": "https://www.dezeen.com/2026/12/22/aau-anastas-walking-light-palestine-design-doha/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://static-2026.dezeen.com/uploads/2026/12/walking-light-aau-anastas-design-doha_dezeen_2364_col_9-1365x2048.jpg",
-          "caption": "Close-up photo of a plastic-capped metal chair foot on a display in Walking Light by AAU Anastas",
-          "credit": "Dezeen (publisher source; original credit at source)",
-          "credit_url": "https://www.dezeen.com/2026/12/22/aau-anastas-walking-light-palestine-design-doha/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-ba29a38cc8866d95",
+      "id": "source-2af01e19849461b8",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "Industry Perspectives: Can Touch This—Five Questions About Next-Gen Demos",
-      "lede": "Trade show attendees want to make the most of in-person learning with hands-on demos and activities, something that they can’t get from pre-recorded video demos and online learning materials, according to a Freeman Trends Report Q1 2024. In addition to experiential learning, attendees value learning from experts most. How does this translate to demos on […]",
+      "title": "The Brief: Coachella’s Ticket Woes and Viral Wine Memes",
+      "lede": "This week’s hot takes on hot topics in experiential marketing cover Coachella’s lackluster ticket sales, a Fortnite game that mimics Alzheimer’s symptoms and the story behind Josh Cellars’ viral wine memes.",
       "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/industry-perspectives-can-touch-this-five-questions-about-next-gen-demos/",
-      "published_at": "24 Feb 2024 · 01:43 WIB",
-      "published_iso": "2024-02-23T18:43:03+00:00",
+      "source_url": "https://www.eventmarketer.com/article/the-brief-coachella-ticket-woes-ruffles-ridgeline-josh-wine/",
+      "published_at": "29 Jan 2024 · 21:00 WIB",
+      "published_iso": "2024-01-29T14:00:08+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 24 Feb 2024",
+          "title": "Originally published 29 Jan 2024",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/industry-perspectives-can-touch-this-five-questions-about-next-gen-demos/"
+              "url": "https://www.eventmarketer.com/article/the-brief-coachella-ticket-woes-ruffles-ridgeline-josh-wine/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/02/demo-mimaki-edta-2024.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/01/the-brief-129.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/industry-perspectives-can-touch-this-five-questions-about-next-gen-demos/",
+          "credit_url": "https://www.eventmarketer.com/article/the-brief-coachella-ticket-woes-ruffles-ridgeline-josh-wine/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/02/unknown.jpeg",
-          "caption": "A photo booth in the Hisense exhibit at CES 2024 transformed attendee photos into shareable works of art.",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2023/04/amex-coachella-2023-ferris-wheel-credit-ap-copy-1.jpg",
+          "caption": "amex coachella 2023 ferris wheel and grounds",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/industry-perspectives-can-touch-this-five-questions-about-next-gen-demos/",
+          "credit_url": "https://www.eventmarketer.com/article/the-brief-coachella-ticket-woes-ruffles-ridgeline-josh-wine/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/01/amd-ces-2026-keynote-editorial-space-scene.jpg",
-          "caption": "amd-ces-2026-ai-driven keynote-editorial-space-scene",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/01/paramount-the-lodge-2024-first-renders-exterior.jpg",
+          "caption": "Paramount+_The Lodge 2024_First Renders EXTERIOR",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/industry-perspectives-can-touch-this-five-questions-about-next-gen-demos/",
+          "credit_url": "https://www.eventmarketer.com/article/the-brief-coachella-ticket-woes-ruffles-ridgeline-josh-wine/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-b3a6388e89d6cddd",
+      "id": "source-359157bb7befbf15",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "Reddit’s CES 2024 Experience Gives Brands a Key to Context",
+      "lede": "How do you translate business messaging to a playful, children’s museum-like experience? Ask Reddit. With more than 16 billion posts and comments, it’s a unique content hub powered by conversations in active and vibrant communities, and the next frontier for brands looking to tap into the power of contextual and interest-based advertising.",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/reddit-ces-2024-key-to-context/",
+      "published_at": "25 Jan 2024 · 23:29 WIB",
+      "published_iso": "2024-01-25T16:29:05+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 25 Jan 2024",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/reddit-ces-2024-key-to-context/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/01/reddit-at-ces-2024-2-min.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/reddit-ces-2024-key-to-context/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/01/reddit-at-ces-2024-3-min.jpg",
+          "caption": "The first “pit stop” showed how the u/RoadTripTechie redditor researched her next car and planned a cross-country road trip.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/reddit-ces-2024-key-to-context/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/01/reddit-at-ces-2024-4-min.jpg",
+          "caption": "A cozy room-with-a-view vignette demonstrated how the redditor traded beauty tips and tricks.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/reddit-ces-2024-key-to-context/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-63121d5da8525a66",
+      "category": "HOT NEWS · INDONESIA",
+      "story_type": "hot_news",
+      "title": "Cara cek penerima Banpres UMKM 2026 pakai NIK, bantuan Rp3 juta",
+      "lede": "Pelaku usaha mikro yang terdampak bencana di Aceh, Sumatera Utara, dan Sumatera Barat dapat mengecek status penerima ...",
+      "source_name": "ANTARA News",
+      "source_url": "https://www.antaranews.com/berita/5931971/cara-cek-penerima-banpres-umkm-2026-pakai-nik-bantuan-rp3-juta",
+      "published_at": "22 Dec 2026 · 07:15 WIB",
+      "published_iso": "2026-12-22T00:15:06+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://img.antaranews.com/cache/1200x800/2026/12/17/bantuan-presiden-untuk-pelaku-umkm-terdampak-bencana-2931794.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5931971/cara-cek-penerima-banpres-umkm-2026-pakai-nik-bantuan-rp3-juta",
+          "kind": "feed"
+        },
+        {
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/23/12170646-48ea-4ece-9c9f-894fab4fa6a2_1.jpeg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5931971/cara-cek-penerima-banpres-umkm-2026-pakai-nik-bantuan-rp3-juta",
+          "kind": "feed"
+        },
+        {
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/23/12170646-48ea-4ece-9c9f-894fab4fa6a2_1.jpeg",
+          "caption": "Mensos targetkan program rekening gratis mulai pada triwulan II 2027",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5931971/cara-cek-penerima-banpres-umkm-2026-pakai-nik-bantuan-rp3-juta",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-e3272e4bea9d8d13",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "Sampling: Seedlip Shares Five Insights on the Booming Non-alcoholic Spirits Movement",
+      "lede": "As an event marketer, you’ve likely been exposed to an array of non-alcoholic (NA) spirits, wine and beer products over the last 12 months—the industry’s explosive growth has been hard to miss.",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/seedlip-oasis-non-alcoholic-spirits-movement/",
+      "published_at": "26 Jan 2024 · 21:37 WIB",
+      "published_iso": "2024-01-26T14:37:14+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 26 Jan 2024",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/seedlip-oasis-non-alcoholic-spirits-movement/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/01/seedlip-oasis-image-2.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/seedlip-oasis-non-alcoholic-spirits-movement/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/01/seedlip-notas-de-agave-panoma.jpg",
+          "caption": "Seedlip Notas de Agave PaNOma",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/seedlip-oasis-non-alcoholic-spirits-movement/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/12/the-brief-featured-onyx-footcar-1536x960.png",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/seedlip-oasis-non-alcoholic-spirits-movement/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-d59366d33e2b7b7a",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Trump set to meet Israel’s new prime minister Gadi Eisenkot at Mar-a-Lago – US politics live",
-      "lede": "Eisenkot has said that Iran will be the main topic in his sit-down with the president, slated for 5pm ET. Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which Trump hosted at his Doral resort in Florida, violated the emoluments clause of the US Constitution, Punchbowl News reports . “This month, you decided…",
+      "title": "Democratic senators call on Eisenkot to lift ban on medical evacuation for ill Palestinians",
+      "lede": "Letter by over 20 Democrats is delivered day after Israel’s new prime minister met with Trump More than 20 Democratic senators are calling on Israel’s new prime minister, Gadi Eisenkot, to lift a ban that keeps critically ill Palestinians in Gaza from receiving treatment at hospitals in East Jerusalem and the occupied West Bank. Their letter, led by Senator Peter Welch and seen exclusively by the Guardian, confronts Eisenkot less than two weeks…",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-      "published_at": "23 Dec 2026 · 04:45 WIB",
-      "published_iso": "2026-12-22T21:45:39+00:00",
+      "source_url": "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
+      "published_at": "24 Dec 2026 · 04:29 WIB",
+      "published_iso": "2026-12-23T21:29:06+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/0aa0bf03ec75ab6c1ec07bfb8b1a9a17717b8534/171_0_1705_1365/master/1705.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=09f94dac840b1940635492c0fc507111",
+          "url": "https://i.guim.co.uk/img/media/f5350990aee10429efc0e401151aff0861af1cdd/1052_898_2676_2140/master/2676.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=bec2d881f23f68334ab71bf305208f82",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+          "credit_url": "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/0aa0bf03ec75ab6c1ec07bfb8b1a9a17717b8534/171_0_1705_1365/master/1705.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&s=19ca8b8f0cc777203b40333931dfbec6",
+          "url": "https://i.guim.co.uk/img/media/f5350990aee10429efc0e401151aff0861af1cdd/1052_898_2676_2140/master/2676.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=8d542771cf0e2f52067cf32906fa79fd",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+          "credit_url": "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/0aa0bf03ec75ab6c1ec07bfb8b1a9a17717b8534/171_0_1705_1365/master/1705.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Gadi Eisenkot, Israel’s newly elected prime minister, arrives in West Palm Beach, Florida, on 22 December 22, 2026, ahead of his first meeting with Donald Trump. Photograph: Israeli Prime Minister/APAImages/Shutterstock Gadi Eisenkot, Israel’s newly elected prime minister, arrive",
+          "url": "https://i.guim.co.uk/img/media/f5350990aee10429efc0e401151aff0861af1cdd/0_0_4557_3038/master/4557.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Displaced Palestinian families struggle to survive in buildings heavily damaged in attacks in the Jabalia refugee camp and in the makeshift tents they have set up around them in Gaza Strip, on 23 December. Photograph: Mahmoud Abu Hamda/Anadolu/Getty Images Displaced Palestinian f",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+          "credit_url": "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-27682e83e69c55a5",
+      "id": "source-bf4eb9e5fd8fda3f",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "lede": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "published_at": "23 Dec 2026 · 04:32 WIB",
-      "published_iso": "2026-12-22T21:32:03+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg",
-          "caption": "Christmas tree covered with anti-drone netting to protect it from drone attacks in Zaporizhzhia on December 20, 2026, amid the Russian invasion of Ukraine",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg.webp",
-          "caption": "Image caption, Attacks on the city of Zaporizhzhia have increased, and the city's Christmas tree has been covered in anti-drone netting",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
-          "caption": "Image caption, Attacks on the city of Zaporizhzhia have increased, and the city's Christmas tree has been covered in anti-drone netting",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-e3d6e0beb83bca24",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Houthis and Yemen government trade blame after strike kills 17",
-      "lede": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-      "published_at": "23 Dec 2026 · 00:11 WIB",
-      "published_iso": "2026-12-22T17:11:51+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg",
-          "caption": "A girl sits in a kneeling position on bare soil. She has a patterned green robe, a darker cover on her back and grey headgear and is looking down at what appears to be a white and yellow bag. Blurred in the distance, are the outlines of single-storey structures. It is a sunny day",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg.webp",
-          "caption": "Image caption, A number of children's bodies have been shown on Houthi-run television",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg",
-          "caption": "Image caption, A number of children's bodies have been shown on Houthi-run television",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-bedba2014f427893",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
-      "lede": "Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people Britain is poised to block Argentina’s bid to join a Pacific trade deal potentially worth billions to its economy in response to the “economic warfare” being waged on the Falkland Islands. The use of a British veto over Argentina’s application is being considered by ministers as they seek to force president…",
+      "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
+      "lede": "Having backed Israel’s former PM in election, Trump talked of him in past tense while hosting ‘other guy’ at Mar-a-Lago Donald Trump’s first meeting as president with an Israeli prime minister other than Benjamin Netanyahu has the potential to define the final two years of his presidency. The great loser from the two hours Gadi Eisenkot spent at Mar-a-Lago on Tuesday was potentially Netanyahu, and the destructive legacy of a foreign policy in…",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
-      "published_at": "22 Dec 2026 · 22:00 WIB",
-      "published_iso": "2026-12-22T15:00:06+00:00",
+      "source_url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
+      "published_at": "23 Dec 2026 · 18:55 WIB",
+      "published_iso": "2026-12-23T11:55:29+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/07b088f3f86725989c5b84b97b47b2078557c75c/368_0_7285_5829/master/7285.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ab941867fe6f55c801212b42933dd518",
+          "url": "https://i.guim.co.uk/img/media/fed1b8509ba0fb5ccdaf8d5a2391fe3ddaf2fb10/264_179_1046_837/master/1046.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4f2dd4026465cd5138dfac9c9adfd4b9",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/07b088f3f86725989c5b84b97b47b2078557c75c/368_0_7285_5829/master/7285.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=6affbd41abe5ad305b3c9e7182362da7",
+          "url": "https://i.guim.co.uk/img/media/fed1b8509ba0fb5ccdaf8d5a2391fe3ddaf2fb10/264_179_1046_837/master/1046.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=926715ffbc23dc20289d3343e15465bd",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/07b088f3f86725989c5b84b97b47b2078557c75c/368_0_7285_5829/master/7285.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Port Stanley, Falkland Islands. President Milei of Argentina has tabled legislation that targets suppliers, shareholders and investors in the islands’ wider economy including its fishing industry. Photograph: Dan Kitwood/Getty Images Port Stanley, Falkland Islands. President Mile",
+          "url": "https://i.guim.co.uk/img/media/fed1b8509ba0fb5ccdaf8d5a2391fe3ddaf2fb10/264_179_1046_837/master/1046.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Gadi Eisenkot and Donald Trump give thumbs-ups for the media at Mar-a-Lago. Photograph: Office of the Israeli prime minister/APAImages/Shutterstock Gadi Eisenkot and Donald Trump give thumbs-ups for the media at Mar-a-Lago. Photograph: Office of the Israeli prime minister/APAImag",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-b92c6da0f4265de9",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "lede": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "published_at": "24 Dec 2026 · 01:43 WIB",
+      "published_iso": "2026-12-23T18:43:15+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
+          "caption": "Local residents walk past a heavily damaged residential building following a Russian aerial attack in Kyiv on December 23, 2026",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fa07/live/ff2139d0-fefb-11f1-9fa6-cf13276c3d88.jpg.webp",
+          "caption": "Image caption, Ukraine's Foreign Minister said the offices of the International Committee of the Red Cross were hit in a Russian strike",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fa07/live/ff2139d0-fefb-11f1-9fa6-cf13276c3d88.jpg",
+          "caption": "Image caption, Ukraine's Foreign Minister said the offices of the International Committee of the Red Cross were hit in a Russian strike",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-510de7b768af0280",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+      "lede": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of a an unusually powerful El Niño. In Bolivia, thirty-six workers are believed to have been trapped, and two of them are reported to have died, according to Eustaquio…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+      "published_at": "23 Dec 2026 · 21:57 WIB",
+      "published_iso": "2026-12-23T14:57:51+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/6ded44e40e528db3341a7e0d8758b8754b185509/67_261_1475_1180/master/1475.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3586a6826d2838699c0dd3cf4a396504",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/6ded44e40e528db3341a7e0d8758b8754b185509/67_261_1475_1180/master/1475.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=bd1857be3ca826913a27435b7075c44c",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/6ded44e40e528db3341a7e0d8758b8754b185509/67_261_1475_1180/master/1475.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Flooding in the municipality of Mapiri in Bolivia. Photograph: Bolivian Army Flooding in the municipality of Mapiri in Bolivia. Photograph: Bolivian Army",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
           "kind": "feed"
         }
       ]
