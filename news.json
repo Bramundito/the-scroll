@@ -1,10 +1,18 @@
 {
-  "date": "2026-12-24",
-  "updated_at": "2026-12-24T05:07:19+07:00",
+  "date": "2026-12-25",
+  "updated_at": "2026-12-25T05:07:29+07:00",
   "demo": false,
   "feed_based": true,
   "intro": "Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.",
   "seen_urls": [
+    "https://www.designboom.com/art/cyril-lancelin-christmas-tree-immersive-inflatable-hexflake-perth",
+    "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_campaign=rss&at_medium=RSS",
+    "https://www.vice.com/en/article/metallica-endorses-unusual-cover-of-enter-sandman-by-mysterious-japanese-singer",
+    "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+    "https://www.vice.com/en/article/does-anybody-actually-go-to-the-er-on-christmas-heres-what-the-numbers-say",
+    "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_campaign=rss&at_medium=RSS",
+    "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_campaign=rss&at_medium=RSS",
+    "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
     "https://www.eventmarketer.com/article/the-brief-coachella-ticket-woes-ruffles-ridgeline-josh-wine",
     "https://www.eventmarketer.com/article/reddit-ces-2024-key-to-context",
     "https://www.antaranews.com/berita/5931971/cara-cek-penerima-banpres-umkm-2026-pakai-nik-bantuan-rp3-juta",
@@ -644,342 +652,290 @@
   ],
   "stories": [
     {
-      "id": "source-2af01e19849461b8",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "The Brief: Coachella’s Ticket Woes and Viral Wine Memes",
-      "lede": "This week’s hot takes on hot topics in experiential marketing cover Coachella’s lackluster ticket sales, a Fortnite game that mimics Alzheimer’s symptoms and the story behind Josh Cellars’ viral wine memes.",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/the-brief-coachella-ticket-woes-ruffles-ridgeline-josh-wine/",
-      "published_at": "29 Jan 2024 · 21:00 WIB",
-      "published_iso": "2024-01-29T14:00:08+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 29 Jan 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/the-brief-coachella-ticket-woes-ruffles-ridgeline-josh-wine/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/01/the-brief-129.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/the-brief-coachella-ticket-woes-ruffles-ridgeline-josh-wine/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2023/04/amex-coachella-2023-ferris-wheel-credit-ap-copy-1.jpg",
-          "caption": "amex coachella 2023 ferris wheel and grounds",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/the-brief-coachella-ticket-woes-ruffles-ridgeline-josh-wine/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/01/paramount-the-lodge-2024-first-renders-exterior.jpg",
-          "caption": "Paramount+_The Lodge 2024_First Renders EXTERIOR",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/the-brief-coachella-ticket-woes-ruffles-ridgeline-josh-wine/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-359157bb7befbf15",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "Reddit’s CES 2024 Experience Gives Brands a Key to Context",
-      "lede": "How do you translate business messaging to a playful, children’s museum-like experience? Ask Reddit. With more than 16 billion posts and comments, it’s a unique content hub powered by conversations in active and vibrant communities, and the next frontier for brands looking to tap into the power of contextual and interest-based advertising.",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/reddit-ces-2024-key-to-context/",
-      "published_at": "25 Jan 2024 · 23:29 WIB",
-      "published_iso": "2024-01-25T16:29:05+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 25 Jan 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/reddit-ces-2024-key-to-context/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/01/reddit-at-ces-2024-2-min.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/reddit-ces-2024-key-to-context/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/01/reddit-at-ces-2024-3-min.jpg",
-          "caption": "The first “pit stop” showed how the u/RoadTripTechie redditor researched her next car and planned a cross-country road trip.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/reddit-ces-2024-key-to-context/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/01/reddit-at-ces-2024-4-min.jpg",
-          "caption": "A cozy room-with-a-view vignette demonstrated how the redditor traded beauty tips and tricks.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/reddit-ces-2024-key-to-context/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-63121d5da8525a66",
-      "category": "HOT NEWS · INDONESIA",
-      "story_type": "hot_news",
-      "title": "Cara cek penerima Banpres UMKM 2026 pakai NIK, bantuan Rp3 juta",
-      "lede": "Pelaku usaha mikro yang terdampak bencana di Aceh, Sumatera Utara, dan Sumatera Barat dapat mengecek status penerima ...",
-      "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5931971/cara-cek-penerima-banpres-umkm-2026-pakai-nik-bantuan-rp3-juta",
-      "published_at": "22 Dec 2026 · 07:15 WIB",
-      "published_iso": "2026-12-22T00:15:06+00:00",
+      "id": "source-f807faa620fcf6d3",
+      "category": "FEATURE · CREATIVE",
+      "story_type": "feature",
+      "title": "cyril lancelin reimagines christmas tree as immersive inflatable hexflake in perth",
+      "lede": "hexflake stacks inflated hexagonal modules into an eight-meter pyramidal tree lined with layered graphics, walkable passages, and programmed lighting. The post cyril lancelin reimagines christmas tree as immersive inflatable hexflake in perth appeared first on designboom .",
+      "source_name": "Designboom",
+      "source_url": "https://www.designboom.com/art/cyril-lancelin-christmas-tree-immersive-inflatable-hexflake-perth/",
+      "published_at": "24 Dec 2026 · 14:15 WIB",
+      "published_iso": "2026-12-24T07:15:07+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://img.antaranews.com/cache/1200x800/2026/12/17/bantuan-presiden-untuk-pelaku-umkm-terdampak-bencana-2931794.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5931971/cara-cek-penerima-banpres-umkm-2026-pakai-nik-bantuan-rp3-juta",
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/cyril-lancelin-town-and-concrete-hexflake-inflatable-installation-australia-designboom-700-500x400-22b08q85r087.jpg",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "Designboom",
+          "credit_url": "https://www.designboom.com/art/cyril-lancelin-christmas-tree-immersive-inflatable-hexflake-perth/",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/12/23/12170646-48ea-4ece-9c9f-894fab4fa6a2_1.jpeg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5931971/cara-cek-penerima-banpres-umkm-2026-pakai-nik-bantuan-rp3-juta",
+          "url": "https://www.designboom.com/wp-content/dbsub/415549/2026-11-27/cyril-lancelin-reimagines-the-christmas-tree-as-an-immersive-inflatable-hexflake-in-perth-4-6b0950b809cda.jpg",
+          "caption": "cyril lancelin reimagines the christmas tree as an immersive inflatable hexflake in perth 4",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/cyril-lancelin-christmas-tree-immersive-inflatable-hexflake-perth/",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/12/23/12170646-48ea-4ece-9c9f-894fab4fa6a2_1.jpeg",
-          "caption": "Mensos targetkan program rekening gratis mulai pada triwulan II 2027",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5931971/cara-cek-penerima-banpres-umkm-2026-pakai-nik-bantuan-rp3-juta",
+          "url": "https://www.designboom.com/wp-content/dbsub/415549/2026-11-27/cyril-lancelin-reimagines-the-christmas-tree-as-an-immersive-inflatable-hexflake-in-perth-5-6b0950b809d5a.jpg",
+          "caption": "cyril lancelin reimagines the christmas tree as an immersive inflatable hexflake in perth 5",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/cyril-lancelin-christmas-tree-immersive-inflatable-hexflake-perth/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-e3272e4bea9d8d13",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "Sampling: Seedlip Shares Five Insights on the Booming Non-alcoholic Spirits Movement",
-      "lede": "As an event marketer, you’ve likely been exposed to an array of non-alcoholic (NA) spirits, wine and beer products over the last 12 months—the industry’s explosive growth has been hard to miss.",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/seedlip-oasis-non-alcoholic-spirits-movement/",
-      "published_at": "26 Jan 2024 · 21:37 WIB",
-      "published_iso": "2024-01-26T14:37:14+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 26 Jan 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/seedlip-oasis-non-alcoholic-spirits-movement/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/01/seedlip-oasis-image-2.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/seedlip-oasis-non-alcoholic-spirits-movement/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2024/01/seedlip-notas-de-agave-panoma.jpg",
-          "caption": "Seedlip Notas de Agave PaNOma",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/seedlip-oasis-non-alcoholic-spirits-movement/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/12/the-brief-featured-onyx-footcar-1536x960.png",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/seedlip-oasis-non-alcoholic-spirits-movement/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-d59366d33e2b7b7a",
+      "id": "source-eb6faa6a4d0ce34a",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Democratic senators call on Eisenkot to lift ban on medical evacuation for ill Palestinians",
-      "lede": "Letter by over 20 Democrats is delivered day after Israel’s new prime minister met with Trump More than 20 Democratic senators are calling on Israel’s new prime minister, Gadi Eisenkot, to lift a ban that keeps critically ill Palestinians in Gaza from receiving treatment at hospitals in East Jerusalem and the occupied West Bank. Their letter, led by Senator Peter Welch and seen exclusively by the Guardian, confronts Eisenkot less than two weeks…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
-      "published_at": "24 Dec 2026 · 04:29 WIB",
-      "published_iso": "2026-12-23T21:29:06+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/f5350990aee10429efc0e401151aff0861af1cdd/1052_898_2676_2140/master/2676.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=bec2d881f23f68334ab71bf305208f82",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/f5350990aee10429efc0e401151aff0861af1cdd/1052_898_2676_2140/master/2676.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=8d542771cf0e2f52067cf32906fa79fd",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/f5350990aee10429efc0e401151aff0861af1cdd/0_0_4557_3038/master/4557.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Displaced Palestinian families struggle to survive in buildings heavily damaged in attacks in the Jabalia refugee camp and in the makeshift tents they have set up around them in Gaza Strip, on 23 December. Photograph: Mahmoud Abu Hamda/Anadolu/Getty Images Displaced Palestinian f",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-bf4eb9e5fd8fda3f",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
-      "lede": "Having backed Israel’s former PM in election, Trump talked of him in past tense while hosting ‘other guy’ at Mar-a-Lago Donald Trump’s first meeting as president with an Israeli prime minister other than Benjamin Netanyahu has the potential to define the final two years of his presidency. The great loser from the two hours Gadi Eisenkot spent at Mar-a-Lago on Tuesday was potentially Netanyahu, and the destructive legacy of a foreign policy in…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
-      "published_at": "23 Dec 2026 · 18:55 WIB",
-      "published_iso": "2026-12-23T11:55:29+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/fed1b8509ba0fb5ccdaf8d5a2391fe3ddaf2fb10/264_179_1046_837/master/1046.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4f2dd4026465cd5138dfac9c9adfd4b9",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/fed1b8509ba0fb5ccdaf8d5a2391fe3ddaf2fb10/264_179_1046_837/master/1046.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=926715ffbc23dc20289d3343e15465bd",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/fed1b8509ba0fb5ccdaf8d5a2391fe3ddaf2fb10/264_179_1046_837/master/1046.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Gadi Eisenkot and Donald Trump give thumbs-ups for the media at Mar-a-Lago. Photograph: Office of the Israeli prime minister/APAImages/Shutterstock Gadi Eisenkot and Donald Trump give thumbs-ups for the media at Mar-a-Lago. Photograph: Office of the Israeli prime minister/APAImag",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-b92c6da0f4265de9",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "lede": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "lede": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "published_at": "24 Dec 2026 · 01:43 WIB",
-      "published_iso": "2026-12-23T18:43:15+00:00",
+      "source_url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+      "published_at": "25 Dec 2026 · 02:53 WIB",
+      "published_iso": "2026-12-24T19:53:56+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
-          "caption": "Local residents walk past a heavily damaged residential building following a Russian aerial attack in Kyiv on December 23, 2026",
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3059/live/8a761170-ffd0-11f1-857b-116d6e26972c.jpg",
+          "caption": "Sumy resident Yana looks to the left of camera while sitting in her living room speaking to the BBC's diplomatic correspondent Paul Adams (out of frame).",
           "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "credit_url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fa07/live/ff2139d0-fefb-11f1-9fa6-cf13276c3d88.jpg.webp",
-          "caption": "Image caption, Ukraine's Foreign Minister said the offices of the International Committee of the Red Cross were hit in a Russian strike",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fa07/live/ff2139d0-fefb-11f1-9fa6-cf13276c3d88.jpg",
-          "caption": "Image caption, Ukraine's Foreign Minister said the offices of the International Committee of the Red Cross were hit in a Russian strike",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3059/live/8a761170-ffd0-11f1-857b-116d6e26972c.jpg",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "BBC News",
+          "credit_url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-510de7b768af0280",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-      "lede": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of a an unusually powerful El Niño. In Bolivia, thirty-six workers are believed to have been trapped, and two of them are reported to have died, according to Eustaquio…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-      "published_at": "23 Dec 2026 · 21:57 WIB",
-      "published_iso": "2026-12-23T14:57:51+00:00",
+      "id": "source-dfd3baff35f7a1e0",
+      "category": "FEATURE · CULTURE & DISCOVERY",
+      "story_type": "feature",
+      "title": "Metallica Endorses Unusual Cover of “Enter Sandman” by Mysterious Japanese Singer",
+      "lede": "Metallica’s been covered a lot, by countless fans of their music, both famous and infamous. Now, the legendary thrash metal band is personally endorsing a cover of their song “Enter Sandman” by mysterious japanese singer Ado. The enigmatic j-pop/rock artist first performed the song at the ‘Summer Sonic’ festival, per The PRP. Now, she’s released […] The post Metallica Endorses Unusual Cover of “Enter Sandman” by Mysterious Japanese Singer…",
+      "source_name": "VICE",
+      "source_url": "https://www.vice.com/en/article/metallica-endorses-unusual-cover-of-enter-sandman-by-mysterious-japanese-singer/",
+      "published_at": "25 Dec 2026 · 01:47 WIB",
+      "published_iso": "2026-12-24T18:47:46+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/6ded44e40e528db3341a7e0d8758b8754b185509/67_261_1475_1180/master/1475.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3586a6826d2838699c0dd3cf4a396504",
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2025/05/GettyImages-2211883321.jpg?resize=2000,1333",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/metallica-endorses-unusual-cover-of-enter-sandman-by-mysterious-japanese-singer/",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/6ded44e40e528db3341a7e0d8758b8754b185509/67_261_1475_1180/master/1475.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=bd1857be3ca826913a27435b7075c44c",
+          "url": "https://img.youtube.com/vi/95Pw_lneJkk/maxresdefault.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/metallica-endorses-unusual-cover-of-enter-sandman-by-mysterious-japanese-singer/",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/6ded44e40e528db3341a7e0d8758b8754b185509/67_261_1475_1180/master/1475.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Flooding in the municipality of Mapiri in Bolivia. Photograph: Bolivian Army Flooding in the municipality of Mapiri in Bolivia. Photograph: Bolivian Army",
+          "url": "https://img.youtube.com/vi/95Pw_lneJkk/hqdefault.jpg",
+          "caption": "Play",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/metallica-endorses-unusual-cover-of-enter-sandman-by-mysterious-japanese-singer/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-5fc518ea4262e746",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+      "lede": "Proposal for two-week Christmas ceasefire comes as Kyiv and Moscow accuse each other of violating initial truce The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even as Kyiv and Moscow accused each other of breaking the initial 48-hour truce within hours of it taking effect. The first of the three US-brokered ceasefires began at…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+      "published_at": "24 Dec 2026 · 20:52 WIB",
+      "published_iso": "2026-12-24T13:52:43+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/afba0e0df84953fd0bf9971fabd7a07e84b98f46/205_0_4641_3712/master/4641.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=213ed52a2c8f29484c737aafbe6ab181",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/afba0e0df84953fd0bf9971fabd7a07e84b98f46/205_0_4641_3712/master/4641.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=7664e9ddc431dcfceb7844a3740f79e6",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/afba0e0df84953fd0bf9971fabd7a07e84b98f46/205_0_4641_3712/master/4641.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Ukrainian rescuers work at the site of a Russian strike on an International Committee of the Red Cross (ICRC) building in Kyiv on Wednesday before the truce began. Photograph: Serhii Dilin/EPA Ukrainian rescuers work at the site of a Russian strike on an International Committee o",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-0207154fabe855bf",
+      "category": "FEATURE · CULTURE & DISCOVERY",
+      "story_type": "feature",
+      "title": "Does Anybody Actually Go to the ER on Christmas? Here’s What the Numbers Say.",
+      "lede": "A new study of English hospital visits found that Christmas Day saw a 25 percent reduction in ER visits, as people were less likely to show up with minor injuries on Father Christmas’s Happy Day or whatever they call it over there. According to the researchers, who published their findings in Emergency Medicine Journal, the […] The post Does Anybody Actually Go to the ER on Christmas? Here’s What the Numbers Say. appeared first on VICE .",
+      "source_name": "VICE",
+      "source_url": "https://www.vice.com/en/article/does-anybody-actually-go-to-the-er-on-christmas-heres-what-the-numbers-say/",
+      "published_at": "24 Dec 2026 · 23:15 WIB",
+      "published_iso": "2026-12-24T16:15:13+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Does-Anybody-Actually-Go-to-the-ER-on-Christmas-Heres-What-the-Numbers-Say.jpg?w=1280",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/does-anybody-actually-go-to-the-er-on-christmas-heres-what-the-numbers-say/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Web_Photo_Editor-2026-12-24T110453.236.jpg",
+          "caption": "Photo by Joseph Okpako/WireImage",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/does-anybody-actually-go-to-the-er-on-christmas-heres-what-the-numbers-say/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Donut-the-cat-hitting-guiness-world-record-for-loudest-meow-122126-c82b06dce45b4f24b76de91d63963c61-e1798128615913.jpg",
+          "caption": "Donut beside a Guinness World Records certificate. Credit: Guinness World Records.",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/does-anybody-actually-go-to-the-er-on-christmas-heres-what-the-numbers-say/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-b0de332199024831",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "lede": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+      "published_at": "24 Dec 2026 · 19:35 WIB",
+      "published_iso": "2026-12-24T12:35:23+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/84de/live/9291de50-ff91-11f1-857b-116d6e26972c.png",
+          "caption": "Rutendo Matinyarare poses for a selfie in his car with black interiors, wearing a beige linen shirt",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/84de/live/9291de50-ff91-11f1-857b-116d6e26972c.png.webp",
+          "caption": "Image caption, Rutendo Matinyarare, 40, lived in South Africa with his family before his death",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/84de/live/9291de50-ff91-11f1-857b-116d6e26972c.png",
+          "caption": "Image caption, Rutendo Matinyarare, 40, lived in South Africa with his family before his death",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-6416f47f82814b0f",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "lede": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "published_at": "25 Dec 2026 · 04:22 WIB",
+      "published_iso": "2026-12-24T21:22:33+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
+          "caption": "A woman, seen from behind, with a messy bun and a green T-shirt, looks at a partially submerged white car. A dog looks out the a car window next to herand the street behind them both is flooded.",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9ace/live/e396f5e0-ffde-11f1-8be5-5f5c379dfdb9.jpg.webp",
+          "caption": "Image caption, Streets flood in the Howard Beach neighbourhood of New York City.",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9ace/live/e396f5e0-ffde-11f1-8be5-5f5c379dfdb9.jpg",
+          "caption": "Image caption, Streets flood in the Howard Beach neighbourhood of New York City.",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-50765c4a97376644",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
+      "lede": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251 slain soldiers in an exchange with Russia, according to the Ukrainian security service (SBU), while Moscow reported it brought home 22 military personnel killed in the war . Writing on Telegram, the SBU said “251 bodies of the fallen…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+      "published_at": "24 Dec 2026 · 21:06 WIB",
+      "published_iso": "2026-12-24T14:06:53+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/2f166bf071a7bd94bb2fc640c740102b50a4ecbf/437_0_6663_5333/master/6663.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=885d4e3a10eab4ed9a9765bebda9a947",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/2f166bf071a7bd94bb2fc640c740102b50a4ecbf/437_0_6663_5333/master/6663.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&s=f96f363b89dc7c0fc1077fd29dcab141",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/2f166bf071a7bd94bb2fc640c740102b50a4ecbf/437_0_6663_5333/master/6663.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "A Ukrainian police officer inspects the site of a Russian strike on an office building in central Kyiv on 22 December. A ceasefire is now in effect Photograph: Kostiantyn Liberov/Libkos/Getty Images A Ukrainian police officer inspects the site of a Russian strike on an office bui",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
           "kind": "feed"
         }
       ]
