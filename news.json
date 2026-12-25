@@ -1,10 +1,18 @@
 {
-  "date": "2026-12-25",
-  "updated_at": "2026-12-25T05:07:29+07:00",
+  "date": "2026-12-26",
+  "updated_at": "2026-12-26T05:07:19+07:00",
   "demo": false,
   "feed_based": true,
   "intro": "Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.",
   "seen_urls": [
+    "https://www.designboom.com/art/200-illuminated-bubbles-inflatable-canopy-suspended-eindhoven-square-bubbelbath",
+    "https://www.eventmarketer.com/article/how-brands-fused-passion-and-business-at-the-2025-sema-show",
+    "https://www.antaranews.com/berita/5937236/tmii-tambah-fasilitas-transportasi-bagi-pengunjung-selama-libur-nataru",
+    "https://www.thisiscolossal.com/2025/02/extreme-beachcombing",
+    "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
+    "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+    "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_campaign=rss&at_medium=RSS",
+    "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
     "https://www.designboom.com/art/cyril-lancelin-christmas-tree-immersive-inflatable-hexflake-perth",
     "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_campaign=rss&at_medium=RSS",
     "https://www.vice.com/en/article/metallica-endorses-unusual-cover-of-enter-sandman-by-mysterious-japanese-singer",
@@ -652,290 +660,327 @@
   ],
   "stories": [
     {
-      "id": "source-f807faa620fcf6d3",
+      "id": "source-2f6a9c0d78963b85",
       "category": "FEATURE · CREATIVE",
       "story_type": "feature",
-      "title": "cyril lancelin reimagines christmas tree as immersive inflatable hexflake in perth",
-      "lede": "hexflake stacks inflated hexagonal modules into an eight-meter pyramidal tree lined with layered graphics, walkable passages, and programmed lighting. The post cyril lancelin reimagines christmas tree as immersive inflatable hexflake in perth appeared first on designboom .",
+      "title": "200 illuminated bubbles form inflatable canopy suspended above eindhoven square",
+      "lede": "playing with surreal shifts in scale, the light installation places visitors beneath a giant, glowing bubble bath overhead. The post 200 illuminated bubbles form inflatable canopy suspended above eindhoven square appeared first on designboom .",
       "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/art/cyril-lancelin-christmas-tree-immersive-inflatable-hexflake-perth/",
-      "published_at": "24 Dec 2026 · 14:15 WIB",
-      "published_iso": "2026-12-24T07:15:07+00:00",
+      "source_url": "https://www.designboom.com/art/200-illuminated-bubbles-inflatable-canopy-suspended-eindhoven-square-bubbelbath/",
+      "published_at": "25 Dec 2026 · 14:05 WIB",
+      "published_iso": "2026-12-25T07:05:31+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/12/cyril-lancelin-town-and-concrete-hexflake-inflatable-installation-australia-designboom-700-500x400-22b08q85r087.jpg",
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/glow-eindhoven-studio-koen-steger-atelier-hendriksen-bubbelbath-light-installation-designboom-700-500x400-22b08q85r087.jpg",
           "caption": "Publisher-supplied feed image; see the source for its original context.",
           "credit": "Designboom",
-          "credit_url": "https://www.designboom.com/art/cyril-lancelin-christmas-tree-immersive-inflatable-hexflake-perth/",
+          "credit_url": "https://www.designboom.com/art/200-illuminated-bubbles-inflatable-canopy-suspended-eindhoven-square-bubbelbath/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/dbsub/415549/2026-11-27/cyril-lancelin-reimagines-the-christmas-tree-as-an-immersive-inflatable-hexflake-in-perth-4-6b0950b809cda.jpg",
-          "caption": "cyril lancelin reimagines the christmas tree as an immersive inflatable hexflake in perth 4",
+          "url": "https://www.designboom.com/wp-content/dbsub/460904/2026-11-27/glow-the-bubbelbath-1-6b0953aee26af.jpg",
+          "caption": "all images by Veerle Bazelmans – Studio Drieëntwintig",
           "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/cyril-lancelin-christmas-tree-immersive-inflatable-hexflake-perth/",
+          "credit_url": "https://www.designboom.com/art/200-illuminated-bubbles-inflatable-canopy-suspended-eindhoven-square-bubbelbath/",
           "kind": "feed"
         },
         {
-          "url": "https://www.designboom.com/wp-content/dbsub/415549/2026-11-27/cyril-lancelin-reimagines-the-christmas-tree-as-an-immersive-inflatable-hexflake-in-perth-5-6b0950b809d5a.jpg",
-          "caption": "cyril lancelin reimagines the christmas tree as an immersive inflatable hexflake in perth 5",
+          "url": "https://www.designboom.com/wp-content/dbsub/460904/2026-11-27/glow-the-bubbelbath-2-6b0953aee2736.jpg",
+          "caption": "glow the bubbelbath 2",
           "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/art/cyril-lancelin-christmas-tree-immersive-inflatable-hexflake-perth/",
+          "credit_url": "https://www.designboom.com/art/200-illuminated-bubbles-inflatable-canopy-suspended-eindhoven-square-bubbelbath/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-eb6faa6a4d0ce34a",
-      "category": "HOT NEWS · WORLD",
+      "id": "source-d23034841ec05dbc",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "Field Report: How Brands Fused Passion and Business at the 2025 SEMA Show",
+      "lede": "A drift demo shredding tires to a cheering crowd? Hundreds of meticulously decked-out rides and a wild after-party festival? You’re at the 2025 SEMA Show, the automotive aftermarket global business event, which took place Nov. 4-7 at the Las Vegas Convention Center. With more than 153,000 attendees from 140 countries and regions, including 2,300 exhibiting […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/how-brands-fused-passion-and-business-at-the-2025-sema-show/",
+      "published_at": "17 Nov 2025 · 09:23 WIB",
+      "published_iso": "2025-11-17T02:23:18+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 17 Nov 2025",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/how-brands-fused-passion-and-business-at-the-2025-sema-show/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/11/sema-overall-2025.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/how-brands-fused-passion-and-business-at-the-2025-sema-show/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/11/sema-milwaukee-2025-1536x1152.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/how-brands-fused-passion-and-business-at-the-2025-sema-show/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/11/sema-milwauke-2-2025-1536x1152.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/how-brands-fused-passion-and-business-at-the-2025-sema-show/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-8937b07f691718a0",
+      "category": "HOT NEWS · INDONESIA",
       "story_type": "hot_news",
-      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-      "lede": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-      "published_at": "25 Dec 2026 · 02:53 WIB",
-      "published_iso": "2026-12-24T19:53:56+00:00",
+      "title": "TMII tambah fasilitas transportasi bagi pengunjung selama libur Nataru",
+      "lede": "Pengelola Taman Mini Indonesia Indah (TMII) di Jakarta Timur menambah fasilitas transportasi bagi pengunjung taman ...",
+      "source_name": "ANTARA News",
+      "source_url": "https://www.antaranews.com/berita/5937236/tmii-tambah-fasilitas-transportasi-bagi-pengunjung-selama-libur-nataru",
+      "published_at": "25 Dec 2026 · 16:55 WIB",
+      "published_iso": "2026-12-25T09:55:08+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3059/live/8a761170-ffd0-11f1-857b-116d6e26972c.jpg",
-          "caption": "Sumy resident Yana looks to the left of camera while sitting in her living room speaking to the BBC's diplomatic correspondent Paul Adams (out of frame).",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+          "url": "https://img.antaranews.com/cache/1200x800/2026/12/25/IMG_7456.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5937236/tmii-tambah-fasilitas-transportasi-bagi-pengunjung-selama-libur-nataru",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3059/live/8a761170-ffd0-11f1-857b-116d6e26972c.jpg",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "BBC News",
-          "credit_url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/25/IMG_7523.jpeg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5937236/tmii-tambah-fasilitas-transportasi-bagi-pengunjung-selama-libur-nataru",
+          "kind": "feed"
+        },
+        {
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/25/IMG_7523.jpeg",
+          "caption": "Pertunjukan Tari Kecak hibur pengunjung TMII pada hari raya Natal",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5937236/tmii-tambah-fasilitas-transportasi-bagi-pengunjung-selama-libur-nataru",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-dfd3baff35f7a1e0",
-      "category": "FEATURE · CULTURE & DISCOVERY",
-      "story_type": "feature",
-      "title": "Metallica Endorses Unusual Cover of “Enter Sandman” by Mysterious Japanese Singer",
-      "lede": "Metallica’s been covered a lot, by countless fans of their music, both famous and infamous. Now, the legendary thrash metal band is personally endorsing a cover of their song “Enter Sandman” by mysterious japanese singer Ado. The enigmatic j-pop/rock artist first performed the song at the ‘Summer Sonic’ festival, per The PRP. Now, she’s released […] The post Metallica Endorses Unusual Cover of “Enter Sandman” by Mysterious Japanese Singer…",
-      "source_name": "VICE",
-      "source_url": "https://www.vice.com/en/article/metallica-endorses-unusual-cover-of-enter-sandman-by-mysterious-japanese-singer/",
-      "published_at": "25 Dec 2026 · 01:47 WIB",
-      "published_iso": "2026-12-24T18:47:46+00:00",
+      "id": "source-8249aba60c15d9ed",
+      "category": "ARCHIVE FEATURE · ART & CULTURE",
+      "story_type": "archive_feature",
+      "title": "A Short Documentary Celebrates the Fruits of Nearly Five Decades of ‘Extreme Beachcombing’",
+      "lede": "John Anderson has pursued an enthusiasm—one might even call it an obsession—with things that wash up along the Pacific Northwest coastline.",
+      "source_name": "Colossal",
+      "source_url": "https://www.thisiscolossal.com/2025/02/extreme-beachcombing/",
+      "published_at": "26 Feb 2025 · 01:46 WIB",
+      "published_iso": "2025-02-25T18:46:54+00:00",
       "feed_preview": true,
       "sections": [],
-      "cards": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 26 Feb 2025",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.thisiscolossal.com/2025/02/extreme-beachcombing/"
+            }
+          ]
+        }
+      ],
       "images": [
         {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2025/05/GettyImages-2211883321.jpg?resize=2000,1333",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/metallica-endorses-unusual-cover-of-enter-sandman-by-mysterious-japanese-singer/",
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2025/02/beachcombing-1-1536x864.jpeg",
+          "caption": "a bearded man with a black sweatshirt, black hat, and jeans, stands in front of a display of hundreds of glass bottles, buoys, and labels in his self-made beachcombing museum",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2025/02/extreme-beachcombing/",
           "kind": "feed"
         },
         {
-          "url": "https://img.youtube.com/vi/95Pw_lneJkk/maxresdefault.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/metallica-endorses-unusual-cover-of-enter-sandman-by-mysterious-japanese-singer/",
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2025/02/beachcombing-2-1536x866.jpeg",
+          "caption": "a still from a short documentary showing a man in a black hat and jeans, wearing a backpack and holding a walking stick, as he peers over a giant driftwood log to look at a large yellow buoy washed up onshore",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2025/02/extreme-beachcombing/",
           "kind": "feed"
         },
         {
-          "url": "https://img.youtube.com/vi/95Pw_lneJkk/hqdefault.jpg",
-          "caption": "Play",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/metallica-endorses-unusual-cover-of-enter-sandman-by-mysterious-japanese-singer/",
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2025/02/beachcombing-6-1536x862.jpeg",
+          "caption": "a still from a short documentary about a beachcomber in Washington, with a tall column of plastic buoys coming out of a pile on the lawn",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2025/02/extreme-beachcombing/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-5fc518ea4262e746",
+      "id": "source-bca24db14b7e565d",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
-      "lede": "Proposal for two-week Christmas ceasefire comes as Kyiv and Moscow accuse each other of violating initial truce The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even as Kyiv and Moscow accused each other of breaking the initial 48-hour truce within hours of it taking effect. The first of the three US-brokered ceasefires began at…",
+      "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
+      "lede": "Anger mounts as families remain in temporary homes more than three months on and funds to rebuild barely cover clean-up costs Thousands of families in Nepal are still without proper housing more than three months after devastating floods wiped away entire villages, as anger at the government mounts over the slow pace of reconstruction. The floods that struck Nepal in late August were one of the deadliest natural disasters ever to hit the small…",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-      "published_at": "24 Dec 2026 · 20:52 WIB",
-      "published_iso": "2026-12-24T13:52:43+00:00",
+      "source_url": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
+      "published_at": "25 Dec 2026 · 12:00 WIB",
+      "published_iso": "2026-12-25T05:00:43+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/afba0e0df84953fd0bf9971fabd7a07e84b98f46/205_0_4641_3712/master/4641.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=213ed52a2c8f29484c737aafbe6ab181",
+          "url": "https://i.guim.co.uk/img/media/090cebebefef1147fd5907222f7fe5f96d9c2e12/544_0_5412_4333/master/5412.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d4f7a69581f3ff7d37cd56a6a5b23cb8",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/afba0e0df84953fd0bf9971fabd7a07e84b98f46/205_0_4641_3712/master/4641.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=7664e9ddc431dcfceb7844a3740f79e6",
+          "url": "https://i.guim.co.uk/img/media/090cebebefef1147fd5907222f7fe5f96d9c2e12/544_0_5412_4333/master/5412.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=a112be671bf778d00e670dea5574dbfe",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/afba0e0df84953fd0bf9971fabd7a07e84b98f46/205_0_4641_3712/master/4641.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Ukrainian rescuers work at the site of a Russian strike on an International Committee of the Red Cross (ICRC) building in Kyiv on Wednesday before the truce began. Photograph: Serhii Dilin/EPA Ukrainian rescuers work at the site of a Russian strike on an International Committee o",
+          "url": "https://i.guim.co.uk/img/media/090cebebefef1147fd5907222f7fe5f96d9c2e12/544_0_5412_4333/master/5412.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Damaged buildings and houses next to the Likhu River in Devighat after August’s deadly flooding and mudslides. Photograph: Athit Perawongmetha/Reuters Damaged buildings and houses next to the Likhu River in Devighat after August’s deadly flooding and mudslides. Photograph: Athit ",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-0207154fabe855bf",
-      "category": "FEATURE · CULTURE & DISCOVERY",
-      "story_type": "feature",
-      "title": "Does Anybody Actually Go to the ER on Christmas? Here’s What the Numbers Say.",
-      "lede": "A new study of English hospital visits found that Christmas Day saw a 25 percent reduction in ER visits, as people were less likely to show up with minor injuries on Father Christmas’s Happy Day or whatever they call it over there. According to the researchers, who published their findings in Emergency Medicine Journal, the […] The post Does Anybody Actually Go to the ER on Christmas? Here’s What the Numbers Say. appeared first on VICE .",
-      "source_name": "VICE",
-      "source_url": "https://www.vice.com/en/article/does-anybody-actually-go-to-the-er-on-christmas-heres-what-the-numbers-say/",
-      "published_at": "24 Dec 2026 · 23:15 WIB",
-      "published_iso": "2026-12-24T16:15:13+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Does-Anybody-Actually-Go-to-the-ER-on-Christmas-Heres-What-the-Numbers-Say.jpg?w=1280",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/does-anybody-actually-go-to-the-er-on-christmas-heres-what-the-numbers-say/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Web_Photo_Editor-2026-12-24T110453.236.jpg",
-          "caption": "Photo by Joseph Okpako/WireImage",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/does-anybody-actually-go-to-the-er-on-christmas-heres-what-the-numbers-say/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Donut-the-cat-hitting-guiness-world-record-for-loudest-meow-122126-c82b06dce45b4f24b76de91d63963c61-e1798128615913.jpg",
-          "caption": "Donut beside a Guinness World Records certificate. Credit: Guinness World Records.",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/does-anybody-actually-go-to-the-er-on-christmas-heres-what-the-numbers-say/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-b0de332199024831",
+      "id": "source-c8248402922eebc8",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-      "lede": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-      "published_at": "24 Dec 2026 · 19:35 WIB",
-      "published_iso": "2026-12-24T12:35:23+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/84de/live/9291de50-ff91-11f1-857b-116d6e26972c.png",
-          "caption": "Rutendo Matinyarare poses for a selfie in his car with black interiors, wearing a beige linen shirt",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/84de/live/9291de50-ff91-11f1-857b-116d6e26972c.png.webp",
-          "caption": "Image caption, Rutendo Matinyarare, 40, lived in South Africa with his family before his death",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/84de/live/9291de50-ff91-11f1-857b-116d6e26972c.png",
-          "caption": "Image caption, Rutendo Matinyarare, 40, lived in South Africa with his family before his death",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-6416f47f82814b0f",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "lede": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "published_at": "25 Dec 2026 · 04:22 WIB",
-      "published_iso": "2026-12-24T21:22:33+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
-          "caption": "A woman, seen from behind, with a messy bun and a green T-shirt, looks at a partially submerged white car. A dog looks out the a car window next to herand the street behind them both is flooded.",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9ace/live/e396f5e0-ffde-11f1-8be5-5f5c379dfdb9.jpg.webp",
-          "caption": "Image caption, Streets flood in the Howard Beach neighbourhood of New York City.",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9ace/live/e396f5e0-ffde-11f1-8be5-5f5c379dfdb9.jpg",
-          "caption": "Image caption, Streets flood in the Howard Beach neighbourhood of New York City.",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-50765c4a97376644",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
-      "lede": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251 slain soldiers in an exchange with Russia, according to the Ukrainian security service (SBU), while Moscow reported it brought home 22 military personnel killed in the war . Writing on Telegram, the SBU said “251 bodies of the fallen…",
+      "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+      "lede": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of violating the ceasefire. Russia rejected Ukrainian and European calls for the truce to be extended. Continue reading...",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-      "published_at": "24 Dec 2026 · 21:06 WIB",
-      "published_iso": "2026-12-24T14:06:53+00:00",
+      "source_url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+      "published_at": "26 Dec 2026 · 04:54 WIB",
+      "published_iso": "2026-12-25T21:54:32+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/2f166bf071a7bd94bb2fc640c740102b50a4ecbf/437_0_6663_5333/master/6663.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=885d4e3a10eab4ed9a9765bebda9a947",
+          "url": "https://i.guim.co.uk/img/media/85c261800d41cbc392c2a449ba348b02f0f92672/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ec490f41677cc253b2b5fbafb4e23361",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/2f166bf071a7bd94bb2fc640c740102b50a4ecbf/437_0_6663_5333/master/6663.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&s=f96f363b89dc7c0fc1077fd29dcab141",
+          "url": "https://i.guim.co.uk/img/media/85c261800d41cbc392c2a449ba348b02f0f92672/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=f5b580cf8db0a24b3b04d9954849ab43",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/2f166bf071a7bd94bb2fc640c740102b50a4ecbf/437_0_6663_5333/master/6663.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "A Ukrainian police officer inspects the site of a Russian strike on an office building in central Kyiv on 22 December. A ceasefire is now in effect Photograph: Kostiantyn Liberov/Libkos/Getty Images A Ukrainian police officer inspects the site of a Russian strike on an office bui",
+          "url": "https://i.guim.co.uk/img/media/85c261800d41cbc392c2a449ba348b02f0f92672/500_0_5000_4000/master/5000.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Ukrainian soldiers in the Zaporizhzhia region camouflage a M109 Paladin howitzer during a 48-hour Christmas ceasefire between Ukraine and Russia. Photograph: Andriy Andriyenko/65th Mechanized Brigade of Ukrainian Armed Forces/AFP/Getty Images Ukrainian soldiers in the Zaporizhzhi",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-bf30bb78a57ce90b",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+      "lede": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "published_at": "26 Dec 2026 · 04:14 WIB",
+      "published_iso": "2026-12-25T21:14:34+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
+          "caption": "Two women walk past a Christmas tree and a burnt-out car on a street in Kharkiv on December 25, 2026,",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg.webp",
+          "caption": "Image caption, The truce was the first of three which are meant to take effect over the next two weeks",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
+          "caption": "Image caption, The truce was the first of three which are meant to take effect over the next two weeks",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-e9e9fd645e8e54f8",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
+      "lede": "Pentagon chief accused of abuse of power as evangelical Christian Ryan Higgins appointed as director of new office Pete Hegseth, the secretary of defense, has named an evangelical Christian activist with a reported history of making homophobic and racist comments to head the Pentagon’s newly created office overseeing religious policy and “spiritual readiness” for US service members. In statement, the Pentagon named Ryan Higgins, a senior adviser…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
+      "published_at": "25 Dec 2026 · 23:49 WIB",
+      "published_iso": "2026-12-25T16:49:53+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/6e9eeeb7c202585e537bdc84847a1f1f65d911b6/688_0_6880_5504/master/6880.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=96e3ab98861c8681ee4f6d4c9a11ae41",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/6e9eeeb7c202585e537bdc84847a1f1f65d911b6/688_0_6880_5504/master/6880.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=9ba894dac1319d76f7b518dd4bdc222c",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/6e9eeeb7c202585e537bdc84847a1f1f65d911b6/688_0_6880_5504/master/6880.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Pete Hegseth at the Pentagon earlier this month. Photograph: Kent Nishimura/AFP/Getty Images Pete Hegseth at the Pentagon earlier this month. Photograph: Kent Nishimura/AFP/Getty Images",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
           "kind": "feed"
         }
       ]
