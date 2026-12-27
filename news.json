@@ -1,10 +1,15 @@
 {
-  "date": "2026-12-27",
-  "updated_at": "2026-12-27T05:07:20+07:00",
+  "date": "2026-12-28",
+  "updated_at": "2026-12-28T05:07:17+07:00",
   "demo": false,
   "feed_based": true,
   "intro": "Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.",
   "seen_urls": [
+    "https://otomotif.antaranews.com/berita/5938937/mobil-terendam-banjir-ini-7-bagian-yang-wajib-diperiksa",
+    "https://www.antaranews.com/berita/5938631/diskon-pajak-kendaraan-jakarta-35-persen-ini-syarat-cara-bayarnya",
+    "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_campaign=rss&at_medium=RSS",
+    "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+    "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
     "https://www.designboom.com/architecture/closer-look-james-turrell-as-seen-below-lens-david-altrath",
     "https://www.bigmarker.com/access-intelligence-cm-em/measuring-sustainability-in-events",
     "https://www.antaranews.com/berita/5938181/petugas-transjakarta-berseragam-purple-disiagakan-selama-konser-bts",
@@ -671,468 +676,179 @@
   ],
   "stories": [
     {
-      "id": "source-4f136def8469f217",
-      "category": "FEATURE · CREATIVE",
-      "story_type": "feature",
-      "title": "a closer look inside james turrell’s as seen below through the lens of david altrath",
-      "lede": "descending beneath a grassy landscape in αarhus, the subterranean installation transforms a circular architectural chamber into an ever-changing field of light. The post a closer look inside james turrell’s as seen below through the lens of david altrath appeared first on designboom .",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/architecture/closer-look-james-turrell-as-seen-below-lens-david-altrath/",
-      "published_at": "26 Dec 2026 · 18:50 WIB",
-      "published_iso": "2026-12-26T11:50:46+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/12/closer-look-james-turrell-as-seen-below-lens-david-altrath-designboom-700-500x400-22b08q85r212.jpg",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "Designboom",
-          "credit_url": "https://www.designboom.com/architecture/closer-look-james-turrell-as-seen-below-lens-david-altrath/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/12/closer-look-james-turrell-as-seen-below-lens-david-altrath-designboom-01.jpg",
-          "caption": "photography by David Altrath",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/closer-look-james-turrell-as-seen-below-lens-david-altrath/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/12/closer-look-james-turrell-as-seen-below-lens-david-altrath-designboom-02.jpg",
-          "caption": "visitors walk through a curved passage illuminated by blue and cyan light",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/architecture/closer-look-james-turrell-as-seen-below-lens-david-altrath/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-ff56798d1f7edf0f",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "Experiential Marketing Month On Demand: Measuring Sustainability in Events",
-      "lede": "We unpack the latest thinking on event sustainability and how event marketers can transform complex environmental data into credible—and actionable—metrics.",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.bigmarker.com/access-intelligence-cm-em/measuring-sustainability-in-events?utm_bmcr_source=tracking_em-web",
-      "published_at": "30 Oct 2025 · 03:24 WIB",
-      "published_iso": "2025-10-29T20:24:05+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 30 Oct 2025",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.bigmarker.com/access-intelligence-cm-em/measuring-sustainability-in-events?utm_bmcr_source=tracking_em-web"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://d5ln38p3754yc.cloudfront.net/conference_facebook_images/11101024/original/1759199126-6b270c176290f621.png?1759199126",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.bigmarker.com/access-intelligence-cm-em/measuring-sustainability-in-events?utm_bmcr_source=tracking_em-web",
-          "kind": "feed"
-        },
-        {
-          "url": "https://d5ln38p3754yc.cloudfront.net/conference_twitter_images/11101024/original/1759199126-ec0b05e77d33aca6.png?1759199126",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.bigmarker.com/access-intelligence-cm-em/measuring-sustainability-in-events?utm_bmcr_source=tracking_em-web",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2023/10/istock-green-lights-sustainabilitly-eco-co2.jpg",
-          "caption": "Featured image from the original publisher; see original article for context and credits.",
-          "credit": "Event Marketer (publisher source; see original credit)",
-          "credit_url": "https://www.eventmarketer.com/article/green-lights-eco-friendly-giveaways-self-destruct/carbon-footprint-effect-analysis-environmental-pollution-with-co2-and-tiny-people/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-66cf683ded73f020",
+      "id": "source-aaa85d2bc5358c72",
       "category": "HOT NEWS · INDONESIA",
       "story_type": "hot_news",
-      "title": "Petugas Transjakarta berseragam \"purple\" disiagakan selama konser BTS",
-      "lede": "PT Transportasi Jakarta menyiagakan petugas berseragam dengan dominasi warna ungu (purple) di enam halte kawasan ...",
+      "title": "Mobil terendam banjir? Ini 7 bagian yang wajib diperiksa",
+      "lede": "Banjir mulai surut bukan berarti kendaraan yang sebelumnya terendam bisa langsung dipakai kembali. Pemilik kendaraan ...",
       "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5938181/petugas-transjakarta-berseragam-purple-disiagakan-selama-konser-bts",
-      "published_at": "26 Dec 2026 · 18:18 WIB",
-      "published_iso": "2026-12-26T11:18:55+00:00",
+      "source_url": "https://otomotif.antaranews.com/berita/5938937/mobil-terendam-banjir-ini-7-bagian-yang-wajib-diperiksa",
+      "published_at": "27 Dec 2026 · 19:20 WIB",
+      "published_iso": "2026-12-27T12:20:08+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://img.antaranews.com/cache/1200x800/2026/12/26/1000381965_1.jpg",
+          "url": "https://cdn.antaranews.com/cache/1200x800/2026/11/17/IMG_4045.jpeg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5938181/petugas-transjakarta-berseragam-purple-disiagakan-selama-konser-bts",
+          "credit_url": "https://otomotif.antaranews.com/berita/5938937/mobil-terendam-banjir-ini-7-bagian-yang-wajib-diperiksa",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/12/27/IMG_8849.jpeg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5938181/petugas-transjakarta-berseragam-purple-disiagakan-selama-konser-bts",
-          "kind": "feed"
-        },
-        {
-          "url": "https://img.antaranews.com/cache/270x180/2026/12/27/IMG_8849.jpeg",
-          "caption": "\"If I Ruled the World\" dan \"Save Me\" jadi lagu kejutan BTS hari ke-1",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5938181/petugas-transjakarta-berseragam-purple-disiagakan-selama-konser-bts",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-c6e2753d1a72af7f",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "Experiential Marketing Trend of the Week: Curious Columns",
-      "lede": "On the trade show floor, overhead design elements create an enticing, full-frame perspective that gives the illusion of more in addition to capturing eyeballs from long distances. But this year, we’re drawn to height of another kind—columns and towering booth elements that feel monumental and stick out in a sea of walls or lack thereof. […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-curious-columns/",
-      "published_at": "21 Oct 2025 · 02:00 WIB",
-      "published_iso": "2025-10-20T19:00:49+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 21 Oct 2025",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-curious-columns/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/10/trend-of-the-week-curious-columns.png",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-curious-columns/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/12/sheamoisture-f1-miami-yacht-2026-eventmarketer-copy.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-curious-columns/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/12/heineken-hut-new-zealand-2026-credit-db-breweries-copy.png",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-curious-columns/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-0f3dc44f0928b94a",
-      "category": "ARCHIVE FEATURE · CULTURE & DISCOVERY",
-      "story_type": "archive_feature",
-      "title": "How I Escaped the Church of Scientology",
-      "lede": "“I found myself working over 80 hours a week and earning under £5,000 a year.”",
-      "source_name": "VICE",
-      "source_url": "https://www.vice.com/en/article/how-i-escaped-the-church-of-scientology/",
-      "published_at": "25 Mar 2024 · 23:42 WIB",
-      "published_iso": "2024-03-25T16:42:56+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 25 Mar 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.vice.com/en/article/how-i-escaped-the-church-of-scientology/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2024/03/1711383809756-gettyimages-1907736630.jpeg?w=2000",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/how-i-escaped-the-church-of-scientology/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://img.youtube.com/vi/pjzj2aUPr2g/maxresdefault.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/how-i-escaped-the-church-of-scientology/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://img.youtube.com/vi/pjzj2aUPr2g/hqdefault.jpg",
-          "caption": "Play",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/how-i-escaped-the-church-of-scientology/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-cebe49033b9289b2",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "Dirty Sodas, Mini-Marts: Brands Share NACS 2026 Experiential Strategies",
-      "lede": "Pepperoni pizza drizzled with hot honey? Kraft Cheesy Ramen? These and other trending flavors, along with tech and services, captivated attendees at the National Association of Convenience stores (NACS), which returned to the Las Vegas Convention Center Oct. 6-9, bringing together over 1,100 exhibitors and over 24,000 convenience and fuel retailing professionals. Here’s how brands […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/experiential-at-nacs-2026/",
-      "published_at": "16 Oct 2026 · 03:28 WIB",
-      "published_iso": "2026-10-15T20:28:34+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 16 Oct 2026",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/experiential-at-nacs-2026/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/10/nacs-2026-eventmarketer-monster-dirty-soda.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/experiential-at-nacs-2026/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/10/nacs-2026-eventmarketer-hersheys-2.jpg",
-          "caption": "Photo credit: Anna Huddleston/Event Marketer",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/experiential-at-nacs-2026/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/10/nacs-2026-eventmarketer-hersheys.jpg",
-          "caption": "Photo credit: Anna Huddleston/Event Marketer",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/experiential-at-nacs-2026/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-807f7fa46b8df364",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-      "lede": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty. It was only three days to Christmas and…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-      "published_at": "26 Dec 2026 · 19:00 WIB",
-      "published_iso": "2026-12-26T12:00:22+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a53afdf5245b2603b7140741fe26a4d6",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=463177cb6eb3807de5f7d9a9ae1c40cb",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "A Lagos resident uses his phone as a torch to turn on his diesel generator during a power outage in 2023. Photograph: Benson Ibeabuchi/Bloomberg/Getty Images A Lagos resident uses his phone as a torch to turn on his diesel generator during a power outage in 2023. Photograph: Bens",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-69e194b8263bb1c8",
-      "category": "FEATURE · CULTURE & DISCOVERY",
-      "story_type": "feature",
-      "title": "How to Get the Batmobile in GTA 6 – Bulletproof Car Build",
-      "lede": "Grand Theft Auto VI players have discovered that you can essentially recreate the Batmobile using one of the game’s rare bulletproof supercars. With the right modifications, you can even give the vehicle incredible off-road handling and increased durability. Here is how to get the Batmobile in GTA 6, including where to find the car and […] The post How to Get the Batmobile in GTA 6 – Bulletproof Car Build appeared first on VICE .",
-      "source_name": "VICE",
-      "source_url": "https://www.vice.com/en/article/gta-6-batmobile-bulletproof-car-build/",
-      "published_at": "26 Dec 2026 · 22:11 WIB",
-      "published_iso": "2026-12-26T15:11:23+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/batmobile-gta-6.png?w=150&h=150&crop=1",
+          "url": "https://img.antaranews.com/cache/800x533/2026/11/17/IMG_4045.jpeg",
           "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "VICE",
-          "credit_url": "https://www.vice.com/en/article/gta-6-batmobile-bulletproof-car-build/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/tsunami-zorruso-gta-6-bullet-proof-supercar.png",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "VICE",
-          "credit_url": "https://www.vice.com/en/article/gta-6-batmobile-bulletproof-car-build/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/tsunami-zorusso-gta-6-location-map.jpg",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "VICE",
-          "credit_url": "https://www.vice.com/en/article/gta-6-batmobile-bulletproof-car-build/",
+          "credit": "ANTARA News",
+          "credit_url": "https://otomotif.antaranews.com/berita/5938937/mobil-terendam-banjir-ini-7-bagian-yang-wajib-diperiksa",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-5c8af20c943e53b7",
-      "category": "HOT NEWS · WORLD",
+      "id": "source-564a339bec946064",
+      "category": "HOT NEWS · JAKARTA",
       "story_type": "hot_news",
-      "title": "Flood warnings announced after one of UK’s warmest Christmas Days on record",
-      "lede": "Met Office says cold front will ‘sweep south-eastwards’ on Boxing Day bringing heavy rain and blustery conditions Several flood warnings are in place after one of the mildest Christmases on record gave way to heavy rain and blustery conditions on Boxing Day. Four flood warnings were in place on Saturday in areas including New Brighton in Merseyside, the Mersey Estuary in Warrington and South Hayling and South Eastoke seafront in Hampshire,…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
-      "published_at": "26 Dec 2026 · 23:50 WIB",
-      "published_iso": "2026-12-26T16:50:08+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/7ce0ad1f7c1b420d52934b222d270114b2c0bc5c/260_0_2595_2076/master/2595.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1fd33b0f2a0822a15f934e7cbd05b30b",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/7ce0ad1f7c1b420d52934b222d270114b2c0bc5c/260_0_2595_2076/master/2595.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=5207a06e49d81b75f9685baa0a2e1243",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/7ce0ad1f7c1b420d52934b222d270114b2c0bc5c/260_0_2595_2076/master/2595.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "A Huddersfield Town fan almost loses her umbrella en route to her team’s Boxing Day game against Blackpool. Photograph: Alex Dodd/Shutterstock A Huddersfield Town fan almost loses her umbrella en route to her team’s Boxing Day game against Blackpool. Photograph: Alex Dodd/Shutter",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-6394640c883bf1c8",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK",
-      "lede": "Call comes as more than 100 hunts took place across UK on Boxing Day, with Nigel Farage and Robert Jenrick among the attenders Animal rights campaigners and MPs have urged the government to fulfil its manifesto promise to ban trail hunting , as thousands gathered for traditional Boxing Day hunts. More than 100 hunts took place across the UK on Boxing Day, one of the most important days in the industry’s calendar, with Reform UK MPs Nigel Farage…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting",
-      "published_at": "26 Dec 2026 · 23:44 WIB",
-      "published_iso": "2026-12-26T16:44:55+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/e0b5615189d177bf571d1a15d60663eee7e138c6/616_0_6158_4926/master/6158.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=790afa5625a936b852151d843e43b0f7",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/e0b5615189d177bf571d1a15d60663eee7e138c6/616_0_6158_4926/master/6158.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=edde67d5a15d4714c0046c33a786c4e8",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/e0b5615189d177bf571d1a15d60663eee7e138c6/616_0_6158_4926/master/6158.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Nigel Farage and fellow Reform UK MP Robert Jenrick attended Boxing Day hunts across the UK as Will Bryer, joint master of the Duke of Beaufort, said ‘Boxing Day will survive Burnham’. Photograph: Henry Nicholls/AFP/Getty Images Nigel Farage and fellow Reform UK MP Robert Jenrick",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-706ae81c82c96a81",
-      "category": "HOT NEWS · INDONESIA",
-      "story_type": "hot_news",
-      "title": "Intip uniknya monorel Panda di Chongqing China yang resmi meluncur, desain depannya bikin salah fokus",
-      "lede": "Sebuah kereta monorel tipe Straddle (berjalan di atas rel) bertema panda melintas di Distrik Yuzhong, Kota Chongqing, ...",
+      "title": "Diskon pajak kendaraan Jakarta 35 persen, ini syarat & cara bayarnya",
+      "lede": "Pemerintah Provinsi DKI Jakarta memberikan keringanan pokok Pajak Kendaraan Bermotor (PKB) hingga 35 persen menjelang ...",
       "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/foto/5938154/intip-uniknya-monorel-panda-di-chongqing-china-yang-resmi-meluncur-desain-depannya-bikin-salah-fokus",
-      "published_at": "26 Dec 2026 · 17:49 WIB",
-      "published_iso": "2026-12-26T10:49:15+00:00",
+      "source_url": "https://www.antaranews.com/berita/5938631/diskon-pajak-kendaraan-jakarta-35-persen-ini-syarat-cara-bayarnya",
+      "published_at": "27 Dec 2026 · 12:00 WIB",
+      "published_iso": "2026-12-27T05:00:51+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://img.antaranews.com/cache/1200x800/2026/12/26/Kereta-Monorel-Panda-Di-Chongqing-261226-cc-3.jpg",
+          "url": "https://img.antaranews.com/cache/1200x800/2026/11/23/diskon-pajak-kendaraan-bermotor-di-jakarta-2912547.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/foto/5938154/intip-uniknya-monorel-panda-di-chongqing-china-yang-resmi-meluncur-desain-depannya-bikin-salah-fokus",
+          "credit_url": "https://www.antaranews.com/berita/5938631/diskon-pajak-kendaraan-jakarta-35-persen-ini-syarat-cara-bayarnya",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2025/06/21/XxjpbeE007513_20250620_PEPFN0A001.jpg.webp",
+          "url": "https://img.antaranews.com/cache/270x180/2025/06/05/IMG_20250605_124529.jpg.webp",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/foto/5938154/intip-uniknya-monorel-panda-di-chongqing-china-yang-resmi-meluncur-desain-depannya-bikin-salah-fokus",
+          "credit_url": "https://www.antaranews.com/berita/5938631/diskon-pajak-kendaraan-jakarta-35-persen-ini-syarat-cara-bayarnya",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2025/06/21/XxjpbeE007513_20250620_PEPFN0A001.jpg",
-          "caption": "\"Kota Ajaib 8D\" di China luncurkan kereta monorel bertema panda",
+          "url": "https://img.antaranews.com/cache/270x180/2025/06/05/IMG_20250605_124529.jpg",
+          "caption": "PHRI Jakarta sambut baik diskon pajak sektor perhotelan",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/foto/5938154/intip-uniknya-monorel-panda-di-chongqing-china-yang-resmi-meluncur-desain-depannya-bikin-salah-fokus",
+          "credit_url": "https://www.antaranews.com/berita/5938631/diskon-pajak-kendaraan-jakarta-35-persen-ini-syarat-cara-bayarnya",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-bcefe9b9bf69be6d",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "lede": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "published_at": "28 Dec 2026 · 04:08 WIB",
+      "published_iso": "2026-12-27T21:08:48+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
+          "caption": "Radomir Saicic, the presidential candidate of the Student List celebrates following early results projections",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg.webp",
+          "caption": "Image caption, Preliminary results show Radomir Saičić, a 65-year-old chemistry professor, has won the election",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
+          "caption": "Image caption, Preliminary results show Radomir Saičić, a 65-year-old chemistry professor, has won the election",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-b33b5d6d167b9ad1",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Serbia’s Saičić poised for landslide presidential election win",
+      "lede": "Preliminary results give student-backed chemistry professor 83.7% of vote in race boycotted by main ⁠opposition Serbia’s Radomir Saičić is expected to win a presidential race boycotted by the main ⁠opposition party and overshadowed by ⁠ a deadly ​early December munitions plant explosion , the pollster CRTA said on Sunday. Saičić, a 65-year-old chemistry professor backed by the student-led Student List movement that won ⁠an overwhelming majority…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+      "published_at": "28 Dec 2026 · 04:02 WIB",
+      "published_iso": "2026-12-27T21:02:56+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/3c986e7bb658b2e8d6f5b6b4f9c5904a39d4f6f3/1000_34_5737_4589/master/5737.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=dcd537a0a2fdb6119a7ebefd4f158a39",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/3c986e7bb658b2e8d6f5b6b4f9c5904a39d4f6f3/1000_34_5737_4589/master/5737.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=a23a570daceb6864a39275e19a7fe912",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/3c986e7bb658b2e8d6f5b6b4f9c5904a39d4f6f3/1000_34_5737_4589/master/5737.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Radomir Saičić, a 65-year-old chemistry professor, was backed by the student-led Student List movement that won ⁠an overwhelming majority in the 25 October parliamentary election. Photograph: Andrej Čukić/EPA Radomir Saičić, a 65-year-old chemistry professor, was backed by the st",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-11c883f5cc49f3ee",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
+      "lede": "Demonstrators clashed with police after ex-leader told them to keep protesting till new Israeli government falls Israel’s new prime minister, Gadi Eisenkot, has pledged “firm action against those who resort to violence, injure people and engage in dangerous incitement” after a new night of violent demonstrations in Tel Aviv by supporters of Benjamin Netanyahu. Netanyahu, who lost power after an inconclusive election in October , has called for a…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+      "published_at": "28 Dec 2026 · 00:13 WIB",
+      "published_iso": "2026-12-27T17:13:32+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/db2e406c1d5fbfa0ae787072a9c2d8f0ae5aeacd/101_0_3619_2895/master/3619.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2d5c6ed9b618dca2b17514520b4b9025",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/db2e406c1d5fbfa0ae787072a9c2d8f0ae5aeacd/101_0_3619_2895/master/3619.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=1599f44ae4276d849fe6980417c4356a",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/db2e406c1d5fbfa0ae787072a9c2d8f0ae5aeacd/101_0_3619_2895/master/3619.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "A protester faces a water cannon as rightwing activists demonstrate against Israel's newly formed government in Tel Aviv, 26 December. Photograph: AFP/Getty Images A protester faces a water cannon as rightwing activists demonstrate against Israel's newly formed government in Tel ",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
           "kind": "feed"
         }
       ]
