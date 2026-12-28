@@ -1,10 +1,21 @@
 {
-  "date": "2026-12-28",
-  "updated_at": "2026-12-28T05:07:17+07:00",
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T05:07:35+07:00",
   "demo": false,
   "feed_based": true,
   "intro": "Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.",
   "seen_urls": [
+    "https://www.designboom.com/design/studio-mo-man-tai-urban-leftovers-walk-color-field-milan-design-week-2026",
+    "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-eye-contact",
+    "https://www.antaranews.com/berita/5939732/ump-papua-barat-2027-berlaku-januari-segini-upah-minimumnya",
+    "https://www.eventmarketer.com/article/rolling-coverage-brand-experiential-2026-us-open",
+    "https://www.vice.com/en/article/justin-mohn-youtube-video-severed-head",
+    "https://www.eventmarketer.com/article/so-delicious-dairy-free-pop-up-lollapalooza-2025",
+    "https://www.theguardian.com/music/2026/dec/28/five-star-albums-2026-dexys-star-moles-alewya",
+    "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+    "https://www.antaranews.com/berita/5939729/daftar-ump-papua-selatan-2027-di-4-kabupaten-ini-besarannya",
+    "https://www.antaranews.com/berita/5939432/daftar-ump-ntt-2027-di-22-kabupaten-kota-cek-besarannya",
+    "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
     "https://otomotif.antaranews.com/berita/5938937/mobil-terendam-banjir-ini-7-bagian-yang-wajib-diperiksa",
     "https://www.antaranews.com/berita/5938631/diskon-pajak-kendaraan-jakarta-35-persen-ini-syarat-cara-bayarnya",
     "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_campaign=rss&at_medium=RSS",
@@ -676,179 +687,483 @@
   ],
   "stories": [
     {
-      "id": "source-aaa85d2bc5358c72",
+      "id": "source-807e48cc2f04c87a",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "studio mo man tai reshapes urban leftovers into walk-through color field in milan",
+      "lede": "cut and recomposed banner fragments form an immersive passage where color, light, and movement shape the experience.",
+      "source_name": "Designboom",
+      "source_url": "https://www.designboom.com/design/studio-mo-man-tai-urban-leftovers-walk-color-field-milan-design-week-2026/",
+      "published_at": "30 Apr 2026 · 16:30 WIB",
+      "published_iso": "2026-04-30T09:30:02+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 30 Apr 2026",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.designboom.com/design/studio-mo-man-tai-urban-leftovers-walk-color-field-milan-design-week-2026/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.designboom.com/twitterimages/uploads/2026/04/studio-mo-man-tai-urban-leftovers-walk-color-field-milan-design-week-2026-designboom-1200-1.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/design/studio-mo-man-tai-urban-leftovers-walk-color-field-milan-design-week-2026/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/04/studio-mo-man-tai-urban-leftovers-walk-color-field-milan-design-week-2026-designboom-1200-1.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/design/studio-mo-man-tai-urban-leftovers-walk-color-field-milan-design-week-2026/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/04/studio-mo-man-tai-urban-leftovers-walk-color-field-milan-design-week-2026-designboom-01.jpg",
+          "caption": "all images courtesy of studio mo man tai",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/design/studio-mo-man-tai-urban-leftovers-walk-color-field-milan-design-week-2026/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-2d65df246e1b7240",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "Experiential Marketing Trend of the Week: Eye Contact",
+      "lede": "This year, storytelling has propelled from buzzword to standard practice. As event marketers lean into it for their messaging to deepen relationships with audiences and “drop” products into real lives, human faces are serving as design themes across show floors. Let’s take a look at how eye contact is the new eye candy. But first, […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-eye-contact/",
+      "published_at": "24 Aug 2026 · 19:00 WIB",
+      "published_iso": "2026-08-24T12:00:25+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 24 Aug 2026",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-eye-contact/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/08/asco-people-2026-eventmarketer-astellas.png",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-eye-contact/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/01/amd-ces-2026-keynote-editorial-space-scene.jpg",
+          "caption": "amd-ces-2026-ai-driven keynote-editorial-space-scene",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-eye-contact/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/12/aws-re-invent-2026-eventmarketer-1-copy.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-eye-contact/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-766b22c6caa18c58",
       "category": "HOT NEWS · INDONESIA",
       "story_type": "hot_news",
-      "title": "Mobil terendam banjir? Ini 7 bagian yang wajib diperiksa",
-      "lede": "Banjir mulai surut bukan berarti kendaraan yang sebelumnya terendam bisa langsung dipakai kembali. Pemilik kendaraan ...",
+      "title": "UMP Papua Barat 2027 berlaku Januari, segini upah minimumnya",
+      "lede": "Besaran Upah Minimum Provinsi (UMP) Papua Barat 2027 menjadi salah satu informasi yang perlu diketahui pekerja ...",
       "source_name": "ANTARA News",
-      "source_url": "https://otomotif.antaranews.com/berita/5938937/mobil-terendam-banjir-ini-7-bagian-yang-wajib-diperiksa",
-      "published_at": "27 Dec 2026 · 19:20 WIB",
-      "published_iso": "2026-12-27T12:20:08+00:00",
+      "source_url": "https://www.antaranews.com/berita/5939732/ump-papua-barat-2027-berlaku-januari-segini-upah-minimumnya",
+      "published_at": "28 Dec 2026 · 15:08 WIB",
+      "published_iso": "2026-12-28T08:08:41+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://cdn.antaranews.com/cache/1200x800/2026/11/17/IMG_4045.jpeg",
+          "url": "https://cdn.antaranews.com/cache/1200x800/2026/11/22/FotoJet-4.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://otomotif.antaranews.com/berita/5938937/mobil-terendam-banjir-ini-7-bagian-yang-wajib-diperiksa",
+          "credit_url": "https://www.antaranews.com/berita/5939732/ump-papua-barat-2027-berlaku-januari-segini-upah-minimumnya",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/800x533/2026/11/17/IMG_4045.jpeg",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "ANTARA News",
-          "credit_url": "https://otomotif.antaranews.com/berita/5938937/mobil-terendam-banjir-ini-7-bagian-yang-wajib-diperiksa",
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/11/23/1002458591.jpg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5939732/ump-papua-barat-2027-berlaku-januari-segini-upah-minimumnya",
+          "kind": "feed"
+        },
+        {
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/11/23/1002458591.jpg",
+          "caption": "Daftar UMP Papua Barat Daya 2027 di 6 kabupaten dan kota",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5939732/ump-papua-barat-2027-berlaku-januari-segini-upah-minimumnya",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-564a339bec946064",
-      "category": "HOT NEWS · JAKARTA",
+      "id": "source-672b2c5ef1f01167",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "How 20-Plus Brands Aced Experiential at the US Open",
+      "lede": "A record 22-day US Open tournament is underway in Queens, NY, featuring the most comprehensive event schedule and most competition days in the event’s nearly 150-year history. And that spells out ample room for brand engagement. See how sponsors are flooding the tournament grounds, and the city, with experiences.",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/rolling-coverage-brand-experiential-2026-us-open/",
+      "published_at": "28 Aug 2026 · 21:00 WIB",
+      "published_iso": "2026-08-28T14:00:22+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 28 Aug 2026",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/rolling-coverage-brand-experiential-2026-us-open/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/08/amex-us-open-2026-eventmarketer-17-1.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/rolling-coverage-brand-experiential-2026-us-open/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/08/amex-us-open-2026-eventmarketer-15.jpg",
+          "caption": "Photo credit: Emma Fishman",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/rolling-coverage-brand-experiential-2026-us-open/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/08/amex-us-open-2026-eventmarketer-4.jpg",
+          "caption": "Photo credit: Angelina Katsansis",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/rolling-coverage-brand-experiential-2026-us-open/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-70d70ac438595c25",
+      "category": "ARCHIVE FEATURE · CULTURE & DISCOVERY",
+      "story_type": "archive_feature",
+      "title": "Man Posted YouTube Video With Father’s Severed Head While Ranting About Joe Biden",
+      "lede": "Justin Mohn was arrested in Pennsylvania after his mother found the headless corpse. His social media shows a long history of troubling far-right conspiracy theories and talking points.",
+      "source_name": "VICE",
+      "source_url": "https://www.vice.com/en/article/justin-mohn-youtube-video-severed-head/",
+      "published_at": "01 Feb 2024 · 01:15 WIB",
+      "published_iso": "2024-01-31T18:15:14+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 01 Feb 2024",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.vice.com/en/article/justin-mohn-youtube-video-severed-head/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2024/01/1706724705133-img3909-1.png?resize=2000,924",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/justin-mohn-youtube-video-severed-head/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.vice.com/en/article/justin-mohn-youtube-video-severed-head/998",
+          "caption": "trucker-convoy-texas-border-standoff-conspiracy-theories-dooming-protest",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/justin-mohn-youtube-video-severed-head/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2024/01/1706724846220-img3906-1.png",
+          "caption": "IMG_3906 (1).png",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/justin-mohn-youtube-video-severed-head/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-dd50643d8794edee",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "So Delicious Talks Multisensory Sampling in a Giant Pint at Lollapalooza",
+      "lede": "A little mystery and the promise of a sweet treat drew Lollapalooza festivalgoers into a nondescript, oversized frozen dessert pint. A minimalist design on the exterior of the black box that included just “The Pint of No Return” messaging and So Delicious Dairy Free’s logo didn’t give a hint of the colorful, multisensory adventure that […]",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/so-delicious-dairy-free-pop-up-lollapalooza-2025/",
+      "published_at": "22 Aug 2025 · 23:10 WIB",
+      "published_iso": "2025-08-22T16:10:33+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 22 Aug 2025",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/so-delicious-dairy-free-pop-up-lollapalooza-2025/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/08/so-delicious-lollapalooza-2025-10.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/so-delicious-dairy-free-pop-up-lollapalooza-2025/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/08/so-delicious-lollapalooza-2025-4.jpg",
+          "caption": "So Delicious Lollapalooza 2025_4",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/so-delicious-dairy-free-pop-up-lollapalooza-2025/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/08/so-delicious-lollapalooza-2025-12-copy.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/so-delicious-dairy-free-pop-up-lollapalooza-2025/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-bce23bd95a82d74b",
+      "category": "FEATURE · MUSIC & POP CULTURE",
+      "story_type": "feature",
+      "title": "Shoegaze rippers, raw gay anthems – and is this Dexys’ last stand? Five-star albums you may have missed this year",
+      "lede": "Twisted Teens release not one but three great albums, Chloe Qisha explores destabilising horniness and Mackeeper perfect ingenious indie-pop pastiche • More on the best music of 2026 • More on the best culture of 2026 Among umpteen bands plying a contemporary update of shoegaze, They Are Gutting a Body of Water stand apart. Their 2025 breakthrough album Lotto threw up a particularly visceral and emotionally raw take on the genre, far too…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/music/2026/dec/28/five-star-albums-2026-dexys-star-moles-alewya",
+      "published_at": "28 Dec 2026 · 21:00 WIB",
+      "published_iso": "2026-12-28T14:00:23+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/38e7cfad408289a34089dc54b1705e4ad5fab57b/281_0_1875_1500/master/1875.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1e7ccdaf21f5d9134c1a2450b9576e31",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/music/2026/dec/28/five-star-albums-2026-dexys-star-moles-alewya",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/38e7cfad408289a34089dc54b1705e4ad5fab57b/281_0_1875_1500/master/1875.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=01eee0303e1b99b37d328633c7bde1bc",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/music/2026/dec/28/five-star-albums-2026-dexys-star-moles-alewya",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/38e7cfad408289a34089dc54b1705e4ad5fab57b/281_0_1875_1500/master/1875.jpg?width=1300&dpr=2&s=none&crop=none",
+          "caption": "Ragtag garage punks … Twisted Teens. Photograph: Martin Crudo Ragtag garage punks … Twisted Teens. Photograph: Martin Crudo",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/music/2026/dec/28/five-star-albums-2026-dexys-star-moles-alewya",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-089ee569878f364a",
+      "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Diskon pajak kendaraan Jakarta 35 persen, ini syarat & cara bayarnya",
-      "lede": "Pemerintah Provinsi DKI Jakarta memberikan keringanan pokok Pajak Kendaraan Bermotor (PKB) hingga 35 persen menjelang ...",
+      "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+      "lede": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s ousted prime minister Sheikh Hasina has been turned back at the country’s border with India, thwarting an attempt to return after more than two years in exile. A senior political aide to Bangladesh’s prime minister, Tarique Rahman, told the Guardian on Monday that Hasina had attempted to cross the border after…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+      "published_at": "28 Dec 2026 · 20:06 WIB",
+      "published_iso": "2026-12-28T13:06:30+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/253c42d03d8e93f63b85633e37a86d8d6884a0d7/0_0_4583_3667/master/4583.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0e12377a54dde3aae8dea46684e6ec5e",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/253c42d03d8e93f63b85633e37a86d8d6884a0d7/0_0_4583_3667/master/4583.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=09916f8d6d36df39150ca0c7f7968f33",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/253c42d03d8e93f63b85633e37a86d8d6884a0d7/0_0_4583_3667/master/4583.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Sheikh Hasina, Bangladesh’s deposed prime minister, cries after being denied entry into the country. Photograph: Adnan Abidi/Reuters Sheikh Hasina, Bangladesh’s deposed prime minister, cries after being denied entry into the country. Photograph: Adnan Abidi/Reuters",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-c43c0939ace7f181",
+      "category": "HOT NEWS · INDONESIA",
+      "story_type": "hot_news",
+      "title": "Daftar UMP Papua Selatan 2027 di 4 kabupaten, ini besarannya",
+      "lede": "Pemerintah Provinsi Papua Selatan menetapkan Upah Minimum Provinsi (UMP) 2027 sebesar Rp4.771.600 per bulan. Besaran ...",
       "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5938631/diskon-pajak-kendaraan-jakarta-35-persen-ini-syarat-cara-bayarnya",
-      "published_at": "27 Dec 2026 · 12:00 WIB",
-      "published_iso": "2026-12-27T05:00:51+00:00",
+      "source_url": "https://www.antaranews.com/berita/5939729/daftar-ump-papua-selatan-2027-di-4-kabupaten-ini-besarannya",
+      "published_at": "28 Dec 2026 · 15:06 WIB",
+      "published_iso": "2026-12-28T08:06:25+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://img.antaranews.com/cache/1200x800/2026/11/23/diskon-pajak-kendaraan-bermotor-di-jakarta-2912547.jpg",
+          "url": "https://cdn.antaranews.com/cache/1200x800/2024/02/10/antarafoto-distribusi-distrik-terluar-asmat-100224-aaa-6.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5938631/diskon-pajak-kendaraan-jakarta-35-persen-ini-syarat-cara-bayarnya",
+          "credit_url": "https://www.antaranews.com/berita/5939729/daftar-ump-papua-selatan-2027-di-4-kabupaten-ini-besarannya",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2025/06/05/IMG_20250605_124529.jpg.webp",
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/11/22/FotoJet-4.jpg.webp",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5938631/diskon-pajak-kendaraan-jakarta-35-persen-ini-syarat-cara-bayarnya",
+          "credit_url": "https://www.antaranews.com/berita/5939729/daftar-ump-papua-selatan-2027-di-4-kabupaten-ini-besarannya",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2025/06/05/IMG_20250605_124529.jpg",
-          "caption": "PHRI Jakarta sambut baik diskon pajak sektor perhotelan",
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/11/22/FotoJet-4.jpg",
+          "caption": "UMP Papua Barat 2027 berlaku Januari, segini upah minimumnya",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5938631/diskon-pajak-kendaraan-jakarta-35-persen-ini-syarat-cara-bayarnya",
+          "credit_url": "https://www.antaranews.com/berita/5939729/daftar-ump-papua-selatan-2027-di-4-kabupaten-ini-besarannya",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-bcefe9b9bf69be6d",
-      "category": "HOT NEWS · WORLD",
+      "id": "source-0aea9822b64f9a6d",
+      "category": "HOT NEWS · INDONESIA",
       "story_type": "hot_news",
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "lede": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "published_at": "28 Dec 2026 · 04:08 WIB",
-      "published_iso": "2026-12-27T21:08:48+00:00",
+      "title": "Daftar UMP NTT 2027 di 22 kabupaten/kota, cek besarannya",
+      "lede": "Pemerintah Provinsi Nusa Tenggara Timur (NTT) menetapkan besaran Upah Minimum Provinsi (UMP) 2027 sebesar Rp2.602.441 ...",
+      "source_name": "ANTARA News",
+      "source_url": "https://www.antaranews.com/berita/5939432/daftar-ump-ntt-2027-di-22-kabupaten-kota-cek-besarannya",
+      "published_at": "28 Dec 2026 · 11:48 WIB",
+      "published_iso": "2026-12-28T04:48:24+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
-          "caption": "Radomir Saicic, the presidential candidate of the Student List celebrates following early results projections",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "url": "https://cdn.antaranews.com/cache/1200x800/2026/11/25/kenaikan-ump-provinsi-ntt-2914227.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5939432/daftar-ump-ntt-2027-di-22-kabupaten-kota-cek-besarannya",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg.webp",
-          "caption": "Image caption, Preliminary results show Radomir Saičić, a 65-year-old chemistry professor, has won the election",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/12/28/1001730382.jpg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5939432/daftar-ump-ntt-2027-di-22-kabupaten-kota-cek-besarannya",
           "kind": "feed"
         },
         {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
-          "caption": "Image caption, Preliminary results show Radomir Saičić, a 65-year-old chemistry professor, has won the election",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/12/28/1001730382.jpg",
+          "caption": "Jalan Tol Cipali dilintasi 871 ribu kendaraan selama libur Natal 2026",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5939432/daftar-ump-ntt-2027-di-22-kabupaten-kota-cek-besarannya",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-b33b5d6d167b9ad1",
+      "id": "source-2ed42fcf413146e0",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Serbia’s Saičić poised for landslide presidential election win",
-      "lede": "Preliminary results give student-backed chemistry professor 83.7% of vote in race boycotted by main ⁠opposition Serbia’s Radomir Saičić is expected to win a presidential race boycotted by the main ⁠opposition party and overshadowed by ⁠ a deadly ​early December munitions plant explosion , the pollster CRTA said on Sunday. Saičić, a 65-year-old chemistry professor backed by the student-led Student List movement that won ⁠an overwhelming majority…",
+      "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+      "lede": "In today’s newsletter: Behind the headlines about Israel’s three-year military offensive are ordinary people trying to survive. Here, one resident tells their story Good morning. Israel’s three-year military campaign has made daily life in Gaza nearly impossible. More than two-thirds of its housing has been damaged or destroyed. Its environment has been so polluted by heavy metals and asbestos released during bombardment, and by rivers of sewage…",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
-      "published_at": "28 Dec 2026 · 04:02 WIB",
-      "published_iso": "2026-12-27T21:02:56+00:00",
+      "source_url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
+      "published_at": "28 Dec 2026 · 13:40 WIB",
+      "published_iso": "2026-12-28T06:40:12+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/3c986e7bb658b2e8d6f5b6b4f9c5904a39d4f6f3/1000_34_5737_4589/master/5737.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=dcd537a0a2fdb6119a7ebefd4f158a39",
+          "url": "https://i.guim.co.uk/img/media/6b4cd4e10ad1767deb64f3ff4908b2e5131578fb/235_0_5593_4475/master/5593.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8b2fbfb271e8c3e8a7afd13f119d9a4e",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/3c986e7bb658b2e8d6f5b6b4f9c5904a39d4f6f3/1000_34_5737_4589/master/5737.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=a23a570daceb6864a39275e19a7fe912",
+          "url": "https://i.guim.co.uk/img/media/6b4cd4e10ad1767deb64f3ff4908b2e5131578fb/235_0_5593_4475/master/5593.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=b4aaa8b167ee701e014cf9c11bb2e3e5",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/3c986e7bb658b2e8d6f5b6b4f9c5904a39d4f6f3/1000_34_5737_4589/master/5737.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Radomir Saičić, a 65-year-old chemistry professor, was backed by the student-led Student List movement that won ⁠an overwhelming majority in the 25 October parliamentary election. Photograph: Andrej Čukić/EPA Radomir Saičić, a 65-year-old chemistry professor, was backed by the st",
+          "url": "https://i.guim.co.uk/img/media/6b4cd4e10ad1767deb64f3ff4908b2e5131578fb/235_0_5593_4475/master/5593.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Rows of tents in Nuseirat in Gaza in December – many of the territory’s displaced population now live in similar camps. Photograph: Ramzi Abu Amer/JNA/ZUMA Press Wire/Shutterstock Rows of tents in Nuseirat in Gaza in December – many of the territory’s displaced population now liv",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-11c883f5cc49f3ee",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
-      "lede": "Demonstrators clashed with police after ex-leader told them to keep protesting till new Israeli government falls Israel’s new prime minister, Gadi Eisenkot, has pledged “firm action against those who resort to violence, injure people and engage in dangerous incitement” after a new night of violent demonstrations in Tel Aviv by supporters of Benjamin Netanyahu. Netanyahu, who lost power after an inconclusive election in October , has called for a…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-      "published_at": "28 Dec 2026 · 00:13 WIB",
-      "published_iso": "2026-12-27T17:13:32+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/db2e406c1d5fbfa0ae787072a9c2d8f0ae5aeacd/101_0_3619_2895/master/3619.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2d5c6ed9b618dca2b17514520b4b9025",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/db2e406c1d5fbfa0ae787072a9c2d8f0ae5aeacd/101_0_3619_2895/master/3619.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=1599f44ae4276d849fe6980417c4356a",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/db2e406c1d5fbfa0ae787072a9c2d8f0ae5aeacd/101_0_3619_2895/master/3619.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "A protester faces a water cannon as rightwing activists demonstrate against Israel's newly formed government in Tel Aviv, 26 December. Photograph: AFP/Getty Images A protester faces a water cannon as rightwing activists demonstrate against Israel's newly formed government in Tel ",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
           "kind": "feed"
         }
       ]
