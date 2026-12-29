@@ -1,10 +1,19 @@
 {
-  "date": "2026-12-29",
-  "updated_at": "2026-12-29T05:07:35+07:00",
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30T05:07:20+07:00",
   "demo": false,
   "feed_based": true,
   "intro": "Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.",
   "seen_urls": [
+    "https://www.musicradar.com/artists/best-of-2026-this-guy-walks-up-to-me-i-thought-he-was-gonna-ask-for-a-picture-and-im-like-oh-yeah-thats-cool-but-he-goes-you-are-so-beautiful-can-i-take-you-to-dinner-olivia-rodrigo-on-the-making-of-stupid-song-and-an-unlikely-power-ballad-inspiration-clone",
+    "https://www.eventmarketer.com/article/brief-cheesesteak-races-coldplaygate",
+    "https://www.antaranews.com/berita/5940593/daftar-upah-minimum-maluku-2027-umk-ambon-rp36-juta",
+    "https://www.thisiscolossal.com/2024/10/one-plus-partnership-cinema-coffee-shop",
+    "https://www.theguardian.com/wellness/2026/dec/29/stability-stacking-jobs-artists",
+    "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_campaign=rss&at_medium=RSS",
+    "https://www.antaranews.com/berita/5940581/umk-sumsel-2027-resmi-ditetapkan-ini-daftar-11-kabupaten-kota",
+    "https://www.antaranews.com/berita/5940590/ump-dan-umsp-papua-2027-cek-besaran-upah-terbaru",
+    "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
     "https://www.designboom.com/design/studio-mo-man-tai-urban-leftovers-walk-color-field-milan-design-week-2026",
     "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-eye-contact",
     "https://www.antaranews.com/berita/5939732/ump-papua-barat-2027-berlaku-januari-segini-upah-minimumnya",
@@ -687,483 +696,357 @@
   ],
   "stories": [
     {
-      "id": "source-807e48cc2f04c87a",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "studio mo man tai reshapes urban leftovers into walk-through color field in milan",
-      "lede": "cut and recomposed banner fragments form an immersive passage where color, light, and movement shape the experience.",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/design/studio-mo-man-tai-urban-leftovers-walk-color-field-milan-design-week-2026/",
-      "published_at": "30 Apr 2026 · 16:30 WIB",
-      "published_iso": "2026-04-30T09:30:02+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 30 Apr 2026",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.designboom.com/design/studio-mo-man-tai-urban-leftovers-walk-color-field-milan-design-week-2026/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.designboom.com/twitterimages/uploads/2026/04/studio-mo-man-tai-urban-leftovers-walk-color-field-milan-design-week-2026-designboom-1200-1.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/design/studio-mo-man-tai-urban-leftovers-walk-color-field-milan-design-week-2026/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/04/studio-mo-man-tai-urban-leftovers-walk-color-field-milan-design-week-2026-designboom-1200-1.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/design/studio-mo-man-tai-urban-leftovers-walk-color-field-milan-design-week-2026/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/04/studio-mo-man-tai-urban-leftovers-walk-color-field-milan-design-week-2026-designboom-01.jpg",
-          "caption": "all images courtesy of studio mo man tai",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/design/studio-mo-man-tai-urban-leftovers-walk-color-field-milan-design-week-2026/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-2d65df246e1b7240",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "Experiential Marketing Trend of the Week: Eye Contact",
-      "lede": "This year, storytelling has propelled from buzzword to standard practice. As event marketers lean into it for their messaging to deepen relationships with audiences and “drop” products into real lives, human faces are serving as design themes across show floors. Let’s take a look at how eye contact is the new eye candy. But first, […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-eye-contact/",
-      "published_at": "24 Aug 2026 · 19:00 WIB",
-      "published_iso": "2026-08-24T12:00:25+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 24 Aug 2026",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-eye-contact/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/08/asco-people-2026-eventmarketer-astellas.png",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-eye-contact/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/01/amd-ces-2026-keynote-editorial-space-scene.jpg",
-          "caption": "amd-ces-2026-ai-driven keynote-editorial-space-scene",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-eye-contact/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/12/aws-re-invent-2026-eventmarketer-1-copy.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/experiential-marketing-trend-of-the-week-eye-contact/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-766b22c6caa18c58",
-      "category": "HOT NEWS · INDONESIA",
-      "story_type": "hot_news",
-      "title": "UMP Papua Barat 2027 berlaku Januari, segini upah minimumnya",
-      "lede": "Besaran Upah Minimum Provinsi (UMP) Papua Barat 2027 menjadi salah satu informasi yang perlu diketahui pekerja ...",
-      "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5939732/ump-papua-barat-2027-berlaku-januari-segini-upah-minimumnya",
-      "published_at": "28 Dec 2026 · 15:08 WIB",
-      "published_iso": "2026-12-28T08:08:41+00:00",
+      "id": "source-62e7b4cdf2194177",
+      "category": "FEATURE · MUSIC & POP CULTURE",
+      "story_type": "feature",
+      "title": "Olivia Rodrigo on the making of Stupid Song – and an unlikely artistic inspiration",
+      "lede": "She's also announced a new music festival with an impressive all-women line-up",
+      "source_name": "MusicRadar",
+      "source_url": "https://www.musicradar.com/artists/best-of-2026-this-guy-walks-up-to-me-i-thought-he-was-gonna-ask-for-a-picture-and-im-like-oh-yeah-thats-cool-but-he-goes-you-are-so-beautiful-can-i-take-you-to-dinner-olivia-rodrigo-on-the-making-of-stupid-song-and-an-unlikely-power-ballad-inspiration-clone",
+      "published_at": "29 Dec 2026 · 21:46 WIB",
+      "published_iso": "2026-12-29T14:46:52+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://cdn.antaranews.com/cache/1200x800/2026/11/22/FotoJet-4.jpg",
+          "url": "https://cdn.mos.cms.futurecdn.net/LUaeFjreNeevcJJ3N6UWbA-1200-80.jpg",
+          "caption": "Olivia Rodrigo at a piano",
+          "credit": "MusicRadar (publisher source; original credit at source)",
+          "credit_url": "https://www.musicradar.com/artists/best-of-2026-this-guy-walks-up-to-me-i-thought-he-was-gonna-ask-for-a-picture-and-im-like-oh-yeah-thats-cool-but-he-goes-you-are-so-beautiful-can-i-take-you-to-dinner-olivia-rodrigo-on-the-making-of-stupid-song-and-an-unlikely-power-ballad-inspiration-clone",
+          "kind": "feed"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:262,cw:675,ch:675,q:80,w:675/LUaeFjreNeevcJJ3N6UWbA.jpg",
+          "caption": "Olivia Rodrigo at a piano",
+          "credit": "MusicRadar (publisher source; original credit at source)",
+          "credit_url": "https://www.musicradar.com/artists/best-of-2026-this-guy-walks-up-to-me-i-thought-he-was-gonna-ask-for-a-picture-and-im-like-oh-yeah-thats-cool-but-he-goes-you-are-so-beautiful-can-i-take-you-to-dinner-olivia-rodrigo-on-the-making-of-stupid-song-and-an-unlikely-power-ballad-inspiration-clone",
+          "kind": "feed"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/v2/t:0,l:150,cw:900,ch:675,q:80,w:900/LUaeFjreNeevcJJ3N6UWbA.jpg",
+          "caption": "Olivia Rodrigo at a piano",
+          "credit": "MusicRadar (publisher source; original credit at source)",
+          "credit_url": "https://www.musicradar.com/artists/best-of-2026-this-guy-walks-up-to-me-i-thought-he-was-gonna-ask-for-a-picture-and-im-like-oh-yeah-thats-cool-but-he-goes-you-are-so-beautiful-can-i-take-you-to-dinner-olivia-rodrigo-on-the-making-of-stupid-song-and-an-unlikely-power-ballad-inspiration-clone",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-bdb510b32c9436a6",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "The Brief: Cheesesteak Races and ‘ColdplayGate’",
+      "lede": "This week’s hot takes on hot topics in experiential marketing cover Cheesesteak Races, puppy lounges and how brands responded to “ColdplayGate.”",
+      "source_name": "Event Marketer",
+      "source_url": "https://www.eventmarketer.com/article/brief-cheesesteak-races-coldplaygate/",
+      "published_at": "22 Jul 2025 · 06:43 WIB",
+      "published_iso": "2025-07-21T23:43:05+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 22 Jul 2025",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.eventmarketer.com/article/brief-cheesesteak-races-coldplaygate/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/07/the-brief-featured-image-72125-arbys.png",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/brief-cheesesteak-races-coldplaygate/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/07/shipt-sweet-delivery-tour-2025-4.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/brief-cheesesteak-races-coldplaygate/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/07/shipt-sweet-delivery-tour-2025-11.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Event Marketer (publisher source; original credit at source)",
+          "credit_url": "https://www.eventmarketer.com/article/brief-cheesesteak-races-coldplaygate/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-6c59117505c6a0fc",
+      "category": "HOT NEWS · INDONESIA",
+      "story_type": "hot_news",
+      "title": "Daftar upah minimum Maluku 2027, UMK Ambon Rp3,6 juta",
+      "lede": "Pemerintah Provinsi Maluku menetapkan Upah Minimum Provinsi (UMP) 2027 sebesar Rp3.584.844 per bulan. Besaran tersebut ...",
+      "source_name": "ANTARA News",
+      "source_url": "https://www.antaranews.com/berita/5940593/daftar-upah-minimum-maluku-2027-umk-ambon-rp36-juta",
+      "published_at": "29 Dec 2026 · 06:30 WIB",
+      "published_iso": "2026-12-28T23:30:52+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://cdn.antaranews.com/cache/1200x800/2026/11/24/ump-maluku-utara-naik-empat-persen-2027-2913231.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5939732/ump-papua-barat-2027-berlaku-januari-segini-upah-minimumnya",
+          "credit_url": "https://www.antaranews.com/berita/5940593/daftar-upah-minimum-maluku-2027-umk-ambon-rp36-juta",
+          "kind": "feed"
+        },
+        {
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/11/PERTIMBANGKAN-INFLASI-DAN-EKONOMI-UMP-MALUKU-2027-NAIK-7-5-PERSEN.jpg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5940593/daftar-upah-minimum-maluku-2027-umk-ambon-rp36-juta",
+          "kind": "feed"
+        },
+        {
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/11/PERTIMBANGKAN-INFLASI-DAN-EKONOMI-UMP-MALUKU-2027-NAIK-7-5-PERSEN.jpg",
+          "caption": "Pertimbangkan inflasi dan ekonomi, UMP Maluku 2027 naik 7,5 persen",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5940593/daftar-upah-minimum-maluku-2027-umk-ambon-rp36-juta",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-a3fa67be6369f974",
+      "category": "ARCHIVE FEATURE · ART & CULTURE",
+      "story_type": "archive_feature",
+      "title": "Undulating Bricks Mimic Rolling Waves in a New Cinema and Coffee Shop by One Plus Partnership",
+      "lede": "On Hanan Island, China, a strikingly contemporary design for a new cinema and coffee shop has risen from humble brick.",
+      "source_name": "Colossal",
+      "source_url": "https://www.thisiscolossal.com/2024/10/one-plus-partnership-cinema-coffee-shop/",
+      "published_at": "31 Oct 2024 · 04:00 WIB",
+      "published_iso": "2024-10-30T21:00:00+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 31 Oct 2024",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.thisiscolossal.com/2024/10/one-plus-partnership-cinema-coffee-shop/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/10/one-plus-2.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2024/10/one-plus-partnership-cinema-coffee-shop/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/10/one-plus-6-1536x2048.jpg",
+          "caption": "the interior of a cinema lobby made in a contemporary style with curved brickwork",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2024/10/one-plus-partnership-cinema-coffee-shop/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.thisiscolossal.com/wp-content/uploads/2024/10/one-plus-4-1536x1024.jpg",
+          "caption": "the interior of a cinema lobby made in a contemporary style with curved brickwork",
+          "credit": "Colossal (publisher source; original credit at source)",
+          "credit_url": "https://www.thisiscolossal.com/2024/10/one-plus-partnership-cinema-coffee-shop/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-d87f7094236af550",
+      "category": "FEATURE · CULTURE & DISCOVERY",
+      "story_type": "feature",
+      "title": "Ten careers, two decades: how ‘stability stacking’ helped me be an artist",
+      "lede": "From teaching English in prison to tiling floors, I’ve worked so many jobs to be an artist on the side. Did I really have to? I left my home town on the Florida Panhandle on the eve of a hurricane when I was 18, certain that the only way to a career in writing or visual art was to work hard, taking on non-creative jobs to get by. Growing up in a generationally poor family in the deep south, it didn’t occur to me that art could be my professional…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/wellness/2026/dec/29/stability-stacking-jobs-artists",
+      "published_at": "29 Dec 2026 · 21:00 WIB",
+      "published_iso": "2026-12-29T14:00:55+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://i.guim.co.uk/img/media/dcf5b5d84ce79acdb03c631c9d404f7b92b5f9c0/1_0_2999_2400/master/2999.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a0d823d3596f48a4d87957b94405c6bf",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/wellness/2026/dec/29/stability-stacking-jobs-artists",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/dcf5b5d84ce79acdb03c631c9d404f7b92b5f9c0/1_0_2999_2400/master/2999.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=42f0e79464969a1b1572e13c1fbcde5b",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/wellness/2026/dec/29/stability-stacking-jobs-artists",
+          "kind": "feed"
+        },
+        {
+          "url": "https://i.guim.co.uk/img/media/2c648513bb5790abae41abbb99d14a8d59f21d91/0_2_4000_4996/master/4000.jpg?width=1300&dpr=2&s=none&crop=none",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/wellness/2026/dec/29/stability-stacking-jobs-artists",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-f66f49e4fdc0e551",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "lede": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "29 Dec 2026 · 23:44 WIB",
+      "published_iso": "2026-12-29T16:44:33+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ec6b/live/bec1b310-03a1-11f2-857b-116d6e26972c.jpg",
+          "caption": "Split screen with downed Russian missile in Finland covered in snow next to Finnish President Alexander Stubb",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec6b/live/bec1b310-03a1-11f2-857b-116d6e26972c.jpg",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "BBC News",
+          "credit_url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-2b5cfc6c2ff1eb68",
+      "category": "HOT NEWS · INDONESIA",
+      "story_type": "hot_news",
+      "title": "UMK Sumsel 2027 resmi ditetapkan, ini daftar 11 kabupaten/kota",
+      "lede": "Pemerintah Provinsi Sumatera Selatan telah menetapkan besaran Upah Minimum Kabupaten/Kota (UMK) 2027 di 11 ...",
+      "source_name": "ANTARA News",
+      "source_url": "https://www.antaranews.com/berita/5940581/umk-sumsel-2027-resmi-ditetapkan-ini-daftar-11-kabupaten-kota",
+      "published_at": "29 Dec 2026 · 06:23 WIB",
+      "published_iso": "2026-12-28T23:23:09+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://img.antaranews.com/cache/1200x800/2026/11/20/kenaikan-ump-sumatera-selatan-tahun-2027-2910887.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5940581/umk-sumsel-2027-resmi-ditetapkan-ini-daftar-11-kabupaten-kota",
+          "kind": "feed"
+        },
+        {
+          "url": "https://img.antaranews.com/cache/270x180/2026/11/25/6126d2f9-2b69-42a6-86a6-7944e997ad70.jpeg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5940581/umk-sumsel-2027-resmi-ditetapkan-ini-daftar-11-kabupaten-kota",
+          "kind": "feed"
+        },
+        {
+          "url": "https://img.antaranews.com/cache/270x180/2026/11/25/6126d2f9-2b69-42a6-86a6-7944e997ad70.jpeg",
+          "caption": "Dewan Pengupahan rampungkan pembahasan UMK 11 daerah di Sumsel",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5940581/umk-sumsel-2027-resmi-ditetapkan-ini-daftar-11-kabupaten-kota",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-edfc72e604691c74",
+      "category": "HOT NEWS · INDONESIA",
+      "story_type": "hot_news",
+      "title": "UMP dan UMSP Papua 2027: Cek besaran upah terbaru",
+      "lede": "Pemerintah Provinsi Papua menetapkan Upah Minimum Provinsi (UMP) 2027 sebesar Rp4.661.424 per bulan. Besaran tersebut ...",
+      "source_name": "ANTARA News",
+      "source_url": "https://www.antaranews.com/berita/5940590/ump-dan-umsp-papua-2027-cek-besaran-upah-terbaru",
+      "published_at": "29 Dec 2026 · 06:29 WIB",
+      "published_iso": "2026-12-28T23:29:14+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://cdn.antaranews.com/cache/1200x800/2026/11/23/1002458591.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5940590/ump-dan-umsp-papua-2027-cek-besaran-upah-terbaru",
           "kind": "feed"
         },
         {
           "url": "https://cdn.antaranews.com/cache/270x180/2026/11/23/1002458591.jpg.webp",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5939732/ump-papua-barat-2027-berlaku-januari-segini-upah-minimumnya",
+          "credit_url": "https://www.antaranews.com/berita/5940590/ump-dan-umsp-papua-2027-cek-besaran-upah-terbaru",
           "kind": "feed"
         },
         {
-          "url": "https://cdn.antaranews.com/cache/270x180/2026/11/23/1002458591.jpg",
-          "caption": "Daftar UMP Papua Barat Daya 2027 di 6 kabupaten dan kota",
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/01/09/IMG_20260109_133116.jpg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5939732/ump-papua-barat-2027-berlaku-januari-segini-upah-minimumnya",
+          "credit_url": "https://www.antaranews.com/berita/5940590/ump-dan-umsp-papua-2027-cek-besaran-upah-terbaru",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-672b2c5ef1f01167",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "How 20-Plus Brands Aced Experiential at the US Open",
-      "lede": "A record 22-day US Open tournament is underway in Queens, NY, featuring the most comprehensive event schedule and most competition days in the event’s nearly 150-year history. And that spells out ample room for brand engagement. See how sponsors are flooding the tournament grounds, and the city, with experiences.",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/rolling-coverage-brand-experiential-2026-us-open/",
-      "published_at": "28 Aug 2026 · 21:00 WIB",
-      "published_iso": "2026-08-28T14:00:22+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 28 Aug 2026",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/rolling-coverage-brand-experiential-2026-us-open/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/08/amex-us-open-2026-eventmarketer-17-1.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/rolling-coverage-brand-experiential-2026-us-open/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/08/amex-us-open-2026-eventmarketer-15.jpg",
-          "caption": "Photo credit: Emma Fishman",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/rolling-coverage-brand-experiential-2026-us-open/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2026/08/amex-us-open-2026-eventmarketer-4.jpg",
-          "caption": "Photo credit: Angelina Katsansis",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/rolling-coverage-brand-experiential-2026-us-open/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-70d70ac438595c25",
-      "category": "ARCHIVE FEATURE · CULTURE & DISCOVERY",
-      "story_type": "archive_feature",
-      "title": "Man Posted YouTube Video With Father’s Severed Head While Ranting About Joe Biden",
-      "lede": "Justin Mohn was arrested in Pennsylvania after his mother found the headless corpse. His social media shows a long history of troubling far-right conspiracy theories and talking points.",
-      "source_name": "VICE",
-      "source_url": "https://www.vice.com/en/article/justin-mohn-youtube-video-severed-head/",
-      "published_at": "01 Feb 2024 · 01:15 WIB",
-      "published_iso": "2024-01-31T18:15:14+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 01 Feb 2024",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.vice.com/en/article/justin-mohn-youtube-video-severed-head/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2024/01/1706724705133-img3909-1.png?resize=2000,924",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/justin-mohn-youtube-video-severed-head/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.vice.com/en/article/justin-mohn-youtube-video-severed-head/998",
-          "caption": "trucker-convoy-texas-border-standoff-conspiracy-theories-dooming-protest",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/justin-mohn-youtube-video-severed-head/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2024/01/1706724846220-img3906-1.png",
-          "caption": "IMG_3906 (1).png",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/justin-mohn-youtube-video-severed-head/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-dd50643d8794edee",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "So Delicious Talks Multisensory Sampling in a Giant Pint at Lollapalooza",
-      "lede": "A little mystery and the promise of a sweet treat drew Lollapalooza festivalgoers into a nondescript, oversized frozen dessert pint. A minimalist design on the exterior of the black box that included just “The Pint of No Return” messaging and So Delicious Dairy Free’s logo didn’t give a hint of the colorful, multisensory adventure that […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/so-delicious-dairy-free-pop-up-lollapalooza-2025/",
-      "published_at": "22 Aug 2025 · 23:10 WIB",
-      "published_iso": "2025-08-22T16:10:33+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 22 Aug 2025",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/so-delicious-dairy-free-pop-up-lollapalooza-2025/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/08/so-delicious-lollapalooza-2025-10.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/so-delicious-dairy-free-pop-up-lollapalooza-2025/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/08/so-delicious-lollapalooza-2025-4.jpg",
-          "caption": "So Delicious Lollapalooza 2025_4",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/so-delicious-dairy-free-pop-up-lollapalooza-2025/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/08/so-delicious-lollapalooza-2025-12-copy.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/so-delicious-dairy-free-pop-up-lollapalooza-2025/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-bce23bd95a82d74b",
-      "category": "FEATURE · MUSIC & POP CULTURE",
-      "story_type": "feature",
-      "title": "Shoegaze rippers, raw gay anthems – and is this Dexys’ last stand? Five-star albums you may have missed this year",
-      "lede": "Twisted Teens release not one but three great albums, Chloe Qisha explores destabilising horniness and Mackeeper perfect ingenious indie-pop pastiche • More on the best music of 2026 • More on the best culture of 2026 Among umpteen bands plying a contemporary update of shoegaze, They Are Gutting a Body of Water stand apart. Their 2025 breakthrough album Lotto threw up a particularly visceral and emotionally raw take on the genre, far too…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/music/2026/dec/28/five-star-albums-2026-dexys-star-moles-alewya",
-      "published_at": "28 Dec 2026 · 21:00 WIB",
-      "published_iso": "2026-12-28T14:00:23+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/38e7cfad408289a34089dc54b1705e4ad5fab57b/281_0_1875_1500/master/1875.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1e7ccdaf21f5d9134c1a2450b9576e31",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/music/2026/dec/28/five-star-albums-2026-dexys-star-moles-alewya",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/38e7cfad408289a34089dc54b1705e4ad5fab57b/281_0_1875_1500/master/1875.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=01eee0303e1b99b37d328633c7bde1bc",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/music/2026/dec/28/five-star-albums-2026-dexys-star-moles-alewya",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/38e7cfad408289a34089dc54b1705e4ad5fab57b/281_0_1875_1500/master/1875.jpg?width=1300&dpr=2&s=none&crop=none",
-          "caption": "Ragtag garage punks … Twisted Teens. Photograph: Martin Crudo Ragtag garage punks … Twisted Teens. Photograph: Martin Crudo",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/music/2026/dec/28/five-star-albums-2026-dexys-star-moles-alewya",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-089ee569878f364a",
+      "id": "source-3b396004e6f38fcb",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-      "lede": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s ousted prime minister Sheikh Hasina has been turned back at the country’s border with India, thwarting an attempt to return after more than two years in exile. A senior political aide to Bangladesh’s prime minister, Tarique Rahman, told the Guardian on Monday that Hasina had attempted to cross the border after…",
+      "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
+      "lede": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at Altona beach on Monday Get our breaking news email , free app or daily news podcast Witnesses have described the moment an out-of-control jetski ploughed into swimmers, killing a man and teenager, as feeling like a war zone. A 66-year-old Dallas man, Walid Akoumi, and a 16-year-old girl from Melton West, who is yet to be identified, were struck by the…",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-      "published_at": "28 Dec 2026 · 20:06 WIB",
-      "published_iso": "2026-12-28T13:06:30+00:00",
+      "source_url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
+      "published_at": "29 Dec 2026 · 15:56 WIB",
+      "published_iso": "2026-12-29T08:56:50+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/253c42d03d8e93f63b85633e37a86d8d6884a0d7/0_0_4583_3667/master/4583.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0e12377a54dde3aae8dea46684e6ec5e",
+          "url": "https://i.guim.co.uk/img/media/925a2c71e8196ea0d21a1b39072060c0eb07a120/881_0_4823_3858/master/4823.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8b1864d3e389ec3f9fb15b017bfc6a32",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+          "credit_url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/253c42d03d8e93f63b85633e37a86d8d6884a0d7/0_0_4583_3667/master/4583.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=09916f8d6d36df39150ca0c7f7968f33",
+          "url": "https://i.guim.co.uk/img/media/925a2c71e8196ea0d21a1b39072060c0eb07a120/881_0_4823_3858/master/4823.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=540eccde4617617db2a1262fbd90f63c",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+          "credit_url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/253c42d03d8e93f63b85633e37a86d8d6884a0d7/0_0_4583_3667/master/4583.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Sheikh Hasina, Bangladesh’s deposed prime minister, cries after being denied entry into the country. Photograph: Adnan Abidi/Reuters Sheikh Hasina, Bangladesh’s deposed prime minister, cries after being denied entry into the country. Photograph: Adnan Abidi/Reuters",
+          "url": "https://i.guim.co.uk/img/media/925a2c71e8196ea0d21a1b39072060c0eb07a120/0_0_5787_3858/master/5787.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "The Altona beach deaths have sparked calls for jetskis to be banned as premier says ‘greater enforcement of current rules and restrictions is urgently needed’. Photograph: Con Chronis/AAP The Altona beach deaths have sparked calls for jetskis to be banned as premier says ‘greater",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-c43c0939ace7f181",
-      "category": "HOT NEWS · INDONESIA",
-      "story_type": "hot_news",
-      "title": "Daftar UMP Papua Selatan 2027 di 4 kabupaten, ini besarannya",
-      "lede": "Pemerintah Provinsi Papua Selatan menetapkan Upah Minimum Provinsi (UMP) 2027 sebesar Rp4.771.600 per bulan. Besaran ...",
-      "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5939729/daftar-ump-papua-selatan-2027-di-4-kabupaten-ini-besarannya",
-      "published_at": "28 Dec 2026 · 15:06 WIB",
-      "published_iso": "2026-12-28T08:06:25+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://cdn.antaranews.com/cache/1200x800/2024/02/10/antarafoto-distribusi-distrik-terluar-asmat-100224-aaa-6.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5939729/daftar-ump-papua-selatan-2027-di-4-kabupaten-ini-besarannya",
-          "kind": "feed"
-        },
-        {
-          "url": "https://cdn.antaranews.com/cache/270x180/2026/11/22/FotoJet-4.jpg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5939729/daftar-ump-papua-selatan-2027-di-4-kabupaten-ini-besarannya",
-          "kind": "feed"
-        },
-        {
-          "url": "https://cdn.antaranews.com/cache/270x180/2026/11/22/FotoJet-4.jpg",
-          "caption": "UMP Papua Barat 2027 berlaku Januari, segini upah minimumnya",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5939729/daftar-ump-papua-selatan-2027-di-4-kabupaten-ini-besarannya",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-0aea9822b64f9a6d",
-      "category": "HOT NEWS · INDONESIA",
-      "story_type": "hot_news",
-      "title": "Daftar UMP NTT 2027 di 22 kabupaten/kota, cek besarannya",
-      "lede": "Pemerintah Provinsi Nusa Tenggara Timur (NTT) menetapkan besaran Upah Minimum Provinsi (UMP) 2027 sebesar Rp2.602.441 ...",
-      "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5939432/daftar-ump-ntt-2027-di-22-kabupaten-kota-cek-besarannya",
-      "published_at": "28 Dec 2026 · 11:48 WIB",
-      "published_iso": "2026-12-28T04:48:24+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://cdn.antaranews.com/cache/1200x800/2026/11/25/kenaikan-ump-provinsi-ntt-2914227.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5939432/daftar-ump-ntt-2027-di-22-kabupaten-kota-cek-besarannya",
-          "kind": "feed"
-        },
-        {
-          "url": "https://cdn.antaranews.com/cache/270x180/2026/12/28/1001730382.jpg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5939432/daftar-ump-ntt-2027-di-22-kabupaten-kota-cek-besarannya",
-          "kind": "feed"
-        },
-        {
-          "url": "https://cdn.antaranews.com/cache/270x180/2026/12/28/1001730382.jpg",
-          "caption": "Jalan Tol Cipali dilintasi 871 ribu kendaraan selama libur Natal 2026",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5939432/daftar-ump-ntt-2027-di-22-kabupaten-kota-cek-besarannya",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-2ed42fcf413146e0",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
-      "lede": "In today’s newsletter: Behind the headlines about Israel’s three-year military offensive are ordinary people trying to survive. Here, one resident tells their story Good morning. Israel’s three-year military campaign has made daily life in Gaza nearly impossible. More than two-thirds of its housing has been damaged or destroyed. Its environment has been so polluted by heavy metals and asbestos released during bombardment, and by rivers of sewage…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
-      "published_at": "28 Dec 2026 · 13:40 WIB",
-      "published_iso": "2026-12-28T06:40:12+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://i.guim.co.uk/img/media/6b4cd4e10ad1767deb64f3ff4908b2e5131578fb/235_0_5593_4475/master/5593.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8b2fbfb271e8c3e8a7afd13f119d9a4e",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/6b4cd4e10ad1767deb64f3ff4908b2e5131578fb/235_0_5593_4475/master/5593.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=b4aaa8b167ee701e014cf9c11bb2e3e5",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
-          "kind": "feed"
-        },
-        {
-          "url": "https://i.guim.co.uk/img/media/6b4cd4e10ad1767deb64f3ff4908b2e5131578fb/235_0_5593_4475/master/5593.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Rows of tents in Nuseirat in Gaza in December – many of the territory’s displaced population now live in similar camps. Photograph: Ramzi Abu Amer/JNA/ZUMA Press Wire/Shutterstock Rows of tents in Nuseirat in Gaza in December – many of the territory’s displaced population now liv",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
+          "credit_url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
           "kind": "feed"
         }
       ]
