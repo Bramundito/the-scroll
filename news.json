@@ -1,10 +1,20 @@
 {
-  "date": "2026-12-31",
-  "updated_at": "2026-12-31T06:40:54+07:00",
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01T05:07:35+07:00",
   "demo": false,
   "feed_based": true,
   "intro": "Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.",
   "seen_urls": [
+    "https://www.designboom.com/design/yuji-okitsu-bao-bao-issey-miyake-geometric-bags-optical-lens-installation-hong-kong",
+    "https://www.eventmarketer.com/article/2025-fab-50-access-tca-case-study",
+    "https://www.antaranews.com/berita/5944451/bpbd-tulungagung-catat-16-bangunan-rusak-akibat-gempa",
+    "https://www.eventmarketer.com/article/2025-fab-50-skyline-case-study",
+    "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
+    "https://www.eventmarketer.com/article/2025-fab-50-inside-street-factory",
+    "https://www.antaranews.com/berita/5944388/2-stasiun-baru-lrt-jakarta-resmi-beroperasi-ini-rute-integrasinya",
+    "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show",
+    "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+    "https://www.antaranews.com/berita/5945131/kai-commuter-tambah-30-perjalanan-commuter-line-pada-malam-tahun-baru",
     "https://www.eventmarketer.com/article/2025-fab-50-evolve-concepts-case-study",
     "https://whiteboardjournal.com/ideas/film/natsume-shingo-being-born-itself-doesnt-come-with-any-inherent-meaning-but-as-we-live-what-matters-is-finding-our-own-meaning-or-simply-existing-being-truly-present-right-there",
     "https://www.antaranews.com/berita/5940596/daftar-umk-ntb-2027-di-10-kabupaten-dan-kota",
@@ -694,29 +704,56 @@
     "https://www.theguardian.com/australia-news/live/2026/nov/24/labor-penny-wong-us-china-anthony-albanese-final-sitting-week-ntwnfb",
     "https://www.theguardian.com/australia-news/2026/nov/24/sports-whistleblowers-protected-proposed-laws-australian-cricket-ball-tampering-sandpapergate-ntwnfb",
     "https://www.dezeen.com/2026/11/23/riba-president-rejoins-arb",
-    "https://www.creativeboom.com/insight/why-are-football-clubs-launching-christmas-campaigns-and-do-john-lewis-and-ms-have-anything-to-worry-about",
-    "https://www.dezeen.com/2026/11/23/estudio-a-g-casa-magnolia-mexico-city",
-    "https://www.creativeboom.com/inspiration/atmospheric-computer-game-invites-you-to-unwind-in-the-world-of-brutalist-architecture",
-    "https://www.theguardian.com/artanddesign/2026/nov/24/fatberg-museum-of-london-astonishing-smithfields-architecture",
-    "https://www.dezeen.com/2026/11/23/archaeology-design-ex-situ-exhibition",
-    "https://www.theguardian.com/artanddesign/gallery/2026/nov/24/stunning-optical-illusion-photographs-inside-musical-instruments-charles-brooks",
-    "https://www.theguardian.com/uk-news/2026/nov/23/concertgoers-criticise-security-manchester-co-op-live-arena",
-    "https://www.theguardian.com/culture/2026/nov/23/visage-fade-to-grey-midge-ure-steve-strange-millais-ophelia-pre-raphaelite",
-    "https://www.bbc.co.uk/news/articles/c3qj57rkd2k1o?at_campaign=rss&at_medium=RSS",
-    "https://www.gamesindustry.biz/jensen-huang-reinstated-as-nvidia-ceo-and-president-following-affair-allegations",
-    "https://www.gamesindustry.biz/one-way-to-stave-off-ai-clones-minimise-the-gap-between-announcement-and-launch"
+    "https://www.creativeboom.com/insight/why-are-football-clubs-launching-christmas-campaigns-and-do-john-lewis-and-ms-have-anything-to-worry-about"
   ],
   "stories": [
     {
-      "id": "source-936db0cf2b107308",
+      "id": "source-a337539efe0a81a5",
+      "category": "FEATURE · CREATIVE",
+      "story_type": "feature",
+      "title": "yuji okitsu translates bao bao issey miyake’s geometric bags into optical lens installation in hong kong",
+      "lede": "drawing on the geometric transformation of bao bao issey miyake’s bags, yuji okitsu constructs faceted lens screens that reflect ambient light, mall scenery, and harbor views. The post yuji okitsu translates bao bao issey miyake’s geometric bags into optical lens installation in hong kong appeared first on designboom .",
+      "source_name": "Designboom",
+      "source_url": "https://www.designboom.com/design/yuji-okitsu-bao-bao-issey-miyake-geometric-bags-optical-lens-installation-hong-kong/",
+      "published_at": "31 Dec 2026 · 14:45 WIB",
+      "published_iso": "2026-12-31T07:45:07+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/yuji-okitsu-bao-bao-issey-miyake-geometric-bag-optical-lens-installation-hong-kong-designboom-700-500x400-22b08q85r134.jpg",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "Designboom",
+          "credit_url": "https://www.designboom.com/design/yuji-okitsu-bao-bao-issey-miyake-geometric-bags-optical-lens-installation-hong-kong/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/dbsub/341534/2026-12-09/yuji-okitsu-designed-the-installation-and-the-limited-store-for-bao-bao-issey-miyakes-limited-time-event-the-motion-of-light-1-6b194ae437fb5.jpg",
+          "caption": "the installation, made of triangular lenses, uses light and motion | all images © YUJI OKITSU",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/design/yuji-okitsu-bao-bao-issey-miyake-geometric-bags-optical-lens-installation-hong-kong/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/dbsub/341534/2026-12-09/yuji-okitsu-designed-the-installation-and-the-limited-store-for-bao-bao-issey-miyakes-limited-time-event-the-motion-of-light-2-6b194ae438034.jpg",
+          "caption": "people can walk through and under the parallel truss-shaped screens",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/design/yuji-okitsu-bao-bao-issey-miyake-geometric-bags-optical-lens-installation-hong-kong/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-018a3e9e17393651",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "2025 Fab 50: Evolve Concepts Case Study",
-      "lede": "CAMPAIGN: Coca-Cola Holiday Express CLIENT: Momentum FABRICATOR: Evolve Concepts All Aboard Coca-Cola’s Magical Holiday Express Experiential powerhouse, Momentum Worldwide, called on Evolve to fabricate & install their masterfully designed enchanting holiday-themed experience, The Coca-Cola Holiday Express, located right outside of the Atlanta flagship World of Coca-Cola tourist destination. Combining nostalgic, classic holiday Coca-Cola imagery…",
+      "title": "2025 Fab 50: Access TCA Case Study",
+      "lede": "CAMPAIGN: Rube Goldberg-Inspired Display CLIENT: Boehringer Ingelheim’s FABRICATOR: Access TCA Making Scientific Data Come to Life A Rube Goldberg-inspired disease state exhibit? A category that’s ruled by 10 x 10s with pipeline graphics? What could we do in a 20 x 20 disease state exhibit that would showcase the Boehringer Ingelheim science and engage the […]",
       "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/2025-fab-50-evolve-concepts-case-study/",
-      "published_at": "27 Jun 2025 · 20:51 WIB",
-      "published_iso": "2025-06-27T13:51:43+00:00",
+      "source_url": "https://www.eventmarketer.com/article/2025-fab-50-access-tca-case-study/",
+      "published_at": "27 Jun 2025 · 20:46 WIB",
+      "published_iso": "2025-06-27T13:46:12+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
@@ -730,7 +767,7 @@
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/2025-fab-50-evolve-concepts-case-study/"
+              "url": "https://www.eventmarketer.com/article/2025-fab-50-access-tca-case-study/"
             }
           ]
         }
@@ -740,102 +777,72 @@
           "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/stock-building-fab-50-teamwork.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-evolve-concepts-case-study/",
+          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-access-tca-case-study/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/evolve-concepts-coca-cola-atlanta-51-1.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/accesstca-1.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-evolve-concepts-case-study/",
+          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-access-tca-case-study/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/evolve-coke-train-interior.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/accesstca-2.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-evolve-concepts-case-study/",
+          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-access-tca-case-study/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-e52a273a39f5f6db",
-      "category": "FEATURE · ART & CULTURE",
-      "story_type": "feature",
-      "title": "Natsume Shingo: “Being born itself doesn’t come with any inherent meaning, but as we live, what matters is finding our own meaning – or simply existing, being truly present right there.”",
-      "lede": "After the Tokyo International Film Festival 2026, we had a brief chat with Natsume Shingo on the current surge of anime, how his works are closely bonded to music, to a quick tip for us to keep our human ingenuity in times of rampant automation. The post Natsume Shingo: “Being born itself doesn’t come with any inherent meaning, but as we live, what matters is finding our own meaning – or simply existing, being truly present right there.”…",
-      "source_name": "Whiteboard Journal",
-      "source_url": "https://whiteboardjournal.com/ideas/film/natsume-shingo-being-born-itself-doesnt-come-with-any-inherent-meaning-but-as-we-live-what-matters-is-finding-our-own-meaning-or-simply-existing-being-truly-present-right-there/",
-      "published_at": "30 Dec 2026 · 20:03 WIB",
-      "published_iso": "2026-12-30T13:03:19+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://whiteboardjournal.com/wp-content/uploads/2026/12/Main_Ghost_–_End_of_Night©ghost-production-committee-1-scaled.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Whiteboard Journal (publisher source; original credit at source)",
-          "credit_url": "https://whiteboardjournal.com/ideas/film/natsume-shingo-being-born-itself-doesnt-come-with-any-inherent-meaning-but-as-we-live-what-matters-is-finding-our-own-meaning-or-simply-existing-being-truly-present-right-there/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://whiteboardjournal.com/wp-content/uploads/2026/12/Main_Ghost_–_End_of_Night©ghost-production-committee-1-748x499.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Whiteboard Journal (publisher source; original credit at source)",
-          "credit_url": "https://whiteboardjournal.com/ideas/film/natsume-shingo-being-born-itself-doesnt-come-with-any-inherent-meaning-but-as-we-live-what-matters-is-finding-our-own-meaning-or-simply-existing-being-truly-present-right-there/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-098002d5a605cd0a",
+      "id": "source-8c768e1f152b77ab",
       "category": "HOT NEWS · INDONESIA",
       "story_type": "hot_news",
-      "title": "Daftar UMK NTB 2027 di 10 kabupaten dan kota",
-      "lede": "Pemerintah Provinsi Nusa Tenggara Barat (NTB) telah menetapkan besaran Upah Minimum Kabupaten/Kota (UMK) 2027 di 10 ...",
+      "title": "BPBD Tulungagung catat 16 bangunan rusak akibat gempa",
+      "lede": "Badan Penanggulangan Bencana Daerah (BPBD) Kabupaten Tulungagung mencatat penambahan dampak kerusakan akibat gempa bumi ...",
       "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5940596/daftar-umk-ntb-2027-di-10-kabupaten-dan-kota",
-      "published_at": "29 Dec 2026 · 06:31 WIB",
-      "published_iso": "2026-12-28T23:31:49+00:00",
+      "source_url": "https://www.antaranews.com/berita/5944451/bpbd-tulungagung-catat-16-bangunan-rusak-akibat-gempa",
+      "published_at": "31 Dec 2026 · 15:49 WIB",
+      "published_iso": "2026-12-31T08:49:02+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://img.antaranews.com/cache/1200x800/2026/11/23/1002171314.jpg",
+          "url": "https://img.antaranews.com/cache/1200x800/2026/12/31/Sekolah-Rusak-Terdampak-Gempa-Di-Tulungagung-311226-Ds-2.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5940596/daftar-umk-ntb-2027-di-10-kabupaten-dan-kota",
+          "credit_url": "https://www.antaranews.com/berita/5944451/bpbd-tulungagung-catat-16-bangunan-rusak-akibat-gempa",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/10/16/bupati-klaten-hamenang-wajar-ismoyo-ditahan-kpk-2886245.jpg.webp",
+          "url": "https://img.antaranews.com/cache/270x180/2027/01/AB_41-RUMAH-DAN-7-FASILITAS-UMUM-DI-LUMAJANG-RUSAK-AKIBAT-GEMPA.jpg.webp",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5940596/daftar-umk-ntb-2027-di-10-kabupaten-dan-kota",
+          "credit_url": "https://www.antaranews.com/berita/5944451/bpbd-tulungagung-catat-16-bangunan-rusak-akibat-gempa",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2026/10/16/bupati-klaten-hamenang-wajar-ismoyo-ditahan-kpk-2886245.jpg",
-          "caption": "KPK: Bupati Klaten terima Rp2,08 M dari setoran pemkab dan upah pungut",
+          "url": "https://img.antaranews.com/cache/270x180/2027/01/AB_41-RUMAH-DAN-7-FASILITAS-UMUM-DI-LUMAJANG-RUSAK-AKIBAT-GEMPA.jpg",
+          "caption": "41 rumah dan 7 fasilitas umum di Lumajang rusak akibat gempa",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5940596/daftar-umk-ntb-2027-di-10-kabupaten-dan-kota",
+          "credit_url": "https://www.antaranews.com/berita/5944451/bpbd-tulungagung-catat-16-bangunan-rusak-akibat-gempa",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-176e584370c1e4c7",
+      "id": "source-1c1a20c2349f6ea3",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "2025 Fab 50: Sparks Case Study",
-      "lede": "CAMPAIGN: NCR Voyix @ NRF 2024 CLIENT: NCR Voyix FABRICATOR: Sparks A Powerful Debut: NCR Voyix Captivates at NRF At NRF, NCR Voyix sought to create a customer journey that accurately reflected its evolving products, services, and brand messaging. Sparks executed a dramatic brand launch within a 70’ x 70’ space designed to immerse attendees […]",
+      "title": "2025 Fab 50: Skyline Case Study",
+      "lede": "CAMPAIGN: NAHB International Builders’ Show 2025 CLIENT: Sierra Pacific Windows FABRICATOR: Skyline Sierra Pacific Grows Beyond Their “Favorite T-Shirt” Booth When Sierra Pacific Windows needed to evolve beyond their beloved “favorite t-shirt” booth after a decade of customization, they turned to their longtime partner, Skyline Exhibits, to create something that truly reflected their growth as […]",
       "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/2025-fab-50-sparks-case-study/",
-      "published_at": "27 Jun 2025 · 20:53 WIB",
-      "published_iso": "2025-06-27T13:53:20+00:00",
+      "source_url": "https://www.eventmarketer.com/article/2025-fab-50-skyline-case-study/",
+      "published_at": "27 Jun 2025 · 20:50 WIB",
+      "published_iso": "2025-06-27T13:50:46+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
@@ -849,7 +856,7 @@
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/2025-fab-50-sparks-case-study/"
+              "url": "https://www.eventmarketer.com/article/2025-fab-50-skyline-case-study/"
             }
           ]
         }
@@ -859,35 +866,35 @@
           "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/stock-building-fab-50-teamwork.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-sparks-case-study/",
+          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-skyline-case-study/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/sparks-fab50-1.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/skyline-sierra-pacific-04-1536x1024.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-sparks-case-study/",
+          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-skyline-case-study/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/sparks-fab-50-2.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/skyline-sierra-pacific-02-1536x1024.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-sparks-case-study/",
+          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-skyline-case-study/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-2fc5a5bd511b1396",
+      "id": "source-303fbcf45bd41b7e",
       "category": "FEATURE · CULTURE & DISCOVERY",
       "story_type": "feature",
-      "title": "3 Cult Indie Rock Bands That Were More Influential Than Their Album Sales Suggest",
-      "lede": "Indie rock has been shaped over the years by a handful of big names and near-countless smaller ones. The entire concept of the genre has grown into something very unusual. Not to mansplain music to you, but “indie rock” started as a way to identify bands who weren’t mainstream. Over the years, however, the genre […] The post 3 Cult Indie Rock Bands That Were More Influential Than Their Album Sales Suggest appeared first on VICE .",
-      "source_name": "VICE",
-      "source_url": "https://www.vice.com/en/article/3-cult-indie-rock-bands-that-were-more-influential-than-their-album-sales-suggest/",
-      "published_at": "31 Dec 2026 · 02:42 WIB",
-      "published_iso": "2026-12-30T19:42:44+00:00",
+      "title": "‘Big corporations suck the joy out of reading’: why book lovers are leaving Goodreads",
+      "lede": "Keen readers are quitting the Amazon-owned app and signing up to competitors such as StoryGraph and Fable to track their reading goal progress Every hobby community seems to have that one app that everyone is on: for runners, it’s Strava, for film buffs, Letterboxd, and for readers, it has historically been Goodreads. At this time of year, users flock to the app to set their reading goals for the coming 12 months and curate their TBRs. But could…",
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
+      "published_at": "31 Dec 2026 · 23:15 WIB",
+      "published_iso": "2026-12-31T16:15:00+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
@@ -900,46 +907,46 @@
           "bullets": [],
           "sources": [
             {
-              "label": "youtu.be · open original post",
-              "url": "https://youtu.be/K5POdnNS3WA?si=x3guI76stSaZty7F"
+              "label": "www.instagram.com · open original post",
+              "url": "https://www.instagram.com/p/DWosUtjCIpY?img_index=1&ref=hyperallergic.com"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Dinosaur-Jr.jpg?w=1200",
+          "url": "https://i.guim.co.uk/img/media/2fe323606238cf0d00afa80b048147498757912b/230_0_5600_4480/master/5600.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=893a01e80ba2b7a5dd6e0780a3b6fbca",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/3-cult-indie-rock-bands-that-were-more-influential-than-their-album-sales-suggest/",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
           "kind": "feed"
         },
         {
-          "url": "https://img.youtube.com/vi/3-f7zsW7EV4/maxresdefault.jpg",
+          "url": "https://i.guim.co.uk/img/media/2fe323606238cf0d00afa80b048147498757912b/230_0_5600_4480/master/5600.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=f715dfb9ecade1c933140b04f267fe4d",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/3-cult-indie-rock-bands-that-were-more-influential-than-their-album-sales-suggest/",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
           "kind": "feed"
         },
         {
-          "url": "https://img.youtube.com/vi/3-f7zsW7EV4/hqdefault.jpg",
-          "caption": "Play",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/3-cult-indie-rock-bands-that-were-more-influential-than-their-album-sales-suggest/",
+          "url": "https://i.guim.co.uk/img/media/2fe323606238cf0d00afa80b048147498757912b/230_0_5600_4480/master/5600.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Apps such as Goodreads, Storygraph and Fable let readers review and keep track of what they have read, and set goals for future reading. Photograph: fotostorm/Getty Images Apps such as Goodreads, Storygraph and Fable let readers review and keep track of what they have read, and s",
+          "credit": "The Guardian (publisher source; original credit at source)",
+          "credit_url": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-6d1b0c410bc25403",
+      "id": "source-97cf10866f7cec20",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "2025 Fab 50: ColorCraft Case Study",
-      "lede": "CAMPAIGN: National Plastics Expo CLIENT: Nissei ASB FABRICATOR: ColorCraft Crafting a Sustainable Brand Experience for Nissei ASB at NPE At National Plastics Expo, Nissei ASB challenged ColorCraft to deliver an exhibit that showcased the power and precision of their technology. Their 80’x100’ space needed to accommodate three fully operational plastic molding machines while communicating a […]",
+      "title": "2025 Fab 50: Inside Street Factory",
+      "lede": "WE ARE STREET FACTORY. ALL GUTS NO GLORY. Headquartered in Downtown Minneapolis, Street Factory has been a driving force behind experiential stunts and creative out-of-home media across the country for over 20 years. A fully integrated creative firm made up of artists, designers, strategists, fabricators, planners, producers & foot soldiers who build highly strategic, […]",
       "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/2025-fab-50-colorcraft-case-study/",
-      "published_at": "27 Jun 2025 · 20:46 WIB",
-      "published_iso": "2025-06-27T13:46:45+00:00",
+      "source_url": "https://www.eventmarketer.com/article/2025-fab-50-inside-street-factory/",
+      "published_at": "27 Jun 2025 · 20:47 WIB",
+      "published_iso": "2025-06-27T13:47:06+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
@@ -953,7 +960,7 @@
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/2025-fab-50-colorcraft-case-study/"
+              "url": "https://www.eventmarketer.com/article/2025-fab-50-inside-street-factory/"
             }
           ]
         }
@@ -963,243 +970,169 @@
           "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/stock-building-fab-50-teamwork.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-colorcraft-case-study/",
+          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-inside-street-factory/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/colorcraft-nissei-experiential-4-compressed.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/street-factory-dji-0453.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-colorcraft-case-study/",
+          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-inside-street-factory/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/colorcraft-nissei-experiential-1-compressed.jpg",
+          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/street-factory-2-guitar-wall2.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-colorcraft-case-study/",
+          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-inside-street-factory/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-2585d960b38c867e",
+      "id": "source-c59408a5a4b3e020",
+      "category": "HOT NEWS · JAKARTA",
+      "story_type": "hot_news",
+      "title": "2 stasiun baru LRT Jakarta resmi beroperasi, ini rute integrasinya",
+      "lede": "Pemerintah Provinsi DKI Jakarta terus memperluas konektivitas transportasi umum melalui pengembangan jaringan Light ...",
+      "source_name": "ANTARA News",
+      "source_url": "https://www.antaranews.com/berita/5944388/2-stasiun-baru-lrt-jakarta-resmi-beroperasi-ini-rute-integrasinya",
+      "published_at": "31 Dec 2026 · 15:29 WIB",
+      "published_iso": "2026-12-31T08:29:17+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://cdn.antaranews.com/cache/1200x800/2026/12/29/peningkatan-jumlah-penumpang-lrt-jakarta-2938862.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5944388/2-stasiun-baru-lrt-jakarta-resmi-beroperasi-ini-rute-integrasinya",
+          "kind": "feed"
+        },
+        {
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/12/28/Stasiun-LRT-Proklamasi-dan-Matraman-resmi-beroperasi-281226-ab-5.jpg.webp",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5944388/2-stasiun-baru-lrt-jakarta-resmi-beroperasi-ini-rute-integrasinya",
+          "kind": "feed"
+        },
+        {
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/12/28/Stasiun-LRT-Proklamasi-dan-Matraman-resmi-beroperasi-281226-ab-5.jpg",
+          "caption": "LRT Jakarta catat penumpang sepanjang 2026 capai 2.115.042 orang",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5944388/2-stasiun-baru-lrt-jakarta-resmi-beroperasi-ini-rute-integrasinya",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-2cc1f1ec2eca3d28",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
-      "lede": "Russian attacks came as Trump said call with Putin had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a huge missile and drone attack on Ukraine, shortly before the second of three short ceasefires marking the Christmas and new year holidays began on Wednesday. The latest deadly Russian strikes were continuing even as the US president, Donald Trump, announced he had spoken to Vladimir Putin earlier on Wednesday…",
+      "title": "Howard government considered forcing Queensland to introduce daylight saving, cabinet papers show",
+      "lede": "Ministers in 2006 also considered ‘more radical’ options including streamlining of time zones across eastern and central states Revelation of Howard-Costello leadership ‘deal’ sparked huge cabinet row in 2006, former minister says Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show Get our daily political email , free app or daily news podcast The Howard government considered using federal law to force holdout…",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-      "published_at": "31 Dec 2026 · 06:18 WIB",
-      "published_iso": "2026-12-30T23:18:16+00:00",
+      "source_url": "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show",
+      "published_at": "31 Dec 2026 · 20:05 WIB",
+      "published_iso": "2026-12-31T13:05:50+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/e0c2ac16fb74bb688fdfc640849f1c00bb1b7d64/610_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2ff59f40094dfc6e70fd2bcd2462515f",
+          "url": "https://i.guim.co.uk/img/media/4bbf66d562f5b834972c816b0a4a3b19bee13c04/653_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6ad369be0187b28f25e5211ae2e1e117",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+          "credit_url": "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/e0c2ac16fb74bb688fdfc640849f1c00bb1b7d64/610_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=6f5fae5e3e08d9ca894913f4d3987080",
+          "url": "https://i.guim.co.uk/img/media/4bbf66d562f5b834972c816b0a4a3b19bee13c04/653_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=f1eb0a648e396661177281efdfa34884",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+          "credit_url": "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/e0c2ac16fb74bb688fdfc640849f1c00bb1b7d64/610_0_5000_4000/master/5000.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Men push a damaged car at the site of a Russian aerial attack in Kyiv on 30 December. Photograph: Serhii Dilin/AFP/Getty Images Men push a damaged car at the site of a Russian aerial attack in Kyiv on 30 December. Photograph: Serhii Dilin/AFP/Getty Images",
+          "url": "https://i.guim.co.uk/img/media/4bbf66d562f5b834972c816b0a4a3b19bee13c04/653_0_5000_4000/master/5000.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Daylight saving trials in Queensland in 1971 and 1989 did not lead to lasting change, and businesses and families in the south-east of the state were identified as among those facing the biggest challenges from inconsistent timezones, due to their proximity to communities in nort",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+          "credit_url": "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-c3b931cc2d272050",
-      "category": "FEATURE · CULTURE & DISCOVERY",
-      "story_type": "feature",
-      "title": "Misinformation ‘on steroids’: what health slopaganda did to us in 2026",
-      "lede": "This year, AI helped churn out the same old health myths even faster and with an awful flair. Experts tell us what AI wellness slop looks like and who’s behind it The online wellness community has long been a house of horrors where influencers run amok, promoting pseudoscience and selling unregulated supplements. In a study published in November, lead author Danielle Shine scraped almost 40,000 posts from top wellness influencers, and found…",
+      "id": "source-dfc8886c0a07b386",
+      "category": "HOT NEWS · WORLD",
+      "story_type": "hot_news",
+      "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+      "lede": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the end of a 48-hour holiday ceasefire. Despite the pause, Ukraine reported that Russian drones struck Kharkiv twice in a violation of the ceasefire, killing one child in a…",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/wellness/2026/dec/30/health-ai-slopaganda",
-      "published_at": "31 Dec 2026 · 00:00 WIB",
-      "published_iso": "2026-12-30T17:00:26+00:00",
+      "source_url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+      "published_at": "31 Dec 2026 · 22:55 WIB",
+      "published_iso": "2026-12-31T15:55:50+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/a621e214278816e19334e0b89fa0bd61a45884e7/548_0_2700_2160/master/2700.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d810c1841799f12a721f94ab28166576",
+          "url": "https://i.guim.co.uk/img/media/2f32c2d168b9e7a2a73eb0c26e885630771acad6/684_0_6843_5474/master/6843.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=eef925d2c6bd807ee9c27928350a23ab",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/wellness/2026/dec/30/health-ai-slopaganda",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/a621e214278816e19334e0b89fa0bd61a45884e7/548_0_2700_2160/master/2700.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=a99fac22896e4b8d5807fbca3def31e6",
+          "url": "https://i.guim.co.uk/img/media/2f32c2d168b9e7a2a73eb0c26e885630771acad6/684_0_6843_5474/master/6843.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=43c11c90630a2787a91302238645f8ff",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/wellness/2026/dec/30/health-ai-slopaganda",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/uploads/2026/12/30/AI_Wellness_slop--0cc31bb0-b4a2-4c0f-9c74-18f2713403b1-1.0.0000000.jpg?width=220&dpr=2&s=none&crop=16%3A9",
-          "caption": "AI Wellness slop",
+          "url": "https://i.guim.co.uk/img/media/2f32c2d168b9e7a2a73eb0c26e885630771acad6/684_0_6843_5474/master/6843.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "Flags, photographs and personal belongings of soldiers killed in the war at a memorial in Independence Square in Kyiv, Ukraine. Photograph: Muhammed Abdullah Kurtar/Anadolu/Getty Images Flags, photographs and personal belongings of soldiers killed in the war at a memorial in Inde",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/wellness/2026/dec/30/health-ai-slopaganda",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-8da0d2a459c00bef",
-      "category": "HOT NEWS · WORLD",
+      "id": "source-a8c9660aff6713c4",
+      "category": "HOT NEWS · INDONESIA",
       "story_type": "hot_news",
-      "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
-      "lede": "This live blog is now closed. You can read our latest full report here: Cuban president vows never to surrender The Castros who could be key to how Cuba crisis plays out in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "published_at": "31 Dec 2026 · 05:27 WIB",
-      "published_iso": "2026-12-30T22:27:55+00:00",
+      "title": "KAI Commuter tambah 30 perjalanan Commuter Line pada malam Tahun Baru",
+      "lede": "PT Kereta Commuter Indonesia (KAI Commuter) menambah 30 perjalanan Commuter Line pada malam pergantian tahun seiring ...",
+      "source_name": "ANTARA News",
+      "source_url": "https://www.antaranews.com/berita/5945131/kai-commuter-tambah-30-perjalanan-commuter-line-pada-malam-tahun-baru",
+      "published_at": "31 Dec 2026 · 20:04 WIB",
+      "published_iso": "2026-12-31T13:04:05+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=a346871e9b95a13aaa740a672d1c95cc",
+          "url": "https://cdn.antaranews.com/cache/1200x800/2027/01/01/1000952780.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5945131/kai-commuter-tambah-30-perjalanan-commuter-line-pada-malam-tahun-baru",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&s=aa71ca7672a25f8988aefa6bd31adcb7",
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/12/31/720961.jpg.webp",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5945131/kai-commuter-tambah-30-perjalanan-commuter-line-pada-malam-tahun-baru",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Cuban president Miguel Diaz-Canel shakes hands with demonstrators during a rally to condemn US military strikes in Havana. Photograph: President Cuba Office/UPI/Shutterstock Cuban president Miguel Diaz-Canel shakes hands with demonstrators during a rally to condemn US military st",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-6896ba2cb97b77fd",
-      "category": "FEATURE · CULTURE & DISCOVERY",
-      "story_type": "feature",
-      "title": "Kanye West Has to Pay Nearly $440,000 for a Sample That Didn’t Even Make It Onto His Album",
-      "lede": "We’re all familiar with copyright infringement lawsuits within music, and it’s being well aware of these laws that turns these cases into rarities nowadays. That’s why Gotye legal team suing Doechii over the use of “Somebody That I Used To Know” on her track “Anxiety” has been such a huge ordeal. But now another copyright […] The post Kanye West Has to Pay Nearly $440,000 for a Sample That Didn’t Even Make It Onto His Album appeared first on…",
-      "source_name": "VICE",
-      "source_url": "https://www.vice.com/en/article/kanye-west-has-to-pay-nearly-440000-for-a-sample-that-didnt-even-make-it-onto-his-album/",
-      "published_at": "31 Dec 2026 · 02:06 WIB",
-      "published_iso": "2026-12-30T19:06:30+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Web_Photo_Editor-2026-12-30T125947.442.jpg?w=1200",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/kanye-west-has-to-pay-nearly-440000-for-a-sample-that-didnt-even-make-it-onto-his-album/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/GettyImages-3195855-e1798648160311.jpg?w=1024",
-          "caption": "Photo by Kevin Winter/Getty Images",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/kanye-west-has-to-pay-nearly-440000-for-a-sample-that-didnt-even-make-it-onto-his-album/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/One-of-Metals-Biggest-Bands-Says-Its-Albums-Are-Basically-Ads-for-T-Shirts-and-Streaming-Cant-Even-Cover-Their-Car-Payments.jpg",
-          "caption": "(Photo by Amy E. Price/Getty Images)",
-          "credit": "VICE (publisher source; original credit at source)",
-          "credit_url": "https://www.vice.com/en/article/kanye-west-has-to-pay-nearly-440000-for-a-sample-that-didnt-even-make-it-onto-his-album/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-872e981fe6d7a35a",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "lede": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "31 Dec 2026 · 04:03 WIB",
-      "published_iso": "2026-12-30T21:03:27+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-          "caption": "A destroyed building",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-          "caption": "A destroyed building",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-144b37f0621babdd",
-      "category": "HOT NEWS · WORLD",
-      "story_type": "hot_news",
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "lede": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "published_at": "31 Dec 2026 · 01:49 WIB",
-      "published_iso": "2026-12-30T18:49:24+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg",
-          "caption": "Image shows JD Vance and Marco Rubio at the White House",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-          "kind": "feed"
-        },
-        {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg",
-          "caption": "Image shows JD Vance and Marco Rubio at the White House",
-          "credit": "BBC News (publisher source; original credit at source)",
-          "credit_url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+          "url": "https://cdn.antaranews.com/cache/270x180/2026/12/31/720961.jpg",
+          "caption": "Tarif Rp1, LRT Jabodebek catat 39 ribu pengguna hingga Kamis pkl 12.00",
+          "credit": "ANTARA News (publisher source; original credit at source)",
+          "credit_url": "https://www.antaranews.com/berita/5945131/kai-commuter-tambah-30-perjalanan-commuter-line-pada-malam-tahun-baru",
           "kind": "feed"
         }
       ]
