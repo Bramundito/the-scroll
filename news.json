@@ -1,10 +1,19 @@
 {
-  "date": "2027-01-01",
-  "updated_at": "2027-01-01T05:07:35+07:00",
+  "date": "2027-01-02",
+  "updated_at": "2027-01-02T05:07:15+07:00",
   "demo": false,
   "feed_based": true,
   "intro": "Hot news covers recent developments; creative and discovery features include older original publisher reports. Archive features retain their original publication dates. Read the linked articles for full reporting. Selection uses free source and keyword rules, not AI fact-checking.",
   "seen_urls": [
+    "https://www.designboom.com/art/sarah-brahim-ugo-schiavi-alula-forgotten-rituals-glass-temples-vessels-01-31-2025",
+    "https://www.designboom.com/design/elmgreen-dragsets-six-seat-bar-pavilion-mirage-thai-art-forest-01-31-2025",
+    "https://www.antaranews.com/berita/5946563/anthony-davis-resmi-ke-warriors-era-15-musim-draymond-green-berakhir",
+    "https://www.vice.com/en/article/travis-scott-cryptically-teases-new-music-return-to-old-moniker",
+    "https://www.antaranews.com/berita/5945755/mulai-2-januari-2027-ini-tarif-baru-transjakarta-dan-mrt",
+    "https://www.vice.com/en/article/3-of-the-biggest-controversies-in-rock-music-in-2026",
+    "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+    "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+    "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_campaign=rss&at_medium=RSS",
     "https://www.designboom.com/design/yuji-okitsu-bao-bao-issey-miyake-geometric-bags-optical-lens-installation-hong-kong",
     "https://www.eventmarketer.com/article/2025-fab-50-access-tca-case-study",
     "https://www.antaranews.com/berita/5944451/bpbd-tulungagung-catat-16-bangunan-rusak-akibat-gempa",
@@ -695,206 +704,160 @@
     "https://www.antaranews.com/berita/5874127/polda-metro-jaya-bantu-penanganan-kebakaran-rumah-kontrakan-di-tambora",
     "https://www.antaranews.com/berita/5874059/pmi-jaksel-beri-bantuan-ke-penyintas-banjir-di-jati-padang",
     "https://www.antaranews.com/berita/5874051/kebakaran-hanguskan-tiga-rumah-di-kramat-jati-jaktim",
-    "https://www.antaranews.com/berita/5874039/kebakaran-lapak-rongsokan-di-cawang-merembet-ke-enam-rumah",
-    "https://www.theguardian.com/world/2026/nov/23/canada-trump-impersonator-press-dinner",
-    "https://www.theguardian.com/technology/2026/nov/24/kate-bush-grace-jones-australian-artists-copyright-law-ai",
-    "https://www.theguardian.com/us-news/2026/nov/23/iowa-lead-bomb-appeals-court",
-    "https://www.theguardian.com/us-news/2026/nov/23/trump-administration-deported-citizen-mexico",
-    "https://www.bbc.co.uk/news/articles/c678200xklgzo?at_campaign=rss&at_medium=RSS",
-    "https://www.theguardian.com/australia-news/live/2026/nov/24/labor-penny-wong-us-china-anthony-albanese-final-sitting-week-ntwnfb",
-    "https://www.theguardian.com/australia-news/2026/nov/24/sports-whistleblowers-protected-proposed-laws-australian-cricket-ball-tampering-sandpapergate-ntwnfb",
-    "https://www.dezeen.com/2026/11/23/riba-president-rejoins-arb",
-    "https://www.creativeboom.com/insight/why-are-football-clubs-launching-christmas-campaigns-and-do-john-lewis-and-ms-have-anything-to-worry-about"
+    "https://www.antaranews.com/berita/5874039/kebakaran-lapak-rongsokan-di-cawang-merembet-ke-enam-rumah"
   ],
   "stories": [
     {
-      "id": "source-a337539efe0a81a5",
-      "category": "FEATURE · CREATIVE",
-      "story_type": "feature",
-      "title": "yuji okitsu translates bao bao issey miyake’s geometric bags into optical lens installation in hong kong",
-      "lede": "drawing on the geometric transformation of bao bao issey miyake’s bags, yuji okitsu constructs faceted lens screens that reflect ambient light, mall scenery, and harbor views. The post yuji okitsu translates bao bao issey miyake’s geometric bags into optical lens installation in hong kong appeared first on designboom .",
-      "source_name": "Designboom",
-      "source_url": "https://www.designboom.com/design/yuji-okitsu-bao-bao-issey-miyake-geometric-bags-optical-lens-installation-hong-kong/",
-      "published_at": "31 Dec 2026 · 14:45 WIB",
-      "published_iso": "2026-12-31T07:45:07+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [],
-      "images": [
-        {
-          "url": "https://www.designboom.com/wp-content/uploads/2026/12/yuji-okitsu-bao-bao-issey-miyake-geometric-bag-optical-lens-installation-hong-kong-designboom-700-500x400-22b08q85r134.jpg",
-          "caption": "Publisher-supplied feed image; see the source for its original context.",
-          "credit": "Designboom",
-          "credit_url": "https://www.designboom.com/design/yuji-okitsu-bao-bao-issey-miyake-geometric-bags-optical-lens-installation-hong-kong/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/dbsub/341534/2026-12-09/yuji-okitsu-designed-the-installation-and-the-limited-store-for-bao-bao-issey-miyakes-limited-time-event-the-motion-of-light-1-6b194ae437fb5.jpg",
-          "caption": "the installation, made of triangular lenses, uses light and motion | all images © YUJI OKITSU",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/design/yuji-okitsu-bao-bao-issey-miyake-geometric-bags-optical-lens-installation-hong-kong/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.designboom.com/wp-content/dbsub/341534/2026-12-09/yuji-okitsu-designed-the-installation-and-the-limited-store-for-bao-bao-issey-miyakes-limited-time-event-the-motion-of-light-2-6b194ae438034.jpg",
-          "caption": "people can walk through and under the parallel truss-shaped screens",
-          "credit": "Designboom (publisher source; original credit at source)",
-          "credit_url": "https://www.designboom.com/design/yuji-okitsu-bao-bao-issey-miyake-geometric-bags-optical-lens-installation-hong-kong/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-018a3e9e17393651",
+      "id": "source-6a8025552ad4ad96",
       "category": "ARCHIVE FEATURE · CREATIVE",
       "story_type": "archive_feature",
-      "title": "2025 Fab 50: Access TCA Case Study",
-      "lede": "CAMPAIGN: Rube Goldberg-Inspired Display CLIENT: Boehringer Ingelheim’s FABRICATOR: Access TCA Making Scientific Data Come to Life A Rube Goldberg-inspired disease state exhibit? A category that’s ruled by 10 x 10s with pipeline graphics? What could we do in a 20 x 20 disease state exhibit that would showcase the Boehringer Ingelheim science and engage the […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/2025-fab-50-access-tca-case-study/",
-      "published_at": "27 Jun 2025 · 20:46 WIB",
-      "published_iso": "2025-06-27T13:46:12+00:00",
+      "title": "sarah brahim & ugo schiavi unearth AlUla’s forgotten rituals with glass temples & vessels",
+      "lede": "from the canyon to a mud-brick structure, the installation uses breath and light to reimagine the rites and lingering spirituality of ancient civilizations.",
+      "source_name": "Designboom",
+      "source_url": "https://www.designboom.com/art/sarah-brahim-ugo-schiavi-alula-forgotten-rituals-glass-temples-vessels-01-31-2025/",
+      "published_at": "31 Jan 2025 · 18:30 WIB",
+      "published_iso": "2025-01-31T11:30:50+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
         {
           "side": "left",
           "type": "FROM THE ARCHIVE",
-          "title": "Originally published 27 Jun 2025",
+          "title": "Originally published 31 Jan 2025",
           "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
           "color": "purple",
           "bullets": [],
           "sources": [
             {
               "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/2025-fab-50-access-tca-case-study/"
+              "url": "https://www.designboom.com/art/sarah-brahim-ugo-schiavi-alula-forgotten-rituals-glass-temples-vessels-01-31-2025/"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/stock-building-fab-50-teamwork.jpg",
+          "url": "https://www.designboom.com/twitterimages/uploads/2025/01/neuma-forgotten-ceremony-alula-sarah-brahim-designboom-1200.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-access-tca-case-study/",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/sarah-brahim-ugo-schiavi-alula-forgotten-rituals-glass-temples-vessels-01-31-2025/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/accesstca-1.jpg",
+          "url": "https://www.designboom.com/wp-content/uploads/2025/01/neuma-forgotten-ceremony-alula-sarah-brahim-designboom-1200.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-access-tca-case-study/",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/sarah-brahim-ugo-schiavi-alula-forgotten-rituals-glass-temples-vessels-01-31-2025/",
           "kind": "feed"
         },
         {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/accesstca-2.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-access-tca-case-study/",
+          "url": "https://www.designboom.com/wp-content/uploads/2025/01/neuma-forgotten-ceremony-alula-sarah-brahim-designboom-9.jpg",
+          "caption": "all images courtesy of the Royal Commission for AlUla",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/art/sarah-brahim-ugo-schiavi-alula-forgotten-rituals-glass-temples-vessels-01-31-2025/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-8c768e1f152b77ab",
+      "id": "source-0ec1aaff92615597",
+      "category": "ARCHIVE FEATURE · CREATIVE",
+      "story_type": "archive_feature",
+      "title": "elmgreen & dragset’s six-seat bar pavilion appears like a mirage in thai art forest",
+      "lede": "open once a month, the site-specific installation takes cues from classic metropolitan bars, with a stainless steel, wood counters and leather stools.",
+      "source_name": "Designboom",
+      "source_url": "https://www.designboom.com/design/elmgreen-dragsets-six-seat-bar-pavilion-mirage-thai-art-forest-01-31-2025/",
+      "published_at": "31 Jan 2025 · 18:00 WIB",
+      "published_iso": "2025-01-31T11:00:15+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [
+        {
+          "side": "left",
+          "type": "FROM THE ARCHIVE",
+          "title": "Originally published 31 Jan 2025",
+          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
+          "color": "purple",
+          "bullets": [],
+          "sources": [
+            {
+              "label": "Read original publication",
+              "url": "https://www.designboom.com/design/elmgreen-dragsets-six-seat-bar-pavilion-mirage-thai-art-forest-01-31-2025/"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.designboom.com/twitterimages/uploads/2025/01/elmgreen-dragsets-six-seat-bar-pavilion-mirage-thai-art-forest-designboom-1200.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/design/elmgreen-dragsets-six-seat-bar-pavilion-mirage-thai-art-forest-01-31-2025/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2025/01/elmgreen-dragsets-six-seat-bar-pavilion-mirage-thai-art-forest-designboom-1200.jpg",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/design/elmgreen-dragsets-six-seat-bar-pavilion-mirage-thai-art-forest-01-31-2025/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2025/01/elmgreen-dragsets-six-seat-bar-pavilion-mirage-thai-art-forest-designboom-1800-02-1536x768.jpg",
+          "caption": "all images by Andrea Rossetti , courtesy of Khao Yai Art, unless stated otherwise",
+          "credit": "Designboom (publisher source; original credit at source)",
+          "credit_url": "https://www.designboom.com/design/elmgreen-dragsets-six-seat-bar-pavilion-mirage-thai-art-forest-01-31-2025/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-6b9f9a92bd7837f0",
       "category": "HOT NEWS · INDONESIA",
       "story_type": "hot_news",
-      "title": "BPBD Tulungagung catat 16 bangunan rusak akibat gempa",
-      "lede": "Badan Penanggulangan Bencana Daerah (BPBD) Kabupaten Tulungagung mencatat penambahan dampak kerusakan akibat gempa bumi ...",
+      "title": "Anthony Davis resmi ke Warriors, era 15 musim Draymond Green berakhir",
+      "lede": "Golden State Warriors resmi mendatangkan Anthony Davis dari Washington Wizards melalui pertukaran pemain yang ...",
       "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5944451/bpbd-tulungagung-catat-16-bangunan-rusak-akibat-gempa",
-      "published_at": "31 Dec 2026 · 15:49 WIB",
-      "published_iso": "2026-12-31T08:49:02+00:00",
+      "source_url": "https://www.antaranews.com/berita/5946563/anthony-davis-resmi-ke-warriors-era-15-musim-draymond-green-berakhir",
+      "published_at": "01 Jan 2027 · 20:56 WIB",
+      "published_iso": "2027-01-01T13:56:08+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://img.antaranews.com/cache/1200x800/2026/12/31/Sekolah-Rusak-Terdampak-Gempa-Di-Tulungagung-311226-Ds-2.jpg",
+          "url": "https://cdn.antaranews.com/cache/1200x800/2027/01/01/AFP_20261229_E3LW9CQ_v1_MidRes_BasketballNbaSeason.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5944451/bpbd-tulungagung-catat-16-bangunan-rusak-akibat-gempa",
+          "credit_url": "https://www.antaranews.com/berita/5946563/anthony-davis-resmi-ke-warriors-era-15-musim-draymond-green-berakhir",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2027/01/AB_41-RUMAH-DAN-7-FASILITAS-UMUM-DI-LUMAJANG-RUSAK-AKIBAT-GEMPA.jpg.webp",
+          "url": "https://cdn.antaranews.com/cache/270x180/2020/11/14/20201114-golden-state-warriors.jpg.webp",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5944451/bpbd-tulungagung-catat-16-bangunan-rusak-akibat-gempa",
+          "credit_url": "https://www.antaranews.com/berita/5946563/anthony-davis-resmi-ke-warriors-era-15-musim-draymond-green-berakhir",
           "kind": "feed"
         },
         {
-          "url": "https://img.antaranews.com/cache/270x180/2027/01/AB_41-RUMAH-DAN-7-FASILITAS-UMUM-DI-LUMAJANG-RUSAK-AKIBAT-GEMPA.jpg",
-          "caption": "41 rumah dan 7 fasilitas umum di Lumajang rusak akibat gempa",
+          "url": "https://cdn.antaranews.com/cache/270x180/2020/11/14/20201114-golden-state-warriors.jpg",
+          "caption": "Warriors tukar Draymond Green demi datangkan Anthony Davis",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5944451/bpbd-tulungagung-catat-16-bangunan-rusak-akibat-gempa",
+          "credit_url": "https://www.antaranews.com/berita/5946563/anthony-davis-resmi-ke-warriors-era-15-musim-draymond-green-berakhir",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-1c1a20c2349f6ea3",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "2025 Fab 50: Skyline Case Study",
-      "lede": "CAMPAIGN: NAHB International Builders’ Show 2025 CLIENT: Sierra Pacific Windows FABRICATOR: Skyline Sierra Pacific Grows Beyond Their “Favorite T-Shirt” Booth When Sierra Pacific Windows needed to evolve beyond their beloved “favorite t-shirt” booth after a decade of customization, they turned to their longtime partner, Skyline Exhibits, to create something that truly reflected their growth as […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/2025-fab-50-skyline-case-study/",
-      "published_at": "27 Jun 2025 · 20:50 WIB",
-      "published_iso": "2025-06-27T13:50:46+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 27 Jun 2025",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/2025-fab-50-skyline-case-study/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/stock-building-fab-50-teamwork.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-skyline-case-study/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/skyline-sierra-pacific-04-1536x1024.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-skyline-case-study/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/skyline-sierra-pacific-02-1536x1024.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-skyline-case-study/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-303fbcf45bd41b7e",
+      "id": "source-4144b68bd78ed564",
       "category": "FEATURE · CULTURE & DISCOVERY",
       "story_type": "feature",
-      "title": "‘Big corporations suck the joy out of reading’: why book lovers are leaving Goodreads",
-      "lede": "Keen readers are quitting the Amazon-owned app and signing up to competitors such as StoryGraph and Fable to track their reading goal progress Every hobby community seems to have that one app that everyone is on: for runners, it’s Strava, for film buffs, Letterboxd, and for readers, it has historically been Goodreads. At this time of year, users flock to the app to set their reading goals for the coming 12 months and curate their TBRs. But could…",
-      "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
-      "published_at": "31 Dec 2026 · 23:15 WIB",
-      "published_iso": "2026-12-31T16:15:00+00:00",
+      "title": "Travis Scott Cryptically Teases New Music, Return to Old Moniker",
+      "lede": "Travis Scott seems to finally be returning from his hiatus from music, teasing a return to an old moniker in the process. The post Travis Scott Cryptically Teases New Music, Return to Old Moniker appeared first on VICE .",
+      "source_name": "VICE",
+      "source_url": "https://www.vice.com/en/article/travis-scott-cryptically-teases-new-music-return-to-old-moniker/",
+      "published_at": "02 Jan 2027 · 03:56 WIB",
+      "published_iso": "2027-01-01T20:56:52+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [
@@ -907,232 +870,210 @@
           "bullets": [],
           "sources": [
             {
-              "label": "www.instagram.com · open original post",
-              "url": "https://www.instagram.com/p/DWosUtjCIpY?img_index=1&ref=hyperallergic.com"
+              "label": "x.com · open original post",
+              "url": "https://x.com/kurrco/status/2138927413593546975?R5=qHZvNl0zvIX1ZJpVw3k&s=46"
             }
           ]
         }
       ],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/2fe323606238cf0d00afa80b048147498757912b/230_0_5600_4480/master/5600.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=893a01e80ba2b7a5dd6e0780a3b6fbca",
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2027/01/Travis-Scott-Cryptically-Teases-New-Music-Return-to-Old-Moniker.jpg?w=1200",
           "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/travis-scott-cryptically-teases-new-music-return-to-old-moniker/",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/2fe323606238cf0d00afa80b048147498757912b/230_0_5600_4480/master/5600.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=f715dfb9ecade1c933140b04f267fe4d",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/08/GettyImages-1497713406-e1787263039428.jpg?w=1024",
+          "caption": "Photo by Per Ole Hagen/Redferns",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/travis-scott-cryptically-teases-new-music-return-to-old-moniker/",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/2fe323606238cf0d00afa80b048147498757912b/230_0_5600_4480/master/5600.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Apps such as Goodreads, Storygraph and Fable let readers review and keep track of what they have read, and set goals for future reading. Photograph: fotostorm/Getty Images Apps such as Goodreads, Storygraph and Fable let readers review and keep track of what they have read, and s",
-          "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2027/01/Chappell-Roan-Teases-Long-Awaited-Album-After-Worst-Year-of-My-Life.jpg",
+          "caption": "(Photo by Kevin Mazur/Getty Images for YouTube)",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/travis-scott-cryptically-teases-new-music-return-to-old-moniker/",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-97cf10866f7cec20",
-      "category": "ARCHIVE FEATURE · CREATIVE",
-      "story_type": "archive_feature",
-      "title": "2025 Fab 50: Inside Street Factory",
-      "lede": "WE ARE STREET FACTORY. ALL GUTS NO GLORY. Headquartered in Downtown Minneapolis, Street Factory has been a driving force behind experiential stunts and creative out-of-home media across the country for over 20 years. A fully integrated creative firm made up of artists, designers, strategists, fabricators, planners, producers & foot soldiers who build highly strategic, […]",
-      "source_name": "Event Marketer",
-      "source_url": "https://www.eventmarketer.com/article/2025-fab-50-inside-street-factory/",
-      "published_at": "27 Jun 2025 · 20:47 WIB",
-      "published_iso": "2025-06-27T13:47:06+00:00",
-      "feed_preview": true,
-      "sections": [],
-      "cards": [
-        {
-          "side": "left",
-          "type": "FROM THE ARCHIVE",
-          "title": "Originally published 27 Jun 2025",
-          "body": "An older discovery selected for its subject, not a claim that this event is happening today. Check the original article for historical context and any subsequent changes.",
-          "color": "purple",
-          "bullets": [],
-          "sources": [
-            {
-              "label": "Read original publication",
-              "url": "https://www.eventmarketer.com/article/2025-fab-50-inside-street-factory/"
-            }
-          ]
-        }
-      ],
-      "images": [
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/stock-building-fab-50-teamwork.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-inside-street-factory/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/street-factory-dji-0453.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-inside-street-factory/",
-          "kind": "feed"
-        },
-        {
-          "url": "https://www.eventmarketer.com/wp-content/uploads/2025/06/street-factory-2-guitar-wall2.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "Event Marketer (publisher source; original credit at source)",
-          "credit_url": "https://www.eventmarketer.com/article/2025-fab-50-inside-street-factory/",
-          "kind": "feed"
-        }
-      ]
-    },
-    {
-      "id": "source-c59408a5a4b3e020",
+      "id": "source-d634892b9e8de5db",
       "category": "HOT NEWS · JAKARTA",
       "story_type": "hot_news",
-      "title": "2 stasiun baru LRT Jakarta resmi beroperasi, ini rute integrasinya",
-      "lede": "Pemerintah Provinsi DKI Jakarta terus memperluas konektivitas transportasi umum melalui pengembangan jaringan Light ...",
+      "title": "Mulai 2 Januari 2027, ini tarif baru Transjakarta dan MRT",
+      "lede": "Pemerintah Provinsi DKI Jakarta akan menerapkan skema tarif baru transportasi umum mulai Januari 2027. Kebijakan ...",
       "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5944388/2-stasiun-baru-lrt-jakarta-resmi-beroperasi-ini-rute-integrasinya",
-      "published_at": "31 Dec 2026 · 15:29 WIB",
-      "published_iso": "2026-12-31T08:29:17+00:00",
+      "source_url": "https://www.antaranews.com/berita/5945755/mulai-2-januari-2027-ini-tarif-baru-transjakarta-dan-mrt",
+      "published_at": "01 Jan 2027 · 06:45 WIB",
+      "published_iso": "2026-12-31T23:45:20+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://cdn.antaranews.com/cache/1200x800/2026/12/29/peningkatan-jumlah-penumpang-lrt-jakarta-2938862.jpg",
+          "url": "https://img.antaranews.com/cache/1200x800/2026/12/27/rencana-pemberlakuan-tarif-integrasi-transjakarta-2937854.jpg",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5944388/2-stasiun-baru-lrt-jakarta-resmi-beroperasi-ini-rute-integrasinya",
+          "credit_url": "https://www.antaranews.com/berita/5945755/mulai-2-januari-2027-ini-tarif-baru-transjakarta-dan-mrt",
           "kind": "feed"
         },
         {
-          "url": "https://cdn.antaranews.com/cache/270x180/2026/12/28/Stasiun-LRT-Proklamasi-dan-Matraman-resmi-beroperasi-281226-ab-5.jpg.webp",
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/Screenshot-2026-12-26-190424.jpg.webp",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5944388/2-stasiun-baru-lrt-jakarta-resmi-beroperasi-ini-rute-integrasinya",
+          "credit_url": "https://www.antaranews.com/berita/5945755/mulai-2-januari-2027-ini-tarif-baru-transjakarta-dan-mrt",
           "kind": "feed"
         },
         {
-          "url": "https://cdn.antaranews.com/cache/270x180/2026/12/28/Stasiun-LRT-Proklamasi-dan-Matraman-resmi-beroperasi-281226-ab-5.jpg",
-          "caption": "LRT Jakarta catat penumpang sepanjang 2026 capai 2.115.042 orang",
+          "url": "https://img.antaranews.com/cache/270x180/2026/12/Screenshot-2026-12-26-190424.jpg",
+          "caption": "Jakarta terapkan tarif integrasi transportasi mulai Januari 2027",
           "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5944388/2-stasiun-baru-lrt-jakarta-resmi-beroperasi-ini-rute-integrasinya",
+          "credit_url": "https://www.antaranews.com/berita/5945755/mulai-2-januari-2027-ini-tarif-baru-transjakarta-dan-mrt",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-2cc1f1ec2eca3d28",
+      "id": "source-01fed5b2e6221a21",
+      "category": "FEATURE · CULTURE & DISCOVERY",
+      "story_type": "feature",
+      "title": "3 of the Biggest Controversies in Rock Music in 2026",
+      "lede": "Each year comes with its own set of controversies that serve to define that year in music. As we head into 2027, we’ll welcome a new set of controversies in the new year, we just don’t know it yet. How exciting! Here are the four main controversies in rock music from 2026 as we close […] The post 3 of the Biggest Controversies in Rock Music in 2026 appeared first on VICE .",
+      "source_name": "VICE",
+      "source_url": "https://www.vice.com/en/article/3-of-the-biggest-controversies-in-rock-music-in-2026/",
+      "published_at": "02 Jan 2027 · 04:00 WIB",
+      "published_iso": "2027-01-01T21:00:00+00:00",
+      "feed_preview": true,
+      "sections": [],
+      "cards": [],
+      "images": [
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Web_Photo_Editor-2026-12-30T165511.804.jpg?w=1200",
+          "caption": "Image from the original publisher’s article; see the source for its context.",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/3-of-the-biggest-controversies-in-rock-music-in-2026/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2026/08/GettyImages-1497713406-e1787263039428.jpg?w=1024",
+          "caption": "Photo by Per Ole Hagen/Redferns",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/3-of-the-biggest-controversies-in-rock-music-in-2026/",
+          "kind": "feed"
+        },
+        {
+          "url": "https://www.vice.com/wp-content/uploads/sites/2/2027/01/Chappell-Roan-Teases-Long-Awaited-Album-After-Worst-Year-of-My-Life.jpg",
+          "caption": "(Photo by Kevin Mazur/Getty Images for YouTube)",
+          "credit": "VICE (publisher source; original credit at source)",
+          "credit_url": "https://www.vice.com/en/article/3-of-the-biggest-controversies-in-rock-music-in-2026/",
+          "kind": "feed"
+        }
+      ]
+    },
+    {
+      "id": "source-774992197c58c0e5",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Howard government considered forcing Queensland to introduce daylight saving, cabinet papers show",
-      "lede": "Ministers in 2006 also considered ‘more radical’ options including streamlining of time zones across eastern and central states Revelation of Howard-Costello leadership ‘deal’ sparked huge cabinet row in 2006, former minister says Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show Get our daily political email , free app or daily news podcast The Howard government considered using federal law to force holdout…",
+      "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "lede": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola. The ceasefire, described as a “humanitarian pause”, between the government and the Front for the Refoundation of the Nation (FRN), a rebel…",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show",
-      "published_at": "31 Dec 2026 · 20:05 WIB",
-      "published_iso": "2026-12-31T13:05:50+00:00",
+      "source_url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+      "published_at": "01 Jan 2027 · 22:49 WIB",
+      "published_iso": "2027-01-01T15:49:49+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/4bbf66d562f5b834972c816b0a4a3b19bee13c04/653_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6ad369be0187b28f25e5211ae2e1e117",
+          "url": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=88a1cc91fccb48fa49f29422e020bbff",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show",
+          "credit_url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/4bbf66d562f5b834972c816b0a4a3b19bee13c04/653_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=f1eb0a648e396661177281efdfa34884",
+          "url": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=e21ac6a08853a91caee6cf26176c00cf",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show",
+          "credit_url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/4bbf66d562f5b834972c816b0a4a3b19bee13c04/653_0_5000_4000/master/5000.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Daylight saving trials in Queensland in 1971 and 1989 did not lead to lasting change, and businesses and families in the south-east of the state were identified as among those facing the biggest challenges from inconsistent timezones, due to their proximity to communities in nort",
+          "url": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "A member of the M23 rebel group stands guard outside a laboratory where Ebola samples are tested in Goma, a city in North Kivu province, in May. Photograph: Arlette Bashizi/Reuters A member of the M23 rebel group stands guard outside a laboratory where Ebola samples are tested in",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show",
+          "credit_url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-dfc8886c0a07b386",
+      "id": "source-848f7901c6796c7a",
       "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-      "lede": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the end of a 48-hour holiday ceasefire. Despite the pause, Ukraine reported that Russian drones struck Kharkiv twice in a violation of the ceasefire, killing one child in a…",
+      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "lede": "Move falls short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened. Canadian core ​automobile parts will face a 35% ad valorem tariff, and for Canadian…",
       "source_name": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-      "published_at": "31 Dec 2026 · 22:55 WIB",
-      "published_iso": "2026-12-31T15:55:50+00:00",
+      "source_url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+      "published_at": "01 Jan 2027 · 06:20 WIB",
+      "published_iso": "2026-12-31T23:20:27+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://i.guim.co.uk/img/media/2f32c2d168b9e7a2a73eb0c26e885630771acad6/684_0_6843_5474/master/6843.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=eef925d2c6bd807ee9c27928350a23ab",
+          "url": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/333_0_3333_2667/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3cdea35eba6b078e27861f682a3b6242",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/2f32c2d168b9e7a2a73eb0c26e885630771acad6/684_0_6843_5474/master/6843.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=43c11c90630a2787a91302238645f8ff",
+          "url": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/333_0_3333_2667/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&s=47645ff87347c447264a407557ea2f1c",
           "caption": "Image from the original publisher’s article; see the source for its context.",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
           "kind": "feed"
         },
         {
-          "url": "https://i.guim.co.uk/img/media/2f32c2d168b9e7a2a73eb0c26e885630771acad6/684_0_6843_5474/master/6843.jpg?width=620&dpr=2&s=none&crop=none",
-          "caption": "Flags, photographs and personal belongings of soldiers killed in the war at a memorial in Independence Square in Kyiv, Ukraine. Photograph: Muhammed Abdullah Kurtar/Anadolu/Getty Images Flags, photographs and personal belongings of soldiers killed in the war at a memorial in Inde",
+          "url": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/0_0_4000_2667/master/4000.jpg?width=620&dpr=2&s=none&crop=none",
+          "caption": "The White House said the move came in reaction to ‘actions taken by Canada ⁠that undermine the national security of the American automotive industry’. Photograph: David Ryder/Bloomberg via Getty Images The White House said the move came in reaction to ‘actions taken by Canada ⁠th",
           "credit": "The Guardian (publisher source; original credit at source)",
-          "credit_url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+          "credit_url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
           "kind": "feed"
         }
       ]
     },
     {
-      "id": "source-a8c9660aff6713c4",
-      "category": "HOT NEWS · INDONESIA",
+      "id": "source-d432c9bc24e8a881",
+      "category": "HOT NEWS · WORLD",
       "story_type": "hot_news",
-      "title": "KAI Commuter tambah 30 perjalanan Commuter Line pada malam Tahun Baru",
-      "lede": "PT Kereta Commuter Indonesia (KAI Commuter) menambah 30 perjalanan Commuter Line pada malam pergantian tahun seiring ...",
-      "source_name": "ANTARA News",
-      "source_url": "https://www.antaranews.com/berita/5945131/kai-commuter-tambah-30-perjalanan-commuter-line-pada-malam-tahun-baru",
-      "published_at": "31 Dec 2026 · 20:04 WIB",
-      "published_iso": "2026-12-31T13:04:05+00:00",
+      "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+      "lede": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+      "published_at": "01 Jan 2027 · 19:16 WIB",
+      "published_iso": "2027-01-01T12:16:53+00:00",
       "feed_preview": true,
       "sections": [],
       "cards": [],
       "images": [
         {
-          "url": "https://cdn.antaranews.com/cache/1200x800/2027/01/01/1000952780.jpg",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5945131/kai-commuter-tambah-30-perjalanan-commuter-line-pada-malam-tahun-baru",
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/03df/live/592bb830-05df-11f2-8a05-a59d269f810f.jpg",
+          "caption": "People stand by a memorial to the victims of the Crans-Montana bar fire",
+          "credit": "BBC News (publisher source; original credit at source)",
+          "credit_url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         },
         {
-          "url": "https://cdn.antaranews.com/cache/270x180/2026/12/31/720961.jpg.webp",
-          "caption": "Image from the original publisher’s article; see the source for its context.",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5945131/kai-commuter-tambah-30-perjalanan-commuter-line-pada-malam-tahun-baru",
-          "kind": "feed"
-        },
-        {
-          "url": "https://cdn.antaranews.com/cache/270x180/2026/12/31/720961.jpg",
-          "caption": "Tarif Rp1, LRT Jabodebek catat 39 ribu pengguna hingga Kamis pkl 12.00",
-          "credit": "ANTARA News (publisher source; original credit at source)",
-          "credit_url": "https://www.antaranews.com/berita/5945131/kai-commuter-tambah-30-perjalanan-commuter-line-pada-malam-tahun-baru",
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03df/live/592bb830-05df-11f2-8a05-a59d269f810f.jpg",
+          "caption": "Publisher-supplied feed image; see the source for its original context.",
+          "credit": "BBC News",
+          "credit_url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
           "kind": "feed"
         }
       ]
